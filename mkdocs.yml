@@ -1,0 +1,16 @@
+site_name: MapleStory Wiki
+theme:
+  name: material
+  palette:
+    primary: indigo
+    accent: indigo
+nav:
+  - 首页: index.md
+  - 知识总结:
+      - 里程系统: knowledge/mileage.md
+      - 创世武器: knowledge/genesis.md
+  - 宠物系统:
+      - 历代P宠: pets/generations.md
+      - 刷图实测: pets/testing.md
+  - 进阶指南: guide/advanced.md
+
