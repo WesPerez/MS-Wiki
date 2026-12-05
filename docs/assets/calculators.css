@@ -29,4 +29,12 @@
 .ms-tool progress {width:100%;}
 .ms-tool [hidden] {display:none!important;}
 .ms-tool .ms-table-filter {max-width:22rem;}
+/* Material's unclassed-table and note styles otherwise override the game panel palette. */
+.md-typeset .ms-tool table:not([class]) {background:#17283c;color:#edf4fc;border:1px solid #54708a;display:table;width:100%;}
+.md-typeset .ms-tool table:not([class]) th {background:#243b54;color:#ffdb9e;}
+.md-typeset .ms-tool table:not([class]) tr:hover {background:#233a50;}
+.md-typeset .ms-tool .ms-card {background:#1c2c40;color:#edf4fc;border:1px solid #54708a;}
+.md-typeset .ms-tool details {background:#1c2c40;color:#edf4fc;border-color:#54708a;}
+.md-typeset .ms-tool summary {background:#243b54;color:#ffdb9e;}
+.md-typeset .ms-tool a {color:#a9d9ff;}
 @media(max-width:700px){.ms-equipment,.ms-grid{grid-template-columns:1fr}.ms-tool{padding:.7rem}.ms-tool th,.ms-tool td{padding:.35rem}}
