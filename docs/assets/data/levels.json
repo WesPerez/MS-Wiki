@@ -1,0 +1,523 @@
+{
+  "verifiedAt": "2026-12-05",
+  "scope": "海外参考：GMS270怪物与StrategyWiki New Age经验表，尚非台服V284官方现行数值；点击怪物仅填基础经验。",
+  "sources": {
+    "monsters": "https://maplestory.io/api/GMS/270/mob/",
+    "tmsNames": "https://maplestory.io/api/TWMS/256/mob/",
+    "versions": "https://maplestory.io/api/wz",
+    "expTable": "https://strategywiki.org/wiki/MapleStory/EXP_and_Pet_Closeness#Sixth_Job",
+    "expApi": "https://strategywiki.org/w/api.php?action=parse&page=MapleStory/EXP_and_Pet_Closeness&prop=wikitext&format=json",
+    "formulas": "https://strategywiki.org/wiki/MapleStory/Formulas#Experience",
+    "mesos": "https://strategywiki.org/wiki/MapleStory/Formulas#Meso_Drop",
+    "mesoResearch": "http://www.southperry.net/showthread.php?t=82898",
+    "tms284": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+  },
+  "experience": [
+    {
+      "level": 260,
+      "next": "1731919984062"
+    },
+    {
+      "level": 261,
+      "next": "1749239183902"
+    },
+    {
+      "level": 262,
+      "next": "1766731575741"
+    },
+    {
+      "level": 263,
+      "next": "1784398891498"
+    },
+    {
+      "level": 264,
+      "next": "1802242880412"
+    },
+    {
+      "level": 265,
+      "next": "2342915744535"
+    },
+    {
+      "level": 266,
+      "next": "2366344901980"
+    },
+    {
+      "level": 267,
+      "next": "2390008350999"
+    },
+    {
+      "level": 268,
+      "next": "2413908434508"
+    },
+    {
+      "level": 269,
+      "next": "2438047518853"
+    },
+    {
+      "level": 270,
+      "next": "5412465491853"
+    },
+    {
+      "level": 271,
+      "next": "5466590146771"
+    },
+    {
+      "level": 272,
+      "next": "5521256048238"
+    },
+    {
+      "level": 273,
+      "next": "5576468608720"
+    },
+    {
+      "level": 274,
+      "next": "5632233294807"
+    },
+    {
+      "level": 275,
+      "next": "11377111255510"
+    },
+    {
+      "level": 276,
+      "next": "12514822381061"
+    },
+    {
+      "level": 277,
+      "next": "13766304619167"
+    },
+    {
+      "level": 278,
+      "next": "15142935081083"
+    },
+    {
+      "level": 279,
+      "next": "16657228589191"
+    },
+    {
+      "level": 280,
+      "next": "33647601750165"
+    },
+    {
+      "level": 281,
+      "next": "37012361925181"
+    },
+    {
+      "level": 282,
+      "next": "40713598117699"
+    },
+    {
+      "level": 283,
+      "next": "44784957929468"
+    },
+    {
+      "level": 284,
+      "next": "49263453722414"
+    },
+    {
+      "level": 285,
+      "next": "99512176519276"
+    },
+    {
+      "level": 286,
+      "next": "109463394171203"
+    },
+    {
+      "level": 287,
+      "next": "120409733588323"
+    },
+    {
+      "level": 288,
+      "next": "132450706947155"
+    },
+    {
+      "level": 289,
+      "next": "145695777641870"
+    },
+    {
+      "level": 290,
+      "next": "294305470836577"
+    },
+    {
+      "level": 291,
+      "next": "323736017920234"
+    },
+    {
+      "level": 292,
+      "next": "356109619712257"
+    },
+    {
+      "level": 293,
+      "next": "391720581683483"
+    },
+    {
+      "level": 294,
+      "next": "430892639851831"
+    },
+    {
+      "level": 295,
+      "next": "870403132500699"
+    },
+    {
+      "level": 296,
+      "next": "957443445750769"
+    },
+    {
+      "level": 297,
+      "next": "1053187790325845"
+    },
+    {
+      "level": 298,
+      "next": "1158506569358425"
+    },
+    {
+      "level": 299,
+      "next": "1737759854037637"
+    }
+  ],
+  "monsters": [
+    {
+      "id": 8645123,
+      "name": "黑色太阳步兵",
+      "english": "Ebonstar Foot Soldier",
+      "level": 260,
+      "region": "赛尔尼温",
+      "hp": 3743688000,
+      "exp": 1725461,
+      "map": 410000520
+    },
+    {
+      "id": 8645125,
+      "name": "怪物海鸥",
+      "english": "Monster Gull",
+      "level": 260,
+      "region": "赛尔尼温",
+      "hp": 3743688000,
+      "exp": 1725461,
+      "map": 410000590
+    },
+    {
+      "id": 8645126,
+      "name": "火焰精灵",
+      "english": "Fire Spirit",
+      "level": 261,
+      "region": "赛尔尼温",
+      "hp": 3806790000,
+      "exp": 1750290,
+      "map": 410000640
+    },
+    {
+      "id": 8645129,
+      "name": "黑色太阳炸弹兵",
+      "english": "Ebonstar Bombardier",
+      "level": 264,
+      "region": "燃烧的赛尔尼温",
+      "hp": 4004962000,
+      "exp": 1828409,
+      "map": 410000840
+    },
+    {
+      "id": 8645130,
+      "name": "黑色太阳士兵",
+      "english": "Ebonstar Magician",
+      "level": 264,
+      "region": "燃烧的赛尔尼温",
+      "hp": 4004962000,
+      "exp": 1828409,
+      "map": 410000870
+    },
+    {
+      "id": 8645200,
+      "name": "沙刃暴掠军",
+      "english": "Sandblade Marauder",
+      "level": 265,
+      "region": "阿尔克斯",
+      "hp": 5295023500,
+      "exp": 2056974,
+      "map": 410003040
+    },
+    {
+      "id": 8645201,
+      "name": "钢铁子弹杀手",
+      "english": "Ironshot Desperado",
+      "level": 265,
+      "region": "阿尔克斯",
+      "hp": 5295023500,
+      "exp": 2056974,
+      "map": 410003060
+    },
+    {
+      "id": 8645202,
+      "name": "探索的福克斯里恩",
+      "english": "Puxillian Rover",
+      "level": 266,
+      "region": "阿尔克斯",
+      "hp": 5380537500,
+      "exp": 2085219,
+      "map": 410003090
+    },
+    {
+      "id": 8645204,
+      "name": "严格的站务员",
+      "english": "Conductorbot",
+      "level": 268,
+      "region": "阿尔克斯",
+      "hp": 5557463600,
+      "exp": 2145596,
+      "map": 410003150
+    },
+    {
+      "id": 8645290,
+      "name": "强化型珊瑚石守卫",
+      "english": "Enhanced Corallite Guardian",
+      "level": 270,
+      "region": "奥迪温",
+      "hp": 7463516580,
+      "exp": 2445217,
+      "map": 410007005
+    },
+    {
+      "id": 8645292,
+      "name": "强化型金刚石守卫",
+      "english": "Enhanced Diamond Guardian",
+      "level": 270,
+      "region": "奥迪温",
+      "hp": 7463516580,
+      "exp": 2445217,
+      "map": 410007002
+    },
+    {
+      "id": 8645293,
+      "name": "安格洛机器人 A型",
+      "english": "Angler Bomb Tester",
+      "level": 271,
+      "region": "奥迪温",
+      "hp": 7584373550,
+      "exp": 2481337,
+      "map": 410007006
+    },
+    {
+      "id": 8645296,
+      "name": "刚玉警卫兵",
+      "english": "Guard Corundum",
+      "level": 272,
+      "region": "奥迪温",
+      "hp": 7706197200,
+      "exp": 2513634,
+      "map": 410007012
+    },
+    {
+      "id": 8645298,
+      "name": "坍塌的实验体",
+      "english": "Disintegrating Test Subject",
+      "level": 273,
+      "region": "奥迪温",
+      "hp": 7828987530,
+      "exp": 2546149,
+      "map": 410007015
+    },
+    {
+      "id": 8645299,
+      "name": "失败的实验体",
+      "english": "Failed Subject",
+      "level": 274,
+      "region": "奥迪温",
+      "hp": 7952744540,
+      "exp": 2582906,
+      "map": 410007016
+    },
+    {
+      "id": 8645365,
+      "name": "Ink-Shaded Butterfly",
+      "level": 275,
+      "region": "桃源境",
+      "hp": 10500341040,
+      "exp": 2903024,
+      "map": 410007027
+    },
+    {
+      "id": 8645367,
+      "name": "Ink-Shaded Red-Crowned Crane",
+      "level": 276,
+      "region": "桃源境",
+      "hp": 10663732800,
+      "exp": 2939616,
+      "map": 410007030
+    },
+    {
+      "id": 8645369,
+      "name": "Inkblot Sable",
+      "level": 277,
+      "region": "桃源境",
+      "hp": 10828381200,
+      "exp": 2981010,
+      "map": 410007033
+    },
+    {
+      "id": 8645371,
+      "name": "Ink-Winged Owl",
+      "level": 279,
+      "region": "桃源境",
+      "hp": 11161447920,
+      "exp": 3059716,
+      "map": 410007036
+    },
+    {
+      "id": 8645400,
+      "name": "High Flora Foot Soldier",
+      "level": 280,
+      "region": "阿尔特利亚",
+      "hp": 14728826112,
+      "exp": 3436027,
+      "map": 410007522
+    },
+    {
+      "id": 8645402,
+      "name": "High Flora Armored Soldier",
+      "level": 282,
+      "region": "阿尔特利亚",
+      "hp": 15171614640,
+      "exp": 3524768,
+      "map": 410007527
+    },
+    {
+      "id": 8645404,
+      "name": "Frozen Flora Foot Soldier",
+      "level": 284,
+      "region": "阿尔特利亚",
+      "hp": 15630628104,
+      "exp": 3614278,
+      "map": 410007537
+    },
+    {
+      "id": 8645420,
+      "name": "Despairing Guard",
+      "level": 285,
+      "region": "卡尔西温",
+      "hp": 20627681750,
+      "exp": 4062965,
+      "map": 410007620
+    },
+    {
+      "id": 8645421,
+      "name": "Monstrous Shadow Bird",
+      "level": 286,
+      "region": "卡尔西温",
+      "hp": 20925241640,
+      "exp": 4110304,
+      "map": 410007622
+    },
+    {
+      "id": 8645423,
+      "name": "Despairing Hunter",
+      "level": 287,
+      "region": "卡尔西温",
+      "hp": 21224925234,
+      "exp": 4163751,
+      "map": 410007640
+    },
+    {
+      "id": 8645426,
+      "name": "Knight of the Source",
+      "level": 289,
+      "region": "卡尔西温",
+      "hp": 21843743620,
+      "exp": 4265489,
+      "map": 410007660
+    },
+    {
+      "id": 8645460,
+      "name": "Ash-Devouring Soul",
+      "level": 290,
+      "region": "塔拉哈特",
+      "hp": 28811166384,
+      "exp": 4793318,
+      "map": 410013620
+    },
+    {
+      "id": 8645462,
+      "name": "Judge of Storms",
+      "level": 292,
+      "region": "塔拉哈特",
+      "hp": 29633050040,
+      "exp": 4907812,
+      "map": 410013643
+    },
+    {
+      "id": 8645464,
+      "name": "Night Guide",
+      "level": 294,
+      "region": "塔拉哈特",
+      "hp": 30484109656,
+      "exp": 5023491,
+      "map": 410013660
+    },
+    {
+      "id": 8645481,
+      "name": "Patrol Securitron",
+      "level": 295,
+      "region": "基尔德拉",
+      "hp": 40187812898,
+      "exp": 5643220,
+      "map": 410013703
+    },
+    {
+      "id": 8645482,
+      "name": "Strike Securitron",
+      "level": 296,
+      "region": "基尔德拉",
+      "hp": 40727535120,
+      "exp": 5711948,
+      "map": 410013706
+    },
+    {
+      "id": 8645483,
+      "name": "Combatron N",
+      "level": 297,
+      "region": "基尔德拉",
+      "hp": 41294255688,
+      "exp": 5781080,
+      "map": 410013710
+    },
+    {
+      "id": 8645484,
+      "name": "Combatron EX",
+      "level": 298,
+      "region": "基尔德拉",
+      "hp": 41864891424,
+      "exp": 5842650,
+      "map": 410013714
+    },
+    {
+      "id": 8645485,
+      "name": "Kronos's Remnant",
+      "level": 299,
+      "region": "基尔德拉",
+      "hp": 42439442328,
+      "exp": 5912186,
+      "map": 410013718
+    }
+  ],
+  "mesosReference": {
+    "baseMinPerLevel91Plus": 6,
+    "baseMaxPerLevel91Plus": 9,
+    "baseAveragePerLevel91Plus": 7.5,
+    "bagChance": 0.6,
+    "bagChanceFormula": "min(1, 0.6 * (1 + eligible item drop percent / 100))",
+    "hourlyFormula": "kills/hour * bagChance * averageMesosPerBag * levelPenalty * pickupEfficiency",
+    "bagAmountFormula": "monsterLevel * 7.5 * (1 + additiveMesosPercent / 100) * independentMultiplier",
+    "caveat": "GMS/MSEA community reference only. TMS-specific bonuses and cap groups must be checked separately; allow editable measured amount and level multiplier. Drop chance and bag amount are separate. Do not apply item drop percent to amount. Do not treat all familiar/consumable categories as additive."
+  },
+  "officialTms284Notes": [
+    "Arcane River/Grandis daily quests require 100 monsters.",
+    "Monster Park Extreme removed; replacement weekly quest requires completing Monster Park 5 times; level 260+; two characters per world each once weekly.",
+    "Golden Strawberry Farm no longer applies any additional EXP effects.",
+    "Some 295-299 event content EXP increased; applies to Mecha Berry Farm and VIP Sauna, not automatically all base hunting EXP."
+  ],
+  "gaps": [
+    "No current official TMS full 260-299 EXP table found; imported table is StrategyWiki New Age reference.",
+    "GMS270 and TWMS256 differ in several monster HP/EXP values; old TMS numbers must not silently override GMS reference.",
+    "EXP level advantage reference assumes character level capped at294; mesos reference page says cap289. These may be old and must not be presented as current TMS caps without confirmation.",
+    "Monster names absent from TWMS256 remain English to avoid fabricated current TMS translations.",
+    "Map data/terrain changed in TMS V284, so map IDs and recommendations need current gameplay confirmation."
+  ]
+}

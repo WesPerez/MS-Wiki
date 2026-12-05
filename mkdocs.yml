@@ -36,10 +36,14 @@ theme:
 
 extra_css:
   - assets/wiki-search.css
+  - assets/calculators.css
 
 extra_javascript:
   - assets/search-core.js
   - assets/wiki-search.js
+  - assets/calculator-core.js
+  - assets/screenshot-ocr.js
+  - assets/calculators.js
 
 plugins:
   - search:
@@ -67,6 +71,7 @@ nav:
       - 内潜配置: character/inner-ability.md
       - 3 级 Link: character/link-level3.md
   - 装备强化:
+      - 伤害与换装: gear/damage-calculator.md
       - 星火选择: gear/flames-overview.md
       - 星火数值: gear/flames-tables.md
   - 宠物系统:
@@ -74,14 +79,20 @@ nav:
       - P 宠图鉴: pets/generations.md
       - 续命与剪刀: pets/lifewater-scissors.md
   - 练级刷图:
+      - 经验与枫币: grinding/exp-meso.md
+      - 260+ 怪物: grinding/monsters-260-plus.md
       - 285+ 地图: grinding/maps-285-plus.md
       - 五宠实测: pets/grinding-videos.md
       - 空打重置: character/afk-attack-reset.md
   - 商城消费:
       - 里程购物: cash-shop/mileage.md
   - 战斗生存:
+      - BOSS 图鉴: combat/bosses.md
       - 死亡与复活: cash-shop/death-and-wheel.md
   - 限时活动:
       - S4 挑战服: events/challenger-s4.md
+      - S4 装备规划: events/challenger-s4-equipment.md
+  - 资料维护:
+      - 检索与来源: reference/research-guide.md
   - 待核实: reference/pending-verification.md
 

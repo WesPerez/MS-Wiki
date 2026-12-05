@@ -1,0 +1,32 @@
+.ms-tool { --tool-bg:#111f32; --tool-line:#54708a; --tool-gold:#ffca71; background:var(--tool-bg);color:#edf4fc;border:1px solid var(--tool-line);border-radius:14px;padding:1.1rem;margin:1rem 0;font-size:.76rem; }
+.ms-tool h2,.ms-tool h3,.ms-tool h4 {color:var(--tool-gold);margin:1rem 0 .6rem;font-weight:700;}
+.ms-tool button {cursor:pointer;background:#326594;color:white;border:1px solid #83afcf;border-radius:6px;padding:.4rem .65rem;font:inherit;}
+.ms-tool button:hover {background:#477eac;}
+.ms-tool button:disabled {opacity:.5;cursor:wait;}
+.ms-toolbar {display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.7rem 0;}
+.ms-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem 1rem;}
+.ms-field {display:flex;flex-direction:column;gap:.15rem;min-width:0;}
+.ms-tool input,.ms-tool select,.ms-tool textarea {background:#f3f6fa;color:#142334;border:1px solid #8babc3;border-radius:4px;padding:.35rem;min-width:0;width:100%;font:inherit;}
+.ms-field small,.ms-hint {color:#b9cce0;font-size:.66rem;}
+.ms-tool input:focus,.ms-tool textarea:focus,.ms-tool select:focus,.ms-tool button:focus-visible {outline:3px solid #f8c16c;outline-offset:2px;}
+.ms-equipment {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;}
+.ms-card {background:#1c2c40;border:1px solid #54708a;border-radius:9px;padding:.8rem;min-width:0;}
+.ms-tool details {border:1px solid #54708a;border-radius:7px;padding:.6rem;margin:.6rem 0;}
+.ms-tool summary {color:#ffd990;cursor:pointer;}
+.ms-paste {border:2px dashed #9eb9d2;background:#192e45;border-radius:8px;padding:.8rem;min-height:6rem;display:flex;flex-direction:column;gap:.4rem;}
+.ms-paste:focus-within {border-color:#ffd990;}
+.ms-paste img {max-height:180px;object-fit:contain;align-self:flex-start;max-width:100%;}
+.ms-tool table {border-collapse:collapse;width:100%;margin:.6rem 0;font-size:.7rem;}
+.ms-tool th,.ms-tool td {border-bottom:1px solid #54708a;padding:.45rem;text-align:left;}
+.ms-scroll {overflow:auto;}
+.ms-tool output {display:block;}
+.ms-result {padding:.8rem;background:#0e3e40;border-radius:8px;margin:.7rem 0;}
+.ms-gain {font-size:1.5rem;font-weight:700;color:#90f1ca;}
+.ms-negative {color:#ffb0a8;}
+.ms-error {color:#ffb8b2;white-space:pre-wrap;}
+.ms-tool textarea {min-height:6rem;resize:vertical;}
+.ms-tag {display:inline-block;padding:.15rem .35rem;background:#30445d;border-radius:4px;font-size:.64rem;}
+.ms-tool progress {width:100%;}
+.ms-tool [hidden] {display:none!important;}
+.ms-tool .ms-table-filter {max-width:22rem;}
+@media(max-width:700px){.ms-equipment,.ms-grid{grid-template-columns:1fr}.ms-tool{padding:.7rem}.ms-tool th,.ms-tool td{padding:.35rem}}

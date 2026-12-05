@@ -1,0 +1,31 @@
+{
+  "article": "https://mp.weixin.qq.com/s/0ad71n90-BO4re3hFmgNOw",
+  "author": "暖基",
+  "retrieved": "2026-12-05",
+  "images": [
+    {
+      "file": "equipment-route.png",
+      "source": "https://mmbiz.qpic.cn/mmbiz_png/3WWKpdGyMNxgicIE16tuh3ia3qKdIVWCMWx3FqR3DkcNNRFWbncHZ5PiajZwNiakO2dBwVmWBp9onib3nkfzSyYA7icLfkVicxjAvDzITzAqMpX6ZA/640?wx_fmt=png&from=appmsg",
+      "article_image_index": 2,
+      "sha256": "847e542842f6317873cea694dba5147ebd59eb65ebf87669a9800cf1eb89b64d"
+    },
+    {
+      "file": "enhancement-order.png",
+      "source": "https://mmbiz.qpic.cn/mmbiz_png/3WWKpdGyMNyUoBUSgyXviaj5wiamfBkMfwo1oBliaibRfoQaV8FlWDHp6TesgbnPm0YxFH0JP6EISC2yZsyfZqVVovEsOmf7RnSUaj5baO5mAvM/640?wx_fmt=png&from=appmsg",
+      "article_image_index": 7,
+      "sha256": "a26a6b892d361a0cf5666146647e0d991241557d273fdc10fd6a4aa33695b992"
+    },
+    {
+      "file": "tradable-emblem.png",
+      "source": "https://mmbiz.qpic.cn/mmbiz_png/3WWKpdGyMNzPicXGmhGAauK93L8GicGpZLNmtOM1J4QWrLK4O8GhUPJ4icB4kwP7fw11Rib4LbTeNcS3RjKJQAcBCwYZiacrA3WT4qeF9khZCYl0/640?wx_fmt=png&from=appmsg",
+      "article_image_index": 9,
+      "sha256": "e25db0c9848eff89164a242fc07c92890a579ea3a4c9e70608513c9d18b0a689"
+    },
+    {
+      "file": "heart-upgrade.png",
+      "source": "https://mmbiz.qpic.cn/sz_mmbiz_png/3WWKpdGyMNzwRSttbrAPQ9M4C3wkmUkDkIPuicP30Jot60LibJ2Lvr06VH0PicdD1AQHZ3ic5omeOAic3Eb0HoiasCPqicscCZTrZFUK4LM7BdVnhY/640?wx_fmt=png&from=appmsg",
+      "article_image_index": 10,
+      "sha256": "f8c2902406131f6010bef4a4c82eb032bcce8067c805264c0ee4b12b242b0fdb"
+    }
+  ]
+}

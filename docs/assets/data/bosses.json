@@ -1,0 +1,4779 @@
+{
+  "checkedAt": "2026-12-05",
+  "region": "TMS-centered research, with explicitly labeled historical TMS and KMS references",
+  "warning": "当前精确Boss HP未取得可核验完整台服解档，currentHpEstimate仅研究近似值。不要包装成现行官方精确表。",
+  "rows": [
+    {
+      "boss": "残暴炎魔",
+      "difficulty": "简单",
+      "historicalHp": 4787520,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "弱化的残暴炎魔",
+          "hpText": "478万7520",
+          "hp": 4787520,
+          "level": "55",
+          "defense": "25%"
+        }
+      ],
+      "entryLevel": "50",
+      "period": "简单/普通 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "凝聚力量的结晶石",
+        "水中信纸眼饰",
+        "残暴炎魔头盔",
+        "残暴炎魔的树枝"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
+      ]
+    },
+    {
+      "boss": "残暴炎魔",
+      "difficulty": "普通",
+      "historicalHp": 7000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "残暴炎魔",
+          "hpText": "700万",
+          "hp": 7000000,
+          "level": "110",
+          "defense": "40%"
+        }
+      ],
+      "entryLevel": "90",
+      "period": "简单/普通 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "残暴炎魔系列武器",
+        "凝聚力量的结晶石",
+        "水中信纸眼饰",
+        "残暴炎魔头盔",
+        "残暴炎魔的树枝"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
+      ]
+    },
+    {
+      "boss": "残暴炎魔",
+      "difficulty": "混沌",
+      "historicalHp": 84000000000,
+      "currentHpEstimate": 56700000000,
+      "currentHpReductionPercent": 32.5,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "混沌残暴炎魔",
+          "hpText": "840亿",
+          "hp": 84000000000,
+          "level": "180",
+          "defense": "100%"
+        }
+      ],
+      "entryLevel": "90",
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "愤怒的残暴炎魔的头盔",
+        "愤怒的残暴炎魔的披风",
+        "愤怒的残暴炎魔的腰带",
+        "残暴炎魔系列武器",
+        "凝聚力量的结晶石",
+        "水中信纸眼饰",
+        "混沌残暴炎魔头盔",
+        "混沌残暴炎魔的树枝",
+        "炎魔之手",
+        "炎魔之手桌子"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 6354000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 100,
+        "coins": 100,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。",
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "希拉",
+      "difficulty": "普通",
+      "historicalHp": 500000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "希拉",
+          "hpText": "5亿",
+          "hp": 500000000,
+          "level": "110",
+          "defense": "50%"
+        }
+      ],
+      "entryLevel": "120",
+      "period": "每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "死灵系列武器",
+        "死灵系列帽子",
+        "死灵系列套服",
+        "死灵系列鞋子",
+        "死灵系列手套",
+        "永生之石",
+        "暗黑之魂"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "希拉",
+      "difficulty": "困难",
+      "historicalHp": 16800000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "白发的希拉",
+          "hpText": "168亿",
+          "hp": 16800000000,
+          "level": "190",
+          "defense": "100%"
+        }
+      ],
+      "entryLevel": "170",
+      "period": "每日1次（V284调整）",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "地狱火耳环",
+        "死灵系列武器",
+        "死灵系列帽子",
+        "死灵系列套服",
+        "死灵系列鞋子",
+        "死灵系列手套",
+        "永生之石",
+        "希拉方尖碑造型立灯",
+        "暗黑之魂"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 1336000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "卡翁",
+      "difficulty": "普通",
+      "historicalHp": 1680000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "卡翁",
+          "hpText": "16.8亿",
+          "hp": 1680000000,
+          "level": "180",
+          "defense": "60%"
+        }
+      ],
+      "entryLevel": "180",
+      "period": "每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "卡翁零件(2~8个)",
+        "卡翁吸尘器"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "拉图斯",
+      "difficulty": "简单",
+      "historicalHp": 400000000,
+      "currentHpEstimate": 274800000,
+      "currentHpReductionPercent": 31.3,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "拉图斯的时钟",
+          "hpText": "3亿",
+          "hp": 300000000,
+          "level": "125",
+          "defense": "50%"
+        },
+        {
+          "name": "拉图斯",
+          "hpText": "1亿",
+          "hp": 100000000,
+          "level": "125",
+          "defense": "50%"
+        }
+      ],
+      "entryLevel": "115",
+      "period": "简单/普通 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "拉图斯",
+      "difficulty": "普通",
+      "historicalHp": 16600000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "拉图斯的时钟",
+          "hpText": "124.5亿",
+          "hp": 12450000000,
+          "level": "155",
+          "defense": "90%"
+        },
+        {
+          "name": "拉图斯",
+          "hpText": "41.5亿",
+          "hp": 4150000000,
+          "level": "155",
+          "defense": "90%"
+        }
+      ],
+      "entryLevel": "155",
+      "period": "简单/普通 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "拉图斯的时间椅子"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "拉图斯",
+      "difficulty": "混沌",
+      "historicalHp": 504000000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "拉图斯的时钟",
+          "hpText": "3780亿",
+          "hp": 378000000000,
+          "level": "190",
+          "defense": "250%"
+        },
+        {
+          "name": "拉图斯",
+          "hpText": "1260亿",
+          "hp": 126000000000,
+          "level": "190",
+          "defense": "250%"
+        }
+      ],
+      "entryLevel": "190",
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "拉图斯的时间椅子",
+        "拉图斯标志",
+        "拉图斯壁钟"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 12053000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 300,
+        "coins": 200,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "台服V284公告写「简单」拉图斯，KMS对应公告写「混沌」，存在源文冲突；不自动推算混沌现行HP。"
+      ]
+    },
+    {
+      "boss": "比艾乐",
+      "difficulty": "普通",
+      "historicalHp": 315000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "比艾乐",
+          "hpText": "3.15亿",
+          "hp": 315000000,
+          "level": "120",
+          "defense": "50%"
+        }
+      ],
+      "entryLevel": "125",
+      "period": "每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "开心的比艾乐",
+        "比艾乐帽"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "比艾乐",
+      "difficulty": "混沌",
+      "historicalHp": 80000000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "混沌比艾乐",
+          "hpText": "800亿",
+          "hp": 80000000000,
+          "level": "190",
+          "defense": "80%"
+        }
+      ],
+      "entryLevel": "180",
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "嘲弄的碎片",
+        "开心的比艾乐",
+        "比艾乐帽",
+        "混沌比艾乐帽",
+        "比艾乐伞架"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 6582000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 200,
+        "coins": 100,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "血腥皇后",
+      "difficulty": "普通",
+      "historicalHp": 315000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "血腥皇后",
+          "hpText": "3.15亿",
+          "hp": 315000000,
+          "level": "120",
+          "defense": "50%"
+        }
+      ],
+      "entryLevel": "125",
+      "period": "每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "怕怕皇后",
+        "皇后的皇冠"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "血腥皇后",
+      "difficulty": "混沌",
+      "historicalHp": 140000000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "混沌血腥皇后",
+          "hpText": "1400亿",
+          "hp": 140000000000,
+          "level": "190",
+          "defense": "120%"
+        }
+      ],
+      "entryLevel": "180",
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "呐喊的碎片",
+        "怕怕皇后",
+        "皇后的皇冠",
+        "混沌皇后的皇冠",
+        "血腥皇后梳妆台"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 6914000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 200,
+        "coins": 200,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "斑斑",
+      "difficulty": "普通",
+      "historicalHp": 315000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "斑斑",
+          "hpText": "3.15亿",
+          "hp": 315000000,
+          "level": "120",
+          "defense": "50%"
+        }
+      ],
+      "entryLevel": "125",
+      "period": "每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "与斑斑一起",
+        "斑斑头盔"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "斑斑",
+      "difficulty": "混沌",
+      "historicalHp": 100000000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "混沌斑斑",
+          "hpText": "1000亿",
+          "hp": 100000000000,
+          "level": "190",
+          "defense": "100%"
+        }
+      ],
+      "entryLevel": "180",
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "时间碎片",
+        "与斑斑一起",
+        "斑斑头盔",
+        "混沌斑斑头盔",
+        "斑斑的发条钟"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 6924000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 200,
+        "coins": 100,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "贝伦",
+      "difficulty": "普通",
+      "historicalHp": 550000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "贝伦",
+          "hpText": "5.5亿",
+          "hp": 550000000,
+          "level": "130",
+          "defense": "55%"
+        }
+      ],
+      "entryLevel": "125",
+      "period": "每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "奇岩矿石之椅",
+        "贝伦的头盔"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "贝伦",
+      "difficulty": "混沌",
+      "historicalHp": 200000000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "混沌贝伦",
+          "hpText": "2000亿",
+          "hp": 200000000000,
+          "level": "190",
+          "defense": "200%"
+        }
+      ],
+      "entryLevel": "180",
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "破灭的碎片",
+        "奇岩矿石之椅",
+        "贝伦的头盔",
+        "混沌贝伦的头盔",
+        "贝伦熔岩浴缸"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 8163000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 250,
+        "coins": 200,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "闇黑龙王",
+      "difficulty": "简单",
+      "historicalHp": 1017600000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "闇黑龙王",
+          "hpText": "8亿1760万",
+          "hp": 817600000,
+          "level": "130",
+          "defense": "40%"
+        },
+        {
+          "name": "闇黑龙王的左头",
+          "hpText": "1亿",
+          "hp": 100000000,
+          "level": "130",
+          "defense": "40%"
+        },
+        {
+          "name": "闇黑龙王的右头",
+          "hpText": "1亿",
+          "hp": 100000000,
+          "level": "130",
+          "defense": "40%"
+        }
+      ],
+      "entryLevel": "130",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "戴雅希杜斯耳环",
+        "银花戒指"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
+      ]
+    },
+    {
+      "boss": "闇黑龙王",
+      "difficulty": "普通",
+      "historicalHp": 2750000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "闇黑龙王",
+          "hpText": "20.9亿",
+          "hp": 2090000000,
+          "level": "160",
+          "defense": "40%"
+        },
+        {
+          "name": "闇黑龙王的左头",
+          "hpText": "3.3亿",
+          "hp": 330000000,
+          "level": "160",
+          "defense": "40%"
+        },
+        {
+          "name": "闇黑龙王的右头",
+          "hpText": "3.3亿",
+          "hp": 330000000,
+          "level": "160",
+          "defense": "40%"
+        }
+      ],
+      "entryLevel": "130",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "戴雅希杜斯耳环",
+        "闇黑龙王项链",
+        "银花戒指"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
+      ]
+    },
+    {
+      "boss": "闇黑龙王",
+      "difficulty": "混沌",
+      "historicalHp": 26600000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "闇黑龙王",
+          "hpText": "200亿",
+          "hp": 20000000000,
+          "level": "160",
+          "defense": "50%"
+        },
+        {
+          "name": "闇黑龙王的左头",
+          "hpText": "33亿",
+          "hp": 3300000000,
+          "level": "160",
+          "defense": "50%"
+        },
+        {
+          "name": "闇黑龙王的右头",
+          "hpText": "33亿",
+          "hp": 3300000000,
+          "level": "160",
+          "defense": "50%"
+        }
+      ],
+      "entryLevel": "135",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "戴雅希杜斯耳环",
+        "混沌闇黑龙王的项链",
+        "银花戒指",
+        "闇黑龙王喷泉"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
+      ]
+    },
+    {
+      "boss": "皮卡啾",
+      "difficulty": "普通",
+      "historicalHp": 2100000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "皮卡啾",
+          "hpText": "21亿",
+          "hp": 2100000000,
+          "level": "180",
+          "defense": "70%"
+        }
+      ],
+      "entryLevel": "160",
+      "period": "每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "金花草腰带",
+        "粉红圣杯",
+        "黑豆标记"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
+      ]
+    },
+    {
+      "boss": "皮卡啾",
+      "difficulty": "混沌",
+      "historicalHp": 69300000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "混沌皮卡啾",
+          "hpText": "693亿",
+          "hp": 69300000000,
+          "level": "180",
+          "defense": "180%"
+        }
+      ],
+      "entryLevel": "170",
+      "period": "每日1次（V284调整）",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "金花草腰带",
+        "粉红圣杯",
+        "黑豆标记",
+        "混沌皮卡啾帽",
+        "黑啾帽",
+        "混沌皮卡啾套装",
+        "黑啾套装",
+        "皮卡啾沙发"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 1526000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
+      ]
+    },
+    {
+      "boss": "西格诺斯",
+      "difficulty": "普通",
+      "historicalHp": 63000000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "西格诺斯",
+          "hpText": "630亿",
+          "hp": 63000000000,
+          "level": "190",
+          "defense": "100%"
+        }
+      ],
+      "entryLevel": "165",
+      "period": "每日1次（V284调整）",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "黑色破坏的碎片",
+        "黑色守护的碎片",
+        "女皇系列肩膀",
+        "西格诺斯娃娃置物架"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 1742000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
+      ]
+    },
+    {
+      "boss": "守护天使绿水灵",
+      "difficulty": "普通",
+      "historicalHp": 5000000000000,
+      "currentHpEstimate": 3430000000000,
+      "currentHpReductionPercent": 31.4,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "守护天使绿水灵",
+          "hpText": "5兆",
+          "hp": 5000000000000,
+          "level": "220",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "210",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "守护者天使戒指"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 25800000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 500,
+        "coins": 200,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "守护天使绿水灵",
+      "difficulty": "混沌",
+      "historicalHp": 90000000000000,
+      "currentHpEstimate": 61740000000000,
+      "currentHpReductionPercent": 31.4,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "守护天使绿水灵",
+          "hpText": "90兆",
+          "hp": 90000000000000,
+          "level": "220",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "210",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "守护者天使戒指",
+        "守护天使绿水灵喷泉"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 88550000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 2500,
+        "coins": 600,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "凡雷恩",
+      "difficulty": "简单",
+      "historicalHp": 700000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "凡雷恩",
+          "hpText": "7亿",
+          "hp": 700000000,
+          "level": "120",
+          "defense": "50%"
+        }
+      ],
+      "entryLevel": "125",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "凡雷恩",
+      "difficulty": "普通",
+      "historicalHp": 6300000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "凡雷恩",
+          "hpText": "63亿",
+          "hp": 6300000000,
+          "level": "120",
+          "defense": "80%"
+        }
+      ],
+      "entryLevel": "125",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "凡雷恩",
+      "difficulty": "困难",
+      "historicalHp": 10500000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "凡雷恩",
+          "hpText": "105亿",
+          "hp": 10500000000,
+          "level": "120",
+          "defense": "90%"
+        }
+      ],
+      "entryLevel": "125",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "皇家凡雷恩系列武器",
+        "皇家凡雷恩系列帽子",
+        "皇家凡雷恩系列套服",
+        "皇家凡雷恩系列鞋子",
+        "皇家凡雷恩系列手套",
+        "皇家凡雷恩系列披风",
+        "伊菲亚的戒指",
+        "伊菲亚的耳环",
+        "伊菲亚的项链",
+        "冻结的狮子雕像"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "阿卡伊农",
+      "difficulty": "简单",
+      "historicalHp": 2100000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "阿卡伊农",
+          "hpText": "21亿",
+          "hp": 2100000000,
+          "level": "130",
+          "defense": "60%"
+        }
+      ],
+      "entryLevel": "140",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "梅克奈特坠饰"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "阿卡伊农",
+      "difficulty": "普通",
+      "historicalHp": 12600000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "阿卡伊农",
+          "hpText": "126亿",
+          "hp": 12600000000,
+          "level": "170",
+          "defense": "90%"
+        }
+      ],
+      "entryLevel": "140",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "支配者坠饰",
+        "梅克奈特坠饰"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "梅格耐斯",
+      "difficulty": "简单",
+      "historicalHp": 400000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "梅格耐斯",
+          "hpText": "4亿",
+          "hp": 400000000,
+          "level": "110",
+          "defense": "50%"
+        }
+      ],
+      "entryLevel": "115",
+      "period": "简单/普通 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "水晶温杜斯胸章",
+        "皇家暗黑合金护肩",
+        "凯撒",
+        "超新星系列腰带",
+        "超新星系列鞋子",
+        "超新星系列披风",
+        "赫力席母精锐系列腰带"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "梅格耐斯",
+      "difficulty": "普通",
+      "historicalHp": 6000000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "梅格耐斯",
+          "hpText": "60亿",
+          "hp": 6000000000,
+          "level": "130",
+          "defense": "50%"
+        }
+      ],
+      "entryLevel": "155",
+      "period": "简单/普通 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "水晶温杜斯胸章",
+        "皇家暗黑合金护肩",
+        "凯撒",
+        "超新星系列腰带",
+        "超新星系列鞋子",
+        "超新星系列披风",
+        "赫力席母精锐系列腰带"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "梅格耐斯",
+      "difficulty": "困难",
+      "historicalHp": 120000000000,
+      "currentHpEstimate": 81960000000,
+      "currentHpReductionPercent": 31.7,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "梅格耐斯",
+          "hpText": "1200亿",
+          "hp": 120000000000,
+          "level": "190",
+          "defense": "120%"
+        }
+      ],
+      "entryLevel": "175",
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "被诅咒的凯撒利恩",
+        "塔兰特系列披风",
+        "水晶温杜斯胸章",
+        "皇家暗黑合金护肩",
+        "凯撒",
+        "超新星系列腰带",
+        "超新星系列鞋子",
+        "超新星系列披风",
+        "赫力席母精锐系列腰带",
+        "梅格耐斯尖角椅子"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 7937000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 250,
+        "coins": 200,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "史乌",
+      "difficulty": "普通",
+      "historicalHp": 1570000000000,
+      "currentHpEstimate": 1073880000000,
+      "currentHpReductionPercent": 31.6,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "史乌第1阶",
+          "hpText": "470000000000",
+          "hp": 470000000000,
+          "level": "210",
+          "defense": "300%"
+        },
+        {
+          "name": "史乌第2阶",
+          "hpText": "470000000000",
+          "hp": 470000000000,
+          "level": "210",
+          "defense": "300%"
+        },
+        {
+          "name": "史乌第3阶",
+          "hpText": "630000000000",
+          "hp": 630000000000,
+          "level": "210",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "190",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "特殊能量硬币(S级)"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 16324000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 400,
+        "coins": 200,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/"
+      ],
+      "caveats": [
+        "2024台服快照早于史乌重制；历史基准改采用KMS正式服1.2.390，仍需核对后续台服调整。",
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "史乌",
+      "difficulty": "困难",
+      "historicalHp": 33500000000000,
+      "currentHpEstimate": 22914000000000,
+      "currentHpReductionPercent": 31.6,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "史乌第1阶",
+          "hpText": "10000000000000",
+          "hp": 10000000000000,
+          "level": "210",
+          "defense": "300%"
+        },
+        {
+          "name": "史乌第2阶",
+          "hpText": "10000000000000",
+          "hp": 10000000000000,
+          "level": "210",
+          "defense": "300%"
+        },
+        {
+          "name": "史乌第3阶",
+          "hpText": "13500000000000",
+          "hp": 13500000000000,
+          "level": "210",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "190",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "口红控制器标志",
+        "受损的黑心脏",
+        "史乌机器人",
+        "航海师武器箱",
+        "航海师防具箱",
+        "特殊能量硬币(S级)",
+        "杀人鲸兔子娃娃抱枕"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 64330000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 1500,
+        "coins": 400,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/"
+      ],
+      "caveats": [
+        "2024台服快照早于史乌重制；历史基准改采用KMS正式服1.2.390，仍需核对后续台服调整。",
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "戴米安",
+      "difficulty": "普通",
+      "historicalHp": 1200000000000,
+      "currentHpEstimate": 822000000000,
+      "currentHpReductionPercent": 31.5,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "戴米安(一阶)",
+          "hpText": "8400亿",
+          "hp": 840000000000,
+          "level": "210",
+          "defense": "300%"
+        },
+        {
+          "name": "戴米安(二阶)",
+          "hpText": "3600亿",
+          "hp": 360000000000,
+          "level": "210",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "190",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "毁灭力量盾牌",
+        "扭曲烙印的灵魂石"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 17306000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 400,
+        "coins": 200,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "戴米安",
+      "difficulty": "困难",
+      "historicalHp": 36000000000000,
+      "currentHpEstimate": 24660000000000,
+      "currentHpReductionPercent": 31.5,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "戴米安(一阶)",
+          "hpText": "25.2兆",
+          "hp": 25200000000000,
+          "level": "210",
+          "defense": "300%"
+        },
+        {
+          "name": "戴米安(二阶)",
+          "hpText": "10.8兆",
+          "hp": 10800000000000,
+          "level": "210",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "190",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "附有魔力的眼罩",
+        "毁灭力量盾牌",
+        "戴米安机器人",
+        "航海师武器箱",
+        "航海师防具箱",
+        "扭曲烙印的灵魂石",
+        "戴米安的剑"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 59990000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 1500,
+        "coins": 400,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "威尔",
+      "difficulty": "简单",
+      "historicalHp": 16800000000000,
+      "currentHpEstimate": 11272800000000,
+      "currentHpReductionPercent": 32.9,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "威尔(一阶)",
+          "hpText": "5.6兆 (两区各2.8兆)",
+          "hp": 5600000000000,
+          "level": "235",
+          "defense": "300%"
+        },
+        {
+          "name": "威尔(二阶)",
+          "hpText": "4.2兆",
+          "hp": 4200000000000,
+          "level": "235",
+          "defense": "300%"
+        },
+        {
+          "name": "威尔(三阶)",
+          "hpText": "7兆",
+          "hp": 7000000000000,
+          "level": "235",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "235",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 34440000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 500,
+        "coins": 200,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "第一阶段计两个空间合计；机制锁血、测试和回复会改变实际输出要求。",
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "威尔",
+      "difficulty": "普通",
+      "historicalHp": 25200000000000,
+      "currentHpEstimate": 16909200000000,
+      "currentHpReductionPercent": 32.9,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "威尔(一阶)",
+          "hpText": "8.4兆 (两区各4.2兆)",
+          "hp": 8400000000000,
+          "level": "250",
+          "defense": "300%"
+        },
+        {
+          "name": "威尔(二阶)",
+          "hpText": "6.3兆",
+          "hp": 6300000000000,
+          "level": "250",
+          "defense": "300%"
+        },
+        {
+          "name": "威尔(三阶)",
+          "hpText": "10.5兆",
+          "hp": 10500000000000,
+          "level": "250",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "235",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "暮光印记",
+        "克伯威水滴石"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 44520000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 1000,
+        "coins": 300,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "第一阶段计两个空间合计；机制锁血、测试和回复会改变实际输出要求。",
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "威尔",
+      "difficulty": "困难",
+      "historicalHp": 126000000000000,
+      "currentHpEstimate": 84546000000000,
+      "currentHpReductionPercent": 32.9,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "威尔(一阶)",
+          "hpText": "42兆 (两区各21兆)",
+          "hp": 42000000000000,
+          "level": "250",
+          "defense": "300%"
+        },
+        {
+          "name": "威尔(二阶)",
+          "hpText": "31.5兆",
+          "hp": 31500000000000,
+          "level": "250",
+          "defense": "300%"
+        },
+        {
+          "name": "威尔(三阶)",
+          "hpText": "52.5兆",
+          "hp": 52500000000000,
+          "level": "250",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "235",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "受诅咒的魔导书选择箱",
+        "暮光印记",
+        "镜子世界的核心宝石",
+        "神秘冥界幽灵武器箱",
+        "神秘冥界幽灵防具箱",
+        "克伯威水滴石",
+        "威尔的蜘蛛网状吊椅"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 89180000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 2500,
+        "coins": 600,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "第一阶段计两个空间合计；机制锁血、测试和回复会改变实际输出要求。",
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "露希妲",
+      "difficulty": "简单",
+      "historicalHp": 12000000000000,
+      "currentHpEstimate": 8220000000000,
+      "currentHpReductionPercent": 31.5,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "露希妲(一阶)",
+          "hpText": "6兆",
+          "hp": 6000000000000,
+          "level": "230",
+          "defense": "300%"
+        },
+        {
+          "name": "露希妲(二阶)",
+          "hpText": "6兆",
+          "hp": 6000000000000,
+          "level": "230",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "220",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 32280000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 500,
+        "coins": 200,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "露希妲",
+      "difficulty": "普通",
+      "historicalHp": 24000000000000,
+      "currentHpEstimate": 16440000000000,
+      "currentHpReductionPercent": 31.5,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "露希妲(一阶)",
+          "hpText": "12兆",
+          "hp": 12000000000000,
+          "level": "230",
+          "defense": "300%"
+        },
+        {
+          "name": "露希妲(二阶)",
+          "hpText": "12兆",
+          "hp": 12000000000000,
+          "level": "230",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "220",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "暮光印记",
+        "蝴蝶翅膀水滴石"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 38580000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 1000,
+        "coins": 300,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "露希妲",
+      "difficulty": "困难",
+      "historicalHp": 117607900000000,
+      "currentHpEstimate": 84089648500000,
+      "currentHpReductionPercent": 28.5,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "露希妲(一阶)",
+          "hpText": "50.8兆",
+          "hp": 50800000000000,
+          "level": "230",
+          "defense": "300%"
+        },
+        {
+          "name": "露希妲(二阶)",
+          "hpText": "54兆",
+          "hp": 54000000000000,
+          "level": "230",
+          "defense": "300%"
+        },
+        {
+          "name": "露希妲(三阶)",
+          "hpText": "12兆8079亿",
+          "hp": 12807900000000,
+          "level": "230",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "220",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "梦幻的腰带",
+        "暮光印记",
+        "露希妲机器人",
+        "神秘冥界幽灵武器箱",
+        "神秘冥界幽灵防具箱",
+        "蝴蝶翅膀水滴石",
+        "露希妲床铺"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 71680000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 2000,
+        "coins": 600,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "戴斯克",
+      "difficulty": "普通",
+      "historicalHp": 25500000000000,
+      "currentHpEstimate": 17263500000000,
+      "currentHpReductionPercent": 32.3,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "戴斯克",
+          "hpText": "25.5兆",
+          "hp": 25500000000000,
+          "level": "255",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "245",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "星耀耳环",
+        "心愿的火焰"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 47700000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 1000,
+        "coins": 300,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "戴斯克",
+      "difficulty": "混沌",
+      "historicalHp": 127500000000000,
+      "currentHpEstimate": 86317500000000,
+      "currentHpReductionPercent": 32.3,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "戴斯克",
+          "hpText": "127.5兆",
+          "hp": 127500000000000,
+          "level": "255",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "245",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "巨大的恐怖",
+        "星耀耳环",
+        "心愿的火焰",
+        "神秘冥界幽灵武器箱",
+        "神秘冥界幽灵防具箱",
+        "戴斯克黑暗懒骨头"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 77840000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 2500,
+        "coins": 600,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "真希拉",
+      "difficulty": "普通",
+      "historicalHp": 88000000000000,
+      "currentHpEstimate": 60368000000000,
+      "currentHpReductionPercent": 31.4,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "真希拉",
+          "hpText": "88兆",
+          "hp": 88000000000000,
+          "level": "250",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "250",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "破晓坠饰",
+        "神秘冥界幽灵武器箱",
+        "神秘冥界幽灵防具箱"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 87080000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 2000,
+        "coins": 600,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "真希拉",
+      "difficulty": "困难",
+      "historicalHp": 176000000000000,
+      "currentHpEstimate": 120736000000000,
+      "currentHpReductionPercent": 31.4,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "真希拉",
+          "hpText": "176兆",
+          "hp": 176000000000000,
+          "level": "250",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "250",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "苦痛的根源",
+        "破晓坠饰",
+        "黑暗力量的气息",
+        "神秘冥界幽灵武器箱",
+        "神秘冥界幽灵防具箱",
+        "灵魂燃烧的蜡烛"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 101640000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 3000,
+        "coins": 1000,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "顿凯尔",
+      "difficulty": "普通",
+      "historicalHp": 26000000000000,
+      "currentHpEstimate": 17862000000000,
+      "currentHpReductionPercent": 31.3,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "亲卫队长顿凯尔",
+          "hpText": "26兆",
+          "hp": 26000000000000,
+          "level": "250",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "255",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "星耀耳环",
+        "心愿的火焰"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 50820000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 1000,
+        "coins": 300,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "顿凯尔",
+      "difficulty": "困难",
+      "historicalHp": 157500000000000,
+      "currentHpEstimate": 108202500000000,
+      "currentHpReductionPercent": 31.3,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "亲卫队长顿凯尔",
+          "hpText": "157.5兆",
+          "hp": 157500000000000,
+          "level": "265",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "255",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "指挥官力量耳环",
+        "星耀耳环",
+        "心愿的火焰",
+        "神秘冥界幽灵武器箱",
+        "神秘冥界幽灵防具箱",
+        "顿凯尔的头盔装饰"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 93388000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 3000,
+        "coins": 1000,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "黑魔法师",
+      "difficulty": "困难",
+      "historicalHp": 476000000000000,
+      "currentHpEstimate": 167076000000000,
+      "currentHpReductionPercent": 64.9,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "创造的伊恩 破坏的亚达巴特",
+          "hpText": "63兆",
+          "hp": 63000000000000,
+          "level": "265",
+          "defense": "300%"
+        },
+        {
+          "name": "黑魔法师(二阶)",
+          "hpText": "115.5兆",
+          "hp": 115500000000000,
+          "level": "275",
+          "defense": "300%"
+        },
+        {
+          "name": "黑魔法师(三阶)",
+          "hpText": "157.5兆",
+          "hp": 157500000000000,
+          "level": "275",
+          "defense": "300%"
+        },
+        {
+          "name": "黑魔法师(四阶)",
+          "hpText": "140兆",
+          "hp": 140000000000000,
+          "level": "265",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "255",
+      "period": "全模式 每月1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "创世的胸章",
+        "黑魔法师的片断",
+        "神秘冥界幽灵武器箱",
+        "神秘冥界幽灵防具箱",
+        "黑魔法师的镜子"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 600000000,
+      "crystalEffectiveFrom": "2027-01-01",
+      "s4": {
+        "points": 6000,
+        "coins": 1400,
+        "advancedCoins": 20
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "黑魔法师",
+      "difficulty": "极限",
+      "historicalHp": 5985000000000000,
+      "currentHpEstimate": 4051845000000000,
+      "currentHpReductionPercent": 32.3,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "创造的伊恩 破坏的亚达巴特",
+          "hpText": "1260兆",
+          "hp": 1260000000000000,
+          "level": "275",
+          "defense": "300%"
+        },
+        {
+          "name": "黑魔法师(二阶)",
+          "hpText": "1470兆",
+          "hp": 1470000000000000,
+          "level": "280",
+          "defense": "300%"
+        },
+        {
+          "name": "黑魔法师(三阶)",
+          "hpText": "1575兆",
+          "hp": 1575000000000000,
+          "level": "280",
+          "defense": "300%"
+        },
+        {
+          "name": "黑魔法师(四阶)",
+          "hpText": "1680兆",
+          "hp": 1680000000000000,
+          "level": "280",
+          "defense": "300%"
+        }
+      ],
+      "entryLevel": "255",
+      "period": "全模式 每月1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "创世的胸章",
+        "梦魇碎片",
+        "神秘冥界幽灵武器箱",
+        "神秘冥界幽灵防具箱",
+        "黑魔法师的镜子"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 2400000000,
+      "crystalEffectiveFrom": "2027-01-01",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "受选的赛莲",
+      "difficulty": "普通",
+      "historicalHp": 208000000000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": 32.1,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "受选的赛莲 (一阶)",
+          "hpText": "52.5兆",
+          "hp": 52500000000000,
+          "level": "270",
+          "defense": "380%"
+        },
+        {
+          "name": "受选的赛莲 (二阶)",
+          "hpText": "155.5兆",
+          "hp": 155500000000000,
+          "level": "270",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": "260",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "破晓坠饰"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 127330000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 6000,
+        "coins": 1400,
+        "advancedCoins": 20
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "旧台服JSON二阶155.5兆与其他常见157.5兆记录冲突，当前HP留空待复核。"
+      ]
+    },
+    {
+      "boss": "受选的赛莲",
+      "difficulty": "困难",
+      "historicalHp": 486000000000000,
+      "currentHpEstimate": 329994000000000,
+      "currentHpReductionPercent": 32.1,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "受选的赛莲(一阶)",
+          "hpText": "126兆",
+          "hp": 126000000000000,
+          "level": "275",
+          "defense": "380%"
+        },
+        {
+          "name": "受选的赛莲(二阶)",
+          "hpText": "360兆",
+          "hp": 360000000000000,
+          "level": "275",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": "260",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "米特拉的愤怒选择箱",
+        "破晓坠饰",
+        "米特拉的核心宝石",
+        "圣剑壁挂装饰"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 249872000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 7000,
+        "coins": 2000,
+        "advancedCoins": 30
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "受选的赛莲",
+      "difficulty": "极限",
+      "historicalHp": 7289000000000000,
+      "currentHpEstimate": 4949231000000000,
+      "currentHpReductionPercent": 32.1,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "受选的赛莲(一阶)",
+          "hpText": "1489兆",
+          "hp": 1489000000000000,
+          "level": "275",
+          "defense": "380%"
+        },
+        {
+          "name": "受选的赛莲(二阶)",
+          "hpText": "5800兆",
+          "hp": 5800000000000000,
+          "level": "280",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": "260",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "米特拉的愤怒选择箱",
+        "破晓坠饰",
+        "米特拉的核心宝石",
+        "重力模组",
+        "圣剑壁挂装饰"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 818346000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "简单",
+      "historicalHp": 357000000000000,
+      "currentHpEstimate": 238476000000000,
+      "currentHpReductionPercent": 33.2,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "监视者卡洛斯 (一阶)",
+          "hpText": "94.5兆",
+          "hp": 94500000000000,
+          "level": "270",
+          "defense": "330%"
+        },
+        {
+          "name": "监视者卡洛斯 (二阶)",
+          "hpText": "262.5兆",
+          "hp": 262500000000000,
+          "level": "270",
+          "defense": "330%"
+        }
+      ],
+      "entryLevel": "265",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "遗留的卡洛斯意志碎片"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 225055000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 7000,
+        "coins": 2000,
+        "advancedCoins": 30
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "普通",
+      "historicalHp": 1056000000000000,
+      "currentHpEstimate": 705408000000000,
+      "currentHpReductionPercent": 33.2,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "监视者卡洛斯 (一阶)",
+          "hpText": "336兆",
+          "hp": 336000000000000,
+          "level": "275",
+          "defense": "330%"
+        },
+        {
+          "name": "监视者卡洛斯 (二阶)",
+          "hpText": "720兆",
+          "hp": 720000000000000,
+          "level": "280",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": "265",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "遗留的卡洛斯意志",
+        "尼基机器人",
+        "卡洛斯吊扇"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 284280000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 9000,
+        "coins": 3000,
+        "advancedCoins": 60
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "混沌",
+      "historicalHp": 6000000000000000,
+      "currentHpEstimate": 4008000000000000,
+      "currentHpReductionPercent": 33.2,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "监视者卡洛斯 (一阶)",
+          "hpText": "1200兆",
+          "hp": 1200000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "监视者卡洛斯 (二阶)",
+          "hpText": "4800兆",
+          "hp": 4800000000000000,
+          "level": "285",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": "265",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "遗留的卡洛斯意志x2",
+        "尼基机器人",
+        "卡洛斯吊扇"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 550732000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "极限",
+      "historicalHp": 30720000000000000,
+      "currentHpEstimate": 20520959999999996,
+      "currentHpReductionPercent": 33.2,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "监视者卡洛斯 (一阶)",
+          "hpText": "6720兆",
+          "hp": 6720000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "监视者卡洛斯 (二阶)",
+          "hpText": "2京4000兆",
+          "hp": 24000000000000000,
+          "level": "285",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": "265",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "遗留的卡洛斯意志x3",
+        "尼基机器人",
+        "毁灭的凭证",
+        "卡洛斯吊扇"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 1583488000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "简单",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": 32.2,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "檮杌",
+          "hpText": "96兆",
+          "hp": 96000000000000,
+          "level": "275",
+          "defense": "380%"
+        },
+        {
+          "name": "混沌",
+          "hpText": "96兆",
+          "hp": 96000000000000,
+          "level": "275",
+          "defense": "380%"
+        },
+        {
+          "name": "穷奇",
+          "hpText": "96兆",
+          "hp": 96000000000000,
+          "level": "275",
+          "defense": "380%"
+        },
+        {
+          "name": "咖凌(二阶)",
+          "hpText": "105兆",
+          "hp": 105000000000000,
+          "level": "275",
+          "defense": "380%"
+        },
+        {
+          "name": "咖凌(三阶)",
+          "hpText": "132兆",
+          "hp": 132000000000000,
+          "level": "275",
+          "defense": "380%"
+        },
+        {
+          "name": "被死亡围绕的 檮杌",
+          "hpText": "132兆",
+          "hp": 132000000000000,
+          "level": "275",
+          "defense": "380%"
+        },
+        {
+          "name": "被死亡围绕的 混沌",
+          "hpText": "132兆",
+          "hp": 132000000000000,
+          "level": "275",
+          "defense": "380%"
+        },
+        {
+          "name": "被死亡围绕的 穷奇",
+          "hpText": "132兆",
+          "hp": 132000000000000,
+          "level": "275",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": "275",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "交织的凶兽之环碎片"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 258300000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 9000,
+        "coins": 3000,
+        "advancedCoins": 60
+      },
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。"
+      ]
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "普通",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": 32.2,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "檮杌",
+          "hpText": "400兆",
+          "hp": 400000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "混沌",
+          "hpText": "400兆",
+          "hp": 400000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "穷奇",
+          "hpText": "400兆",
+          "hp": 400000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "咖凌(二阶)",
+          "hpText": "468兆",
+          "hp": 468000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "咖凌(三阶)",
+          "hpText": "536兆",
+          "hp": 536000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "被死亡围绕的 檮杌",
+          "hpText": "536兆",
+          "hp": 536000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "被死亡围绕的 混沌",
+          "hpText": "536兆",
+          "hp": 536000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "被死亡围绕的 穷奇",
+          "hpText": "536兆",
+          "hp": 536000000000000,
+          "level": "285",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": "275",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "交织的凶兽之环",
+        "咖凌机器人"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 405104000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。"
+      ]
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "困难",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": 32.2,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "檮杌",
+          "hpText": "1400兆",
+          "hp": 1400000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "混沌",
+          "hpText": "1400兆",
+          "hp": 1400000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "穷奇",
+          "hpText": "1400兆",
+          "hp": 1400000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "咖凌(二阶)",
+          "hpText": "2500兆",
+          "hp": 2500000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "咖凌(三阶)",
+          "hpText": "5000兆",
+          "hp": 5000000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "被死亡围绕的 檮杌",
+          "hpText": "2500兆",
+          "hp": 2500000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "被死亡围绕的 混沌",
+          "hpText": "2500兆",
+          "hp": 2500000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "被死亡围绕的 穷奇",
+          "hpText": "2500兆",
+          "hp": 2500000000000000,
+          "level": "285",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": "275",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "交织的凶兽之环x2",
+        "咖凌机器人"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 807632000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。"
+      ]
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "极限",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": 32.2,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "檮杌",
+          "hpText": "9500兆",
+          "hp": 9500000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "混沌",
+          "hpText": "9500兆",
+          "hp": 9500000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "穷奇",
+          "hpText": "9500兆",
+          "hp": 9500000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "咖凌(二阶)",
+          "hpText": "?",
+          "hp": null,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "咖凌(三阶)",
+          "hpText": "?",
+          "hp": null,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "被死亡围绕的 檮杌",
+          "hpText": "?",
+          "hp": null,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "被死亡围绕的 混沌",
+          "hpText": "?",
+          "hp": null,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "被死亡围绕的 穷奇",
+          "hpText": "?",
+          "hp": null,
+          "level": "285",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": "275",
+      "period": "全模式 每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "交织的凶兽之环x3",
+        "咖凌机器人",
+        "忠贞的头盔"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 2020620000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。"
+      ]
+    },
+    {
+      "boss": "森兰丸",
+      "difficulty": "普通",
+      "historicalHp": 1000000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "森兰丸",
+          "hpText": "10亿",
+          "hp": 1000000000,
+          "level": "129",
+          "defense": "物55% / 魔52%"
+        }
+      ],
+      "entryLevel": "120",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "凝聚力量的结晶石",
+        "水中信纸眼饰"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "森兰丸",
+      "difficulty": "困难",
+      "historicalHp": 10500000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "森兰丸",
+          "hpText": "105亿",
+          "hp": 10500000000,
+          "level": "195",
+          "defense": "物55% / 魔52%"
+        }
+      ],
+      "entryLevel": "180",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "战国系列武器",
+        "战国系列帽子",
+        "战国系列套服",
+        "战国系列鞋子",
+        "战国系列手套",
+        "战国系列披风",
+        "战国系列腰带",
+        "战国系列肩膀"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "浓姬",
+      "difficulty": "普通",
+      "historicalHp": 200000000000,
+      "currentHpEstimate": 133600000000,
+      "currentHpReductionPercent": 33.2,
+      "hpStatus": "historical-reference-estimate",
+      "phaseReference": [
+        {
+          "name": "浓姬",
+          "hpText": "2000亿",
+          "hp": 200000000000,
+          "level": "160",
+          "defense": "100%"
+        }
+      ],
+      "entryLevel": "140",
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "魅惑的碎片",
+        "浓姬特效交换券",
+        "妖蝶姬之座椅",
+        "浓姬伤害字型"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": 11100000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。",
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ]
+    },
+    {
+      "boss": "培罗德",
+      "difficulty": "初级",
+      "historicalHp": 110000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "培罗德(一阶)",
+          "hpText": "5000万",
+          "hp": 50000000,
+          "level": "200",
+          "defense": "250%"
+        },
+        {
+          "name": "培罗德(二阶)",
+          "hpText": "5000万",
+          "hp": 50000000,
+          "level": "210",
+          "defense": "250%"
+        },
+        {
+          "name": "培罗德(三阶)",
+          "hpText": "1000万",
+          "hp": 10000000,
+          "level": "210",
+          "defense": "250%"
+        }
+      ],
+      "entryLevel": "180",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "初级培罗德烙印坠饰",
+        "初级培罗德戒指",
+        "初级培罗德烙印腰带",
+        "初级培罗德耳环",
+        "培罗德初级硬币(10~20个)"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "培罗德",
+      "difficulty": "中级",
+      "historicalHp": 6600000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "培罗德(一阶)",
+          "hpText": "30亿",
+          "hp": 3000000000,
+          "level": "200",
+          "defense": "250%"
+        },
+        {
+          "name": "培罗德(二阶)",
+          "hpText": "30亿",
+          "hp": 3000000000,
+          "level": "210",
+          "defense": "250%"
+        },
+        {
+          "name": "培罗德(三阶)",
+          "hpText": "6亿",
+          "hp": 600000000,
+          "level": "210",
+          "defense": "250%"
+        }
+      ],
+      "entryLevel": "180",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "中级培罗德烙印坠饰",
+        "中级培罗德戒指",
+        "中级培罗德烙印腰带",
+        "中级培罗德耳环",
+        "初级培罗德烙印坠饰",
+        "初级培罗德戒指",
+        "初级培罗德烙印腰带",
+        "初级培罗德耳环",
+        "培罗德初级硬币(10~20个)"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "培罗德",
+      "difficulty": "高级",
+      "historicalHp": 165000000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "培罗德(一阶)",
+          "hpText": "750亿",
+          "hp": 75000000000,
+          "level": "200",
+          "defense": "250%"
+        },
+        {
+          "name": "培罗德(二阶)",
+          "hpText": "750亿",
+          "hp": 75000000000,
+          "level": "210",
+          "defense": "250%"
+        },
+        {
+          "name": "培罗德(三阶)",
+          "hpText": "150亿",
+          "hp": 15000000000,
+          "level": "210",
+          "defense": "250%"
+        }
+      ],
+      "entryLevel": "180",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "高级培罗德烙印腰带",
+        "高级培罗德耳环",
+        "中级培罗德烙印腰带",
+        "中级培罗德耳环",
+        "初级培罗德烙印腰带",
+        "初级培罗德耳环",
+        "培罗德硬币(15~20个)"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "培罗德",
+      "difficulty": "顶级",
+      "historicalHp": 770000000000,
+      "currentHpEstimate": null,
+      "currentHpReductionPercent": null,
+      "hpStatus": "needs-current-verification",
+      "phaseReference": [
+        {
+          "name": "培罗德(一阶)",
+          "hpText": "3500亿",
+          "hp": 350000000000,
+          "level": "200",
+          "defense": "250%"
+        },
+        {
+          "name": "培罗德(二阶)",
+          "hpText": "3500亿",
+          "hp": 350000000000,
+          "level": "210",
+          "defense": "250%"
+        },
+        {
+          "name": "培罗德(三阶)",
+          "hpText": "700亿",
+          "hp": 70000000000,
+          "level": "210",
+          "defense": "250%"
+        }
+      ],
+      "entryLevel": "180",
+      "period": "全模式 每日1次",
+      "timeLimitMinutes": null,
+      "representativeDrops": [
+        "顶级培罗德烙印腰带",
+        "顶级培罗德耳环",
+        "高级培罗德烙印腰带",
+        "高级培罗德耳环",
+        "中级培罗德烙印腰带",
+        "中级培罗德耳环",
+        "初级培罗德烙印腰带",
+        "初级培罗德耳环",
+        "培罗德硬币(20~30个)",
+        "真正守护者的终章",
+        "培罗德长木椅",
+        "培罗德堕落钥匙"
+      ],
+      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "crystalMeso": null,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": []
+    },
+    {
+      "boss": "史乌",
+      "difficulty": "极限",
+      "historicalHp": 1810000000000000,
+      "currentHpEstimate": 1227180000000000,
+      "currentHpReductionPercent": 32.2,
+      "hpStatus": "cross-region-historical-estimate",
+      "phaseReference": [
+        {
+          "name": "第1阶",
+          "hp": 545000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "第2阶",
+          "hp": 545000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "第3阶",
+          "hp": 720000000000000,
+          "level": "285",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": null,
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "Total Control 心脏（台服名称待核验）",
+        "口红控制器标志",
+        "受损的黑心脏",
+        "史乌机器人"
+      ],
+      "dropScope": "海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。",
+      "crystalMeso": 323500000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。"
+      ]
+    },
+    {
+      "boss": "林波",
+      "difficulty": "普通",
+      "historicalHp": 6675000000000000,
+      "currentHpEstimate": 4505625000000000,
+      "currentHpReductionPercent": 32.5,
+      "hpStatus": "cross-region-historical-estimate",
+      "phaseReference": [
+        {
+          "name": "第1阶",
+          "hp": 1950000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "第2阶",
+          "hp": 2100000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "第3阶",
+          "hp": 2625000000000000,
+          "level": "285",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": null,
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "扭曲慾望的结晶（译名待核验）",
+        "林波机器人",
+        "林波灵魂碎片"
+      ],
+      "dropScope": "海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。",
+      "crystalMeso": 525000000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://orangemushroom.net/2024/07/19/kms-ver-1-2-393-maplestory-milestone-limbo/",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。"
+      ]
+    },
+    {
+      "boss": "林波",
+      "difficulty": "困难",
+      "historicalHp": 14010000000000000,
+      "currentHpEstimate": 9456750000000000,
+      "currentHpReductionPercent": 32.5,
+      "hpStatus": "cross-region-historical-estimate",
+      "phaseReference": [
+        {
+          "name": "第1阶",
+          "hp": 4200000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "第2阶",
+          "hp": 4200000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "第3阶",
+          "hp": 5610000000000000,
+          "level": "285",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": null,
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "Whisper of the Source 戒指（台服名称待核验）",
+        "慾望永恒防具箱（鞋/手套/披风；译名待核验）",
+        "扭曲慾望的结晶（译名待核验）",
+        "林波机器人"
+      ],
+      "dropScope": "海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。",
+      "crystalMeso": 898800000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://orangemushroom.net/2024/07/19/kms-ver-1-2-393-maplestory-milestone-limbo/",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。"
+      ]
+    },
+    {
+      "boss": "巴德利斯",
+      "difficulty": "普通",
+      "historicalHp": 8910000000000000,
+      "currentHpEstimate": 6040979999999999,
+      "currentHpReductionPercent": 32.2,
+      "hpStatus": "cross-region-historical-estimate",
+      "phaseReference": [
+        {
+          "name": "第1阶",
+          "hp": 2380000000000000,
+          "level": "290",
+          "defense": "380%"
+        },
+        {
+          "name": "第2阶",
+          "hp": 2530000000000000,
+          "level": "290",
+          "defense": "380%"
+        },
+        {
+          "name": "第3阶",
+          "hp": 4000000000000000,
+          "level": "290",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": null,
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "永恒忠诚的痕迹（译名待核验）",
+        "巴德利斯机器人",
+        "巴德利斯灵魂碎片"
+      ],
+      "dropScope": "海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。",
+      "crystalMeso": 694400000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://orangemushroom.net/2025/02/20/kms-ver-1-2-400-maplestory-next-sword-of-the-god-king-baldrix/",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。",
+        "源文历史HP本身为约数。"
+      ]
+    },
+    {
+      "boss": "巴德利斯",
+      "difficulty": "困难",
+      "historicalHp": 20280000000000000,
+      "currentHpEstimate": 13749839999999998,
+      "currentHpReductionPercent": 32.2,
+      "hpStatus": "cross-region-historical-estimate",
+      "phaseReference": [
+        {
+          "name": "第1阶",
+          "hp": 5350000000000000,
+          "level": "290",
+          "defense": "380%"
+        },
+        {
+          "name": "第2阶",
+          "hp": 5690000000000000,
+          "level": "290",
+          "defense": "380%"
+        },
+        {
+          "name": "第3阶",
+          "hp": 9240000000000000,
+          "level": "290",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": null,
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "Oath of Death 坠饰（台服名称待核验）",
+        "誓约永恒防具箱（鞋/手套/披风；译名待核验）",
+        "永恒忠诚的痕迹（译名待核验）"
+      ],
+      "dropScope": "海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。",
+      "crystalMeso": 1108800000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://orangemushroom.net/2025/02/20/kms-ver-1-2-400-maplestory-next-sword-of-the-god-king-baldrix/",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。",
+        "源文历史HP本身为约数。"
+      ]
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "简单",
+      "historicalHp": 570000000000000,
+      "currentHpEstimate": 386460000000000,
+      "currentHpReductionPercent": 32.2,
+      "hpStatus": "cross-region-historical-estimate",
+      "phaseReference": [
+        {
+          "name": "第1阶",
+          "hp": 171000000000000,
+          "level": "270",
+          "defense": "380%"
+        },
+        {
+          "name": "第2阶",
+          "hp": 171000000000000,
+          "level": "270",
+          "defense": "380%"
+        },
+        {
+          "name": "第3阶",
+          "hp": 228000000000000,
+          "level": "270",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": null,
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "古代力量碎片（译名待核验）"
+      ],
+      "dropScope": "海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。",
+      "crystalMeso": 240065000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 7000,
+        "coins": 2000,
+        "advancedCoins": 30
+      },
+      "sources": [
+        "https://orangemushroom.net/2025/08/23/kms-ver-1-2-406-maplestory-assemble-the-first-adversary/",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。"
+      ]
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "普通",
+      "historicalHp": 1650000000000000,
+      "currentHpEstimate": 1118700000000000,
+      "currentHpReductionPercent": 32.2,
+      "hpStatus": "cross-region-historical-estimate",
+      "phaseReference": [
+        {
+          "name": "第1阶",
+          "hp": 495000000000000,
+          "level": "280",
+          "defense": "380%"
+        },
+        {
+          "name": "第2阶",
+          "hp": 495000000000000,
+          "level": "280",
+          "defense": "380%"
+        },
+        {
+          "name": "第3阶",
+          "hp": 660000000000000,
+          "level": "280",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": null,
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "古代力量碎片（译名待核验）"
+      ],
+      "dropScope": "海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。",
+      "crystalMeso": 305000000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "points": 9000,
+        "coins": 3000,
+        "advancedCoins": 60
+      },
+      "sources": [
+        "https://orangemushroom.net/2025/08/23/kms-ver-1-2-406-maplestory-assemble-the-first-adversary/",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。"
+      ]
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "困难",
+      "historicalHp": 10450000000000000,
+      "currentHpEstimate": 7085099999999999,
+      "currentHpReductionPercent": 32.2,
+      "hpStatus": "cross-region-historical-estimate",
+      "phaseReference": [
+        {
+          "name": "第1阶",
+          "hp": 3135000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "第2阶",
+          "hp": 3135000000000000,
+          "level": "285",
+          "defense": "380%"
+        },
+        {
+          "name": "第3阶",
+          "hp": 4180000000000000,
+          "level": "285",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": null,
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "Immortal Legacy 勳章（台服名称待核验）",
+        "古代永恒防具箱（帽/上/下/肩；译名待核验）"
+      ],
+      "dropScope": "海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。",
+      "crystalMeso": 763840000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://orangemushroom.net/2025/08/23/kms-ver-1-2-406-maplestory-assemble-the-first-adversary/",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。"
+      ]
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "极限",
+      "historicalHp": 31720000000000000,
+      "currentHpEstimate": 21506159999999996,
+      "currentHpReductionPercent": 32.2,
+      "hpStatus": "cross-region-historical-estimate",
+      "phaseReference": [
+        {
+          "name": "第1阶",
+          "hp": 9655000000000000,
+          "level": "290",
+          "defense": "380%"
+        },
+        {
+          "name": "第2阶",
+          "hp": 9195000000000000,
+          "level": "290",
+          "defense": "380%"
+        },
+        {
+          "name": "第3阶",
+          "hp": 12870000000000000,
+          "level": "290",
+          "defense": "380%"
+        }
+      ],
+      "entryLevel": null,
+      "period": "每周1次",
+      "timeLimitMinutes": 20,
+      "representativeDrops": [
+        "Immortal Legacy 勳章（台服名称待核验）",
+        "Exceptional Hammer (Medal)（台服名称待核验）",
+        "古代永恒防具箱（帽/上/下/肩；译名待核验）"
+      ],
+      "dropScope": "海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。",
+      "crystalMeso": 1814400000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://orangemushroom.net/2025/08/23/kms-ver-1-2-406-maplestory-assemble-the-first-adversary/",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+      ],
+      "caveats": [
+        "历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。"
+      ]
+    },
+    {
+      "boss": "玛丽西亚",
+      "difficulty": "普通",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "hpStatus": "official-entry-hp-pending",
+      "phaseReference": [],
+      "period": "当前重置条件待核实",
+      "representativeDrops": [
+        "当前难度奖励待核实"
+      ],
+      "crystalMeso": 150000000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": {
+        "boss": "玛丽西亚",
+        "difficulty": "普通",
+        "points": 6000,
+        "coins": 1400,
+        "advancedCoins": 20
+      },
+      "sources": [
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
+      ],
+      "caveats": [
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ]
+    },
+    {
+      "boss": "贝萝娜",
+      "difficulty": "简单",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "hpStatus": "official-entry-hp-pending",
+      "phaseReference": [],
+      "period": "已预告：2026-12-31起",
+      "representativeDrops": [
+        "被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）",
+        "饥饿的血色冤魂（具体难度分配待核实）"
+      ],
+      "crystalMeso": 268500000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20385"
+      ],
+      "caveats": [
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ]
+    },
+    {
+      "boss": "灿烂的凶星",
+      "difficulty": "普通",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "hpStatus": "official-entry-hp-pending",
+      "phaseReference": [],
+      "period": "当前重置条件待核实",
+      "representativeDrops": [
+        "当前难度奖励待核实"
+      ],
+      "crystalMeso": 397959000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
+      ],
+      "caveats": [
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ]
+    },
+    {
+      "boss": "贝萝娜",
+      "difficulty": "普通",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "hpStatus": "official-entry-hp-pending",
+      "phaseReference": [],
+      "period": "已预告：2026-12-31起",
+      "representativeDrops": [
+        "被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）",
+        "饥饿的血色冤魂（具体难度分配待核实）"
+      ],
+      "crystalMeso": 500000000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20385"
+      ],
+      "caveats": [
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ]
+    },
+    {
+      "boss": "尤比太",
+      "difficulty": "普通",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "hpStatus": "official-entry-hp-pending",
+      "phaseReference": [],
+      "period": "当前重置条件待核实",
+      "representativeDrops": [
+        "当前难度奖励待核实"
+      ],
+      "crystalMeso": 789600000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
+      ],
+      "caveats": [
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ]
+    },
+    {
+      "boss": "灿烂的凶星",
+      "difficulty": "困难",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "hpStatus": "official-entry-hp-pending",
+      "phaseReference": [],
+      "period": "当前重置条件待核实",
+      "representativeDrops": [
+        "当前难度奖励待核实"
+      ],
+      "crystalMeso": 981012000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
+      ],
+      "caveats": [
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ]
+    },
+    {
+      "boss": "贝萝娜",
+      "difficulty": "困难",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "hpStatus": "official-entry-hp-pending",
+      "phaseReference": [],
+      "period": "已预告：2026-12-31起",
+      "representativeDrops": [
+        "被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）",
+        "饥饿的血色冤魂（具体难度分配待核实）"
+      ],
+      "crystalMeso": 1055000000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20385"
+      ],
+      "caveats": [
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ]
+    },
+    {
+      "boss": "尤比太",
+      "difficulty": "困难",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "hpStatus": "official-entry-hp-pending",
+      "phaseReference": [],
+      "period": "当前重置条件待核实",
+      "representativeDrops": [
+        "当前难度奖励待核实"
+      ],
+      "crystalMeso": 1941520000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
+      ],
+      "caveats": [
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ]
+    },
+    {
+      "boss": "玛丽西亚",
+      "difficulty": "极限",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "hpStatus": "official-entry-hp-pending",
+      "phaseReference": [],
+      "period": "当前重置条件待核实",
+      "representativeDrops": [
+        "当前难度奖励待核实"
+      ],
+      "crystalMeso": 2175000000,
+      "crystalEffectiveFrom": "2026-12-03",
+      "s4": null,
+      "sources": [
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
+      ],
+      "caveats": [
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ]
+    },
+    {
+      "boss": "凯伊",
+      "difficulty": "普通",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "hpStatus": "official-entry-hp-pending",
+      "phaseReference": [],
+      "period": "当前重置条件待核实",
+      "representativeDrops": [
+        "当前难度奖励待核实"
+      ],
+      "crystalMeso": null,
+      "crystalEffectiveFrom": null,
+      "s4": {
+        "boss": "凯伊",
+        "difficulty": "普通",
+        "points": 1000,
+        "coins": 300,
+        "advancedCoins": 0
+      },
+      "sources": [
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
+      ],
+      "caveats": [
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ]
+    },
+    {
+      "boss": "梅琳",
+      "difficulty": "普通",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "hpStatus": "official-entry-hp-pending",
+      "phaseReference": [],
+      "period": "当前重置条件待核实",
+      "representativeDrops": [
+        "当前难度奖励待核实"
+      ],
+      "crystalMeso": null,
+      "crystalEffectiveFrom": null,
+      "s4": {
+        "boss": "梅琳",
+        "difficulty": "普通",
+        "points": 5000,
+        "coins": 1200,
+        "advancedCoins": 10
+      },
+      "sources": [
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
+      ],
+      "caveats": [
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ]
+    },
+    {
+      "boss": "梅琳",
+      "difficulty": "困难",
+      "historicalHp": null,
+      "currentHpEstimate": null,
+      "hpStatus": "official-entry-hp-pending",
+      "phaseReference": [],
+      "period": "当前重置条件待核实",
+      "representativeDrops": [
+        "当前难度奖励待核实"
+      ],
+      "crystalMeso": null,
+      "crystalEffectiveFrom": null,
+      "s4": {
+        "boss": "梅琳",
+        "difficulty": "困难",
+        "points": 9000,
+        "coins": 3000,
+        "advancedCoins": 60
+      },
+      "sources": [
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
+      ],
+      "caveats": [
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ]
+    }
+  ],
+  "officialCrystals": [
+    {
+      "boss": "希拉",
+      "difficulty": "困难",
+      "meso": 1336000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "残暴炎魔",
+      "difficulty": "混沌",
+      "meso": 6354000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "比艾乐",
+      "difficulty": "混沌",
+      "meso": 6582000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "皮卡啾",
+      "difficulty": "混沌",
+      "meso": 1526000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "血腥皇后",
+      "difficulty": "混沌",
+      "meso": 6914000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "斑斑",
+      "difficulty": "混沌",
+      "meso": 6924000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "西格诺斯",
+      "difficulty": "普通",
+      "meso": 1742000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "梅格耐斯",
+      "difficulty": "困难",
+      "meso": 7937000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "贝伦",
+      "difficulty": "混沌",
+      "meso": 8163000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "浓姬",
+      "difficulty": "普通",
+      "meso": 11100000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "拉图斯",
+      "difficulty": "混沌",
+      "meso": 12053000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "史乌",
+      "difficulty": "普通",
+      "meso": 16324000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "戴米安",
+      "difficulty": "普通",
+      "meso": 17306000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "守护天使绿水灵",
+      "difficulty": "普通",
+      "meso": 25800000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "露希妲",
+      "difficulty": "简单",
+      "meso": 32280000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "威尔",
+      "difficulty": "简单",
+      "meso": 34440000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "露希妲",
+      "difficulty": "普通",
+      "meso": 38580000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "威尔",
+      "difficulty": "普通",
+      "meso": 44520000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "戴斯克",
+      "difficulty": "普通",
+      "meso": 47700000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "顿凯尔",
+      "difficulty": "普通",
+      "meso": 50820000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "戴米安",
+      "difficulty": "困难",
+      "meso": 59990000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "史乌",
+      "difficulty": "困难",
+      "meso": 64330000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "露希妲",
+      "difficulty": "困难",
+      "meso": 71680000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "戴斯克",
+      "difficulty": "混沌",
+      "meso": 77840000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "真希拉",
+      "difficulty": "普通",
+      "meso": 87080000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "守护天使绿水灵",
+      "difficulty": "混沌",
+      "meso": 88550000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "威尔",
+      "difficulty": "困难",
+      "meso": 89180000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "顿凯尔",
+      "difficulty": "困难",
+      "meso": 93388000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "真希拉",
+      "difficulty": "困难",
+      "meso": 101640000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "受选的赛莲",
+      "difficulty": "普通",
+      "meso": 127330000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "黑魔法师",
+      "difficulty": "困难",
+      "meso": 600000000,
+      "effectiveFrom": "2027-01-01"
+    },
+    {
+      "boss": "玛丽西亚",
+      "difficulty": "普通",
+      "meso": 150000000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "简单",
+      "meso": 225055000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "简单",
+      "meso": 240065000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "受选的赛莲",
+      "difficulty": "困难",
+      "meso": 249872000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "简单",
+      "meso": 258300000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "贝萝娜",
+      "difficulty": "简单",
+      "meso": 268500000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "普通",
+      "meso": 284280000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "普通",
+      "meso": 305000000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "史乌",
+      "difficulty": "极限",
+      "meso": 323500000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "灿烂的凶星",
+      "difficulty": "普通",
+      "meso": 397959000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "普通",
+      "meso": 405104000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "贝萝娜",
+      "difficulty": "普通",
+      "meso": 500000000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "林波",
+      "difficulty": "普通",
+      "meso": 525000000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "混沌",
+      "meso": 550732000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "巴德利斯",
+      "difficulty": "普通",
+      "meso": 694400000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "困难",
+      "meso": 763840000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "尤比太",
+      "difficulty": "普通",
+      "meso": 789600000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "困难",
+      "meso": 807632000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "受选的赛莲",
+      "difficulty": "极限",
+      "meso": 818346000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "黑魔法师",
+      "difficulty": "极限",
+      "meso": 2400000000,
+      "effectiveFrom": "2027-01-01"
+    },
+    {
+      "boss": "林波",
+      "difficulty": "困难",
+      "meso": 898800000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "灿烂的凶星",
+      "difficulty": "困难",
+      "meso": 981012000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "贝萝娜",
+      "difficulty": "困难",
+      "meso": 1055000000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "巴德利斯",
+      "difficulty": "困难",
+      "meso": 1108800000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "极限",
+      "meso": 1583488000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "极限",
+      "meso": 1814400000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "尤比太",
+      "difficulty": "困难",
+      "meso": 1941520000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "极限",
+      "meso": 2020620000,
+      "effectiveFrom": "2026-12-03"
+    },
+    {
+      "boss": "玛丽西亚",
+      "difficulty": "极限",
+      "meso": 2175000000,
+      "effectiveFrom": "2026-12-03"
+    }
+  ],
+  "officialS4BossPoints": [
+    {
+      "boss": "残暴炎魔",
+      "difficulty": "混沌",
+      "points": 100,
+      "coins": 100,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "比艾乐",
+      "difficulty": "混沌",
+      "points": 200,
+      "coins": 100,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "斑斑",
+      "difficulty": "混沌",
+      "points": 200,
+      "coins": 100,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "血腥皇后",
+      "difficulty": "混沌",
+      "points": 200,
+      "coins": 200,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "梅格耐斯",
+      "difficulty": "困难",
+      "points": 250,
+      "coins": 200,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "贝伦",
+      "difficulty": "混沌",
+      "points": 250,
+      "coins": 200,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "拉图斯",
+      "difficulty": "混沌",
+      "points": 300,
+      "coins": 200,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "史乌",
+      "difficulty": "普通",
+      "points": 400,
+      "coins": 200,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "史乌",
+      "difficulty": "困难",
+      "points": 1500,
+      "coins": 400,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "戴米安",
+      "difficulty": "普通",
+      "points": 400,
+      "coins": 200,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "戴米安",
+      "difficulty": "困难",
+      "points": 1500,
+      "coins": 400,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "守护天使绿水灵",
+      "difficulty": "普通",
+      "points": 500,
+      "coins": 200,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "守护天使绿水灵",
+      "difficulty": "混沌",
+      "points": 2500,
+      "coins": 600,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "露希妲",
+      "difficulty": "简单",
+      "points": 500,
+      "coins": 200,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "露希妲",
+      "difficulty": "普通",
+      "points": 1000,
+      "coins": 300,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "露希妲",
+      "difficulty": "困难",
+      "points": 2000,
+      "coins": 600,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "威尔",
+      "difficulty": "简单",
+      "points": 500,
+      "coins": 200,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "威尔",
+      "difficulty": "普通",
+      "points": 1000,
+      "coins": 300,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "威尔",
+      "difficulty": "困难",
+      "points": 2500,
+      "coins": 600,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "凯伊",
+      "difficulty": "普通",
+      "points": 1000,
+      "coins": 300,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "戴斯克",
+      "difficulty": "普通",
+      "points": 1000,
+      "coins": 300,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "戴斯克",
+      "difficulty": "混沌",
+      "points": 2500,
+      "coins": 600,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "真希拉",
+      "difficulty": "普通",
+      "points": 2000,
+      "coins": 600,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "真希拉",
+      "difficulty": "困难",
+      "points": 3000,
+      "coins": 1000,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "顿凯尔",
+      "difficulty": "普通",
+      "points": 1000,
+      "coins": 300,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "顿凯尔",
+      "difficulty": "困难",
+      "points": 3000,
+      "coins": 1000,
+      "advancedCoins": 0
+    },
+    {
+      "boss": "黑魔法师",
+      "difficulty": "困难",
+      "points": 6000,
+      "coins": 1400,
+      "advancedCoins": 20
+    },
+    {
+      "boss": "玛丽西亚",
+      "difficulty": "普通",
+      "points": 6000,
+      "coins": 1400,
+      "advancedCoins": 20
+    },
+    {
+      "boss": "受选的赛莲",
+      "difficulty": "普通",
+      "points": 6000,
+      "coins": 1400,
+      "advancedCoins": 20
+    },
+    {
+      "boss": "受选的赛莲",
+      "difficulty": "困难",
+      "points": 7000,
+      "coins": 2000,
+      "advancedCoins": 30
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "简单",
+      "points": 7000,
+      "coins": 2000,
+      "advancedCoins": 30
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "普通",
+      "points": 9000,
+      "coins": 3000,
+      "advancedCoins": 60
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "简单",
+      "points": 9000,
+      "coins": 3000,
+      "advancedCoins": 60
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "简单",
+      "points": 7000,
+      "coins": 2000,
+      "advancedCoins": 30
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "普通",
+      "points": 9000,
+      "coins": 3000,
+      "advancedCoins": 60
+    },
+    {
+      "boss": "梅琳",
+      "difficulty": "普通",
+      "points": 5000,
+      "coins": 1200,
+      "advancedCoins": 10
+    },
+    {
+      "boss": "梅琳",
+      "difficulty": "困难",
+      "points": 9000,
+      "coins": 3000,
+      "advancedCoins": 60
+    }
+  ],
+  "officialReduction": [
+    {
+      "boss": "残暴炎魔",
+      "difficulty": "混沌",
+      "percent": 32.5
+    },
+    {
+      "boss": "梅格耐斯",
+      "difficulty": "困难",
+      "percent": 31.7
+    },
+    {
+      "boss": "拉图斯",
+      "difficulty": "简单",
+      "percent": 31.3
+    },
+    {
+      "boss": "浓姬",
+      "difficulty": "普通",
+      "percent": 33.2
+    },
+    {
+      "boss": "史乌",
+      "difficulty": "普通",
+      "percent": 31.6
+    },
+    {
+      "boss": "史乌",
+      "difficulty": "困难",
+      "percent": 31.6
+    },
+    {
+      "boss": "史乌",
+      "difficulty": "极限",
+      "percent": 32.2
+    },
+    {
+      "boss": "戴米安",
+      "difficulty": "普通",
+      "percent": 31.5
+    },
+    {
+      "boss": "戴米安",
+      "difficulty": "困难",
+      "percent": 31.5
+    },
+    {
+      "boss": "守护天使绿水灵",
+      "difficulty": "普通",
+      "percent": 31.4
+    },
+    {
+      "boss": "守护天使绿水灵",
+      "difficulty": "混沌",
+      "percent": 31.4
+    },
+    {
+      "boss": "露希妲",
+      "difficulty": "简单",
+      "percent": 31.5
+    },
+    {
+      "boss": "露希妲",
+      "difficulty": "普通",
+      "percent": 31.5
+    },
+    {
+      "boss": "露希妲",
+      "difficulty": "困难",
+      "percent": 28.5
+    },
+    {
+      "boss": "威尔",
+      "difficulty": "简单",
+      "percent": 32.9
+    },
+    {
+      "boss": "威尔",
+      "difficulty": "普通",
+      "percent": 32.9
+    },
+    {
+      "boss": "威尔",
+      "difficulty": "困难",
+      "percent": 32.9
+    },
+    {
+      "boss": "戴斯克",
+      "difficulty": "普通",
+      "percent": 32.3
+    },
+    {
+      "boss": "戴斯克",
+      "difficulty": "混沌",
+      "percent": 32.3
+    },
+    {
+      "boss": "真希拉",
+      "difficulty": "普通",
+      "percent": 31.4
+    },
+    {
+      "boss": "真希拉",
+      "difficulty": "困难",
+      "percent": 31.4
+    },
+    {
+      "boss": "顿凯尔",
+      "difficulty": "普通",
+      "percent": 31.3
+    },
+    {
+      "boss": "顿凯尔",
+      "difficulty": "困难",
+      "percent": 31.3
+    },
+    {
+      "boss": "黑魔法师",
+      "difficulty": "困难",
+      "percent": 64.9
+    },
+    {
+      "boss": "黑魔法师",
+      "difficulty": "极限",
+      "percent": 32.3
+    },
+    {
+      "boss": "受选的赛莲",
+      "difficulty": "普通",
+      "percent": 32.1
+    },
+    {
+      "boss": "受选的赛莲",
+      "difficulty": "困难",
+      "percent": 32.1
+    },
+    {
+      "boss": "受选的赛莲",
+      "difficulty": "极限",
+      "percent": 32.1
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "简单",
+      "percent": 33.2
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "普通",
+      "percent": 33.2
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "混沌",
+      "percent": 33.2
+    },
+    {
+      "boss": "监视者卡洛斯",
+      "difficulty": "极限",
+      "percent": 33.2
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "简单",
+      "percent": 32.2
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "普通",
+      "percent": 32.2
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "困难",
+      "percent": 32.2
+    },
+    {
+      "boss": "最初的敌对者",
+      "difficulty": "极限",
+      "percent": 32.2
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "简单",
+      "percent": 32.2
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "普通",
+      "percent": 32.2
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "困难",
+      "percent": 32.2
+    },
+    {
+      "boss": "咖凌",
+      "difficulty": "极限",
+      "percent": 32.2
+    },
+    {
+      "boss": "灿烂的凶星",
+      "difficulty": "普通",
+      "percent": 32.0
+    },
+    {
+      "boss": "灿烂的凶星",
+      "difficulty": "困难",
+      "percent": 32.0
+    },
+    {
+      "boss": "林波",
+      "difficulty": "普通",
+      "percent": 32.5
+    },
+    {
+      "boss": "林波",
+      "difficulty": "困难",
+      "percent": 32.5
+    },
+    {
+      "boss": "巴德利斯",
+      "difficulty": "普通",
+      "percent": 32.2
+    },
+    {
+      "boss": "巴德利斯",
+      "difficulty": "困难",
+      "percent": 32.2
+    },
+    {
+      "boss": "尤比太",
+      "difficulty": "普通",
+      "percent": 32.0
+    },
+    {
+      "boss": "尤比太",
+      "difficulty": "困难",
+      "percent": 32.0
+    },
+    {
+      "boss": "玛丽西亚",
+      "difficulty": "普通",
+      "percent": 33.0
+    },
+    {
+      "boss": "玛丽西亚",
+      "difficulty": "极限",
+      "percent": 33.0
+    }
+  ],
+  "sourceNotes": [
+    {
+      "url": "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
+      "scope": "台服社区历史参考",
+      "lastPush": "2024-02-24",
+      "license": "未声明；仅提取事实数据，勿照搬页面文案或资产"
+    },
+    {
+      "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+      "scope": "台服V284官方HP降幅与结晶价、每日/每周变更"
+    },
+    {
+      "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+      "scope": "S4官方Boss任务与段位奖励"
+    },
+    {
+      "url": "https://grandislibrary.com/content/progression-guide",
+      "scope": "GMS v269代表掉落交叉核对，非台服当前掉落全集"
+    }
+  ],
+  "scope": "台服 V284；依S4官方任务分由低到高，其余按历史血量参考排列。现版HP为待核实或近似研究估算，奖励不保证必掉。"
+}

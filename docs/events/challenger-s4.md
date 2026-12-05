@@ -1,5 +1,7 @@
 # S4 挑战服
 
+装备路线、米特拉／心脏避坑、每周箱子与神秘气息，见 [S4 装备规划](challenger-s4-equipment.md)；按目标升阶可配合 [BOSS 图鉴](../combat/bosses.md)与 [换装计算](../gear/damage-calculator.md)。
+
 ## 先决定怎么玩
 
 - **本尊已 285 级或创世解放**：不能走「挑战连接」；新建分身更直接。

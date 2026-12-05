@@ -1,0 +1,50 @@
+# 检索与来源
+
+适用：本仓库后续维护 · 2026-12-05。先查现有专题与[待核实](pending-verification.md)，再按下列入口核验，不必每次从零建立资料清单。
+
+## 先从哪里找
+
+| 要查什么 | 优先入口 | 核验方式 |
+|---|---|---|
+| 台服当前规则／改版 | [官网公告](https://maplestory.beanfun.com/main) · [V284](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) | 保存公告ID、发布日期、区服与原句；活动页不是通用规则 |
+| S4／奖励／商店／连接 | [S4 官方](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382) · [加速成长](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20383) | 逐项核对账号／世界／角色限制与截止日 |
+| 角色能力值与装备 | [Nexon TMS Open API](https://openapi.nexon.com/game/maplestorytw) | 确认当前支持字段与更新延迟；API key不要写前端／仓库 |
+| 怪物／地图／道具ID | [maplestory.io 版本列表](https://maplestory.io/api/wz) | URL明确区服版本；TWMS256很旧，名称与数值分别取证 |
+| 地图怪数与AUT | [MapleMargin](https://maplemargin.com/hunt) | 韩服参考；与台服地形改版和实际击杀互证 |
+| 伤害公式／边际收益 | [Grandis Library](https://grandislibrary.com/content/stat-terms) · [MathBro 源码](https://github.com/brendonmay/brendonmay.github.io) | 公式看源码与独立来源；不能把海外默认值当台服 |
+| 升级／怪物金币公式 | [StrategyWiki](https://strategywiki.org/wiki/MapleStory/Formulas) | 页面403时用其公开 `w/api.php?action=parse`；保存表版本 |
+| 台服经验／职业实测 | [巴哈精华区](https://forum.gamer.com.tw/listG.php?bsn=7650) · [台服星火整理](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1033141&page=1) | 看更新日期、作者修正、楼层与单变量证据 |
+| 站位／持续刷图 | [已有实测视频](../pets/grinding-videos.md) · [地图摆球](../grinding/maps-285-plus.md) | 记录区服、职业、地图ID、时间戳、战斗分析；截图不能证明长期无人操作 |
+| 物品与Boss交叉资料 | [MapleStory Wiki](https://maplestorywiki.net/) | 海外名称／阶段／难度可能不同，页面受阻就明确未读到 |
+
+## 可复用的精确入口
+
+```text
+maplestory.io/api/{区服}/{版本}/mob/{ID}
+maplestory.io/api/{区服}/{版本}/map/{ID}
+例：api/GMS/270/mob/8645123（Lv260 黑色太阳步兵）
+例：api/GMS/270/map/410013711（机器人仓库2）
+
+strategywiki.org/w/api.php?action=parse&page=MapleStory/Formulas&prop=wikitext&format=json
+strategywiki.org/w/api.php?action=parse&page=MapleStory/EXP_and_Pet_Closeness&prop=wikitext&format=json
+
+open.api.nexon.com/maplestorytw/v1/id?character_name=...
+open.api.nexon.com/maplestorytw/v1/character/stat?ocid=...
+open.api.nexon.com/maplestorytw/v1/character/item-equipment?ocid=...
+```
+
+官方 API 须用 `x-nxopen-api-key`，先读官方文档；以上路径由 [TMS SDK](https://github.com/SpiralMoon/maplestory.openapi)交叉核验，当前 Wiki 尚未用真实角色密钥验收导入。`item_total_option`不能假定已包含所有潜能百分比。
+
+## 历史会话的使用方式
+
+本轮回看了归档会话「枫之谷资料」（`01a223c1-973f-7c82-bac3-4fb0aa0640f8`）和「查找五只P宠刷图视频」（`01a2372d-eb35-7da2-a527-5c0759121b41`），以及建库会话。已存在的宠物、里程、星火、Link、S4与285+地图专题继续复用，不把聊天原文整批当事实导入。
+
+历史答复中有过已被后续纠正的结论，例如宠物共享不必每次搬商城、共享栏与永久登记不同、死亡不应沿用旧版清Buff说法。**优先看用户纠正后的最终结论，再回到对应一手来源**。已归档不代表都核实正确。
+
+## 新增数值的最低记录
+
+每一组数据注明：区服、版本或日期、来源URL、单位、统计口径、是否官方／客户端档／社区／实测。BOSS血量要写阶段合计还是单条血，掉落要区分直掉、碎片换装、随机箱、个人／队伍共用。经验表要区分「升下一级」与「累计」。
+
+官方与社区冲突时，保留差异与待核实项；受阻页面不得只引用搜索摘要装作读过。优先找官方＋可读取数据／源码＋独立实测三类证据，来源不限于本页。
+
+截图资产保留作者标记并只引用必要范围；重要图中文字同步写入正文。数据 JSON供工具读取，Markdown保留搜索可命中的表与关键条件。OCR在浏览器本地运行，模型与第三方许可证见 `docs/assets/vendor/ocr/sources.json`。

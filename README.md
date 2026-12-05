@@ -13,12 +13,13 @@
 | 目录分类 | 内容 |
 |---|---|
 | 角色养成 | 开拓者内潜、3 级 Link |
-| 装备强化 | 星火选择、数值与留装 |
+| 装备强化 | 伤害边际收益、换装与粘贴截图 OCR、星火选择与留装 |
 | 宠物系统 | 登记与共享、P 宠图鉴、续命与剪刀 |
-| 练级刷图 | 285+ 地图、五宠实测、空打重置 |
+| 练级刷图 | 260+ 怪物、经验与枫币计算、285+ 地图、五宠实测 |
 | 商城消费 | 里程商品与结账规则 |
-| 战斗生存 | 死亡、护身符与复活道具 |
-| 限时活动 | S4 挑战服 |
+| 战斗生存 | 按难度的 BOSS 血量／奖励／结晶、死亡与复活 |
+| 限时活动 | S4 挑战服与装备规划 |
+| 资料维护 | 官方／社区／客户端检索入口与历史会话来源方向 |
 | 待核实 | 来源空缺、跨版本差异与待实测项目 |
 
 导航使用短名称，左侧分类和正文折叠区默认展开，也可手动收起。文章路径独立于菜单分类，调整导航不会改变已有页面 URL。
@@ -30,7 +31,7 @@
 
 ## 仓库结构
 
-本项目完整放在 `/root/MS-Wiki` 这一个独立仓库中：
+本项目是独立仓库；Windows 本地检出在 `E:\Project\Common\MS-Wiki`，其他开发机按实际 clone 路径使用：
 
 | 路径 | 用途 |
 |---|---|
@@ -58,3 +59,10 @@ mkdocs serve
 ```
 
 本服务器遵循上层 AGENTS.md：仅做轻量静态与 HTTP 检查，依赖安装和站点构建放在 GitHub-hosted CI。
+
+## 计算工具与资料更新
+
+- 计算核心为 `docs/assets/calculator-core.js`，界面用游戏能力值／装备提示的字段。`node --test tests/calculator-core.test.cjs` 验证公式边界与替换可逆性。
+- OCR 使用本地托管 Tesseract.js 5.1.1＋繁中／简中／英文模型，浏览器内处理粘贴图片，不发送图片到识别服务。固定资源、URL、SHA256及许可证在 `docs/assets/vendor/ocr/`，刷新用 `node scripts/vendor-ocr.mjs`。
+- 版本数据在 `docs/assets/data/`；`node scripts/render-reference-data.mjs` 机械生成可搜索怪物／BOSS正文。数值缺口及海外范围须与[待核实清单](docs/reference/pending-verification.md)同步，不能因有数字就称为台服现行官方值。
+- [检索指引](docs/reference/research-guide.md)记录官方公告、TMS Open API、版本化客户端与社区源码入口；每次更新仍核对区服和日期。

@@ -31,6 +31,9 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Verify damage formulas and versioned data
+        run: node --test tests/calculator-core.test.cjs
+
       - name: Verify menu filtering, full-text search and deep links (DOM only)
         run: |
           npm install --prefix "$RUNNER_TEMP/wiki-search-tests" --no-save --no-package-lock --ignore-scripts --no-audit --no-fund jsdom@26.1.0
@@ -66,6 +69,18 @@ jobs:
               "grinding/maps-285-plus/index.html",
               "events/challenger-s4/index.html",
               "reference/pending-verification/index.html",
+              "reference/research-guide/index.html",
+              "gear/damage-calculator/index.html",
+              "grinding/exp-meso/index.html",
+              "grinding/monsters-260-plus/index.html",
+              "combat/bosses/index.html",
+              "events/challenger-s4-equipment/index.html",
+              "assets/calculator-core.js",
+              "assets/calculators.js",
+              "assets/screenshot-ocr.js",
+              "assets/data/levels.json",
+              "assets/data/bosses.json",
+              "assets/vendor/ocr/chi_tra.traineddata",
               "assets/luna-pet-flow.svg",
               "assets/janus-map-placements.svg",
               "assets/s4-frenzy-flow.svg",

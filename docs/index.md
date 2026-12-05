@@ -9,12 +9,13 @@
 | 分类 | 查什么 |
 |---|---|
 | **角色养成** | [内潜配置](character/inner-ability.md) · [3 级 Link](character/link-level3.md) |
-| **装备强化** | [星火选择](gear/flames-overview.md) · [星火数值](gear/flames-tables.md) |
+| **装备强化** | [伤害与换装计算](gear/damage-calculator.md) · [星火选择](gear/flames-overview.md) · [星火数值](gear/flames-tables.md) |
 | **宠物系统** | [登记与共享](pets/luna-skills.md) · [P 宠图鉴](pets/generations.md) · [续命与剪刀](pets/lifewater-scissors.md) |
-| **练级刷图** | [285+ 地图](grinding/maps-285-plus.md) · [五宠实测](pets/grinding-videos.md) · [空打重置](character/afk-attack-reset.md) |
+| **练级刷图** | [经验与枫币](grinding/exp-meso.md) · [260+ 怪物](grinding/monsters-260-plus.md) · [285+ 地图](grinding/maps-285-plus.md) · [五宠实测](pets/grinding-videos.md) · [空打重置](character/afk-attack-reset.md) |
 | **商城消费** | [里程购物](cash-shop/mileage.md) |
-| **战斗生存** | [死亡与复活](cash-shop/death-and-wheel.md) |
-| **限时活动** | [S4 挑战服](events/challenger-s4.md) |
+| **战斗生存** | [BOSS 难度／血量／奖励](combat/bosses.md) · [死亡与复活](cash-shop/death-and-wheel.md) |
+| **限时活动** | [S4 挑战服](events/challenger-s4.md) · [S4 装备规划](events/challenger-s4-equipment.md) |
+| **资料维护** | [检索与来源指引](reference/research-guide.md) · [待核实](reference/pending-verification.md) |
 
 ## 常用问题
 
