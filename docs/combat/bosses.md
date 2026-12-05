@@ -182,11 +182,13 @@
 
 [来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
-### 皮卡啾 · 普通
+### 粉豆 · 普通
 
 每日1次。现版 **待核实**；历史参考 21 亿。
 
 主要奖励：金花草腰带、粉红圣杯、黑豆标记。
+
+旧资料／检索别名：皮卡啾、Pink Bean。
 
 ???+ note "阶段与口径"
     - 皮卡啾：历史 HP 21亿，Lv.180，防御 70%。
@@ -340,11 +342,13 @@
 
 [来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
-### 皮卡啾 · 混沌
+### 粉豆 · 混沌
 
 每日1次（V284调整）。现版 **待核实**；历史参考 693 亿。
 
 主要奖励：金花草腰带、粉红圣杯、黑豆标记、混沌皮卡啾帽、黑啾帽、混沌皮卡啾套装、黑啾套装、皮卡啾沙发。
+
+旧资料／检索别名：皮卡啾、Pink Bean。
 
 结晶价格参考：**1,526,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
 
@@ -944,11 +948,13 @@
 
 [来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
-### 史乌 · 极限
+### 史乌 · 终极
 
 每周1次 · 限时 20 分钟。现版研究估算约 **1230 兆**（历史基准 1810 兆；官方降幅 32.2%）。
 
 主要奖励：Total Control 心脏（台服名称待核验）、口红控制器标志、受损的黑心脏、史乌机器人。
+
+旧资料／检索别名：极限、Extreme。
 
 结晶价格参考：**323,500,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
 
@@ -960,11 +966,13 @@
 
 [来源1](https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
-### 黑魔法师 · 极限
+### 黑魔法师 · 终极
 
 全模式 每月1次 · 限时 20 分钟。现版研究估算约 **4050 兆**（历史基准 5990 兆；官方降幅 32.3%）。
 
 主要奖励：创世的胸章、梦魇碎片、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、黑魔法师的镜子。
+
+旧资料／检索别名：极限、Extreme。
 
 结晶价格参考：**2,400,000,000 枫币**（生效 2027-01-01；个人实际收入另看队伍分摊／当期规则）。
 
@@ -1008,11 +1016,13 @@
 
 [来源1](https://orangemushroom.net/2024/07/19/kms-ver-1-2-393-maplestory-milestone-limbo/) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
-### 受选的赛莲 · 极限
+### 受选的赛莲 · 终极
 
 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **4950 兆**（历史基准 7290 兆；官方降幅 32.1%）。
 
 主要奖励：米特拉的愤怒选择箱、破晓坠饰、米特拉的核心宝石、重力模组、圣剑壁挂装饰。
+
+旧资料／检索别名：极限、Extreme。
 
 结晶价格参考：**818,346,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
 
@@ -1089,11 +1099,13 @@
 
 [来源1](https://orangemushroom.net/2025/02/20/kms-ver-1-2-400-maplestory-next-sword-of-the-god-king-baldrix/) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
-### 监视者卡洛斯 · 极限
+### 监视者卡洛斯 · 终极
 
 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **20500 兆**（历史基准 30700 兆；官方降幅 33.2%）。
 
 主要奖励：遗留的卡洛斯意志x3、尼基机器人、毁灭的凭证、卡洛斯吊扇。
+
+旧资料／检索别名：极限、Extreme。
 
 结晶价格参考：**1,583,488,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
 
@@ -1104,11 +1116,13 @@
 
 [来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
-### 最初的敌对者 · 极限
+### 最初的敌对者 · 终极
 
 每周1次 · 限时 20 分钟。现版研究估算约 **21500 兆**（历史基准 31700 兆；官方降幅 32.2%）。
 
 主要奖励：Immortal Legacy 勳章（台服名称待核验）、Exceptional Hammer (Medal)（台服名称待核验）、古代永恒防具箱（帽/上/下/肩；译名待核验）。
+
+旧资料／检索别名：极限、Extreme。
 
 结晶价格参考：**1,814,400,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
 
@@ -1162,11 +1176,13 @@
 
 [来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
-### 咖凌 · 极限
+### 咖凌 · 终极
 
 全模式 每周1次 · 限时 20 分钟。现版 **待核实**。
 
 主要奖励：交织的凶兽之环x3、咖凌机器人、忠贞的头盔。
+
+旧资料／检索别名：极限、Extreme。
 
 结晶价格参考：**2,020,620,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
 
@@ -1235,11 +1251,13 @@
 
 [来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
 
-### 玛丽西亚 · 极限
+### 玛丽西亚 · 终极
 
 当前重置条件待核实。现版 **待核实**。
 
 主要奖励：当前难度奖励待核实。
+
+旧资料／检索别名：极限、Extreme。
 
 结晶价格参考：**2,175,000,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
 

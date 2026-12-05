@@ -29,6 +29,7 @@ for(const b of rows){
   const label=`${b.boss} · ${b.difficulty}`;
   const hp=b.currentHpEstimate?`现版研究估算约 **${unit(b.currentHpEstimate)}**（历史基准 ${unit(b.historicalHp)}；官方降幅 ${b.currentHpReductionPercent}%）`:`现版 **待核实**${b.historicalHp?`；历史参考 ${unit(b.historicalHp)}`:""}`;
   doc+=`### ${label}\n\n${b.s4?`**进度分 ${b.s4.points}** · `:""}${b.period||"重置待核实"}${b.timeLimitMinutes?` · 限时 ${b.timeLimitMinutes} 分钟`:""}。${hp}。\n\n主要奖励：${b.representativeDrops?.join("、")||"待核实"}。\n\n`;
+  if(b.aliases?.length)doc+=`旧资料／检索别名：${b.aliases.join("、")}。\n\n`;
   if(b.crystalMeso)doc+=`结晶价格参考：**${fmt(b.crystalMeso)} 枫币**（生效 ${b.crystalEffectiveFrom}；个人实际收入另看队伍分摊／当期规则）。\n\n`;
   if(b.phaseReference?.length||b.caveats?.length){doc+=`???+ note "阶段与口径"\n`;
     for(const p of b.phaseReference||[])doc+=`    - ${p.name||"阶段"}：历史 HP ${p.hpText||fmt(p.hp)}${p.level?`，Lv.${p.level}`:""}${p.defense?`，防御 ${p.defense}`:""}。\n`;

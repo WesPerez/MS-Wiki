@@ -805,7 +805,7 @@
       ]
     },
     {
-      "boss": "皮卡啾",
+      "boss": "粉豆",
       "difficulty": "普通",
       "historicalHp": 2100000000,
       "currentHpEstimate": null,
@@ -838,10 +838,14 @@
       ],
       "caveats": [
         "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
+      ],
+      "aliases": [
+        "皮卡啾",
+        "Pink Bean"
       ]
     },
     {
-      "boss": "皮卡啾",
+      "boss": "粉豆",
       "difficulty": "混沌",
       "historicalHp": 69300000000,
       "currentHpEstimate": null,
@@ -879,6 +883,10 @@
       ],
       "caveats": [
         "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
+      ],
+      "aliases": [
+        "皮卡啾",
+        "Pink Bean"
       ]
     },
     {
@@ -2118,7 +2126,7 @@
     },
     {
       "boss": "黑魔法师",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "historicalHp": 5985000000000000,
       "currentHpEstimate": 4051845000000000,
       "currentHpReductionPercent": 32.3,
@@ -2173,6 +2181,10 @@
       ],
       "caveats": [
         "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ],
+      "aliases": [
+        "极限",
+        "Extreme"
       ]
     },
     {
@@ -2270,7 +2282,7 @@
     },
     {
       "boss": "受选的赛莲",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "historicalHp": 7289000000000000,
       "currentHpEstimate": 4949231000000000,
       "currentHpReductionPercent": 32.1,
@@ -2311,6 +2323,10 @@
       ],
       "caveats": [
         "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ],
+      "aliases": [
+        "极限",
+        "Extreme"
       ]
     },
     {
@@ -2450,7 +2466,7 @@
     },
     {
       "boss": "监视者卡洛斯",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "historicalHp": 30720000000000000,
       "currentHpEstimate": 20520959999999996,
       "currentHpReductionPercent": 33.2,
@@ -2490,6 +2506,10 @@
       ],
       "caveats": [
         "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+      ],
+      "aliases": [
+        "极限",
+        "Extreme"
       ]
     },
     {
@@ -2749,7 +2769,7 @@
     },
     {
       "boss": "咖凌",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "historicalHp": null,
       "currentHpEstimate": null,
       "currentHpReductionPercent": 32.2,
@@ -2830,6 +2850,10 @@
       ],
       "caveats": [
         "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。"
+      ],
+      "aliases": [
+        "极限",
+        "Extreme"
       ]
     },
     {
@@ -3157,7 +3181,7 @@
     },
     {
       "boss": "史乌",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "historicalHp": 1810000000000000,
       "currentHpEstimate": 1227180000000000,
       "currentHpReductionPercent": 32.2,
@@ -3201,6 +3225,10 @@
       ],
       "caveats": [
         "历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。"
+      ],
+      "aliases": [
+        "极限",
+        "Extreme"
       ]
     },
     {
@@ -3540,7 +3568,7 @@
     },
     {
       "boss": "最初的敌对者",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "historicalHp": 31720000000000000,
       "currentHpEstimate": 21506159999999996,
       "currentHpReductionPercent": 32.2,
@@ -3583,6 +3611,10 @@
       ],
       "caveats": [
         "历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。"
+      ],
+      "aliases": [
+        "极限",
+        "Extreme"
       ]
     },
     {
@@ -3775,7 +3807,7 @@
     },
     {
       "boss": "玛丽西亚",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "historicalHp": null,
       "currentHpEstimate": null,
       "hpStatus": "official-entry-hp-pending",
@@ -3793,6 +3825,10 @@
       ],
       "caveats": [
         "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+      ],
+      "aliases": [
+        "极限",
+        "Extreme"
       ]
     },
     {
@@ -3900,7 +3936,7 @@
       "effectiveFrom": "2026-12-03"
     },
     {
-      "boss": "皮卡啾",
+      "boss": "粉豆",
       "difficulty": "混沌",
       "meso": 1526000,
       "effectiveFrom": "2026-12-03"
@@ -4117,7 +4153,7 @@
     },
     {
       "boss": "史乌",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "meso": 323500000,
       "effectiveFrom": "2026-12-03"
     },
@@ -4177,13 +4213,13 @@
     },
     {
       "boss": "受选的赛莲",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "meso": 818346000,
       "effectiveFrom": "2026-12-03"
     },
     {
       "boss": "黑魔法师",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "meso": 2400000000,
       "effectiveFrom": "2027-01-01"
     },
@@ -4213,13 +4249,13 @@
     },
     {
       "boss": "监视者卡洛斯",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "meso": 1583488000,
       "effectiveFrom": "2026-12-03"
     },
     {
       "boss": "最初的敌对者",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "meso": 1814400000,
       "effectiveFrom": "2026-12-03"
     },
@@ -4231,13 +4267,13 @@
     },
     {
       "boss": "咖凌",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "meso": 2020620000,
       "effectiveFrom": "2026-12-03"
     },
     {
       "boss": "玛丽西亚",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "meso": 2175000000,
       "effectiveFrom": "2026-12-03"
     }
@@ -4536,7 +4572,7 @@
     },
     {
       "boss": "史乌",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "percent": 32.2
     },
     {
@@ -4626,7 +4662,7 @@
     },
     {
       "boss": "黑魔法师",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "percent": 32.3
     },
     {
@@ -4641,7 +4677,7 @@
     },
     {
       "boss": "受选的赛莲",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "percent": 32.1
     },
     {
@@ -4661,7 +4697,7 @@
     },
     {
       "boss": "监视者卡洛斯",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "percent": 33.2
     },
     {
@@ -4681,7 +4717,7 @@
     },
     {
       "boss": "最初的敌对者",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "percent": 32.2
     },
     {
@@ -4701,7 +4737,7 @@
     },
     {
       "boss": "咖凌",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "percent": 32.2
     },
     {
@@ -4751,7 +4787,7 @@
     },
     {
       "boss": "玛丽西亚",
-      "difficulty": "极限",
+      "difficulty": "终极",
       "percent": 33.0
     }
   ],

@@ -42,7 +42,7 @@ test('boss sorting separates daily, scored, unscored high-tier and announced ent
   const d=require('../docs/assets/data/bosses.json');const sorted=d.rows.slice().sort(C.bossOrder);
   const groups=sorted.map(C.bossGroup);assert.deepEqual(groups,groups.slice().sort());
   const scored=sorted.filter(x=>x.s4);assert.equal(scored[0].s4.points,100);
-  assert.ok(sorted.findIndex(x=>x.boss==='史乌'&&x.difficulty==='极限')>sorted.findIndex(x=>x.boss==='残暴炎魔'&&x.difficulty==='混沌'));
+  assert.ok(sorted.findIndex(x=>x.boss==='史乌'&&x.difficulty==='终极')>sorted.findIndex(x=>x.boss==='残暴炎魔'&&x.difficulty==='混沌'));
 });
 test('money bag probability and amount are separate dimensions',()=>{
   const p={kills:10000,hours:1,baseExp:1,expMultiplier:1,baseMeso:1950,bagRate:60,pickup:100,mesoMultiplier:1};

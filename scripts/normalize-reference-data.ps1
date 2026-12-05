@@ -24,12 +24,17 @@ foreach ($name in @('levels', 'bosses')) {
     $path = Join-Path $dataRoot "$name.json"
     $data = Get-Content -LiteralPath $path -Raw | ConvertFrom-Json -AsHashtable
     if ($name -eq 'bosses') {
+        $data = Convert-DisplayText $data
+        foreach ($record in @($data.rows) + @($data.officialCrystals) + @($data.officialS4BossPoints) + @($data.officialReduction)) {
+            if ($record.difficulty -eq '极限') { $record.difficulty = '终极' }
+            if ($record.boss -eq '皮卡啾') { $record.boss = '粉豆' }
+        }
         foreach ($official in @($data.officialCrystals) + @($data.officialS4BossPoints)) {
             $found = @($data.rows | Where-Object { $_.boss -eq $official.boss -and $_.difficulty -eq $official.difficulty })
             if ($found.Count -gt 0) { continue }
             $crystal = $data.officialCrystals | Where-Object { $_.boss -eq $official.boss -and $_.difficulty -eq $official.difficulty } | Select-Object -First 1
             $points = $data.officialS4BossPoints | Where-Object { $_.boss -eq $official.boss -and $_.difficulty -eq $official.difficulty } | Select-Object -First 1
-            $isPreview = $official.boss -eq '貝蘿娜'
+            $isPreview = $official.boss -eq '贝萝娜'
             $data.rows += [ordered]@{
                 boss=$official.boss; difficulty=$official.difficulty
                 historicalHp=$null; currentHpEstimate=$null; hpStatus='official-entry-hp-pending'
@@ -46,5 +51,17 @@ foreach ($name in @('levels', 'bosses')) {
         $data.scope = '海外参考：GMS270怪物与StrategyWiki New Age经验表，尚非台服V284官方现行数值；点击怪物仅填基础经验。'
     }
     $display = Convert-DisplayText $data
+    if ($name -eq 'bosses') {
+        foreach ($row in $display.rows) {
+            if ($row.difficulty -eq '极限') {
+                $row.difficulty = '终极'
+                $row.aliases = @('极限', 'Extreme')
+            }
+            if ($row.boss -eq '皮卡啾') {
+                $row.boss = '粉豆'
+                $row.aliases = @('皮卡啾', 'Pink Bean')
+            }
+        }
+    }
     $display | ConvertTo-Json -Depth 100 | Set-Content -LiteralPath $path -Encoding utf8NoBOM
 }
