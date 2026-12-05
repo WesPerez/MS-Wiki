@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" font-family="system-ui, -apple-system, 'Microsoft JhengHei', 'Noto Sans TC', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="280" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="460" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">S4 挑戰服 0 楓幣起步購買「輪迴碑石」資金流轉流程（非搬運原有碑石）</text>
+
+  <!-- Step 1 -->
+  <rect x="26" y="60" width="260" height="122" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="156" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="#312e81">① 普通服：楓幣換楓點</text>
+  <text x="42" y="112" font-size="12.5" fill="#1e293b">• 進普通服「楓幣商城」賣出楓幣</text>
+  <text x="42" y="134" font-size="12.5" fill="#1e293b">• 成交後領回「楓點」（同帳號共用）</text>
+  <text x="42" y="156" font-size="11.5" fill="#475569">（帳號已有足夠楓點可跳過本步）</text>
+
+  <line x1="286" y1="121" x2="326" y2="121" stroke="#4f46e5" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Step 2 -->
+  <rect x="330" y="60" width="260" height="122" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="460" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">② S4 挑戰服：楓點買楓幣</text>
+  <text x="346" y="112" font-size="12.5" fill="#1e293b">• 村莊「快速移動 → 布雷妮小姐」</text>
+  <text x="346" y="134" font-size="12.5" fill="#1e293b">• 用楓點掛單買幣（系統跨服撮合）</text>
+  <text x="346" y="156" font-size="12" font-weight="700" fill="#b45309">• S4 最小交易單位：10 億／單位</text>
+
+  <line x1="590" y1="121" x2="630" y2="121" stroke="#4f46e5" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Step 3 -->
+  <rect x="634" y="60" width="260" height="122" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="764" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="#065f46">③ 共通拍賣場購買輪迴</text>
+  <text x="650" y="112" font-size="12.5" fill="#1e293b">• 領足楓幣後開「楓之谷拍賣」</text>
+  <text x="650" y="134" font-size="12.5" fill="#1e293b">• 搜尋繁體「輪迴碑石」直購</text>
+  <text x="650" y="156" font-size="12" fill="#065f46">• 留意跨服手續費與買賣價差</text>
+
+  <!-- Warning bar -->
+  <rect x="26" y="202" width="868" height="58" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="460" y="226" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">⚠ 兩大避坑：切勿低價上架自己的輪迴試圖同帳號自買（無官方確認）｜開服首日先確認介面能否交易再大額換幣</text>
+  <text x="460" y="246" text-anchor="middle" font-size="12" fill="#7f1d1d">此流程只解決挑戰服資金來源，不能把普通服原本那顆輪迴直接搬過去；S4 官方幸運箱獎池亦未列輪迴</text>
+</svg>

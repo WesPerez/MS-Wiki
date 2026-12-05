@@ -1,16 +1,80 @@
-site_name: MapleStory Wiki
+site_name: MS Wiki · 台服新楓之谷實戰百科
+site_description: 台服新楓之谷（TMS V283–V284）個人高頻實戰知識庫：P 寵月光技能、商城里程、星火與創世武器、開拓者養成、285+ 練功圖與 S4 挑戰服
+site_url: https://wesperez.github.io/MS-Wiki/
+repo_url: https://github.com/WesPerez/MS-Wiki
+repo_name: WesPerez/MS-Wiki
+
 theme:
   name: material
+  language: zh
+  icon:
+    repo: fontawesome/brands/github
   palette:
-    primary: indigo
-    accent: indigo
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: 切换暗色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: 切换亮色模式
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.mark
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
 nav:
-  - 首页: index.md
-  - 知识总结:
-      - 里程系统: knowledge/mileage.md
-      - 创世武器: knowledge/genesis.md
-  - 宠物系统:
-      - 历代P宠: pets/generations.md
-      - 刷图实测: pets/testing.md
-  - 进阶指南: guide/advanced.md
+  - 首頁與總覽: index.md
+  - 寵物與月光技能:
+      - P 寵登記、共享欄位與月光技能: pets/luna-skills.md
+      - 台服歷代 P 寵圖鑑（1–7 代與聯動）: pets/generations.md
+      - 五隻 P 寵刷圖實測與影片索引: pets/grinding-videos.md
+      - 生命水、寵物硬幣與寵物剪刀: pets/lifewater-scissors.md
+  - 商城里程與生存:
+      - 商城里程全額購買與里程商店: cash-shop/mileage.md
+      - 新版死亡懲罰、護身符與女神紡車: cash-shop/death-and-wheel.md
+  - 裝備與星火:
+      - 星火種類、機率與階段合計規則: gear/flames-overview.md
+      - 裝備等級數值表、創世弓與部位推薦: gear/flames-tables.md
+  - 開拓者養成與系統:
+      - 開拓者刷圖與打王內在能力: character/inner-ability.md
+      - 原地掛機空打限制與重置機制: character/afk-attack-reset.md
+      - 285 級 3 級 Link 查看、排查與找回: character/link-level3.md
+  - 練功圖與挑戰服:
+      - 285+ 高怪數地圖與雙面神三球擺位: grinding/maps-285-plus.md
+      - S4 挑戰服規則、獎勵與輪迴資金流程: events/challenger-s4.md
+  - 核對清單:
+      - 待核實事項與版本差異追蹤: reference/pending-verification.md
 

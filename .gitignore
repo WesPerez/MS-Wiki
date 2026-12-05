@@ -1,0 +1,15 @@
+# Python virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# MkDocs build output
+site/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" font-family="system-ui, -apple-system, 'Microsoft JhengHei', 'Noto Sans TC', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="390" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="460" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">台服 V284 兩大寵物機制分界：伺服器寵物欄位 vs 月光迷你技能</text>
+
+  <!-- Left box: Server Pet Slot -->
+  <rect x="28" y="56" width="415" height="225" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="235" y="84" text-anchor="middle" font-size="16" font-weight="700" fill="#312e81">① 伺服器寵物欄位（共享本體與寵裝）</text>
+  <rect x="48" y="100" width="375" height="50" rx="8" fill="#ffffff" stroke="#a5b4fc"/>
+  <text x="235" y="122" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">前提：寵物本身「可移動至現金保管箱」</text>
+  <text x="235" y="140" text-anchor="middle" font-size="12" fill="#475569">（僅作資格判定，不需要真的把寵物搬進商城）</text>
+
+  <line x1="235" y1="150" x2="235" y2="174" stroke="#4f46e5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="48" y="176" width="375" height="86" rx="8" fill="#ffffff" stroke="#a5b4fc"/>
+  <text x="64" y="200" font-size="13" fill="#1e293b">• 本尊「裝備 → 寵物 → 伺服器寵物欄位」裝備一次</text>
+  <text x="64" y="222" font-size="13" fill="#1e293b">• 同帳號同服分身切換「共享預設」即可直接帶同一套</text>
+  <text x="64" y="244" font-size="13" font-weight="700" fill="#047857">• 單放共享欄：不鎖寵物剪刀、免永久登記</text>
+
+  <!-- Right box: Luna Petite Skill -->
+  <rect x="477" y="56" width="415" height="225" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="684" y="84" text-anchor="middle" font-size="16" font-weight="700" fill="#92400e">② 月光迷你技能（永久登記解鎖）</text>
+  <rect x="497" y="100" width="375" height="72" rx="8" fill="#ffffff" stroke="#fcd34d"/>
+  <text x="513" y="122" font-size="13" font-weight="700" fill="#1e293b">4 隻登記 → 解鎖「月光回歸」（全圖拾取）</text>
+  <text x="513" y="140" font-size="12" fill="#475569">同套組 3 種 P 寵 ＋ 任意 1 隻合資格 P 寵｜90 秒/次｜每日上限 230 次</text>
+  <text x="513" y="160" font-size="13" font-weight="700" fill="#1e293b">第 5 隻登記 → 解鎖「月光擴展」（雅努斯續時）</text>
+
+  <line x1="684" y1="172" x2="684" y2="196" stroke="#d97706" stroke-width="2" marker-end="url(#arrow-amber)"/>
+
+  <rect x="497" y="198" width="375" height="64" rx="8" fill="#fef2f2" stroke="#ef4444"/>
+  <text x="513" y="220" font-size="13" font-weight="700" fill="#b91c1c">⚠ 不可逆鎖定：登記幾隻就鎖幾隻</text>
+  <text x="513" y="240" font-size="12" fill="#7f1d1d">本體保留可自帶，但永久不可剪刀、不可撤銷、不可替換</text>
+  <text x="513" y="255" font-size="12" fill="#7f1d1d">（普通服解鎖的技能不會同步到 S4 挑戰服）</text>
+
+  <!-- Bottom combined outcome -->
+  <rect x="28" y="302" width="864" height="68" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+  <text x="460" y="328" text-anchor="middle" font-size="14" font-weight="700" fill="#065f46">實戰聯動：解鎖技能（全服一次）＋ 伺服器寵物欄位放同套 3 隻 P 寵</text>
+  <text x="460" y="352" text-anchor="middle" font-size="13" fill="#064e3b">同服所有分身直接切共享預設即可啟用全圖拾取（第 4/5 隻不用帶在身上｜寵裝可空著、不限成套）</text>
+</svg>

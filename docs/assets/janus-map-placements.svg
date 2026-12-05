@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="system-ui, -apple-system, 'Microsoft JhengHei', 'Noto Sans TC', sans-serif">
+  <rect width="960" height="560" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="480" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">285+ 四張主力圖：靈魂雅努斯（雙面神）三球與開拓者本體結構示意圖</text>
+  <text x="480" y="52" text-anchor="middle" font-size="12" fill="#475569">結構示意圖（非精確像素座標）；藍圓 = 雅努斯清晨球｜紫菱 = 圖內傳送點｜綠框 = 開拓者本體補漏區</text>
+
+  <!-- Panel 1: 285 沉寂的遺跡 2 -->
+  <g transform="translate(24,68)">
+    <rect width="444" height="224" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect width="444" height="32" rx="10" fill="#e0e7ff"/>
+    <text x="14" y="21" font-size="13.5" font-weight="700" fill="#1e1b4b">① 285 卡爾西溫｜沉寂的遺址 2（橫長底補型・每輪 40 怪）</text>
+    <!-- Platforms -->
+    <line x1="28" y1="88" x2="145" y2="88" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="168" y1="88" x2="285" y2="88" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="308" y1="88" x2="416" y2="88" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="28" y1="138" x2="416" y2="138" stroke="#94a3b8" stroke-width="3" stroke-dasharray="6,4"/>
+    <line x1="22" y1="184" x2="422" y2="184" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+    <!-- Orbs -->
+    <circle cx="86" cy="82" r="24" fill="#6366f1" fill-opacity="0.22" stroke="#4f46e5" stroke-width="2"/>
+    <text x="86" y="86" text-anchor="middle" font-size="11.5" font-weight="700" fill="#312e81">左球</text>
+    <text x="86" y="54" text-anchor="middle" font-size="10.5" fill="#475569">對準上方石頭</text>
+
+    <circle cx="226" cy="82" r="24" fill="#6366f1" fill-opacity="0.22" stroke="#4f46e5" stroke-width="2"/>
+    <text x="226" y="86" text-anchor="middle" font-size="11.5" font-weight="700" fill="#312e81">中球</text>
+    <text x="226" y="54" text-anchor="middle" font-size="10.5" fill="#475569">兩繩之間</text>
+
+    <circle cx="362" cy="82" r="24" fill="#6366f1" fill-opacity="0.22" stroke="#4f46e5" stroke-width="2"/>
+    <text x="362" y="86" text-anchor="middle" font-size="11.5" font-weight="700" fill="#312e81">右球</text>
+    <text x="362" y="54" text-anchor="middle" font-size="10.5" fill="#475569">兩繩之間</text>
+
+    <!-- Player -->
+    <rect x="136" y="154" width="172" height="24" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.8"/>
+    <text x="222" y="170" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">本體站底層中間左右補（10 刷怪點）</text>
+    <text x="222" y="210" text-anchor="middle" font-size="11" fill="#475569">三球橫鋪上中層，本體專責清長底層</text>
+  </g>
+
+  <!-- Panel 2: 290 夜之路 3 -->
+  <g transform="translate(492,68)">
+    <rect width="444" height="224" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect width="444" height="32" rx="10" fill="#e0e7ff"/>
+    <text x="14" y="21" font-size="13.5" font-weight="700" fill="#1e1b4b">② 290 塔拉哈特｜夜之路 3（傳送點橫鋪型・每輪 40 怪）</text>
+    <!-- Platforms -->
+    <line x1="28" y1="102" x2="145" y2="102" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="168" y1="92" x2="285" y2="92" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="308" y1="102" x2="416" y2="102" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="22" y1="184" x2="422" y2="184" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+    <!-- Portals -->
+    <polygon points="86,108 94,116 86,124 78,116" fill="#9333ea"/>
+    <polygon points="226,98 234,106 226,114 218,106" fill="#9333ea"/>
+    <polygon points="362,108 370,116 362,124 354,116" fill="#9333ea"/>
+    <!-- Orbs -->
+    <circle cx="86" cy="96" r="24" fill="#6366f1" fill-opacity="0.22" stroke="#4f46e5" stroke-width="2"/>
+    <text x="86" y="100" text-anchor="middle" font-size="11.5" font-weight="700" fill="#312e81">左球</text>
+    <text x="86" y="64" text-anchor="middle" font-size="10.5" fill="#475569">靠左傳送點</text>
+
+    <circle cx="226" cy="78" r="24" fill="#6366f1" fill-opacity="0.22" stroke="#4f46e5" stroke-width="2"/>
+    <text x="226" y="82" text-anchor="middle" font-size="11.5" font-weight="700" fill="#312e81">中球</text>
+    <text x="226" y="48" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">傳送點「微跳」放（勿最高跳）</text>
+
+    <circle cx="362" cy="96" r="24" fill="#6366f1" fill-opacity="0.22" stroke="#4f46e5" stroke-width="2"/>
+    <text x="362" y="100" text-anchor="middle" font-size="11.5" font-weight="700" fill="#312e81">右球</text>
+    <text x="362" y="64" text-anchor="middle" font-size="10.5" fill="#475569">靠右傳送點</text>
+
+    <rect x="136" y="154" width="172" height="24" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.8"/>
+    <text x="222" y="170" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">本體站底層中間觀察補漏</text>
+    <text x="222" y="210" text-anchor="middle" font-size="11" fill="#475569">韓服實測中球跳太高會漏底層；同職業實刷另可看「審判與命運的戰場 1」</text>
+  </g>
+
+  <!-- Panel 3: 295 地下 2 層第 1 區 -->
+  <g transform="translate(24,312)">
+    <rect width="444" height="224" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect width="444" height="32" rx="10" fill="#fef3c7"/>
+    <text x="14" y="21" font-size="13.5" font-weight="700" fill="#78350f">③ 295 基爾德拉（AUT 740）｜地下 2 層第 1 區（標準四象限）</text>
+    <!-- Quadrant grid -->
+    <line x1="222" y1="42" x2="222" y2="196" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+    <line x1="24" y1="118" x2="420" y2="118" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+
+    <!-- Top Left -->
+    <polygon points="118,86 126,94 118,102 110,94" fill="#9333ea"/>
+    <circle cx="118" cy="80" r="24" fill="#6366f1" fill-opacity="0.22" stroke="#4f46e5" stroke-width="2"/>
+    <text x="118" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#312e81">左上球</text>
+    <text x="118" y="52" text-anchor="middle" font-size="11" fill="#475569">左上 10 怪（傳送點）</text>
+
+    <!-- Top Right -->
+    <polygon points="328,86 336,94 328,102 320,94" fill="#9333ea"/>
+    <circle cx="328" cy="80" r="24" fill="#6366f1" fill-opacity="0.22" stroke="#4f46e5" stroke-width="2"/>
+    <text x="328" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#312e81">右上球</text>
+    <text x="328" y="52" text-anchor="middle" font-size="11" fill="#475569">右上 11 怪（傳送點）</text>
+
+    <!-- Bottom Left (Player) -->
+    <rect x="44" y="142" width="148" height="36" rx="7" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+    <text x="118" y="159" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">開拓者本體區</text>
+    <text x="118" y="173" text-anchor="middle" font-size="10.5" fill="#065f46">左下 9 怪＋顧最底層</text>
+
+    <!-- Bottom Right -->
+    <polygon points="328,166 336,174 328,182 320,174" fill="#9333ea"/>
+    <circle cx="328" cy="158" r="24" fill="#6366f1" fill-opacity="0.22" stroke="#4f46e5" stroke-width="2"/>
+    <text x="328" y="162" text-anchor="middle" font-size="11.5" font-weight="700" fill="#312e81">右下球</text>
+    <text x="328" y="134" text-anchor="middle" font-size="11" fill="#475569">右下 10 怪（傳送點）</text>
+
+    <text x="222" y="212" text-anchor="middle" font-size="11" fill="#475569">上下左右明確分塊（10+11+9+10=40），三傳送點放球＋本體補第四象限</text>
+  </g>
+
+  <!-- Panel 4: 295 機器人倉庫 2 -->
+  <g transform="translate(492,312)">
+    <rect width="444" height="224" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect width="444" height="32" rx="10" fill="#dcfce7"/>
+    <text x="14" y="21" font-size="13.5" font-weight="700" fill="#14532d">④ 295 基爾德拉（AUT 770）｜機器人倉庫 2（少動首選・40 怪）</text>
+    <!-- Platforms -->
+    <line x1="28" y1="98" x2="145" y2="98" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="168" y1="98" x2="285" y2="98" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="308" y1="98" x2="416" y2="98" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+    <line x1="22" y1="184" x2="422" y2="184" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+    <!-- Portals & Orbs -->
+    <polygon points="86,104 94,112 86,120 78,112" fill="#9333ea"/>
+    <polygon points="226,104 234,112 226,120 218,112" fill="#9333ea"/>
+    <polygon points="362,104 370,112 362,120 354,112" fill="#9333ea"/>
+
+    <circle cx="86" cy="92" r="24" fill="#6366f1" fill-opacity="0.22" stroke="#4f46e5" stroke-width="2"/>
+    <text x="86" y="96" text-anchor="middle" font-size="11.5" font-weight="700" fill="#312e81">左傳點球</text>
+    <circle cx="226" cy="92" r="24" fill="#6366f1" fill-opacity="0.22" stroke="#4f46e5" stroke-width="2"/>
+    <text x="226" y="96" text-anchor="middle" font-size="11.5" font-weight="700" fill="#312e81">中傳點球</text>
+    <circle cx="362" cy="92" r="24" fill="#6366f1" fill-opacity="0.22" stroke="#4f46e5" stroke-width="2"/>
+    <text x="362" y="96" text-anchor="middle" font-size="11.5" font-weight="700" fill="#312e81">右傳點球</text>
+
+    <rect x="136" y="154" width="172" height="24" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1.8"/>
+    <text x="222" y="170" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065f46">本體站底層中間串傳點補漏</text>
+    <text x="222" y="210" text-anchor="middle" font-size="11" fill="#475569">台服實戰記錄 10:01／8,013 擊殺，傳送點動線順暢</text>
+  </g>
+</svg>
