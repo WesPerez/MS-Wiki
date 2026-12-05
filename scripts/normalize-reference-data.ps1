@@ -11,7 +11,7 @@ function Convert-DisplayText($value) {
         foreach ($key in $value.Keys) {
             if ($value[$key] -is [array]) {
                 $result[$key] = @($value[$key] | ForEach-Object { Convert-DisplayText $_ })
-            } else { $result[$key] = Convert-DisplayText $value[$key] }
+            } else { $result[$key] = $(if ($key -eq 'traditionalName') { $value[$key] } else { Convert-DisplayText $value[$key] }) }
         }
         return $result
     }
@@ -48,7 +48,7 @@ foreach ($name in @('levels', 'bosses')) {
         }
         $data.scope = '台服 V284；依S4官方任务分由低到高，其余按历史血量参考排列。现版HP为待核实或近似研究估算，奖励不保证必掉。'
     } else {
-        $data.scope = '海外参考：GMS270怪物与StrategyWiki New Age经验表，尚非台服V284官方现行数值；点击怪物仅填基础经验。'
+        $data.scope = '海外参考：GMS270怪物与StrategyWiki New Age经验表，尚非台服V284官方现行数值；选择怪物填入基础经验与平均金币袋额。'
     }
     $display = Convert-DisplayText $data
     if ($name -eq 'bosses') {

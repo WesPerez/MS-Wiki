@@ -4,16 +4,19 @@ import {createRequire} from "node:module";
 const C=createRequire(import.meta.url)("../docs/assets/calculator-core.js");
 const root=new URL("../",import.meta.url);
 const read=async path=>JSON.parse(await readFile(new URL(path,root),"utf8"));
-const fmt=n=>Number(n).toLocaleString("zh-CN",{maximumFractionDigits:0});
+const fmt=n=>Number(n).toLocaleString("zh-CN",{maximumFractionDigits:1});
 const unit=n=>n>=1e12?`${Number((n/1e12).toPrecision(3))} 兆`:n>=1e8?`${Number((n/1e8).toPrecision(3))} 亿`:fmt(n);
 const levels=await read("docs/assets/data/levels.json");
-let monsters=`# 260+ 怪物\n\n适用：台服练级选图参考 · 2026-12-05 核验。**数值来自 GMS270，旧台服 TWMS256 仅用于可核实名称；不是台服 V284 官方现行数值表。** 未取得台服新名称的条目保留英文，避免编造译名。\n\n## 先看结论\n\n先确认 AUT 和能否秒怪，再用实际击杀／小时比较。地图ID是定位线索；台服 V284 调整过地形和怪物配置，不保证与外服一致。基础经验可填进[经验与枫币计算器](exp-meso.md)，升级经验表也在该页。\n\n## 常用怪物\n\n`;
+let monsters=`# 260+ 怪物\n\n适用：台服选图参考 · 2026-12-05。数值为 **GMS270 海外快照**，不是台服 V284 官方现行表。已枚举 ${levels.monsters.length} 种普通练级怪、${levels.coverage.mapCount} 张关联地图；包含格兰蒂斯63种与利曼8种。\n\n## 查询\n\n<div data-ms-tool="monsters"></div>\n\n在[经验与枫币计算器](exp-meso.md)点“选择怪物”，可同时填入基础经验与平均每袋金币。这里的金币是海外公式估算：**每袋6L～9L，均值7.5L；基础60%掉袋时，每只怪期望4.5L**，不代表每只保证掉该金额。未含枫币加成、等级差与漏捡。\n\n## 范围与中文名称\n\n从全量12,160条怪物记录筛出277个260+非BOSS候选，逐条核对经验及普通地图，排除206条剧情、活动、召唤、无练级地图或零经验变体。原表34种已全部保留，新增37种。此范围不等于台服现行完整客户端；地图地形和怪物配置仍须在台服确认。\n\n36种名称有旧台服 TWMS256 同ID依据；其余35种使用**中文暂译**并保留英文检索名。暂译不是台服正式名称。\n\n## 怪物与金币文字表\n\n`;
 for(const region of [...new Set(levels.monsters.map(m=>m.region))]){
-  monsters+=`### ${region}\n\n| 等级／怪物 | HP | 基础经验 | 数据／地图 |\n|---|---:|---:|---|\n`;
-  for(const m of levels.monsters.filter(m=>m.region===region))monsters+=`| Lv.${m.level} ${m.name} | ${fmt(m.hp)} | ${fmt(m.exp)} | [怪物 ${m.id}](https://maplestory.io/api/GMS/270/mob/${m.id}) · [地图 ${m.map}](https://maplestory.io/api/GMS/270/map/${m.map}) |\n`;
+  monsters+=`### ${region}\n\n| 等级／怪物 | HP | 基础经验 | 基础每袋枫币：范围／均值 |\n|---|---:|---:|---:|\n`;
+  for(const m of levels.monsters.filter(m=>m.region===region))monsters+=`| Lv.${m.level} [${m.name}](https://maplestory.io/api/GMS/270/mob/${m.id})${m.nameStatus==='provisional-zh'?'〔暂译〕':''} | ${fmt(m.hp)} | ${fmt(m.exp)} | ${fmt(m.baseMesoMin)}～${fmt(m.baseMesoMax)}／${fmt(m.baseMesoAverage)} |\n`;
+  monsters+="\n";
+  monsters+=`???+ note "${region}地图与检索名"\n`;
+  for(const m of levels.monsters.filter(m=>m.region===region))monsters+=`    - ${m.name}（${m.english}，ID ${m.id}）：${m.mapNames.map(map=>`[${map.name}${map.nameStatus==='provisional-zh'?'〔暂译〕':''}](https://maplestory.io/api/GMS/270/map/${map.id})`).join('、')}。\n`;
   monsters+="\n";
 }
-monsters+=`## 版本与交叉核验\n\n- [客户端版本列表](https://maplestory.io/api/wz)：本轮可查 TWMS256、GMS270、KMS389；旧台服部分 HP／EXP 与 GMS270不同，未混合覆盖。\n- [海边岩石1](https://maplemargin.com/hunt/410000520)、[夜之路1](https://maplemargin.com/hunt/410013660)、[机器人仓库2](https://maplemargin.com/hunt/410013711)：韩服独立表的部分经验与 GMS270一致，仍不替代台服验证。\n- [台服 V284 官方改版](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [完整数据与来源](../assets/data/levels.json) · [资料检索指引](../reference/research-guide.md)。\n`;
+monsters+=`## 来源与维护\n\n- [GMS270 全量怪物](https://maplestory.io/api/GMS/270/mob) · [地图列表](https://maplestory.io/api/GMS/270/map) · [版本列表](https://maplestory.io/api/wz)。\n- [金币基础公式](https://strategywiki.org/wiki/MapleStory/Formulas#Meso_Drop)：91级以上、非Reboot、未套用枫币加成的海外社区模型。\n- [台服 V284 官方改版](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [完整数据、排除记录与来源](../assets/data/levels.json) · [资料检索指引](../reference/research-guide.md)。\n`;
 await writeFile(new URL("docs/grinding/monsters-260-plus.md",root),monsters);
 const expPath=new URL("docs/grinding/exp-meso.md",root);
 const expPage=await readFile(expPath,"utf8");
@@ -37,5 +40,6 @@ for(const b of rows){
   doc+=`${(b.sources||[]).map((s,i)=>`[来源${i+1}](${s})`).join(" · ")}\n\n`;
 }
 doc+=`## 新版血量缺口\n\n咖凌阶段／共享血量口径、普通赛莲历史基准冲突均未强行估算。官方台服写“简单拉图斯降低31.3%”，韩服对应更新写混沌，保留矛盾，等待台服更正／客户端证据。已预告新王与海外新难度不当作台服今天已开放。\n\n[台服 V284 官方降血／结晶表](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [S4 官方任务顺序](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382) · [原始数据与完整版本说明](../assets/data/bosses.json) · [待核实清单](../reference/pending-verification.md)。\n`;
+const mark="## 数值与奖励文字表";doc=doc.replace(mark,'<div class="ms-reference" markdown="1" tabindex="0" aria-label="BOSS文字参考">\n\n'+mark)+"\n</div>\n";
 await writeFile(new URL("docs/combat/bosses.md",root),doc);
 console.log(`Rendered ${levels.monsters.length} monsters and ${bosses.rows.length} boss difficulties`);

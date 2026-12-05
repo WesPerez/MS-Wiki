@@ -52,7 +52,45 @@ test('versioned reference snapshots have complete, renderable records',()=>{
   const levels=require('../docs/assets/data/levels.json'),bosses=require('../docs/assets/data/bosses.json');
   assert.deepEqual(levels.experience.map(x=>x.level),Array.from({length:40},(_,i)=>260+i));
   assert.ok(levels.experience.every(x=>BigInt(x.next)>0n));
-  assert.equal(levels.monsters.length,34);
+  assert.equal(levels.monsters.length,71);
+  assert.equal(new Set(levels.monsters.map(m=>m.id)).size,71);
+  assert.equal(new Set(levels.monsters.flatMap(m=>m.maps)).size,187);
+  assert.equal(levels.monsters.length+levels.excluded.length,277);
+  assert.ok(levels.monsters.every(m=>m.level>=260&&m.exp>0&&m.hp>0&&/[\u3400-\u9fff]/.test(m.name)&&m.maps.length&&m.nameStatus));
+  for(const m of levels.monsters){close(m.baseMesoMin,m.level*6);close(m.baseMesoMax,m.level*9);close(m.baseMesoAverage,m.level*7.5);close(m.baseMesoExpectedAt60Percent,m.level*4.5);}
   assert.ok(bosses.rows.every(r=>r.boss&&r.difficulty&&Array.isArray(r.sources)&&r.sources.length&&Array.isArray(r.representativeDrops)));
   assert.equal(new Set(bosses.rows.map(r=>r.boss+'|'+r.difficulty)).size,bosses.rows.length);
+});
+
+test('real TMS applied blocks stop before breakdown sources and preserve unknowns',()=>{
+  const r=C.parseBreakdown('[套用中的數值]\n基本數值 : 4731\n% 數值 : 185%\n% 未套用數值 : 27940\n[基本數值]\n基本 : 1463\n技能 : 477\n[% 數值]\n技能 : 10%\n裝備道具 : 175%\n[% 未套用數值]\nHEXA能力值 : 1600');
+  assert.deepEqual(r.values,{base:4731,pct:185,fixed:27940});assert.ok(r.missing.includes('total'));
+  const a=C.parseBreakdown('[套用中的數值]\n基本數值 : 2060\n% 數值 : 99%\n[基本數值]\n技能 : 353\n[% 數值]\n技能 : 26%','attack');
+  assert.deepEqual(a.values,{base:2060,pct:99});assert.ok(a.missing.includes('fixed'));
+  assert.equal(C.parseBreakdown('合计4357\n基础值2594\n百分比68%','attack').values.fixed,undefined);
+  close(C.validateBreakdown({total:41423,base:4731,pct:185,fixed:27940}).residual,-.35);
+  assert.doesNotThrow(()=>C.validateBreakdown({total:40090,base:10000,pct:300,fixed:0}));
+  assert.throws(()=>C.validateBreakdown({total:40090,base:1000,pct:300,fixed:0}));
+});
+test('independent bases keep rounded totals and fixed stat changes independent',()=>{
+  const p={...profile,main:41423,mainBase:4731,mainPct:185,fixedMain:27940};
+  close(C.replace(p,{},{}).main,p.main);close(C.replace(p,{},{main:100}).main-p.main,285);
+  close(C.replace(p,{},{mainPct:1}).main-p.main,47.31);close(C.replace(p,{},{fixedMain:100}).main-p.main,100);
+  const q=C.replace(p,{},{all:10});close(q.main-p.main,28.5);close(q.sub-p.sub,20);
+  close(C.replace(profile,{},{fixedAttack:10}).attack,4010);
+  close(C.factors(profile,{...target,skillIed:'30'}).defense,.895);
+  close(C.compare({...profile,critRate:50},profile,{...target,guaranteedCrit:true}).gain,0);
+});
+test('TMS gear totals, potentials, attack type and unsafe OCR records',()=>{
+  const eye1=C.parseText('STR +85 (15 +66 +4)\nDEX +113 (15 +66 +5 +27)\n全屬性 +2% (0% +2%)\n攻擊力 +33 (3 +21 +9)\n魔法攻擊力 +37 (3 +21 +13)\nLUK +13%\n物理攻擊力 +11');
+  assert.deepEqual(eye1.values,{sub:85,main:113,allPct:2,attack:44});
+  const eye2=C.parseText('STR +96 (15 +66 +15)\nDEX +114 (15 +66 +33)\n攻擊力 +41 (3 +21 +17)\n魔法攻擊力 +24 (3 +21)\nDEX +13%\nINT +10%\nDEX +10%\nINT +15\nDEX +3%\n物理攻擊力 +11');
+  assert.deepEqual(eye2.values,{sub:96,main:114,attack:52,mainPct:26});
+  const bow=C.parseText('STR +295 (150 +145)\nDEX +360 (150 +145 +32 +33)\n攻擊力 +694 (318 +246 +72 +58)\n傷害 +1%\nBOSS怪物傷害 +32%\n無視怪物防禦率 +20%\n物理攻擊力 +13%\n傷害 +10%\n攻擊Boss怪物時傷害 +40%\n魔法攻擊力 +10%\nDEX +7%\n靈魂武器\nLv.58 (攻擊力/魔力: +78)\n爆擊機率 +3%');
+  assert.deepEqual(bow.values,{sub:295,main:360,attack:694,damage:11,boss:72,attackPct:13,mainPct:7,ied:'20'});assert.ok(bow.warnings.length);
+  assert.equal(C.parseText('攻擊力 +41\nSET\n2套裝效果\n攻擊力 +20').blocked,true);
+  const bad=C.parseText('DEX 4113 (15 +66 +5 +27)\nBOSS傷害 +368\n全屬性 +18 (0% +1%)');
+  assert.deepEqual(bad.values,{});assert.equal(bad.warnings.length,3);
+  assert.deepEqual(C.parseText('NORMAL MONSTER DAMAGE : 50%\nIGNORE ENEMY DEFENSE : 95%','profile').values,{normal:50,ied:95});
+  assert.deepEqual(C.parseText('屬性攻擊力 39122246 傷害 115.25%\n最終傷害 100.70% Boss怪物傷害 267.50%','profile').values,{damage:115.25,final:100.7,boss:267.5});
 });

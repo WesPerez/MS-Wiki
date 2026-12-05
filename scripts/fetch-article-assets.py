@@ -1,4 +1,4 @@
-"""Refresh the four cited excerpts from the user-supplied WeChat article.
+"""Refresh the selected cited excerpts from the user-supplied WeChat article.
 
 Run from the repository root. This does not mirror the article or its paid PDF.
 """
@@ -45,7 +45,7 @@ if __name__ == "__main__":
     destination = Path("docs/assets/challenger-s4")
     destination.mkdir(parents=True, exist_ok=True)
     manifest = {"article": ARTICLE, "author": "暖基", "retrieved": "2026-12-05", "images": []}
-    for index, name in [(2, "equipment-route"), (7, "enhancement-order"), (9, "tradable-emblem"), (10, "heart-upgrade")]:
+    for index, name in [(2, 'equipment-route'), (3, 'accessories-transition'), (4, 'accessories-later'), (5, 'armor-route'), (7, 'enhancement-order'), (8, 'secondary-weapons'), (9, 'tradable-emblem'), (10, 'heart-upgrade'), (17, 'star20-restrictions'), (18, 'eternal18-box'), (21, 'lucky-ticket-shop'), (25, 'mystic-breath-entry'), (26, 'mystic-breath-lock')]:
         url = parser.images[index]
         data = get(url)
         if not data.startswith(b"\x89PNG"):

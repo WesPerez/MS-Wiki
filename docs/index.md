@@ -4,6 +4,10 @@
 
 围绕开拓者、P 宠和日常养成整理，按主题查找，先看结论，再查数值和操作。
 
+## 常用工具
+
+[伤害与换装](gear/damage-calculator.md){ .md-button } [经验与枫币](grinding/exp-meso.md){ .md-button } [怪物查询](grinding/monsters-260-plus.md){ .md-button } [BOSS 查询](combat/bosses.md){ .md-button }
+
 ## 按主题查找
 
 | 分类 | 查什么 |
