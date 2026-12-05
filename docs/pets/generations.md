@@ -1,51 +1,51 @@
-# 台服歷代 P 寵圖鑑（1–7 代與聯動）
+# 台服历代 P 宠图鉴（1–7 代与联动）
 
-依台服歷年官方公告與道具資料庫整理（時間基準至 **2026 年 12 月 3 日**），台服正式發行過的 P 寵（月光迷你寵物）包含 **7 代常規套組（共 21 隻）** 與 **4 組活動／聯動套組（共 13 個外觀）**，合計 34 個外觀。
+依台服历年官方公告与道具资料库整理（时间基准至 **2026 年 12 月 3 日**），台服正式发行过的 P 宠（月光迷你宠物）包含 **7 代常规套组（共 21 只）** 与 **4 组活动／联动套组（共 13 个外观）**，合计 34 个外观。
 
-!!! tip "拍賣場搜尋關鍵修正"
-    - **第 6 代** 是 **「小佛羅拉套組」**，拍賣場直接搜 **弗洛裡安、佛羅倫斯、小佛羅拉**。
-    - 玩家口頭常說的「星野」套組屬於 **第 3 代可愛鳳蝶**，台服遊戲內道具名寫作 **「新野」**（同套另兩隻為黃昏、小鈴蘭）。
+!!! tip "拍卖场搜寻关键修正"
+    - **第 6 代** 是 **「小佛罗拉套组」**，拍卖场直接搜 **弗洛里安、佛罗伦斯、小佛罗拉**。
+    - 玩家口头常说的「星野」套组属于 **第 3 代可爱凤蝶**，台服游戏内道具名写作 **「新野」**（同套另两只为黄昏、小铃兰）。
 
 ---
 
-## 一、台服常規 1–7 代 P 寵（共 21 隻）
+## 一、台服常规 1–7 代 P 宠（共 21 只）
 
-| 代數 | 套組名稱 | 台服寵物名（拍賣場搜尋用） | 首發公告 |
+| 代数 | 套组名称 | 台服宠物名（拍卖场搜寻用） | 首发公告 |
 |---:|---|---|---|
-| 1 | 可愛小精靈 | 歐佩龍、提塔尼亞、可愛小皮克 | [2019/07/24](https://maplestory.beanfun.com/bulletin?bid=54635) |
-| 2 | 小馬 | 勝利、榮耀、小馬 | [2020/07/22](https://maplestory.beanfun.com/bulletin?bid=57687) |
-| 3 | 可愛鳳蝶 | 黃昏、**新野**、小鈴蘭 | [2021/07/14](https://maplestory.beanfun.com/bulletin?bid=60824) |
-| 4 | 迷你死亡收割者 | 托特、貝拉、迷你死亡 | [2022/07/13](https://maplestory.beanfun.com/bulletin?bid=63824) |
-| 5 | 小小時光音樂會 | 協奏曲、交響曲、迷你時間 | [2023/07/12](https://maplestory.beanfun.com/bulletin?bid=66364) |
-| **6** | **小佛羅拉** | **弗洛裡安、佛羅倫斯、小佛羅拉** | [2024/07/24](https://maplestory.beanfun.com/bulletin?bid=68938) |
-| 7 | 小雪人 | 凱伊、愛戴爾、小雪狐 | [2025/12/03](https://maplestory.beanfun.com/bulletin?bid=77087) |
+| 1 | 可爱小精灵 | 欧佩龙、提塔尼亚、可爱小皮克 | [2019/07/24](https://maplestory.beanfun.com/bulletin?bid=54635) |
+| 2 | 小马 | 胜利、荣耀、小马 | [2020/07/22](https://maplestory.beanfun.com/bulletin?bid=57687) |
+| 3 | 可爱凤蝶 | 黄昏、**新野**、小铃兰 | [2021/07/14](https://maplestory.beanfun.com/bulletin?bid=60824) |
+| 4 | 迷你死亡收割者 | 托特、贝拉、迷你死亡 | [2022/07/13](https://maplestory.beanfun.com/bulletin?bid=63824) |
+| 5 | 小小时光音乐会 | 协奏曲、交响曲、迷你时间 | [2023/07/12](https://maplestory.beanfun.com/bulletin?bid=66364) |
+| **6** | **小佛罗拉** | **弗洛里安、佛罗伦斯、小佛罗拉** | [2024/07/24](https://maplestory.beanfun.com/bulletin?bid=68938) |
+| 7 | 小雪人 | 凯伊、爱戴尔、小雪狐 | [2025/12/03](https://maplestory.beanfun.com/bulletin?bid=77087) |
 
 ---
 
-## 二、活動與聯動 P 寵（4 組，共 13 個外觀）
+## 二、活动与联动 P 宠（4 组，共 13 个外观）
 
-下列四組均單獨發行過專屬月光水晶／活動管道：
+下列四组均单独发行过专属月光水晶／活动管道：
 
-| 活動／聯動 | 台服寵物名 | 備註與公告 |
+| 活动／联动 | 台服宠物名 | 备注与公告 |
 |---|---|---|
-| **鬼滅之刃** | 迷你炭治郎、迷你禰豆子、迷你善逸 | [台服公告](https://maplestory.beanfun.com/bulletin?bid=71989) |
-| **一拳超人** | 迷你埼玉、迷你傑諾斯、迷你龍卷 | [台服公告](https://maplestory.beanfun.com/bulletin?bid=80383) |
-| **葬送的芙莉蓮** | 迷你芙莉蓮、迷你費倫、迷你修塔爾克、迷你尤蓓爾 | 共 4 隻。[台服公告](https://maplestory.beanfun.com/bulletin?bid=82664) |
-| **迷你吉祥物菇菇** | 迷你菇菇寶貝、迷你藍菇菇、迷你綠菇菇 | 簽到版與合成版為同款外觀，續期／交易限制請看各版本說明。[台服公告](https://maplestory.beanfun.com/bulletin?bid=84117) |
+| **鬼灭之刃** | 迷你炭治郎、迷你祢豆子、迷你善逸 | [台服公告](https://maplestory.beanfun.com/bulletin?bid=71989) |
+| **一拳超人** | 迷你埼玉、迷你杰诺斯、迷你龙卷 | [台服公告](https://maplestory.beanfun.com/bulletin?bid=80383) |
+| **葬送的芙莉莲** | 迷你芙莉莲、迷你费伦、迷你修塔尔克、迷你尤蓓尔 | 共 4 只。[台服公告](https://maplestory.beanfun.com/bulletin?bid=82664) |
+| **迷你吉祥物菇菇** | 迷你菇菇宝贝、迷你蓝菇菇、迷你绿菇菇 | 签到版与合成版为同款外观，续期／交易限制请看各版本说明。[台服公告](https://maplestory.beanfun.com/bulletin?bid=84117) |
 
 ---
 
-## 三、韓服第 8 代與限時磁鐵寵區分
+## 三、韩服第 8 代与限时磁铁宠区分
 
-- **韓服第 8 代「쁘띠 블러드」**：已在韓服推出，三隻韓文名為 **백야**、**설아**、**쁘띠 블러드**。[韓服第 8 代公告](https://maplestory.nexon.com/news/update/806)
-  - 截至 **2026 年 12 月 3 日**，台服 V284 雖已上線寵物技能，但常態月光水晶機率表仍列 **第 7 代**。[台服常態月光水晶機率表](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8384)
-  - **待核實**：台服第 8 代確切上線日期與正式繁體中文譯名。
-- **限時磁鐵寵（不可續命）**：上述 34 個外觀僅計入正式發行套組；遊戲另發放過 **喵寶、棉花糖皮卡啾、小泰里** 等到期無法用生命水續命的限時磁鐵寵，不屬於可長期養成的常規 P 寵。
+- **韩服第 8 代「쁘띠 블러드」**：已在韩服推出，三只韩文名为 **백야**、**설아**、**쁘띠 블러드**。[韩服第 8 代公告](https://maplestory.nexon.com/news/update/806)
+  - 截至 **2026 年 12 月 3 日**，台服 V284 虽已上线宠物技能，但常态月光水晶机率表仍列 **第 7 代**。[台服常态月光水晶机率表](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8384)
+  - **待核实**：台服第 8 代确切上线日期与正式繁体中文译名。
+- **限时磁铁宠（不可续命）**：上述 34 个外观仅计入正式发行套组；游戏另发放过 **喵宝、棉花糖皮卡啾、小泰里** 等到期无法用生命水续命的限时磁铁宠，不属于可长期养成的常规 P 宠。
 
 ---
 
-## 參考來源
+## 参考来源
 
-- [台服道具資料庫（TWMS 256）](https://maplestory.io/api/TWMS/256/item)
-- [台服第 6 代首發公告（bid=68938）](https://maplestory.beanfun.com/bulletin?bid=68938)
-- [台服常態月光水晶機率表](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8384)
+- [台服道具资料库（TWMS 256）](https://maplestory.io/api/TWMS/256/item)
+- [台服第 6 代首发公告（bid=68938）](https://maplestory.beanfun.com/bulletin?bid=68938)
+- [台服常态月光水晶机率表](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8384)

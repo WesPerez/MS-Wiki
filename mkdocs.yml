@@ -1,5 +1,5 @@
-site_name: MS Wiki · 台服新楓之谷實戰百科
-site_description: 台服新楓之谷（TMS V283–V284）個人高頻實戰知識庫：P 寵月光技能、商城里程、星火與創世武器、開拓者養成、285+ 練功圖與 S4 挑戰服
+site_name: MS Wiki · 台服新枫之谷实战百科
+site_description: 台服新枫之谷（TMS V283–V284）个人高频实战知识库：P 宠月光技能、商城里程、星火与创世武器、开拓者养成、285+ 练功图与 S4 挑战服
 site_url: https://wesperez.github.io/MS-Wiki/
 repo_url: https://github.com/WesPerez/MS-Wiki
 repo_name: WesPerez/MS-Wiki
@@ -56,25 +56,25 @@ markdown_extensions:
       alternate_style: true
 
 nav:
-  - 首頁與總覽: index.md
-  - 寵物與月光技能:
-      - P 寵登記、共享欄位與月光技能: pets/luna-skills.md
-      - 台服歷代 P 寵圖鑑（1–7 代與聯動）: pets/generations.md
-      - 五隻 P 寵刷圖實測與影片索引: pets/grinding-videos.md
-      - 生命水、寵物硬幣與寵物剪刀: pets/lifewater-scissors.md
-  - 商城里程與生存:
-      - 商城里程全額購買與里程商店: cash-shop/mileage.md
-      - 新版死亡懲罰、護身符與女神紡車: cash-shop/death-and-wheel.md
-  - 裝備與星火:
-      - 星火種類、機率與階段合計規則: gear/flames-overview.md
-      - 裝備等級數值表、創世弓與部位推薦: gear/flames-tables.md
-  - 開拓者養成與系統:
-      - 開拓者刷圖與打王內在能力: character/inner-ability.md
-      - 原地掛機空打限制與重置機制: character/afk-attack-reset.md
-      - 285 級 3 級 Link 查看、排查與找回: character/link-level3.md
-  - 練功圖與挑戰服:
-      - 285+ 高怪數地圖與雙面神三球擺位: grinding/maps-285-plus.md
-      - S4 挑戰服規則、獎勵與輪迴資金流程: events/challenger-s4.md
-  - 核對清單:
-      - 待核實事項與版本差異追蹤: reference/pending-verification.md
+  - 首页与总览: index.md
+  - 宠物与月光技能:
+      - P 宠登记、共享栏位与月光技能: pets/luna-skills.md
+      - 台服历代 P 宠图鉴（1–7 代与联动）: pets/generations.md
+      - 五只 P 宠刷图实测与影片索引: pets/grinding-videos.md
+      - 生命水、宠物硬币与宠物剪刀: pets/lifewater-scissors.md
+  - 商城里程与生存:
+      - 商城里程全额购买与里程商店: cash-shop/mileage.md
+      - 新版死亡惩罚、护身符与女神纺车: cash-shop/death-and-wheel.md
+  - 装备与星火:
+      - 星火种类、机率与阶段合计规则: gear/flames-overview.md
+      - 装备等级数值表、创世弓与部位推荐: gear/flames-tables.md
+  - 开拓者养成与系统:
+      - 开拓者刷图与打王内在能力: character/inner-ability.md
+      - 原地挂机空打限制与重置机制: character/afk-attack-reset.md
+      - 285 级 3 级 Link 查看、排查与找回: character/link-level3.md
+  - 练功图与挑战服:
+      - 285+ 高怪数地图与双面神三球摆位: grinding/maps-285-plus.md
+      - S4 挑战服规则、奖励与轮回资金流程: events/challenger-s4.md
+  - 核对清单:
+      - 待核实事项与版本差异追踪: reference/pending-verification.md
 
