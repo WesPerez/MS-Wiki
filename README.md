@@ -1,23 +1,52 @@
-# MS Wiki · 台服《新枫之谷》实战百科
+# MS Wiki
 
-面向台服《新枫之谷》（TMS V283–V284，资料整理截至 2026 年 12 月初）的个人高频知识库，以**开拓者（Pathfinder）**视角为主，聚焦日常实用查询、机制纠错与避坑结论。
+台服《新枫之谷》个人实战百科，以开拓者与日常高频问题为主。正文为简体中文，资料范围为 **TMS V283–V284，2026 年 12 月初**。
 
-- **线上 Wiki（GitHub Pages）**：<https://wesperez.github.io/MS-Wiki/>
-- **文档框架**：[MkDocs](https://www.mkdocs.org/) + [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)（具备类似 Word 大纲的左侧层级目录树、全文检索与亮/暗色模式）
+- **打开百科**：[wesperez.github.io/MS-Wiki](https://wesperez.github.io/MS-Wiki/)
+- **查看源码**：[github.com/WesPerez/MS-Wiki](https://github.com/WesPerez/MS-Wiki)
+- **框架**：[MkDocs](https://www.mkdocs.org/) + [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
 
-## 收录专题
+## 内容分类
 
-1. **宠物与月光技能**：4 宠全图拾取（月光回归）、5 宠续时（月光扩展）、伺服器宠物栏位共享与不可逆剪刀锁定、台服历代 P 宠（含第 6 代小佛罗拉与 4 组联动、韩服第 8 代）、五宠实测影片时间戳、生命水／宠物硬币／宠物白金剪刀。
-2. **商城里程与生存**：普通商城全额里程与 30% 折抵判别、独立里程商店实机货架与每月限购、新版死亡惩罚纠错（护身符 vs 复仇女神的纺车）。
-3. **装备与星火**：全系列星火机率与卡勒马限制、1,000 万枫币重设规则、强化介面 4–12 阶段合计、各装备等级数值表、开拓者创世古代弓与防具饰品词条优先级。
-4. **开拓者养成与系统**：刷图／打王内在能力三排搭配、攻击目标 +1 适用实测、原地挂机空打限制与三重冲击重置、285 级 3 级 Link（灿烂英雄的证据）排查与找回。
-5. **练功图与挑战服**：285–295+ 每轮 40 怪地图与灵魂雅努斯（双面神）三球摆位示意图、S4 挑战服规则／挑战连接／奖励门槛／跨服枫点换币买轮回流程。
-6. **待核实事项**：集中记录来源缺失、版本待更新与数值差异项目。
+| 目录分类 | 内容 |
+|---|---|
+| 角色养成 | 开拓者内潜、3 级 Link |
+| 装备强化 | 星火选择、数值与留装 |
+| 宠物系统 | 登记与共享、P 宠图鉴、续命与剪刀 |
+| 练级刷图 | 285+ 地图、五宠实测、空打重置 |
+| 商城消费 | 里程商品与结账规则 |
+| 战斗生存 | 死亡、护身符与复活道具 |
+| 限时活动 | S4 挑战服 |
+| 待核实 | 来源空缺、跨版本差异与待实测项目 |
 
-## 维护与发布
+导航使用短名称，分类按需展开；正文先给结论、操作和常用数值，低频对照表、推导和来源可展开查看。文章路径独立于菜单分类，调整导航不会改变已有页面 URL。
 
-- 本仓库透过单一 GitHub Actions 工作流（.github/workflows/pages.yml）执行一次严格建置（mkdocs build --strict）与产物校验，并于源仓库推送至 master 时直接复用同一份 site artifact 发布至 GitHub Pages。
-- 若需于开发机本地预览：
+结构参考了[巴哈姆特新枫之谷精华区](https://forum.gamer.com.tw/listG.php?bsn=7650)的角色成长、伤害强化、怪物狩猎、交易与宠物分组。用户提到的大百科 PDF 尚未定位，未声称采用其目录；现行游戏事实仍以各页所列来源为准。
 
-    pip install -r requirements.txt
-    mkdocs serve
+## 仓库结构
+
+本项目完整放在 `/root/MS-Wiki` 这一个独立仓库中：
+
+| 路径 | 用途 |
+|---|---|
+| `docs/` | Markdown 正文、SVG 配图；分类由 `mkdocs.yml` 统一定义 |
+| `mkdocs.yml` | 左侧目录、主题、搜索与 Markdown 设置 |
+| `.github/workflows/pages.yml` | GitHub 托管 CI 构建、校验与发布 |
+| `requirements.txt` | 文档构建依赖 |
+| `README.md` | 仓库说明 |
+| `venv/`、`site/` | 本地依赖或生成目录，均不提交 |
+
+## 发布与地址
+
+`master` 推送后，GitHub Actions 执行一次 `mkdocs build --strict`，校验页面与 SVG，复用同一产物发布到 **GitHub Pages**。源码保留在仓库，网页由 GitHub 托管，不依赖此服务器持续运行。
+
+Pages 地址没有临时预览的倒计时；只要仓库、账号与 Pages 设置保持有效、服务正常，就可持续访问。删除或改名仓库、关闭 Pages、账号限制、平台规则变化或服务故障都可能影响访问，不能承诺永久必定可用。
+
+在其他开发机预览：
+
+```sh
+pip install -r requirements.txt
+mkdocs serve
+```
+
+本服务器遵循上层 AGENTS.md：仅做轻量静态与 HTTP 检查，依赖安装和站点构建放在 GitHub-hosted CI。
