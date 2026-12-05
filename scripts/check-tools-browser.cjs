@@ -24,8 +24,14 @@ const server=http.createServer(async(req,res)=>{
   const page=await browser.newPage({viewport:{width:1440,height:1000}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
   try{
     await page.goto(`http://127.0.0.1:${port}/fixture`);
-    await page.locator('[data-ms-tool="bosses"] .ms-card').nth(89).waitFor();
-    assert.equal(await page.locator('[data-ms-tool="bosses"] .ms-card').count(),90);
+    const bosses=page.locator('[data-ms-tool="bosses"]');
+    await bosses.locator('.ms-card').first().waitFor();
+    assert.equal(await bosses.locator('.ms-card').count(),83);
+    assert.equal(await bosses.locator('.ms-card').filter({hasText:'培洛德'}).count(),0);
+    await bosses.locator('[data-field="group"]').selectOption('4');assert.equal(await bosses.locator('.ms-card').count(),4);
+    assert.match(await bosses.textContent(),/历史资料 · 现行开放状态待核实/);
+    await bosses.locator('[data-field="group"]').selectOption('all');assert.equal(await bosses.locator('.ms-card').count(),90);
+    const icon=bosses.locator('.ms-item-icon').first();await icon.click();assert.equal(await icon.getAttribute('aria-expanded'),'true');assert.ok(await icon.locator('.ms-item-tooltip').isVisible());await page.keyboard.press('Escape');
     const damage=page.locator('[data-ms-tool="damage"]'),farm=page.locator('[data-ms-tool="farm"]');
     await damage.getByRole('tab',{name:'装备比较'}).click();
     const next=damage.locator('.ms-equipment .ms-card').nth(1);
@@ -45,7 +51,7 @@ const server=http.createServer(async(req,res)=>{
     await picker.getByRole('button',{name:'选用',exact:true}).click();assert.equal(await farm.locator('.ms-editor [data-field="baseExp"]').inputValue(),'1725461');assert.equal(await farm.locator('.ms-editor [data-field="baseMeso"]').inputValue(),'1950');
     assert.equal(await picker.isVisible(),false);
     await page.getByLabel('筛选 BOSS 表').fill('混沌');assert.ok(await page.locator('[data-ms-tool="bosses"] .ms-card').count()>0);
-    await page.locator('[data-ms-tool="bosses"] .ms-card button').first().click();assert.ok(await page.getByRole('dialog',{name:'BOSS 详细资料'}).isVisible());await page.keyboard.press('Escape');
+    await page.locator('[data-ms-tool="bosses"] .ms-boss-details').first().click();assert.ok(await page.getByRole('dialog',{name:'BOSS 详细资料'}).isVisible());await page.keyboard.press('Escape');
     await damage.getByRole('tab',{name:'角色与明细'}).click();await damage.getByRole('button',{name:'填写自己的角色'}).click();
     await damage.locator('.ms-profile [data-field="main"]').fill('41423');
     await damage.locator('.ms-split-row[data-kind="main"] button').click();

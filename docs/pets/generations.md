@@ -17,7 +17,7 @@
 | 4 | 迷你死亡收割者 | 托特、贝拉、迷你死亡 | [2022/07/13](https://maplestory.beanfun.com/bulletin?bid=63824) |
 | 5 | 小小时光音乐会 | 协奏曲、交响曲、迷你时间 | [2023/07/12](https://maplestory.beanfun.com/bulletin?bid=66364) |
 | **6** | **小佛罗拉** | **弗洛里安、佛罗伦斯、小佛罗拉** | [2024/07/24](https://maplestory.beanfun.com/bulletin?bid=68938) |
-| 7 | 小雪人 | 凯伊、爱戴尔、小雪狐 | [2025/12/03](https://maplestory.beanfun.com/bulletin?bid=77087) |
+| 7 | 组名待核实 | 凯伊、爱戴尔、小雪狐 | [2025/12/03](https://maplestory.beanfun.com/bulletin?bid=77087) |
 
 
 ## 活动与联动 P 宠（4 组，共 13 个外观）

@@ -67,18 +67,19 @@
     const progress = document.createElement("progress");progress.max=1;progress.value=0;progress.hidden=true;box.append(progress);
     const raw = document.createElement("textarea");raw.placeholder="识别原文或手动粘贴面板/装备文字";raw.setAttribute("aria-label",`${label}原文`);box.append(raw);
     let objectUrl, token = 0, pending = null, cropStart=null, cropRect=null, ready=false;
-    raw.addEventListener("input",()=>{ready=false;});
-    for(const input of destination.querySelectorAll("input"))input.addEventListener("input",()=>{ready=true;});
+    const stopPending=()=>{token++;progress.hidden=true;retry.disabled=!pending;};
+    raw.addEventListener("input",()=>{stopPending();ready=false;});
+    destination.addEventListener("input",()=>{stopPending();ready=true;});
     const cropWrap=element("div",undefined,"ms-crop-wrap"),overlay=element("div",undefined,"ms-crop-selection");preview.replaceWith(cropWrap);cropWrap.append(preview,overlay);overlay.hidden=true;
     preview.style.touchAction="none";preview.draggable=false;
-    const cropButton=button(box,"识别框选区域",async()=>{if(!pending||!cropRect)return;status.textContent="正在裁剪框选区域…";const bitmap=await createImageBitmap(pending),canvas=document.createElement("canvas");canvas.width=Math.round(cropRect.w*bitmap.width);canvas.height=Math.round(cropRect.h*bitmap.height);canvas.getContext("2d").drawImage(bitmap,cropRect.x*bitmap.width,cropRect.y*bitmap.height,canvas.width,canvas.height,0,0,canvas.width,canvas.height);bitmap.close();const blob=await new Promise(r=>canvas.toBlob(r));recognize(blob,false);});cropButton.disabled=true;
+    const cropButton=button(box,"识别框选区域",async()=>{if(!pending||!cropRect)return;ready=false;const attempt=++token,region={...cropRect},original=pending;status.textContent="正在裁剪框选区域…";try{const bitmap=await createImageBitmap(original),canvas=document.createElement("canvas");canvas.width=Math.max(1,Math.round(region.w*bitmap.width));canvas.height=Math.max(1,Math.round(region.h*bitmap.height));canvas.getContext("2d").drawImage(bitmap,region.x*bitmap.width,region.y*bitmap.height,canvas.width,canvas.height,0,0,canvas.width,canvas.height);bitmap.close();const blob=await new Promise(r=>canvas.toBlob(r));if(attempt===token&&blob)recognize(blob,false);}catch(e){if(attempt===token)status.textContent=`裁剪失败：${e.message}`;}});cropButton.disabled=true;
     const point=e=>{const r=preview.getBoundingClientRect();return {x:Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)),y:Math.max(0,Math.min(1,(e.clientY-r.top)/r.height))};};
     preview.addEventListener("pointerdown",e=>{cropStart=point(e);preview.setPointerCapture(e.pointerId);e.preventDefault();});
     preview.addEventListener("pointermove",e=>{if(!cropStart)return;const q=point(e);cropRect={x:Math.min(q.x,cropStart.x),y:Math.min(q.y,cropStart.y),w:Math.abs(q.x-cropStart.x),h:Math.abs(q.y-cropStart.y)};overlay.hidden=false;Object.assign(overlay.style,{left:cropRect.x*100+"%",top:cropRect.y*100+"%",width:cropRect.w*100+"%",height:cropRect.h*100+"%"});});
     preview.addEventListener("pointerup",()=>{cropStart=null;cropButton.disabled=!cropRect||cropRect.w<.01||cropRect.h<.01;});
     box.append(element("small","可在预览图上拖动框选面板／套用中的数值，再点“识别框选区域”。"));
     function apply() {
-      ready=false;
+      stopPending();ready=false;
       const s = selectors();
       if(mode==="equipment")setValues(destination,C.emptyEquipment());
       const parsed = parseOverride ? parseOverride(raw.value) : C.parseText(raw.value,mode,s.mainStat,s.subStat,s.attackType);
@@ -96,11 +97,12 @@
       try {
         if (!window.MSScreenshotOCR) throw new Error("OCR 模块尚未加载，请刷新页面重试");
         status.textContent="正在加载本地识别模型，首次需要较长时间…";
-        const result=await window.MSScreenshotOCR.recognize(blob,{onProgress: state=>{
+        const result=await window.MSScreenshotOCR.recognize(blob,{mode,onProgress: state=>{
           if(attempt!==token)return; progress.value=state.progress||0;status.textContent=`${state.status||"识别中"} ${Math.round((state.progress||0)*100)}%`;
         }});
         if(attempt!==token)return;
         raw.value=result.text;
+        if(result.method==="profile-regions"){status.textContent=`已按角色面板分区提取 ${result.lines.length} 项候选数值。请点击“从文字提取并填入”并核对，缺失项保持空白。${(result.warnings||[]).join("；")}`;return;}
         if((result.confidence||0)<55){status.textContent=`OCR 置信度仅 ${Math.round(result.confidence||0)}%，未自动填入。请粘贴原始清晰截图，或校正原文后手动提取。`;return;}
         status.textContent=`OCR 平均置信度 ${Math.round(result.confidence||0)}%。请检查原文后点击“从文字提取并填入”，不会覆盖正在编辑的数值。`;
       } catch(error) {if(attempt===token)status.textContent=`识别失败：${error.message}。可重试或粘贴文字、手动填写。`;}
@@ -110,10 +112,10 @@
       const item=[...(event.clipboardData?.items||[])].find(i=>i.type.startsWith("image/"));
       if(item){event.preventDefault();const blob=item.getAsFile();if(blob.size>15*1024*1024){status.textContent="图片超过 15 MB，请先裁剪面板或装备区域";return;}
         cropRect=null;overlay.hidden=true;cropButton.disabled=true;if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=URL.createObjectURL(blob);preview.src=objectUrl;preview.hidden=false;recognize(blob);
-      } else if(event.target!==raw){const text=event.clipboardData?.getData("text/plain");if(text){event.preventDefault();ready=false;raw.value=text;status.textContent="已粘贴文字，检查后点击提取";}}
+      } else if(event.target!==raw){const text=event.clipboardData?.getData("text/plain");if(text){event.preventDefault();stopPending();ready=false;raw.value=text;status.textContent="已粘贴文字，检查后点击提取";}}
     });
     parent.append(box);
-    return {canConfirm:()=>ready,allowManual:()=>{ready=true;}};
+    return {canConfirm:()=>ready,allowManual:()=>{stopPending();ready=true;}};
   }
   const equipmentFields = [["main","平主属性"],["sub","平副属性"],["all","平全属性"],["attack","平攻／魔攻"],["mainPct","主属性 %"],["subPct","副属性 %"],["allPct","全属性 %"],["attackPct","攻击力 %"],["damage","伤害 %"],["boss","BOSS 伤 %"],["normal","一般怪物伤 %"],["critRate","爆率 %"],["critDamage","爆伤 %"],["fixedMain","不吃%主属"],["fixedSub","不吃%副属"],["fixedAttack","不吃%攻击"]];
   function mountDamage(root) {
@@ -125,6 +127,8 @@
     select(top,"subStat","副属性",[["STR","力量 STR"],["DEX","敏捷 DEX"],["INT","智力 INT"],["LUK","幸运 LUK"]]);
     select(top,"attackType","攻击类型",[["物攻","物理攻击"],["魔攻","魔法攻击"]]);
     const status=element("p","演示模板 · 使用自己的截图时会清除演示数值，防止混用。","ms-tag");editor.append(status);let demo=true;
+    const guide=element("div",undefined,"ms-import-guide");guide.append(element("strong","录入顺序：①角色面板 → ②三项悬浮明细 → ③比较装备"),element("p","整张面板只有合计，算不出基础值和百分比。在游戏中把鼠标分别移到主属性、副属性、攻击力的数值上，截下弹出的提示框；也可照提示手填三项明细。","ms-hint"));editor.append(guide);
+    const steps=element("div",undefined,"ms-import-steps"),stepButtons=[];guide.append(steps);
     const profile=element("div",undefined,"ms-grid ms-profile");editor.append(profile);
     const profileFields=[["main","面板主属性",50000],["sub","面板副属性",5000],["attack","实际物攻／魔攻",4000],["critRate","爆率 %",100],["critDamage","爆伤 %",80],["damage","伤害 %",100],["boss","BOSS 伤 %",300],["normal","一般怪物伤 %",50],["ied","面板无视 %",95],["final","面板终伤 %",80]];
     profileFields.forEach(([k,l,v])=>field(profile,k,l,v));
@@ -135,7 +139,7 @@
       const row=element("div",undefined,"ms-split-row");row.dataset.kind=kind;split.append(row);
       field(row,kind+"Base",label+"基础",base);field(row,kind+"Pct","总百分比 %",pct);field(row,fixed,"不吃%的固定值",f);
       const panel=sidePanel(root,label+"悬浮明细",(body,close)=>{
-        body.append(element("p","粘贴鼠标停在能力值上的提示框。只取“套用数值”汇总，下面来源明细不要重复相加。","ms-hint"));
+        body.append(element("p",`在游戏角色能力值页，把鼠标移到${label}数值上，截取弹出的悬浮提示框。需要“套用中的数值”里的基本数值、% 数值、% 未套用数值；不是再截整张能力值面板。`,"ms-hint"));
         const draft=element("div",undefined,"ms-grid");body.append(draft);
         for(const [k,l]of[["total","当前面板合计"],["base","受%影响的基础值"],["pct","总百分比 %"],["fixed","不吃%的固定值"]])field(draft,k,l,"");
         const message=element("p","","ms-error");message.setAttribute("role","status");
@@ -148,6 +152,7 @@
           setValues(profile,{[kind]:v.total});setValues(split,{[kind+"Base"]:v.base,[kind+"Pct"]:v.pct,[fixed]:v.fixed});calculate();close();
         }catch(e){message.textContent=e.message;}});body.append(message);
       });button(row,"粘贴明细 ›",panel.open);
+      const shortcut=button(steps,label+"明细 ›",panel.open);shortcut.dataset.kind=kind;stepButtons.push({kind,label,fixed,button:shortcut});
     }
     editor.append(element("p","基础值以悬浮提示为准；总百分比包含全属性%。固定值可来自符文等，按实际提示分组，不按来源名称猜测。","ms-hint"));
     const equipment=element("div",undefined,"ms-equipment");editor.append(equipment);
@@ -173,8 +178,15 @@
     const more=sidePanel(root,"单项属性收益",body=>{body.append(element("p","以当前角色为基准，单独增加一项；不是把本次换装后的模板再增加。","ms-hint"));});button(rail,"查看各属性收益 ›",()=>{calculate();more.open();});
     rail.append(element("p","普通单主属性职业的平均伤害比例。若更换冷却、攻速、技能等级、武器类型、AUT/ARC或触发机制，请另核对；不是实战 DPS。","ms-hint"));
     function startOwn(){demo=false;for(const area of [profile,split])for(const i of area.querySelectorAll("input"))i.value="";status.textContent="自己的角色 · 请补全面板与三项明细；确认没有的值填 0";output.replaceChildren();}
-    function calculate(){error.textContent="";output.replaceChildren();more.body.querySelectorAll(".ms-scroll").forEach(x=>x.remove());try{
-      if([...profile.querySelectorAll("input"),...split.querySelectorAll("input")].some(i=>!i.value.trim()))throw new Error("请补全角色与三项明细；未识别字段不会沿用演示值");
+    function calculate(){error.textContent="";output.replaceChildren();more.body.querySelectorAll(".ms-scroll").forEach(x=>x.remove());
+      const missing=[];
+      for(const step of stepButtons){const values=read(split),total=profile.querySelector(`[data-field="${step.kind}"]`).value;const complete=[step.kind+"Base",step.kind+"Pct",step.fixed].every(k=>split.querySelector(`[data-field="${k}"]`).value.trim());let valid=false;
+        if(complete&&total.trim())try{C.validateBreakdown({total,base:values[step.kind+"Base"],pct:values[step.kind+"Pct"],fixed:values[step.fixed]});valid=true;}catch{}
+        step.button.textContent=`${step.label}明细 · ${demo?"演示值":valid?"已填":"待补"} ›`;step.button.dataset.complete=String(valid&&!demo);if(!valid)missing.push(step.label);
+      }
+      try{
+      if([...profile.querySelectorAll("input")].some(i=>!i.value.trim()))throw new Error(`角色面板仍有空项，请补齐；${missing.length?`还需${missing.join("、")}悬浮明细。`:""}缺失字段不会按0或演示值计算。`);
+      if(missing.length)throw new Error(`还需${missing.join("、")}悬浮明细：点击上方对应入口，粘贴提示框或手填基础值／总百分比／固定值。补齐前无法准确计算换装。`);
       const p={...read(profile),...read(split)};if(read(top).mainStat===read(top).subStat)throw new Error("主属性和副属性不能相同");
       for(const [k,label,f]of splitKinds){const v=C.validateBreakdown({total:p[k],base:p[k+"Base"],pct:p[k+"Pct"],fixed:p[f]});if(Math.abs(v.residual)>3)output.append(element("p",`${label}明细与面板相差${format(v.residual)}，可能含显示取整；保留面板合计，收益为近似。`,"ms-hint"));}
       const n=C.replace(p,read(old),read(next)),t=read(target),shared={skillIed:t.skillIed,guaranteedCrit:t.guaranteedCrit==="1"},bt={...shared,boss:true,defense:t.bossDefense},nt={...shared,boss:false,defense:t.normalDefense};
@@ -188,7 +200,7 @@
       const importer=pasteBox(body,"profile","角色面板截图",draft,()=>read(top),()=>{},text=>{for(const i of draft.querySelectorAll("input"))i.value="";return C.parseText(text,"profile",read(top).mainStat,read(top).subStat,read(top).attackType);});
       profileFields.forEach(([k,l])=>field(draft,k,l,""));draft.addEventListener("input",()=>importer.allowManual());body.append(draft);
       const importStatus=element("p","","ms-error");body.append(importStatus);
-      button(body,"确认填回角色",()=>{if(!importer.canConfirm()){importStatus.textContent="请先提取本次截图／文字，或手动核对并修改草稿后确认";return;}if(demo)startOwn();const values=Object.fromEntries([...draft.querySelectorAll("input")].filter(i=>i.value.trim()).map(i=>[i.dataset.field,Number(i.value)]));setValues(profile,values);calculate();close();});
+      button(body,"确认填回角色",()=>{if(!importer.canConfirm()){importStatus.textContent="请先提取本次截图／文字，或手动核对并修改草稿后确认";return;}startOwn();const values=Object.fromEntries([...draft.querySelectorAll("input")].filter(i=>i.value.trim()).map(i=>[i.dataset.field,Number(i.value)]));setValues(profile,values);status.textContent="已导入角色合计 · 下一步补齐主属性、副属性和攻击力明细";calculate();close();tabButtons[0].click();guide.scrollIntoView({block:"nearest"});});
     });
     button(toolbar,"粘贴角色面板 ›",panel.open);button(toolbar,"填写自己的角色",()=>{startOwn();calculate();});
     button(toolbar,"保存角色",()=>{try{localStorage.setItem("mswiki-character-v2",JSON.stringify({profile:read(profile),split:read(split),selectors:read(top),target:read(target),demo,missing:[...profile.querySelectorAll('input'),...split.querySelectorAll('input')].filter(i=>!i.value.trim()).map(i=>i.dataset.field)}));status.textContent="已保存数值到此浏览器；截图不保存";}catch(e){status.textContent="浏览器阻止保存";}});
@@ -202,17 +214,44 @@
       const b=button(tabs,title,()=>{panels.forEach((p,j)=>p.hidden=i!==j);tabButtons.forEach((b,j)=>{b.setAttribute("aria-selected",String(i===j));b.tabIndex=i===j?0:-1;});});b.setAttribute("role","tab");b.setAttribute("aria-controls",section.id);b.setAttribute("aria-selected",String(i===0));b.tabIndex=i===0?0:-1;tabButtons.push(b);
     }
     tabs.addEventListener("keydown",e=>{if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;e.preventDefault();const i=tabButtons.indexOf(document.activeElement),n=e.key==="Home"?0:e.key==="End"?2:(i+(e.key==="ArrowRight"?1:2))%3;tabButtons[n].click();tabButtons[n].focus();});
+    top.addEventListener("change",e=>{const kind={mainStat:"main",subStat:"sub",attackType:"attack"}[e.target.dataset.field];if(kind){setValues(profile,{[kind]:""});const fixed=splitKinds.find(x=>x[0]===kind)[2];setValues(split,{[kind+"Base"]:"",[kind+"Pct"]:"",[fixed]:""});demo=false;status.textContent="属性类型已更改 · 请重新录入对应面板合计与悬浮明细";}});
     editor.addEventListener("input",calculate);editor.addEventListener("change",calculate);calculate();
   }
-  async function loadData(name) {const response=await fetch(new URL(`data/${name}.json`,assetBase));if(!response.ok)throw new Error(`数据载入失败 HTTP ${response.status}`);return response.json();}
-  function monsterPicker(parent,data,onPick) {
+  const dataCache=new Map();
+  function loadData(name) {
+    if(!dataCache.has(name))dataCache.set(name,fetch(new URL(`data/${name}.json`,assetBase)).then(response=>{if(!response.ok)throw new Error(`数据载入失败 HTTP ${response.status}`);return response.json();}).catch(error=>{dataCache.delete(name);throw error;}));
+    return dataCache.get(name);
+  }
+  const loadVisuals=()=>loadData("visuals").catch(()=>({monsters:{},bosses:{},items:{}}));
+  function sprite(record,name,className="ms-sprite") {
+    if(!record?.image)return null;
+    const img=element("img",undefined,className);img.src=new URL(record.image,assetBase).href;img.alt=name;img.loading="lazy";img.decoding="async";img.addEventListener("error",()=>img.remove(),{once:true});return img;
+  }
+  function imageCredit(parent,record) {
+    if(!record?.image)return;
+    const p=element("p",undefined,"ms-hint");if(record.imageNote)p.append(record.imageNote+" ");
+    const a=element("a",`图片：${record.region} ${record.version} 客户端资料`);a.href=record.source;a.target="_blank";a.rel="noopener";p.append(a);parent.append(p);
+  }
+  function rewardIcons(parent,names,visuals) {
+    const row=element("div",undefined,"ms-reward-icons");row.setAttribute("aria-label","奖励图标与名称");parent.append(row);
+    for(const name of names||[]){const record=visuals.items?.[name];
+      if(!record?.image){row.append(element("span",name,"ms-item-text"));continue;}
+      const b=button(row,"",()=>{b.setAttribute("aria-expanded",String(b.getAttribute("aria-expanded")!=="true"));});b.className="ms-item-icon";b.setAttribute("aria-label",name);b.setAttribute("aria-expanded","false");
+      const img=sprite(record,"","ms-item-image"),tip=element("span",name,"ms-item-tooltip");b.append(img,tip);
+      const place=()=>{const rect=b.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(rect.left,innerWidth-230))+"px";tip.style.top=Math.max(8,rect.top-tip.offsetHeight-6)+"px";};b.addEventListener("mouseenter",place);b.addEventListener("focus",place);b.addEventListener("click",place);
+      img.addEventListener("error",()=>{b.replaceWith(element("span",name,"ms-item-text"));},{once:true});
+      b.addEventListener("blur",()=>b.setAttribute("aria-expanded","false"));b.addEventListener("keydown",e=>{if(e.key==="Escape")b.setAttribute("aria-expanded","false");});
+    }
+  }
+  function nameStatus(m){return m.nameStatus==="provisional-zh"?"中文暂译，台服标准名待核实":/community/i.test(m.nameStatus||"")?"台服玩家资料名称对照":"旧台服客户端名称对照";}
+  function monsterPicker(parent,data,onPick,visuals={}) {
     const detail=onPick?null:sidePanel(parent,"怪物详细资料",()=>{});
-    function showMonster(m){detail.body.replaceChildren();detail.body.append(element("h3",`Lv.${m.level} ${m.name}`),element("p",`${m.region} · HP ${format(m.hp)} · 基础经验 ${format(m.exp)}`),element("p",`基础每袋 ${format(m.baseMesoMin)}～${format(m.baseMesoMax)}，平均 ${format(m.baseMesoAverage)}；基础60%掉袋时每怪期望 ${format(m.baseMesoExpectedAt60Percent)}。海外公式估算。`),element("p",m.nameStatus==="provisional-zh"?`中文暂译 · ${m.english}`:`旧台服名称对照 · ${m.english}`,"ms-hint"));const farm=element("a","用这只怪计算收益 ›");farm.href=new URL(`../grinding/exp-meso/?mob=${m.id}`,assetBase).href;detail.body.append(farm);detail.body.append(element("h4","关联地图"));for(const map of m.mapNames||[]){const a=element("a",`${map.name}${map.nameStatus==="provisional-zh"?"〔暂译〕":""}（${map.id}）`);a.href=`https://maplestory.io/api/GMS/270/map/${map.id}`;a.target="_blank";a.rel="noopener";const p=element("p");p.append(a);detail.body.append(p);}detail.body.append(element("p","数值GMS270参考，台服现行配置待核实。","ms-hint"));detail.open();}
+    function showMonster(m){detail.body.replaceChildren();detail.body.append(element("h3",`Lv.${m.level} ${m.name}`));const art=visuals.monsters?.[m.id],img=sprite(art,m.name,"ms-sprite ms-sprite-detail");if(img)detail.body.append(img);imageCredit(detail.body,art);detail.body.append(element("p",`${m.region} · HP ${format(m.hp)} · 基础经验 ${format(m.exp)}`),element("p",`基础每袋 ${format(m.baseMesoMin)}～${format(m.baseMesoMax)}，平均 ${format(m.baseMesoAverage)}；基础60%掉袋时每怪期望 ${format(m.baseMesoExpectedAt60Percent)}。海外公式估算。`),element("p",`${nameStatus(m)} · ${m.traditionalName||""} · ${m.english}`,"ms-hint"));const source=m.nameSource||m.nameSources;if(source){for(const url of Array.isArray(source)?source:[source])if(typeof url==="string"&&/^https?:/.test(url)){const a=element("a","名称来源 ↗ ");a.href=url;a.target="_blank";a.rel="noopener";detail.body.append(a);}}const farm=element("a","用这只怪计算收益 ›");farm.href=new URL(`../grinding/exp-meso/?mob=${m.id}`,assetBase).href;detail.body.append(farm);detail.body.append(element("h4","关联地图"));for(const map of m.mapNames||[]){const a=element("a",`${map.name}${map.nameStatus==="provisional-zh"?"〔暂译〕":""}（${map.id}）`);a.href=`https://maplestory.io/api/GMS/270/map/${map.id}`;a.target="_blank";a.rel="noopener";const p=element("p");p.append(a);detail.body.append(p);}detail.body.append(element("p","数值 GMS270 参考，台服现行配置待核实。","ms-hint"));detail.open();}
     const controls=element("div",undefined,"ms-grid");parent.append(controls);
     const search=field(controls,"query","怪物名称 / 等级 / ID","",null,"search"),region=select(controls,"region","地区",[["","全部地区"],...[...new Set(data.monsters.map(m=>m.region))].map(r=>[r,r])]);
     const count=element("p","","ms-hint"),list=element("div",undefined,"ms-monster-list");parent.append(count,list);
-    const render=()=>{list.replaceChildren();const q=search.value.toLowerCase();const rows=data.monsters.filter(m=>(!region.value||m.region===region.value)&&[m.name,m.english,m.id,m.level].join(" ").toLowerCase().includes(q));count.textContent=`${rows.length} / ${data.monsters.length} 种 · ${data.scope}`;
-      for(const m of rows){const card=element("div",undefined,"ms-monster-row");const info=element("div");info.append(element("strong",`Lv.${m.level} ${m.name}`),element("small",`${m.region} · EXP ${format(m.exp)} · 每袋 ${format(m.level*6)}～${format(m.level*9)}（均 ${format(m.level*7.5)}）`));if(m.nameStatus&&(/暂译/.test(m.nameStatus)||m.nameStatus==="provisional-zh"))info.append(element("small",`中文暂译 · ${m.english}`));card.append(info);button(card,onPick?"选用":"详情",()=>onPick?onPick(m):showMonster(m));list.append(card);}
+    const render=()=>{list.replaceChildren();const q=search.value.trim().toLowerCase();const rows=data.monsters.filter(m=>(!region.value||m.region===region.value)&&[m.name,m.traditionalName,m.english,m.id,m.level,...(m.aliases||[])].join(" ").toLowerCase().includes(q));count.textContent=`${rows.length} / ${data.monsters.length} 种 · 枫币为海外公式估算；名称与数值来源见详情。`;
+      for(const m of rows){const card=element("div",undefined,"ms-monster-row"),img=sprite(visuals.monsters?.[m.id],m.name);if(img)card.append(img);const info=element("div");info.append(element("strong",`Lv.${m.level} ${m.name}`),element("small",`${m.region} · EXP ${format(m.exp)} · 每袋 ${format(m.baseMesoMin)}～${format(m.baseMesoMax)}（均 ${format(m.baseMesoAverage)}）`));if(m.nameStatus==="provisional-zh")info.append(element("small",`中文暂译 · ${m.english}`));card.append(info);button(card,onPick?"选用":"详情",()=>onPick?onPick(m):showMonster(m));list.append(card);}
     };search.addEventListener("input",render);region.addEventListener("change",render);render();
   }
   async function mountFarm(root) {
@@ -228,9 +267,9 @@
     const calculate=()=>{result.replaceChildren();try{if([...inputs.querySelectorAll("input")].some(i=>!i.value.trim()))throw new Error("请补全收益参数");const r=C.farm(read(inputs));error.textContent="";table(result,["指标","本次","每小时"],[["经验",format(r.exp),format(r.expPerHour)],["枫币",format(r.meso),format(r.mesoPerHour)]]);refreshPlan();}catch(e){error.textContent=e.message;}};
     const reference=sidePanel(root,"钱袋参考设置",(body,close)=>{body.append(element("p","海外91级以上普通怪：每袋6L～9L，均值7.5L；掉袋率与金额分开。台服特殊加成请用实测覆盖。","ms-hint"));const ri=element("div",undefined,"ms-grid");body.append(ri);field(ri,"monsterLevel","怪物等级",260);field(ri,"drop","影响钱袋的掉宝率 %",67);const msg=element("p","","ms-error");button(body,"确认填回袋额与掉袋率",()=>{const p=read(ri);if(p.monsterLevel<91||p.drop<0){msg.textContent="需等级≥91，掉率≥0";return;}setValues(inputs,{baseMeso:p.monsterLevel*7.5,bagRate:Math.min(100,60*(1+p.drop/100))});calculate();close();});body.append(msg);});button(tools,"钱袋设置 ›",reference.open);
     inputs.addEventListener("input",calculate);calculate();
-    try{const data=await loadData("levels");
+    try{const [data,visuals]=await Promise.all([loadData("levels"),loadVisuals()]);
       const requested=data.monsters.find(m=>String(m.id)===new URLSearchParams(location.search).get("mob"));if(requested){setValues(inputs,{baseExp:requested.exp,baseMeso:requested.baseMesoAverage});selected.textContent=`已选 Lv.${requested.level} ${requested.name} · 海外数值与袋额估算`;calculate();}
-      const chooser=sidePanel(root,"选择练级怪物",(body,close)=>monsterPicker(body,data,m=>{setValues(inputs,{baseExp:m.exp,baseMeso:m.level*7.5});selected.textContent=`已选 Lv.${m.level} ${m.name} · ${m.region} · 每袋${format(m.level*6)}～${format(m.level*9)}，均${format(m.level*7.5)}（海外估算）`;calculate();close();}));button(tools,"选择怪物 ›",chooser.open);
+      const chooser=sidePanel(root,"选择练级怪物",(body,close)=>monsterPicker(body,data,m=>{setValues(inputs,{baseExp:m.exp,baseMeso:m.baseMesoAverage});selected.textContent=`已选 Lv.${m.level} ${m.name} · ${m.region} · 每袋${format(m.baseMesoMin)}～${format(m.baseMesoMax)}，均${format(m.baseMesoAverage)}（海外估算）`;calculate();close();},visuals));button(tools,"选择怪物 ›",chooser.open);
       editor.append(element("h3","升级规划"));const planning=element("div",undefined,"ms-grid");editor.append(planning);const level=select(planning,"level","当前等级",data.experience.map(x=>[x.level,String(x.level)])),progress=field(planning,"progress","当前经验 %",0);const estimate=element("p","","ms-tag");rail.append(estimate);
       refreshPlan=()=>{try{const pct=num(progress.value),r=C.farm(read(inputs));if(pct<0||pct>100||r.expPerHour<=0)throw new Error("进度需0～100，经验速度需大于0");const record=data.experience.find(x=>x.level===Number(level.value)),remaining=Number(record.next)*(1-pct/100);estimate.textContent=`海外表参考：升到${Number(level.value)+1}级还需${format(remaining)}经验，约${format(remaining/r.expPerHour)}小时`;}catch(e){estimate.textContent=e.message;}};planning.addEventListener("input",refreshPlan);planning.addEventListener("change",refreshPlan);
       const exp=sidePanel(root,"260–299 经验表",body=>table(body,["等级","下一级所需经验"],data.experience.map(x=>[`${x.level} → ${x.level+1}`,format(x.next)])));button(tools,"查看经验表 ›",exp.open);refreshPlan();
@@ -240,14 +279,14 @@
     root.append(element("h2","BOSS 查询 · 难度、血量与主要掉落"));
     const controls=element("div",undefined,"ms-grid ms-grid-three");root.append(controls);
     const filter=field(controls,"query","名称 / 难度 / 掉落","",null,"search");filter.setAttribute("aria-label","筛选 BOSS 表");
-    const groupFilter=select(controls,"group","挑战阶段",[["","全部"],["0","每日起步"],["1","S4进度"],["2","其他高阶"],["3","已预告"]]);
+    const groupFilter=select(controls,"group","挑战阶段",[["","当前挑战参考"],["all","全部（含历史与预告）"],["0","每日起步"],["1","S4进度"],["2","其他高阶"],["3","已预告，尚未开放"],["4","历史／开放状态待核实"]]);
     const sort=select(controls,"sort","排序",[["progress","建议挑战阶段"],["hp","有血量记录从低到高"]]);
     const status=element("p","载入中…","ms-hint"),area=element("div",undefined,"ms-boss-grid");root.append(status,area);
     const detail=sidePanel(root,"BOSS 详细资料",()=>{});
-    try{const data=await loadData("bosses");
-      const render=()=>{area.replaceChildren();const q=filter.value.trim().toLowerCase(),rows=data.rows.filter(x=>(groupFilter.value===""||String(C.bossGroup(x))===groupFilter.value)&&JSON.stringify(x).toLowerCase().includes(q));rows.sort(sort.value==="hp"?(a,b)=>(a.currentHpEstimate||a.historicalHp||Infinity)-(b.currentHpEstimate||b.historicalHp||Infinity):C.bossOrder);status.textContent=`${rows.length} / ${data.rows.length} 个难度。排序仅作进度参考；现版估算与历史血量分开标示，血量不等于实战难度。`;
-        for(const b of rows){const card=element("section",undefined,"ms-card ms-boss-card");card.append(element("h4",`${b.boss} · ${b.difficulty}`));card.append(element("p",b.currentHpEstimate?`现版约 ${hpUnit(b.currentHpEstimate)}（估算）`:`现版待核实${b.historicalHp?` · 历史 ${hpUnit(b.historicalHp)}`:""}`));card.append(element("small",`${b.s4?`S4 ${b.s4.points}分 · `:""}${b.period||""}`));const drops=element("p",`奖励：${b.representativeDrops?.join("、")||"待核实"}`,"ms-boss-drops");card.append(drops);
-          button(card,"血量阶段 / 奖励详情 ›",()=>{detail.body.replaceChildren();detail.body.append(element("h3",`${b.boss} · ${b.difficulty}`),element("p",`现版：${b.currentHpEstimate?`约${hpUnit(b.currentHpEstimate)}（按官方降幅估算）`:"精确值待核实"}；历史：${b.historicalHp?hpUnit(b.historicalHp):"待核实"}`));detail.body.append(element("p",`重置：${b.period||"待核实"}${b.timeLimitMinutes?` · 限时${b.timeLimitMinutes}分钟`:""}`));detail.body.append(element("p",`代表奖励：${b.representativeDrops?.join("、")||"待核实"}`));if(b.crystalMeso)detail.body.append(element("p",`结晶：${format(b.crystalMeso)}枫币 · 生效${b.crystalEffectiveFrom}；个人实收另看队伍规则`));for(const p of b.phaseReference||[])detail.body.append(element("p",`${p.name||"阶段"} · 历史HP ${p.hpText||format(p.hp)}${p.defense?` · 防御${p.defense}`:""}`));for(const n of b.caveats||[])detail.body.append(element("p",n,"ms-hint"));(b.sources||[]).forEach((url,i)=>{const a=element("a",`来源${i+1} `);a.href=url;a.target="_blank";a.rel="noopener";detail.body.append(a);});detail.open();});area.append(card);
+    try{const [data,visuals]=await Promise.all([loadData("bosses"),loadVisuals()]);
+      const render=()=>{area.replaceChildren();const q=filter.value.trim().toLowerCase(),rows=data.rows.filter(x=>(groupFilter.value==="all"||(groupFilter.value===""?C.bossGroup(x)<3:String(C.bossGroup(x))===groupFilter.value))&&JSON.stringify(x).toLowerCase().includes(q));rows.sort(sort.value==="hp"?(a,b)=>(a.currentHpEstimate||a.historicalHp||Infinity)-(b.currentHpEstimate||b.historicalHp||Infinity):C.bossOrder);status.textContent=`${rows.length} / ${data.rows.length} 个难度。默认排除未开放预告及历史／开放状态待核实条目。排序仅作进度参考；图片身份不代表现行掉落规则。`;
+        for(const b of rows){const card=element("section",undefined,"ms-card ms-boss-card"),art=visuals.bosses?.[b.boss]||Object.values(visuals.bosses||{}).find(x=>x.aliases?.includes(b.boss)),header=element("div",undefined,"ms-boss-heading"),img=sprite(art,b.boss);if(img)header.append(img);header.append(element("h4",`${b.boss} · ${b.difficulty}`));card.append(header);const historical=C.bossGroup(b)===4;card.append(element("p",historical?"历史资料 · 现行开放状态待核实":C.bossGroup(b)===3?"官方预告 · 尚未开放":b.currentHpEstimate?`现版约 ${hpUnit(b.currentHpEstimate)}（估算）`:`现版待核实${b.historicalHp?` · 历史 ${hpUnit(b.historicalHp)}`:""}`));card.append(element("small",`${b.s4?`S4 ${b.s4.points}分 · `:""}${historical?"历史重置：":""}${b.period||""}`));if(art?.imageNote)card.append(element("small",art.imageNote,"ms-hint"));rewardIcons(card,b.representativeDrops,visuals);
+          const open=button(card,"血量阶段 / 奖励详情 ›",()=>{detail.body.replaceChildren();detail.body.append(element("h3",`${b.boss} · ${b.difficulty}`));const full=sprite(art,b.boss,"ms-sprite ms-sprite-detail");if(full)detail.body.append(full);imageCredit(detail.body,art);if(historical)detail.body.append(element("p","当前是否开放尚未核实。以下血量、重置和奖励仅保留为历史资料。","ms-tag"));detail.body.append(element("p",`现版：${!historical&&b.currentHpEstimate?`约${hpUnit(b.currentHpEstimate)}（按官方降幅估算）`:"待核实"}；历史：${b.historicalHp?hpUnit(b.historicalHp):"待核实"}`));detail.body.append(element("p",`重置：${b.period||"待核实"}${b.timeLimitMinutes?` · 限时${b.timeLimitMinutes}分钟`:""}`));detail.body.append(element("h4",historical?"历史代表奖励":"代表奖励"));rewardIcons(detail.body,b.representativeDrops,visuals);detail.body.append(element("p","图标可悬浮、聚焦或点按查看名称。资料库图片不证明台服现行掉落，具体条件见下方来源。","ms-hint"));if(b.crystalMeso)detail.body.append(element("p",`结晶：${format(b.crystalMeso)}枫币 · 生效${b.crystalEffectiveFrom}；个人实收另看队伍规则`));for(const p of b.phaseReference||[])detail.body.append(element("p",`${p.name||"阶段"} · 历史HP ${p.hpText||format(p.hp)}${p.defense?` · 防御${p.defense}`:""}`));for(const n of b.caveats||[])detail.body.append(element("p",n,"ms-hint"));(b.sources||[]).forEach((url,i)=>{const a=element("a",`来源${i+1} `);a.href=url;a.target="_blank";a.rel="noopener";detail.body.append(a);});detail.open();});open.className="ms-boss-details";area.append(card);
         }};filter.addEventListener("input",render);groupFilter.addEventListener("change",render);sort.addEventListener("change",render);render();
     }catch(e){status.textContent=e.message;}
   }
@@ -256,7 +295,7 @@
     const nav=element("nav",undefined,"ms-quick-links");nav.setAttribute("aria-label","常用工具");
     for(const [label,url]of[["伤害换装","gear/damage-calculator/"],["经验枫币","grinding/exp-meso/"],["怪物表","grinding/monsters-260-plus/"],["BOSS","combat/bosses/"],["S4配装","events/challenger-s4-equipment/"]]){const a=element("a",label);a.href=new URL("../"+url,assetBase).href;nav.append(a);}article.prepend(nav);
   }
-  function mount(){quickLinks();document.body.classList.toggle("ms-tool-page",!!document.querySelector("[data-ms-tool]"));for(const root of document.querySelectorAll("[data-ms-tool]")){if(root.dataset.mounted)continue;root.dataset.mounted="true";root.classList.add("ms-tool");const type=root.dataset.msTool;if(type==="damage")mountDamage(root);else if(type==="farm")mountFarm(root);else if(type==="bosses")mountBosses(root);else if(type==="monsters")loadData("levels").then(data=>monsterPicker(root,data)).catch(e=>root.append(element("p",e.message)));}}
+  function mount(){quickLinks();document.body.classList.toggle("ms-tool-page",!!document.querySelector("[data-ms-tool]"));for(const root of document.querySelectorAll("[data-ms-tool]")){if(root.dataset.mounted)continue;root.dataset.mounted="true";root.classList.add("ms-tool");const type=root.dataset.msTool;if(type==="damage")mountDamage(root);else if(type==="farm")mountFarm(root);else if(type==="bosses")mountBosses(root);else if(type==="monsters")Promise.all([loadData("levels"),loadVisuals()]).then(([data,visuals])=>monsterPicker(root,data,null,visuals)).catch(e=>root.append(element("p",e.message)));}for(const root of document.querySelectorAll("[data-ms-items]:not([data-mounted])")){root.dataset.mounted="true";root.classList.add("ms-item-gallery");const names=root.dataset.msItems.split("|").map(s=>s.trim()).filter(Boolean);loadVisuals().then(visuals=>{rewardIcons(root,names,visuals);root.append(element("small","物品图标：旧台服客户端资料；悬浮或点按查看名称。","ms-hint"));});}}
   if(typeof document$!=="undefined")document$.subscribe(mount);
   else if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount);else mount();
 })();

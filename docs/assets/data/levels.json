@@ -10,7 +10,14 @@
     "formulas": "https://strategywiki.org/wiki/MapleStory/Formulas#Experience",
     "mesos": "https://strategywiki.org/wiki/MapleStory/Formulas#Meso_Drop",
     "mesoResearch": "http://www.southperry.net/showthread.php?t=82898",
-    "tms284": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+    "tms284": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+    "tmsCommunityNames": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+    "tmsCommunityContext": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+    "tmsCommunityIndependent": [
+      "https://forum.gamer.com.tw/C.php?bsn=7650&snA=946674",
+      "https://forum.gamer.com.tw/C.php?bsn=7650&snA=986191",
+      "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037981"
+    ]
   },
   "experience": [
     {
@@ -210,8 +217,8 @@
       ],
       "baseMesoMin": 1560,
       "baseMesoMax": 2340,
-      "baseMesoAverage": 1950.0,
-      "baseMesoExpectedAt60Percent": 1170.0,
+      "baseMesoAverage": 1950,
+      "baseMesoExpectedAt60Percent": 1170,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645010",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645010"
@@ -251,8 +258,8 @@
       ],
       "baseMesoMin": 1560,
       "baseMesoMax": 2340,
-      "baseMesoAverage": 1950.0,
-      "baseMesoExpectedAt60Percent": 1170.0,
+      "baseMesoAverage": 1950,
+      "baseMesoExpectedAt60Percent": 1170,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645123",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645123"
@@ -292,8 +299,8 @@
       ],
       "baseMesoMin": 1560,
       "baseMesoMax": 2340,
-      "baseMesoAverage": 1950.0,
-      "baseMesoExpectedAt60Percent": 1170.0,
+      "baseMesoAverage": 1950,
+      "baseMesoExpectedAt60Percent": 1170,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645124",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645124"
@@ -341,8 +348,8 @@
       ],
       "baseMesoMin": 1560,
       "baseMesoMax": 2340,
-      "baseMesoAverage": 1950.0,
-      "baseMesoExpectedAt60Percent": 1170.0,
+      "baseMesoAverage": 1950,
+      "baseMesoExpectedAt60Percent": 1170,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645125",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645125"
@@ -602,8 +609,8 @@
       ],
       "baseMesoMin": 1572,
       "baseMesoMax": 2358,
-      "baseMesoAverage": 1965.0,
-      "baseMesoExpectedAt60Percent": 1179.0,
+      "baseMesoAverage": 1965,
+      "baseMesoExpectedAt60Percent": 1179,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645011",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645011"
@@ -635,8 +642,8 @@
       ],
       "baseMesoMin": 1572,
       "baseMesoMax": 2358,
-      "baseMesoAverage": 1965.0,
-      "baseMesoExpectedAt60Percent": 1179.0,
+      "baseMesoAverage": 1965,
+      "baseMesoExpectedAt60Percent": 1179,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645070",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645070"
@@ -676,8 +683,8 @@
       ],
       "baseMesoMin": 1572,
       "baseMesoMax": 2358,
-      "baseMesoAverage": 1965.0,
-      "baseMesoExpectedAt60Percent": 1179.0,
+      "baseMesoAverage": 1965,
+      "baseMesoExpectedAt60Percent": 1179,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645131",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645131"
@@ -717,8 +724,8 @@
       ],
       "baseMesoMin": 1572,
       "baseMesoMax": 2358,
-      "baseMesoAverage": 1965.0,
-      "baseMesoExpectedAt60Percent": 1179.0,
+      "baseMesoAverage": 1965,
+      "baseMesoExpectedAt60Percent": 1179,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645132",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645132"
@@ -978,8 +985,8 @@
       ],
       "baseMesoMin": 1584,
       "baseMesoMax": 2376,
-      "baseMesoAverage": 1980.0,
-      "baseMesoExpectedAt60Percent": 1188.0,
+      "baseMesoAverage": 1980,
+      "baseMesoExpectedAt60Percent": 1188,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645022",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645022"
@@ -1011,8 +1018,8 @@
       ],
       "baseMesoMin": 1584,
       "baseMesoMax": 2376,
-      "baseMesoAverage": 1980.0,
-      "baseMesoExpectedAt60Percent": 1188.0,
+      "baseMesoAverage": 1980,
+      "baseMesoExpectedAt60Percent": 1188,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645072",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645072"
@@ -1060,8 +1067,8 @@
       ],
       "baseMesoMin": 1584,
       "baseMesoMax": 2376,
-      "baseMesoAverage": 1980.0,
-      "baseMesoExpectedAt60Percent": 1188.0,
+      "baseMesoAverage": 1980,
+      "baseMesoExpectedAt60Percent": 1188,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645129",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645129"
@@ -1109,8 +1116,8 @@
       ],
       "baseMesoMin": 1584,
       "baseMesoMax": 2376,
-      "baseMesoAverage": 1980.0,
-      "baseMesoExpectedAt60Percent": 1188.0,
+      "baseMesoAverage": 1980,
+      "baseMesoExpectedAt60Percent": 1188,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645130",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645130"
@@ -1240,8 +1247,8 @@
       ],
       "baseMesoMin": 1596,
       "baseMesoMax": 2394,
-      "baseMesoAverage": 1995.0,
-      "baseMesoExpectedAt60Percent": 1197.0,
+      "baseMesoAverage": 1995,
+      "baseMesoExpectedAt60Percent": 1197,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645202",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645202"
@@ -1338,8 +1345,8 @@
       ],
       "baseMesoMin": 1608,
       "baseMesoMax": 2412,
-      "baseMesoAverage": 2010.0,
-      "baseMesoExpectedAt60Percent": 1206.0,
+      "baseMesoAverage": 2010,
+      "baseMesoExpectedAt60Percent": 1206,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645204",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645204"
@@ -1428,8 +1435,8 @@
       ],
       "baseMesoMin": 1620,
       "baseMesoMax": 2430,
-      "baseMesoAverage": 2025.0,
-      "baseMesoExpectedAt60Percent": 1215.0,
+      "baseMesoAverage": 2025,
+      "baseMesoExpectedAt60Percent": 1215,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645290",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645290"
@@ -1469,8 +1476,8 @@
       ],
       "baseMesoMin": 1620,
       "baseMesoMax": 2430,
-      "baseMesoAverage": 2025.0,
-      "baseMesoExpectedAt60Percent": 1215.0,
+      "baseMesoAverage": 2025,
+      "baseMesoExpectedAt60Percent": 1215,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645291",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645291"
@@ -1510,19 +1517,19 @@
       ],
       "baseMesoMin": 1620,
       "baseMesoMax": 2430,
-      "baseMesoAverage": 2025.0,
-      "baseMesoExpectedAt60Percent": 1215.0,
+      "baseMesoAverage": 2025,
+      "baseMesoExpectedAt60Percent": 1215,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645292",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645292"
     },
     {
       "id": 8645293,
-      "name": "安格洛机器人 A型",
-      "traditionalName": "安格洛機器人 A型",
+      "name": "安格洛炮击型试验机",
+      "traditionalName": "安格洛砲擊型試驗機",
       "english": "Angler Bomb Tester",
-      "nameStatus": "TWMS256-client",
-      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 271,
       "region": "奥迪温",
       "world": "格兰蒂斯",
@@ -1547,15 +1554,36 @@
       "baseMesoExpectedAt60Percent": 1219.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645293",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645293"
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "安格洛机器人 A型",
+        "安格洛機器人 A型"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE27",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE27",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP + map family; updated name corroborated by TMS community guide",
+        "checkedAt": "2026-12-06"
+      },
+      "previousNameEvidence": {
+        "name": "安格洛机器人 A型",
+        "traditionalName": "安格洛機器人 A型",
+        "source": "https://maplestory.io/api/TWMS/256/mob/8645293",
+        "status": "TWMS256-client"
+      }
     },
     {
       "id": 8645294,
-      "name": "安格洛机器人 B型",
-      "traditionalName": "安格洛機器人 B型",
+      "name": "安格洛近距型试验机",
+      "traditionalName": "安格洛近距型試驗機",
       "english": "Angler Melee Tester",
-      "nameStatus": "TWMS256-client",
-      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 271,
       "region": "奥迪温",
       "world": "格兰蒂斯",
@@ -1588,15 +1616,36 @@
       "baseMesoExpectedAt60Percent": 1219.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645294",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645294"
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "安格洛机器人 B型",
+        "安格洛機器人 B型"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE28",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE28",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP + map family; updated name corroborated by TMS community guide",
+        "checkedAt": "2026-12-06"
+      },
+      "previousNameEvidence": {
+        "name": "安格洛机器人 B型",
+        "traditionalName": "安格洛機器人 B型",
+        "source": "https://maplestory.io/api/TWMS/256/mob/8645294",
+        "status": "TWMS256-client"
+      }
     },
     {
       "id": 8645295,
-      "name": "安格洛机器人 C型",
-      "traditionalName": "安格洛機器人 C型",
+      "name": "安格洛电子战试验机",
+      "traditionalName": "安格洛電子戰試驗機",
       "english": "Angler Electro Tester",
-      "nameStatus": "TWMS256-client",
-      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 271,
       "region": "奥迪温",
       "world": "格兰蒂斯",
@@ -1629,7 +1678,28 @@
       "baseMesoExpectedAt60Percent": 1219.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645295",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645295"
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "安格洛机器人 C型",
+        "安格洛機器人 C型"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE29",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE29",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP + map family; updated name corroborated by TMS community guide",
+        "checkedAt": "2026-12-06"
+      },
+      "previousNameEvidence": {
+        "name": "安格洛机器人 C型",
+        "traditionalName": "安格洛機器人 C型",
+        "source": "https://maplestory.io/api/TWMS/256/mob/8645295",
+        "status": "TWMS256-client"
+      }
     },
     {
       "id": 8645296,
@@ -1666,8 +1736,8 @@
       ],
       "baseMesoMin": 1632,
       "baseMesoMax": 2448,
-      "baseMesoAverage": 2040.0,
-      "baseMesoExpectedAt60Percent": 1224.0,
+      "baseMesoAverage": 2040,
+      "baseMesoExpectedAt60Percent": 1224,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645296",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645296"
@@ -1707,8 +1777,8 @@
       ],
       "baseMesoMin": 1632,
       "baseMesoMax": 2448,
-      "baseMesoAverage": 2040.0,
-      "baseMesoExpectedAt60Percent": 1224.0,
+      "baseMesoAverage": 2040,
+      "baseMesoExpectedAt60Percent": 1224,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645297",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645297"
@@ -1797,19 +1867,19 @@
       ],
       "baseMesoMin": 1644,
       "baseMesoMax": 2466,
-      "baseMesoAverage": 2055.0,
-      "baseMesoExpectedAt60Percent": 1233.0,
+      "baseMesoAverage": 2055,
+      "baseMesoExpectedAt60Percent": 1233,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645299",
       "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645299"
     },
     {
       "id": 8645365,
-      "name": "墨影蝴蝶",
-      "traditionalName": null,
+      "name": "墨影蝶",
+      "traditionalName": "墨影蝶",
       "english": "Ink-Shaded Butterfly",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 275,
       "region": "桃源境",
       "world": "格兰蒂斯",
@@ -1858,15 +1928,29 @@
       "baseMesoExpectedAt60Percent": 1237.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645365",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "墨影蝴蝶"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE36",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE36",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645366,
-      "name": "凋零春季研究员",
-      "traditionalName": null,
+      "name": "枯萎的春天研究者",
+      "traditionalName": "枯萎的春天研究者",
       "english": "Withered Spring Researcher",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 275,
       "region": "桃源境",
       "world": "格兰蒂斯",
@@ -1899,15 +1983,29 @@
       "baseMesoExpectedAt60Percent": 1237.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645366",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "凋零春季研究员"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE35",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE35",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645367,
       "name": "墨影丹顶鹤",
-      "traditionalName": null,
+      "traditionalName": "墨影丹頂鶴",
       "english": "Ink-Shaded Red-Crowned Crane",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 276,
       "region": "桃源境",
       "world": "格兰蒂斯",
@@ -1952,19 +2050,31 @@
       ],
       "baseMesoMin": 1656,
       "baseMesoMax": 2484,
-      "baseMesoAverage": 2070.0,
-      "baseMesoExpectedAt60Percent": 1242.0,
+      "baseMesoAverage": 2070,
+      "baseMesoExpectedAt60Percent": 1242,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645367",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE38",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE38",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645368,
-      "name": "温和夏季研究员",
-      "traditionalName": null,
+      "name": "黯淡的夏天研究者",
+      "traditionalName": "黯淡的夏天研究者",
       "english": "Gentle Summer Researcher",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 276,
       "region": "桃源境",
       "world": "格兰蒂斯",
@@ -1993,19 +2103,33 @@
       ],
       "baseMesoMin": 1656,
       "baseMesoMax": 2484,
-      "baseMesoAverage": 2070.0,
-      "baseMesoExpectedAt60Percent": 1242.0,
+      "baseMesoAverage": 2070,
+      "baseMesoExpectedAt60Percent": 1242,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645368",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "温和夏季研究员"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE37",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE37",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645369,
-      "name": "墨斑貂",
-      "traditionalName": null,
+      "name": "墨水痕雪貂",
+      "traditionalName": "墨水痕雪貂",
       "english": "Inkblot Sable",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 277,
       "region": "桃源境",
       "world": "格兰蒂斯",
@@ -2054,15 +2178,29 @@
       "baseMesoExpectedAt60Percent": 1246.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645369",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "墨斑貂"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE40",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE40",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645370,
-      "name": "困倦秋季研究员",
-      "traditionalName": null,
+      "name": "失色的秋天研究者",
+      "traditionalName": "失色的秋天研究者",
       "english": "Drowsy Autumn Researcher",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 277,
       "region": "桃源境",
       "world": "格兰蒂斯",
@@ -2095,15 +2233,29 @@
       "baseMesoExpectedAt60Percent": 1246.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645370",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "困倦秋季研究员"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE39",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE39",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645372,
-      "name": "严寒冬季研究员",
-      "traditionalName": null,
+      "name": "残酷的冬天研究者",
+      "traditionalName": "殘酷的冬天研究者",
       "english": "Harsh Winter Researcher",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 278,
       "region": "桃源境",
       "world": "格兰蒂斯",
@@ -2132,19 +2284,33 @@
       ],
       "baseMesoMin": 1668,
       "baseMesoMax": 2502,
-      "baseMesoAverage": 2085.0,
-      "baseMesoExpectedAt60Percent": 1251.0,
+      "baseMesoAverage": 2085,
+      "baseMesoExpectedAt60Percent": 1251,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645372",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "严寒冬季研究员"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE41",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE41",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645371,
-      "name": "墨翼猫头鹰",
-      "traditionalName": null,
+      "name": "墨翅猫头鹰",
+      "traditionalName": "墨翅貓頭鷹",
       "english": "Ink-Winged Owl",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 279,
       "region": "桃源境",
       "world": "格兰蒂斯",
@@ -2193,15 +2359,29 @@
       "baseMesoExpectedAt60Percent": 1255.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645371",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "墨翼猫头鹰"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE42",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE42",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645400,
-      "name": "高等雷普步兵",
-      "traditionalName": null,
+      "name": "亥雷普步兵",
+      "traditionalName": "亥雷普步兵",
       "english": "High Flora Foot Soldier",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 280,
       "region": "阿尔特利亚",
       "world": "格兰蒂斯",
@@ -2238,19 +2418,33 @@
       ],
       "baseMesoMin": 1680,
       "baseMesoMax": 2520,
-      "baseMesoAverage": 2100.0,
-      "baseMesoExpectedAt60Percent": 1260.0,
+      "baseMesoAverage": 2100,
+      "baseMesoExpectedAt60Percent": 1260,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645400",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "高等雷普步兵"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE44",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE44",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645401,
-      "name": "高等雷普法师",
-      "traditionalName": null,
+      "name": "亥雷普法师",
+      "traditionalName": "亥雷普法師",
       "english": "High Flora Magician",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 281,
       "region": "阿尔特利亚",
       "world": "格兰蒂斯",
@@ -2291,15 +2485,29 @@
       "baseMesoExpectedAt60Percent": 1264.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645401",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "高等雷普法师"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE45",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE45",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645402,
-      "name": "高等雷普装甲兵",
-      "traditionalName": null,
+      "name": "亥雷普装甲兵",
+      "traditionalName": "亥雷普裝甲兵",
       "english": "High Flora Armored Soldier",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 282,
       "region": "阿尔特利亚",
       "world": "格兰蒂斯",
@@ -2336,19 +2544,33 @@
       ],
       "baseMesoMin": 1692,
       "baseMesoMax": 2538,
-      "baseMesoAverage": 2115.0,
-      "baseMesoExpectedAt60Percent": 1269.0,
+      "baseMesoAverage": 2115,
+      "baseMesoExpectedAt60Percent": 1269,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645402",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "高等雷普装甲兵"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE46",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE46",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645403,
-      "name": "高等雷普长剑兵",
-      "traditionalName": null,
+      "name": "亥雷普长剑兵",
+      "traditionalName": "亥雷普長劍兵",
       "english": "High Flora Longswordsman",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 283,
       "region": "阿尔特利亚",
       "world": "格兰蒂斯",
@@ -2389,15 +2611,29 @@
       "baseMesoExpectedAt60Percent": 1273.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645403",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "高等雷普长剑兵"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE47",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE47",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645404,
-      "name": "冻结的雷普步兵",
-      "traditionalName": null,
+      "name": "冰冻的雷普步兵",
+      "traditionalName": "冰凍的雷普步兵",
       "english": "Frozen Flora Foot Soldier",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 284,
       "region": "阿尔特利亚",
       "world": "格兰蒂斯",
@@ -2458,19 +2694,33 @@
       ],
       "baseMesoMin": 1704,
       "baseMesoMax": 2556,
-      "baseMesoAverage": 2130.0,
-      "baseMesoExpectedAt60Percent": 1278.0,
+      "baseMesoAverage": 2130,
+      "baseMesoExpectedAt60Percent": 1278,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645404",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "冻结的雷普步兵"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE49",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE49",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645405,
-      "name": "冻结的雷普法师",
-      "traditionalName": null,
+      "name": "冰冻的雷普法师",
+      "traditionalName": "冰凍的雷普法師",
       "english": "Frozen Flora Magician",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 284,
       "region": "阿尔特利亚",
       "world": "格兰蒂斯",
@@ -2531,19 +2781,33 @@
       ],
       "baseMesoMin": 1704,
       "baseMesoMax": 2556,
-      "baseMesoAverage": 2130.0,
-      "baseMesoExpectedAt60Percent": 1278.0,
+      "baseMesoAverage": 2130,
+      "baseMesoExpectedAt60Percent": 1278,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645405",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "冻结的雷普法师"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE48",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE48",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645420,
       "name": "绝望的守卫",
-      "traditionalName": null,
+      "traditionalName": "絕望的守衛",
       "english": "Despairing Guard",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 285,
       "region": "卡尔西温",
       "world": "格兰蒂斯",
@@ -2576,15 +2840,27 @@
       "baseMesoExpectedAt60Percent": 1282.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645420",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE51",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE51",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645421,
-      "name": "怪异影鸟",
-      "traditionalName": null,
+      "name": "黑暗侵袭的怪鸟",
+      "traditionalName": "黑暗侵襲的怪鳥",
       "english": "Monstrous Shadow Bird",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 286,
       "region": "卡尔西温",
       "world": "格兰蒂斯",
@@ -2613,19 +2889,33 @@
       ],
       "baseMesoMin": 1716,
       "baseMesoMax": 2574,
-      "baseMesoAverage": 2145.0,
-      "baseMesoExpectedAt60Percent": 1287.0,
+      "baseMesoAverage": 2145,
+      "baseMesoExpectedAt60Percent": 1287,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645421",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "怪异影鸟"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE52",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE52",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645422,
-      "name": "深渊守卫",
-      "traditionalName": null,
+      "name": "深渊的看守",
+      "traditionalName": "深淵的看守",
       "english": "Abyssal Guard",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 286,
       "region": "卡尔西温",
       "world": "格兰蒂斯",
@@ -2654,19 +2944,33 @@
       ],
       "baseMesoMin": 1716,
       "baseMesoMax": 2574,
-      "baseMesoAverage": 2145.0,
-      "baseMesoExpectedAt60Percent": 1287.0,
+      "baseMesoAverage": 2145,
+      "baseMesoExpectedAt60Percent": 1287,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645422",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "深渊守卫"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE53",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE53",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645423,
       "name": "绝望的猎人",
-      "traditionalName": null,
+      "traditionalName": "絕望的獵人",
       "english": "Despairing Hunter",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 287,
       "region": "卡尔西温",
       "world": "格兰蒂斯",
@@ -2699,15 +3003,27 @@
       "baseMesoExpectedAt60Percent": 1291.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645423",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE54",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE54",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645424,
-      "name": "暗影黑豹",
-      "traditionalName": null,
+      "name": "黑暗侵袭的黑豹",
+      "traditionalName": "黑暗侵襲的黑豹",
       "english": "Shadowy Black Panther",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 288,
       "region": "卡尔西温",
       "world": "格兰蒂斯",
@@ -2736,19 +3052,33 @@
       ],
       "baseMesoMin": 1728,
       "baseMesoMax": 2592,
-      "baseMesoAverage": 2160.0,
-      "baseMesoExpectedAt60Percent": 1296.0,
+      "baseMesoAverage": 2160,
+      "baseMesoExpectedAt60Percent": 1296,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645424",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "暗影黑豹"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE55",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE55",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645425,
-      "name": "深渊猎人",
-      "traditionalName": null,
+      "name": "深渊的猎人",
+      "traditionalName": "深淵的獵人",
       "english": "Abyssal Hunter",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 288,
       "region": "卡尔西温",
       "world": "格兰蒂斯",
@@ -2777,19 +3107,33 @@
       ],
       "baseMesoMin": 1728,
       "baseMesoMax": 2592,
-      "baseMesoAverage": 2160.0,
-      "baseMesoExpectedAt60Percent": 1296.0,
+      "baseMesoAverage": 2160,
+      "baseMesoExpectedAt60Percent": 1296,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645425",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "深渊猎人"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE56",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE56",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645426,
-      "name": "本源骑士",
-      "traditionalName": null,
+      "name": "接近根源的骑士",
+      "traditionalName": "接近根源的騎士",
       "english": "Knight of the Source",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 289,
       "region": "卡尔西温",
       "world": "格兰蒂斯",
@@ -2838,15 +3182,29 @@
       "baseMesoExpectedAt60Percent": 1300.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645426",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "本源骑士"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE58",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE58",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645427,
-      "name": "本源祭司",
-      "traditionalName": null,
+      "name": "靠近根源的祭司",
+      "traditionalName": "靠近根源的祭司",
       "english": "Priest of the Source",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 289,
       "region": "卡尔西温",
       "world": "格兰蒂斯",
@@ -2895,15 +3253,29 @@
       "baseMesoExpectedAt60Percent": 1300.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645427",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "本源祭司"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE57",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE57",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645460,
-      "name": "吞灰之魂",
-      "traditionalName": null,
+      "name": "吞食灰烬的邪念",
+      "traditionalName": "吞食灰燼的邪念",
       "english": "Ash-Devouring Soul",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 290,
       "region": "塔拉哈特",
       "world": "格兰蒂斯",
@@ -2940,19 +3312,33 @@
       ],
       "baseMesoMin": 1740,
       "baseMesoMax": 2610,
-      "baseMesoAverage": 2175.0,
-      "baseMesoExpectedAt60Percent": 1305.0,
+      "baseMesoAverage": 2175,
+      "baseMesoExpectedAt60Percent": 1305,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645460",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "吞灰之魂"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE60",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE60",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645461,
-      "name": "吞寂之魂",
-      "traditionalName": null,
+      "name": "吞食沉默的邪念",
+      "traditionalName": "吞食沉默的邪念",
       "english": "Silence-Swallowing Soul",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 291,
       "region": "塔拉哈特",
       "world": "格兰蒂斯",
@@ -2993,15 +3379,29 @@
       "baseMesoExpectedAt60Percent": 1309.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645461",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "吞寂之魂"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE61",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE61",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645466,
-      "name": "灵魂斩杀者",
-      "traditionalName": null,
+      "name": "灵魂屠杀者",
+      "traditionalName": "靈魂屠殺者",
       "english": "Soul Slayer",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 291,
       "region": "塔拉哈特",
       "world": "格兰蒂斯",
@@ -3042,15 +3442,29 @@
       "baseMesoExpectedAt60Percent": 1309.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645466",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "灵魂斩杀者"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE62",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE62",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645462,
-      "name": "风暴审判者",
-      "traditionalName": null,
+      "name": "暴风的审判者",
+      "traditionalName": "暴風的審判者",
       "english": "Judge of Storms",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 292,
       "region": "塔拉哈特",
       "world": "格兰蒂斯",
@@ -3087,19 +3501,33 @@
       ],
       "baseMesoMin": 1752,
       "baseMesoMax": 2628,
-      "baseMesoAverage": 2190.0,
-      "baseMesoExpectedAt60Percent": 1314.0,
+      "baseMesoAverage": 2190,
+      "baseMesoExpectedAt60Percent": 1314,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645462",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "风暴审判者"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE63",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE63",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645463,
-      "name": "永恒执行者",
-      "traditionalName": null,
+      "name": "永恒的执行者",
+      "traditionalName": "永恆的執行者",
       "english": "Executor of Eternity",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 293,
       "region": "塔拉哈特",
       "world": "格兰蒂斯",
@@ -3140,15 +3568,29 @@
       "baseMesoExpectedAt60Percent": 1318.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645463",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "永恒执行者"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE64",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE64",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645464,
-      "name": "黑夜引路人",
-      "traditionalName": null,
+      "name": "夜的引导者",
+      "traditionalName": "夜的引導者",
       "english": "Night Guide",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 294,
       "region": "塔拉哈特",
       "world": "格兰蒂斯",
@@ -3193,19 +3635,33 @@
       ],
       "baseMesoMin": 1764,
       "baseMesoMax": 2646,
-      "baseMesoAverage": 2205.0,
-      "baseMesoExpectedAt60Percent": 1323.0,
+      "baseMesoAverage": 2205,
+      "baseMesoExpectedAt60Percent": 1323,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645464",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "黑夜引路人"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE66",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE66",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645465,
-      "name": "幻影引路人",
-      "traditionalName": null,
+      "name": "幻影的引导者",
+      "traditionalName": "幻影的引導者",
       "english": "Phantasmal Guide",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 294,
       "region": "塔拉哈特",
       "world": "格兰蒂斯",
@@ -3250,19 +3706,33 @@
       ],
       "baseMesoMin": 1764,
       "baseMesoMax": 2646,
-      "baseMesoAverage": 2205.0,
-      "baseMesoExpectedAt60Percent": 1323.0,
+      "baseMesoAverage": 2205,
+      "baseMesoExpectedAt60Percent": 1323,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645465",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "幻影引路人"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE65",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE65",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645481,
-      "name": "巡逻警卫机器人",
-      "traditionalName": null,
+      "name": "巡逻型警备机器人",
+      "traditionalName": "巡邏型警備機器人",
       "english": "Patrol Securitron",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 295,
       "region": "基尔德拉",
       "world": "格兰蒂斯",
@@ -3303,15 +3773,29 @@
       "baseMesoExpectedAt60Percent": 1327.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645481",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "巡逻警卫机器人"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE68",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE68",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645482,
-      "name": "突击警卫机器人",
-      "traditionalName": null,
+      "name": "攻击型警备机器人",
+      "traditionalName": "攻擊型警備機器人",
       "english": "Strike Securitron",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 296,
       "region": "基尔德拉",
       "world": "格兰蒂斯",
@@ -3348,19 +3832,33 @@
       ],
       "baseMesoMin": 1776,
       "baseMesoMax": 2664,
-      "baseMesoAverage": 2220.0,
-      "baseMesoExpectedAt60Percent": 1332.0,
+      "baseMesoAverage": 2220,
+      "baseMesoExpectedAt60Percent": 1332,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645482",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "突击警卫机器人"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE69",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE69",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645483,
-      "name": "战斗机器人 N",
-      "traditionalName": null,
+      "name": "一般型兵器机器人",
+      "traditionalName": "一般型兵器機器人",
       "english": "Combatron N",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 297,
       "region": "基尔德拉",
       "world": "格兰蒂斯",
@@ -3409,15 +3907,29 @@
       "baseMesoExpectedAt60Percent": 1336.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645483",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "战斗机器人 N"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE70",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE70",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
     },
     {
       "id": 8645484,
-      "name": "战斗机器人 EX",
-      "traditionalName": null,
+      "name": "强化型兵器机器人",
+      "traditionalName": "強化型兵器機器人",
       "english": "Combatron EX",
-      "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
       "level": 298,
       "region": "基尔德拉",
       "world": "格兰蒂斯",
@@ -3462,11 +3974,26 @@
       ],
       "baseMesoMin": 1788,
       "baseMesoMax": 2682,
-      "baseMesoAverage": 2235.0,
-      "baseMesoExpectedAt60Percent": 1341.0,
+      "baseMesoAverage": 2235,
+      "baseMesoExpectedAt60Percent": 1341,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645484",
-      "nameSource": null
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "战斗机器人 EX"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE71",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE71",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06",
+        "caveat": "来源表AG71的公式等级误写293，名称行显示298；本站只取名称，不导入该表等级或公式。"
+      }
     },
     {
       "id": 8645485,
@@ -3474,7 +4001,7 @@
       "traditionalName": null,
       "english": "Kronos's Remnant",
       "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameNote": "台服名称待核实：社区表将两只克罗诺斯怪物写成同名并加地图编号，无法确认正式名称；保留英文与ID检索。",
       "level": 299,
       "region": "基尔德拉",
       "world": "格兰蒂斯",
@@ -3531,7 +4058,7 @@
       "traditionalName": null,
       "english": "Kronos's Retribution",
       "nameStatus": "provisional-zh",
-      "nameNote": "中文暂译，非已核实台服现名",
+      "nameNote": "台服名称待核实：社区表将两只克罗诺斯怪物写成同名并加地图编号，无法确认正式名称；保留英文与ID检索。",
       "level": 299,
       "region": "基尔德拉",
       "world": "格兰蒂斯",
@@ -3591,7 +4118,331 @@
     "bagChanceFormula": "min(1, 0.6 * (1 + eligible item drop percent / 100))",
     "hourlyFormula": "kills/hour * bagChance * averageMesosPerBag * levelPenalty * pickupEfficiency",
     "bagAmountFormula": "monsterLevel * 7.5 * (1 + additiveMesosPercent / 100) * independentMultiplier",
-    "caveat": "GMS/MSEA community reference only. TMS-specific bonuses and cap groups must be checked separately; allow editable measured amount and level multiplier. Drop chance and bag amount are separate. Do not apply item drop percent to amount. Do not treat all familiar/consumable categories as additive."
+    "caveat": "GMS/MSEA community reference only. TMS-specific bonuses and cap groups must be checked separately; allow editable measured amount and level multiplier. Drop chance and bag amount are separate. Do not apply item drop percent to amount. Do not treat all familiar/consumable categories as additive.",
+    "status": "overseas-formula-estimate",
+    "conditions": "91级以上、非Reboot、未套用金币加成／等级差／漏捡。每袋金额与每怪期望分开，60%为基础钱袋率；尚非已核实台服标准掉落表。",
+    "byLevel": [
+      {
+        "level": 260,
+        "minPerBag": 1560,
+        "maxPerBag": 2340,
+        "averagePerBag": 1950,
+        "expectedPerKillAt60Percent": 1170,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 261,
+        "minPerBag": 1566,
+        "maxPerBag": 2349,
+        "averagePerBag": 1957.5,
+        "expectedPerKillAt60Percent": 1174.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 262,
+        "minPerBag": 1572,
+        "maxPerBag": 2358,
+        "averagePerBag": 1965,
+        "expectedPerKillAt60Percent": 1179,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 263,
+        "minPerBag": 1578,
+        "maxPerBag": 2367,
+        "averagePerBag": 1972.5,
+        "expectedPerKillAt60Percent": 1183.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 264,
+        "minPerBag": 1584,
+        "maxPerBag": 2376,
+        "averagePerBag": 1980,
+        "expectedPerKillAt60Percent": 1188,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 265,
+        "minPerBag": 1590,
+        "maxPerBag": 2385,
+        "averagePerBag": 1987.5,
+        "expectedPerKillAt60Percent": 1192.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 266,
+        "minPerBag": 1596,
+        "maxPerBag": 2394,
+        "averagePerBag": 1995,
+        "expectedPerKillAt60Percent": 1197,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 267,
+        "minPerBag": 1602,
+        "maxPerBag": 2403,
+        "averagePerBag": 2002.5,
+        "expectedPerKillAt60Percent": 1201.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 268,
+        "minPerBag": 1608,
+        "maxPerBag": 2412,
+        "averagePerBag": 2010,
+        "expectedPerKillAt60Percent": 1206,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 269,
+        "minPerBag": 1614,
+        "maxPerBag": 2421,
+        "averagePerBag": 2017.5,
+        "expectedPerKillAt60Percent": 1210.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 270,
+        "minPerBag": 1620,
+        "maxPerBag": 2430,
+        "averagePerBag": 2025,
+        "expectedPerKillAt60Percent": 1215,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 271,
+        "minPerBag": 1626,
+        "maxPerBag": 2439,
+        "averagePerBag": 2032.5,
+        "expectedPerKillAt60Percent": 1219.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 272,
+        "minPerBag": 1632,
+        "maxPerBag": 2448,
+        "averagePerBag": 2040,
+        "expectedPerKillAt60Percent": 1224,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 273,
+        "minPerBag": 1638,
+        "maxPerBag": 2457,
+        "averagePerBag": 2047.5,
+        "expectedPerKillAt60Percent": 1228.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 274,
+        "minPerBag": 1644,
+        "maxPerBag": 2466,
+        "averagePerBag": 2055,
+        "expectedPerKillAt60Percent": 1233,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 275,
+        "minPerBag": 1650,
+        "maxPerBag": 2475,
+        "averagePerBag": 2062.5,
+        "expectedPerKillAt60Percent": 1237.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 276,
+        "minPerBag": 1656,
+        "maxPerBag": 2484,
+        "averagePerBag": 2070,
+        "expectedPerKillAt60Percent": 1242,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 277,
+        "minPerBag": 1662,
+        "maxPerBag": 2493,
+        "averagePerBag": 2077.5,
+        "expectedPerKillAt60Percent": 1246.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 278,
+        "minPerBag": 1668,
+        "maxPerBag": 2502,
+        "averagePerBag": 2085,
+        "expectedPerKillAt60Percent": 1251,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 279,
+        "minPerBag": 1674,
+        "maxPerBag": 2511,
+        "averagePerBag": 2092.5,
+        "expectedPerKillAt60Percent": 1255.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 280,
+        "minPerBag": 1680,
+        "maxPerBag": 2520,
+        "averagePerBag": 2100,
+        "expectedPerKillAt60Percent": 1260,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 281,
+        "minPerBag": 1686,
+        "maxPerBag": 2529,
+        "averagePerBag": 2107.5,
+        "expectedPerKillAt60Percent": 1264.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 282,
+        "minPerBag": 1692,
+        "maxPerBag": 2538,
+        "averagePerBag": 2115,
+        "expectedPerKillAt60Percent": 1269,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 283,
+        "minPerBag": 1698,
+        "maxPerBag": 2547,
+        "averagePerBag": 2122.5,
+        "expectedPerKillAt60Percent": 1273.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 284,
+        "minPerBag": 1704,
+        "maxPerBag": 2556,
+        "averagePerBag": 2130,
+        "expectedPerKillAt60Percent": 1278,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 285,
+        "minPerBag": 1710,
+        "maxPerBag": 2565,
+        "averagePerBag": 2137.5,
+        "expectedPerKillAt60Percent": 1282.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 286,
+        "minPerBag": 1716,
+        "maxPerBag": 2574,
+        "averagePerBag": 2145,
+        "expectedPerKillAt60Percent": 1287,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 287,
+        "minPerBag": 1722,
+        "maxPerBag": 2583,
+        "averagePerBag": 2152.5,
+        "expectedPerKillAt60Percent": 1291.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 288,
+        "minPerBag": 1728,
+        "maxPerBag": 2592,
+        "averagePerBag": 2160,
+        "expectedPerKillAt60Percent": 1296,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 289,
+        "minPerBag": 1734,
+        "maxPerBag": 2601,
+        "averagePerBag": 2167.5,
+        "expectedPerKillAt60Percent": 1300.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 290,
+        "minPerBag": 1740,
+        "maxPerBag": 2610,
+        "averagePerBag": 2175,
+        "expectedPerKillAt60Percent": 1305,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 291,
+        "minPerBag": 1746,
+        "maxPerBag": 2619,
+        "averagePerBag": 2182.5,
+        "expectedPerKillAt60Percent": 1309.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 292,
+        "minPerBag": 1752,
+        "maxPerBag": 2628,
+        "averagePerBag": 2190,
+        "expectedPerKillAt60Percent": 1314,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 293,
+        "minPerBag": 1758,
+        "maxPerBag": 2637,
+        "averagePerBag": 2197.5,
+        "expectedPerKillAt60Percent": 1318.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 294,
+        "minPerBag": 1764,
+        "maxPerBag": 2646,
+        "averagePerBag": 2205,
+        "expectedPerKillAt60Percent": 1323,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 295,
+        "minPerBag": 1770,
+        "maxPerBag": 2655,
+        "averagePerBag": 2212.5,
+        "expectedPerKillAt60Percent": 1327.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 296,
+        "minPerBag": 1776,
+        "maxPerBag": 2664,
+        "averagePerBag": 2220,
+        "expectedPerKillAt60Percent": 1332,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 297,
+        "minPerBag": 1782,
+        "maxPerBag": 2673,
+        "averagePerBag": 2227.5,
+        "expectedPerKillAt60Percent": 1336.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 298,
+        "minPerBag": 1788,
+        "maxPerBag": 2682,
+        "averagePerBag": 2235,
+        "expectedPerKillAt60Percent": 1341,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 299,
+        "minPerBag": 1794,
+        "maxPerBag": 2691,
+        "averagePerBag": 2242.5,
+        "expectedPerKillAt60Percent": 1345.5,
+        "status": "overseas-formula-estimate"
+      }
+    ]
   },
   "officialTms284Notes": [
     "Arcane River/Grandis daily quests require 100 monsters.",
@@ -3603,7 +4454,7 @@
     "No current official TMS full 260-299 EXP table found; imported table is StrategyWiki New Age reference.",
     "GMS270 and TWMS256 differ in several monster HP/EXP values; old TMS numbers must not silently override GMS reference.",
     "EXP level advantage reference assumes character level capped at294; mesos reference page says cap289. These may be old and must not be presented as current TMS caps without confirmation.",
-    "Monster names absent from TWMS256 remain English to avoid fabricated current TMS translations.",
+    "Two Lv299 Kronos monster names remain provisional because the community table uses one name for both IDs; 36 community-correlated names are not current TMS client verification.",
     "Map data/terrain changed in TMS V284, so map IDs and recommendations need current gameplay confirmation."
   ],
   "coverage": {
@@ -3629,14 +4480,16 @@
     "excludedCount": 206,
     "mapCount": 187,
     "nameCounts": {
-      "TWMS256-client": 36,
-      "provisional-zh": 35
+      "TWMS256-client": 33,
+      "TMS-community-correlated": 36,
+      "provisional-zh": 2
     },
     "scope": "GMS270全量API筛选260级以上非Boss候选，逐条读取HP/EXP及foundAt；纳入有正常格兰蒂斯或利曼练级地图且基础EXP>0的怪物ID。排除剧情/任务/精英/活动/召唤、Boss附属、无正常地图或零EXP变体。本数据是海外快照完整枚举，不代表台服V284现行完整客户端清单。",
     "candidateListSource": "https://maplestory.io/api/GMS/270/mob",
     "mapListSource": "https://maplestory.io/api/GMS/270/map",
     "mesoSource": "https://strategywiki.org/wiki/MapleStory/Formulas#Meso_Drop",
-    "mesoConditions": "91+非Reboot基础公式，掉袋后单袋6L至9L、均值7.5L；未套用金币加成或等级差，60%为基础钱袋生成率。不是每只怪保证获得均值。台服数值需实测确认。"
+    "mesoConditions": "91+非Reboot基础公式，掉袋后单袋6L至9L、均值7.5L；未套用金币加成或等级差，60%为基础钱袋生成率。不是每只怪保证获得均值。台服数值需实测确认。",
+    "nameEvidenceScope": "33项旧台服TWMS256同ID名称、36项台服社区对应名称、2项暂译；社区表仅导入名称，未导入其数值或公式。地图暂译另按各项状态标示。"
   },
   "excluded": [
     {
@@ -5160,5 +6013,6 @@
       "reason": "no-normal-hunting-map",
       "foundAt": []
     }
-  ]
+  ],
+  "nameCheckedAt": "2026-12-06"
 }

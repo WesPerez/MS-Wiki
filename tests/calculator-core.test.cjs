@@ -62,6 +62,39 @@ test('versioned reference snapshots have complete, renderable records',()=>{
   assert.equal(new Set(bosses.rows.map(r=>r.boss+'|'+r.difficulty)).size,bosses.rows.length);
 });
 
+test('TMS name evidence keeps unresolved IDs and historical bosses out of current claims',()=>{
+  const levels=require('../docs/assets/data/levels.json'),bosses=require('../docs/assets/data/bosses.json');
+  assert.deepEqual(levels.monsters.filter(m=>m.nameStatus==='provisional-zh').map(m=>m.id).sort(),[8645485,8645486]);
+  const community=levels.monsters.filter(m=>m.nameStatus==='TMS-community-correlated');
+  assert.equal(community.length,36);
+  assert.ok(community.every(m=>m.traditionalName&&m.nameSource&&m.nameSourceCell&&m.nameEvidence?.checkedAt));
+  assert.equal(levels.monsters.find(m=>m.id===8645365).traditionalName,'墨影蝶');
+  assert.equal(levels.monsters.find(m=>m.id===8645294).traditionalName,'安格洛近距型試驗機');
+  const historical=bosses.rows.filter(b=>b.boss==='培罗德');
+  assert.equal(historical.length,4);
+  assert.ok(historical.every(b=>b.availability==='historical-unverified'&&b.aliases.includes('培洛德')&&C.bossGroup(b)===4));
+  assert.ok(historical.every(b=>!b.sources.some(url=>url.includes('eventadid=20389'))));
+  assert.ok(bosses.rows.filter(b=>b.boss==='贝萝娜').every(b=>b.availability==='announced'));
+  assert.deepEqual(levels.mesosReference.byLevel.map(r=>r.level),Array.from({length:40},(_,i)=>260+i));
+  assert.deepEqual({...levels.mesosReference.byLevel[0]}, {level:260,minPerBag:1560,maxPerBag:2340,averagePerBag:1950,expectedPerKillAt60Percent:1170,status:'overseas-formula-estimate'});
+});
+
+test('reviewed game images match manifest hashes and current labels',()=>{
+  const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+  const assets=path.resolve(__dirname,'../docs/assets'),visuals=require('../docs/assets/data/visuals.json');
+  const levels=require('../docs/assets/data/levels.json'),bosses=require('../docs/assets/data/bosses.json');
+  for(const m of levels.monsters)assert.ok(visuals.monsters[m.id]?.image,`Missing monster ${m.id}`);
+  for(const b of bosses.rows){assert.ok(visuals.bosses[b.boss]||Object.values(visuals.bosses).some(x=>x.aliases?.includes(b.boss)),`Missing boss mapping ${b.boss}`);for(const name of b.representativeDrops||[])assert.ok(visuals.items[name],`Missing item evidence ${name}`);}
+  const seen=new Set();
+  for(const record of [...Object.values(visuals.monsters),...Object.values(visuals.bosses),...Object.values(visuals.items)]){
+    if(!record.image||seen.has(record.image))continue;seen.add(record.image);
+    assert.match(record.image,/^game\/[\w-]+\.png$/);
+    const bytes=fs.readFileSync(path.join(assets,record.image));
+    assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),record.sha256,record.image);
+  }
+  assert.equal(seen.size,236);
+});
+
 test('real TMS applied blocks stop before breakdown sources and preserve unknowns',()=>{
   const r=C.parseBreakdown('[套用中的數值]\n基本數值 : 4731\n% 數值 : 185%\n% 未套用數值 : 27940\n[基本數值]\n基本 : 1463\n技能 : 477\n[% 數值]\n技能 : 10%\n裝備道具 : 175%\n[% 未套用數值]\nHEXA能力值 : 1600');
   assert.deepEqual(r.values,{base:4731,pct:185,fixed:27940});assert.ok(r.missing.includes('total'));

@@ -196,6 +196,7 @@
     return {total,base,pct,fixed,residual:total-expected};
   }
   function bossGroup(row) {
+    if (["unverified-current", "historical-unverified", "historical", "removed"].includes(row.availability)) return 4;
     if (/已预告/.test(row.period || "")) return 3;
     if (row.s4) return 1;
     if (/每日/.test(row.period || "")) return 0;
