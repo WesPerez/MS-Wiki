@@ -6,6 +6,8 @@
 - **查看源码**：[github.com/WesPerez/MS-Wiki](https://github.com/WesPerez/MS-Wiki)
 - **框架**：[MkDocs](https://www.mkdocs.org/) + [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
 
+新增或更新内容先读 [维护约定](AGENTS.md)，可复制 [条目模板](templates/article.md) 后按需取舍；后续模型在本仓库工作时应沿用同一约定。
+
 ## 内容分类
 
 | 目录分类 | 内容 |
@@ -39,6 +41,7 @@
 | `.github/workflows/pages.yml` | GitHub 托管 CI 构建、校验与发布 |
 | `requirements.txt` | 文档构建依赖 |
 | `README.md` | 仓库说明 |
+| `AGENTS.md`、`templates/article.md` | 后续模型的维护规则与新增条目模板 |
 | `venv/`、`site/` | 本地依赖或生成目录，均不提交 |
 
 ## 发布与地址
