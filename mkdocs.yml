@@ -6,6 +6,7 @@ repo_name: WesPerez/MS-Wiki
 
 theme:
   name: material
+  custom_dir: overrides
   language: zh
   icon:
     repo: fontawesome/brands/github
@@ -28,11 +29,17 @@ theme:
     - navigation.instant
     - navigation.tracking
     - navigation.path
+    - navigation.expand
     - navigation.top
     - toc.follow
-    - search.suggest
-    - search.highlight
     - content.tabs.link
+
+extra_css:
+  - assets/wiki-search.css
+
+extra_javascript:
+  - assets/search-core.js
+  - assets/wiki-search.js
 
 plugins:
   - search:

@@ -32,13 +32,13 @@
 | **迷你吉祥物菇菇** | 迷你菇菇宝贝、迷你蓝菇菇、迷你绿菇菇 | 签到版与合成版为同款外观，续期／交易限制请看各版本说明。[台服公告](https://maplestory.beanfun.com/bulletin?bid=84117) |
 
 
-??? note "韩服第 8 代与不可续命的限时磁铁宠"
+???+ note "韩服第 8 代与不可续命的限时磁铁宠"
     - **韩服第 8 代「쁘띠 블러드」**：已在韩服推出，三只韩文名为 **백야**、**설아**、**쁘띠 블러드**。[韩服第 8 代公告](https://maplestory.nexon.com/news/update/806)
       - 截至 **2026 年 12 月 3 日**，台服 V284 虽已上线宠物技能，但常态月光水晶机率表仍列 **第 7 代**。[台服常态月光水晶机率表](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8384)
       - **待核实**：台服第 8 代确切上线日期与正式繁体中文译名。
     - **限时磁铁宠（不可续命）**：上述 34 个外观仅计入正式发行套组；游戏另发放过 **喵宝、棉花糖皮卡啾、小泰里** 等到期无法用生命水续命的限时磁铁宠，不属于可长期养成的常规 P 宠。
 
-??? info "参考来源"
+???+ info "参考来源"
     - [台服道具资料库（TWMS 256）](https://maplestory.io/api/TWMS/256/item)
     - [台服第 6 代首发公告（bid=68938）](https://maplestory.beanfun.com/bulletin?bid=68938)
     - [台服常态月光水晶机率表](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8384)

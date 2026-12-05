@@ -24,10 +24,10 @@
 | **韩服・KEITEI** | **0:56** 起附中文字幕，边刷怪边示范「月光回归」如何连动触发「月光扩展」。 | [跳到 0:56](https://www.youtube.com/watch?v=-uQjIcCKiOE&t=56s) |
 
 
-??? note "GMS 进度：尚未确认同套技能上线"
+???+ note "GMS 进度：尚未确认同套技能上线"
     !!! warning "待核实（国际服状态）"
         国际服 GMS 的 [v.272 公告](https://www.nexon.com/maplestory/news/update/47132/v-272-maplayer-one-patch-notes) 中已有 Petite Luna 磁铁宠，但截至 2026 年 12 月 3 日**未查到「4 宠全图拾取／5 宠雅努斯续时」系统在 GMS 上线的公告或实测影片**。
 
-??? info "参考来源"
+???+ info "参考来源"
     - [台服 V284 官方说明](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
     - [韩服 Inven 五宠 30 级雅努斯实测原帖](https://www.inven.co.kr/board/maple/2304/47589)

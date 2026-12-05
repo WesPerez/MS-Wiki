@@ -1,0 +1,23 @@
+<div class="md-search wiki-content-search" role="search" aria-label="全站内容搜索" data-ms-content-search data-ms-base="{{ base_url }}">
+  <label class="md-search__overlay" for="__search" aria-label="关闭全站搜索"></label>
+  <div class="md-search__inner">
+    <form class="md-search__form" name="wiki-content-search" role="search">
+      <input type="search" class="md-search__input" placeholder="全站搜索（文字 / 数字）" aria-label="全站搜索所有正文" aria-controls="wiki-content-results" aria-describedby="wiki-content-status" autocomplete="off" spellcheck="false" data-ms-content-query>
+      <label class="md-search__icon md-icon" for="__search" aria-label="关闭搜索">
+        {% include ".icons/material/magnify.svg" %}
+        {% include ".icons/material/arrow-left.svg" %}
+      </label>
+      <nav class="md-search__options" aria-label="搜索操作">
+        <button type="reset" class="md-search__icon md-icon" title="清空搜索" aria-label="清空搜索">
+          {% include ".icons/material/close.svg" %}
+        </button>
+      </nav>
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0">
+        <p id="wiki-content-status" class="wiki-content-search__status" role="status" aria-live="polite">搜索所有正文，点击结果跳到对应段落</p>
+        <ol id="wiki-content-results" class="wiki-content-search__results"></ol>
+      </div>
+    </div>
+  </div>
+</div>

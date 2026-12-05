@@ -41,7 +41,7 @@
     - **4 枚宠物硬币** 的兑换数量系依 2025 年 12 月回归后的玩家纪录，尚缺 2026 年 11–12 月当期的游戏内兑换介面截图。
     - 2026 年 11 月底未见普通商城常驻直售宠物白金剪刀之公告，需于商城搜寻「宠物白金剪刀」或留意当期马车清单。
 
-??? info "参考来源"
+???+ info "参考来源"
     - [台服「宠物白金剪刀 常态回归」官方公告（2025/12/03）](https://maplestory.beanfun.com/bulletin?bid=77041)
     - [官方回归海报](https://tw.hicdn.beanfun.com/beanfun/WebImage/1764614868814.jpg)
     - [回归后 4 枚硬币确认（巴哈 B36–B37）](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1035078#Commendcontent_3866826)

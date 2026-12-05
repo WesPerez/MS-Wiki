@@ -46,7 +46,7 @@
     - **建议摆法**：左、中、右三个图内传送点各放一球，本体站底层中间补漏，传送点动线顺畅。
     - **实战数据**：台服影片战斗分析显示 **10:01／8,013 只**。[台服实战](https://www.youtube.com/watch?v=GXjbmtIN1TE&t=5s) · [击杀结算 0:55](https://www.youtube.com/watch?v=GXjbmtIN1TE&t=55s)
 
-??? info "四张地图：三球与本体示意图"
+???+ info "四张地图：三球与本体示意图"
     ![四张主力图的三球与本体分工](../assets/janus-map-placements.svg)
 
 ## 调整顺序

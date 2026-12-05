@@ -1,0 +1,24 @@
+{% import "partials/nav-item.html" as item with context %}
+<nav class="md-nav md-nav--primary" aria-label="{{ lang.t('nav') }}" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="{{ nav.homepage.url | url }}" class="md-nav__button md-logo" aria-label="{{ config.site_name }}">
+      {% include "partials/logo.html" %}
+    </a>
+    {{ config.site_name }}
+  </label>
+  {% if config.repo_url %}
+    <div class="md-nav__source">{% include "partials/source.html" %}</div>
+  {% endif %}
+  <div class="wiki-menu-search" data-ms-menu-search>
+    <label for="wiki-menu-query">菜单搜索</label>
+    <div class="wiki-menu-search__field">
+      <input id="wiki-menu-query" type="search" placeholder="定位菜单…" aria-label="搜索左侧菜单" aria-controls="wiki-menu-list" autocomplete="off" data-ms-menu-query>
+    </div>
+    <p class="wiki-menu-search__status" data-ms-menu-status role="status" aria-live="polite" hidden></p>
+  </div>
+  <ul id="wiki-menu-list" class="md-nav__list" data-md-scrollfix>
+    {% for nav_item in nav.items %}
+      {{ item.render(nav_item, "__nav_" ~ loop.index, 1) }}
+    {% endfor %}
+  </ul>
+</nav>

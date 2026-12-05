@@ -31,6 +31,11 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Verify menu filtering, full-text search and deep links (DOM only)
+        run: |
+          npm install --prefix "$RUNNER_TEMP/wiki-search-tests" --no-save --no-package-lock --ignore-scripts --no-audit --no-fund jsdom@26.1.0
+          NODE_PATH="$RUNNER_TEMP/wiki-search-tests/node_modules" node --test tests/search-core.test.cjs tests/search-dom.test.cjs
+
       - name: Strict MkDocs build (single build reused for Pages)
         run: mkdocs build --strict
 
@@ -38,6 +43,7 @@ jobs:
         run: |
           python3 - <<'EOF'
           from pathlib import Path
+          from html.parser import HTMLParser
           import xml.etree.ElementTree as ET
           import sys
 
@@ -63,6 +69,9 @@ jobs:
               "assets/luna-pet-flow.svg",
               "assets/janus-map-placements.svg",
               "assets/s4-frenzy-flow.svg",
+              "assets/search-core.js",
+              "assets/wiki-search.js",
+              "assets/wiki-search.css",
           ]
           missing = [p for p in required if not (site / p).is_file()]
           if missing:
@@ -79,6 +88,20 @@ jobs:
                   if bad in text:
                       print(f"Found placeholder {bad!r} in {html}")
                       sys.exit(1)
+          class SearchMarkup(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.menu = self.content = False
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == "details" and "open" not in attrs:
+                      raise ValueError("A content section is not open by default")
+                  self.menu |= "data-ms-menu-query" in attrs
+                  self.content |= "data-ms-content-query" in attrs
+          for page in ("index.html", "pets/luna-skills/index.html"):
+              markup = SearchMarkup()
+              markup.feed((site / page).read_text(encoding="utf-8"))
+              assert markup.menu and markup.content, f"Search inputs missing: {page}"
           # Public version receipt is emitted into the same artifact deployed below.
           import hashlib
           import json
