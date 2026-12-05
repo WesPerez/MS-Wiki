@@ -52,7 +52,7 @@
 .ms-grid{gap:.35rem .55rem}.ms-grid-three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .ms-profile{grid-template-columns:repeat(4,minmax(0,1fr))}.ms-tool input,.ms-tool select{padding:.25rem .3rem;min-height:1.65rem}
 .ms-workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(13rem,18rem);gap:.7rem;align-items:start}
-.ms-editor{min-width:0}.ms-results-rail{position:sticky;top:3.3rem;min-width:0;background:#172b3f;border:1px solid #54708a;border-radius:7px;padding:.55rem;max-height:calc(100vh - 4rem);overflow:auto}
+.ms-editor{min-width:0}.ms-results-rail{position:sticky;top:3.3rem;min-width:0;background:#172b3f;color:#edf4fc;border:1px solid #54708a;border-radius:7px;padding:.55rem;max-height:calc(100vh - 4rem);overflow:auto}
 .ms-results-rail .ms-scroll{font-size:.65rem}.ms-results-rail table{font-size:.64rem}.ms-results-rail td,.ms-results-rail th{padding:.25rem}.ms-result{padding:.5rem;margin:.4rem 0}.ms-gain{font-size:1.25rem}
 .ms-equipment{gap:.5rem}.ms-card{padding:.5rem}.ms-field small{font-size:.6rem}.ms-tool .ms-hint{font-size:.65rem}
 .ms-split{display:grid;gap:.4rem}.ms-split-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:.4rem;align-items:end}.ms-split-row button{min-height:1.65rem}
