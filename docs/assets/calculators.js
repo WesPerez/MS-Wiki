@@ -52,7 +52,7 @@
   function details(parent, title) {const d = document.createElement("details");d.open=true;d.append(element("summary",title));parent.append(d);return d;}
   function pasteBox(parent, mode, label, destination, selectors, onChange) {
     const box = element("div", undefined, "ms-paste");box.tabIndex=0;box.setAttribute("aria-label", label);
-    box.append(element("strong", label),element("span", "点击这里，按 Ctrl+V 粘贴截图。也可粘贴文字。"));
+    box.append(element("strong", label),element("span", "点击这里，按 Ctrl+V 粘贴游戏原始截图。先裁剪到一个面板／提示框，避免微信压缩小图；也可粘贴文字。"));
     const preview = document.createElement("img");preview.alt = `${label}预览`;preview.hidden=true;box.append(preview);
     const status = element("span", "等待粘贴", "ms-hint");status.setAttribute("role","status");box.append(status);
     const progress = document.createElement("progress");progress.max=1;progress.value=0;progress.hidden=true;box.append(progress);
@@ -78,7 +78,9 @@
           if(attempt!==token)return; progress.value=state.progress||0;status.textContent=`${state.status||"识别中"} ${Math.round((state.progress||0)*100)}%`;
         }});
         if(attempt!==token)return;
-        raw.value=result.text;apply();
+        raw.value=result.text;
+        if((result.confidence||0)<55){status.textContent=`OCR 置信度仅 ${Math.round(result.confidence||0)}%，未自动填入。请粘贴原始清晰截图，或校正原文后手动提取。`;return;}
+        apply();
         status.textContent+=` OCR 平均置信度 ${Math.round(result.confidence||0)}%，低置信度或未识别项目请手动填写。`;
       } catch(error) {if(attempt===token)status.textContent=`识别失败：${error.message}。可重试或粘贴文字、手动填写。`;}
       finally {if(attempt===token){progress.hidden=true;retry.disabled=false;}}
