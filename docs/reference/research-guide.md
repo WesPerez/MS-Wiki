@@ -47,7 +47,7 @@ open.api.nexon.com/maplestorytw/v1/character/item-equipment?ocid=...
 
 官方与社区冲突时，保留差异与待核实项；受阻页面不得只引用搜索摘要装作读过。优先找官方＋可读取数据／源码＋独立实测三类证据，来源不限于本页。
 
-截图资产保留作者标记并只引用必要范围；重要图中文字同步写入正文。数据 JSON供工具读取，Markdown保留搜索可命中的表与关键条件。OCR在浏览器本地运行，模型与第三方许可证见 `docs/assets/vendor/ocr/sources.json`。
+截图资产保留作者标记并只引用必要范围；重要图中文字同步写入正文。数据 JSON供工具读取，Markdown保留搜索可命中的表与关键条件。OCR在浏览器本地运行，模型与第三方许可证见 `docs/assets/vendor/paddle/sources.json`。
 
 
 ## 普通练级怪枚举与截图维护

@@ -127,3 +127,9 @@ test('TMS gear totals, potentials, attack type and unsafe OCR records',()=>{
   assert.deepEqual(C.parseText('NORMAL MONSTER DAMAGE : 50%\nIGNORE ENEMY DEFENSE : 95%','profile').values,{normal:50,ied:95});
   assert.deepEqual(C.parseText('屬性攻擊力 39122246 傷害 115.25%\n最終傷害 100.70% Boss怪物傷害 267.50%','profile').values,{damage:115.25,final:100.7,boss:267.5});
 });
+
+test('short OCR labels preserve applied totals without inventing missing fields',()=>{
+ assert.deepEqual(C.parseBreakdown('[套用中的數值]\n基本值:2060 ABILITY\n%值:99%','attack').values,{base:2060,pct:99});
+ assert.deepEqual(C.parseBreakdown('[套用中的数值]\n基本数值:4731\n%值:185%\n%未套用值:27940\n[基本值]\n基本:1463').values,{base:4731,pct:185,fixed:27940});
+ for(const total of [41203,44090])assert.throws(()=>C.validateBreakdown({total,base:4731,pct:185,fixed:27940}),/无法还原/);
+});

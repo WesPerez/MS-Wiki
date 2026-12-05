@@ -6,10 +6,10 @@
 
 ## 使用顺序
 
-1. 点 **填写自己的角色**，再点 **粘贴角色面板**。Ctrl+V 后可以在预览图内拖动框选；OCR 原文与字段均可改，确认后填回。图片只在本机浏览器处理。
+1. 点 **填写自己的角色**，再点 **粘贴角色面板**。Ctrl+V 后自动识别并滚动到待确认草稿，核对后点底部固定的确认按钮填回。也可以在预览图内拖动框选重识别，或修改识别原文后点“从文字提取并填入”。图片只在本机浏览器处理。
 2. 在游戏把鼠标分别移到主属性、副属性、攻击／魔攻，使用三个 **粘贴明细** 入口。只取 **「套用中的数值」** 的基本数值、% 数值、% 未套用数值；下方技能、装备、联盟等来源不能再加一次。
 3. 当前面板合计使用游戏实际显示值。若提示没有某一项，确认它确实未套用后填 0；**缺字不等于零**。每次导入角色面板都会清除旧拆分，三项明细补齐并与合计相符后才计算。更改主／副属性或攻击类型，也需重录对应数值。
-4. 切到 **装备比较**，分别粘贴旧、新装备。取括号前的总值，再合并潜能和附潜；右侧套装栏应裁掉。检测到套装栏会提示重新框选。装备草稿需逐项核对后确认。
+4. 切到 **装备比较**，分别粘贴旧、新装备。取括号前的总值，再合并潜能和附潜；自动分离右侧 SET 套装栏；若边界不清，请框选单件属性再识别。装备草稿需逐项核对，空白项确认确实没有后再导入。
 5. 在 **目标与技能** 设置怪物防御率、未计入面板的技能独立无视，以及该技能是否必爆。结果随输入更新；右侧可打开各属性的单项收益。角色模板可保存在当前浏览器。
 
 截图请保持同一套 Buff、Link、联盟、萌兽、宠物与技能预设。当前面板必须包含旧装备。**全属性%只填全属性栏**；如果装备平全属已经分别算入平主／副属，不要再填平全属。
@@ -22,10 +22,13 @@
 
 ### 识图的实际边界
 
-已用台服角色面板、主属性／攻击提示照片及四张装备拍屏测试。角色面板采用分区识别，样本原图和裁剪图均提取了13项，包括无视防御率；识别结果仍需核对。**裁剪后的两张明细可以提取上述数值；装备拍屏仍会漏字、漏百分比或误读数字，需要人工修正**，不能承诺粘贴即可准确完成换装。重复读取一致率和平均 OCR 置信度都不代表每个字段正确。
+采用官方 PaddleOCR 浏览器版，在本机按文字坐标分栏和逐行复核。首次使用需下载约 68 MB 识别组件，之后可复用浏览器缓存。已逐张验证 9 张原图：3 张角色面板、2 张悬浮提示、4 张装备拍屏；角色面板的 13 项数值、装备总值与潜能／附潜、提示汇总值均与原图核对，并验收草稿确认后的实际回填。样本通过不代表任意分辨率或照片都能正确识别，仍应核对草稿。
+
+攻击提示样本没有固定值行，工具保留空白；主属性提示没有面板合计，需要已有角色合计或手填。同一组样本没有副属性明细，因此不会宣称仅凭这些图片即可完成真实角色整套换装计算。
 
 - 识别先生成草稿，确认后才覆盖角色／装备；空缺项和报警项请对照原图。
-- 总值与括号分项不一致、伤害行缺少%时跳过并提示；仍不能检测全部误读。
+- 图像提取括号前的总值，潜能／附潜另计；文字手填仍检查括号分项。装备百分比缺失时不强猜，角色面板按明确字段使用固定单位；数值无法读清时保留空白。
+- 不用整图置信度决定是否填入；旧草稿不会混入失败的新识别。角色或属性类型变更后，需要重新核对对应明细。
 - 物攻／魔攻依当前选择过滤。例如物理职业不会把附潜魔攻10%算成物攻10%。
 - 灵魂武器成长、充能与附加词条先单独核对是否已计入面板及生效条件，工具不自动合并灵魂段；套装、幸运道具、创世技能、冷却帽等不会只靠图片自动推断。
 - 换装引起的额外套装／Buff变化，可合并到旧、新装备对应字段。独立无视／终伤用逗号分隔来源；物品上的战斗力提升量不是原始属性。
@@ -76,5 +79,7 @@
     - [Grandis Library 属性释义（页面标注 GMS269）](https://grandislibrary.com/content/stat-terms)：伤害加算、无视相乘、爆击基础区间。
     - [MathBro 极限属性源码，固定提交](https://github.com/brendonmay/brendonmay.github.io/blob/56b6cabd66bc1ca25b8feeba64c8a3d1837de47e/hyperCalculator/main.js#L275) · [WSE 源码](https://github.com/brendonmay/brendonmay.github.io/blob/56b6cabd66bc1ca25b8feeba64c8a3d1837de47e/wseCalculator/main.js#L535)：职业公式、防御与来源拆除。
     - [独立伤害模型交叉核验](https://github.com/ottojaa/maplestory-calculators/blob/d8e2d1bc45ac67d9e2cb84b6866af64aa60e522d/damage_model.py)。
+    - [PaddleOCR 官方浏览器部署](https://paddlepaddle.github.io/PaddleOCR/latest/en/version3.x/inference_deployment/cross_platform/browser.html) · [PP-OCRv5 文字识别](https://paddlepaddle.github.io/PaddleOCR/latest/en/version3.x/module_usage/text_recognition.html)：浏览器 Worker、WASM 与繁中支持；本站固定 SDK 0.4.2 和 PP-OCRv5 mobile 模型。
+    - [Tesseract 图像质量建议](https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html) · [eSearch-OCR](https://github.com/xushengfeng/eSearch-OCR)：裁切、缩放、版面分析和成熟截图工具的本地识别方案参考。
     - [浏览器端截图识别参考项目](https://github.com/SomethinggMax/maple-autofill/blob/7151c676bad797fa6ff63062dd9966d966373512/README.md)：说明为什么一张面板不足以识别完整基础／百分比／固定值。
     - [TMS API SDK 路径参考（第三方）](https://github.com/SpiralMoon/maplestory.openapi/blob/984322b61820fc73c042cffe0bfa30b6020763ec/js/src/maplestory/api/tms/mapleStoryApi.ts#L84)：`/maplestorytw/v1/id`、`character/stat`、`character/item-equipment`；以 Nexon 官方文档为准。

@@ -1,0 +1,104 @@
+{
+  "sdk": "@paddleocr/paddleocr-js@0.4.2",
+  "upstreamCommit": "e5046169b225bcdfbe25d45b4e809ff0f1a69c2c",
+  "runtime": "onnxruntime-web@1.24.3",
+  "models": "PP-OCRv5_mobile_det + PP-OCRv5_mobile_rec",
+  "files": [
+    {
+      "file": "assets/worker-entry-C9UNuyOJ.js",
+      "source": "npm:@paddleocr/paddleocr-js@0.4.2/dist/assets/worker-entry-C9UNuyOJ.js",
+      "bytes": 11341486,
+      "sha256": "477db3f009c118823a5f9ebe15f1e96c1c464165715ba28a9884290f61addf52"
+    },
+    {
+      "file": "chunk-ZWRDP37E.js",
+      "source": "See README.md and scripts/vendor-paddle.mjs",
+      "bytes": 800,
+      "sha256": "6290d9f63097074876503fa52e1d48e282692f2b211a7dfd95122f7b96163db0"
+    },
+    {
+      "file": "LICENSE-clipper.txt",
+      "source": "See README.md and scripts/vendor-paddle.mjs",
+      "bytes": 1338,
+      "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+    },
+    {
+      "file": "LICENSE-js-yaml.txt",
+      "source": "See README.md and scripts/vendor-paddle.mjs",
+      "bytes": 1084,
+      "sha256": "a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550"
+    },
+    {
+      "file": "LICENSE-jsbn.txt",
+      "source": "See README.md and scripts/vendor-paddle.mjs",
+      "bytes": 1544,
+      "sha256": "e0e396530fd1624126e9a7e0df94811e4062e03baeccb07bc33c934b0fd93a85"
+    },
+    {
+      "file": "LICENSE-onnxruntime.txt",
+      "source": "See README.md and scripts/vendor-paddle.mjs",
+      "bytes": 1095,
+      "sha256": "65d9a2993d7f715bccf2348719a13f80dcba1105c21110af8ec844e776bfc8ae"
+    },
+    {
+      "file": "LICENSE-opencv.txt",
+      "source": "See README.md and scripts/vendor-paddle.mjs",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "file": "LICENSE-paddleocr.txt",
+      "source": "See README.md and scripts/vendor-paddle.mjs",
+      "bytes": 11376,
+      "sha256": "3840c5c0c61c294264d2dd77b8777be6ddd90121ef4e0e64abcd22edea581d6e"
+    },
+    {
+      "file": "ort-wasm-simd-threaded.jsep.mjs",
+      "source": "npm:onnxruntime-web@1.24.3/dist/ort-wasm-simd-threaded.jsep.mjs",
+      "bytes": 46595,
+      "sha256": "9a99acd12acc495184c9ea4d458ac9424f8180aacfbc7b8371ed64f9351e4a81"
+    },
+    {
+      "file": "ort-wasm-simd-threaded.jsep.wasm",
+      "source": "npm:onnxruntime-web@1.24.3/dist/ort-wasm-simd-threaded.jsep.wasm",
+      "bytes": 25014754,
+      "sha256": "2e0a3d0e3f6b7c13ecfaba38c13691fd19c9ed470e72f9d7d8416ca59ab6dbcd"
+    },
+    {
+      "file": "ort.bundle.min-JSMLOKRD.js",
+      "source": "See README.md and scripts/vendor-paddle.mjs",
+      "bytes": 400317,
+      "sha256": "f3054b9eb889c1f027b0633b935eb8a808d5b4782167b8616979630586f465a1"
+    },
+    {
+      "file": "ort.bundle.min-JSMLOKRD.js.LEGAL.txt",
+      "source": "See README.md and scripts/vendor-paddle.mjs",
+      "bytes": 2460,
+      "sha256": "ede75e86f56747f749c16c4978682f23fa20bf6b13f7e1c07373774740d8d12f"
+    },
+    {
+      "file": "paddleocr.js",
+      "source": "See README.md and scripts/vendor-paddle.mjs",
+      "bytes": 10481085,
+      "sha256": "5612bf8b28ea39962bd8c83d5d6df08a1df0992d4fd02e48fc7a34ffedef7a0d"
+    },
+    {
+      "file": "paddleocr.js.LEGAL.txt",
+      "source": "See README.md and scripts/vendor-paddle.mjs",
+      "bytes": 126,
+      "sha256": "44f616ad926d05a401bd8cb37482b93986e16a489d86989a0470f41e2669777c"
+    },
+    {
+      "file": "PP-OCRv5_mobile_det.tar",
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_mobile_det_onnx_infer.tar",
+      "bytes": 4843520,
+      "sha256": "781056046c9ed77a15c94681605db6a0f62317c2e9cce6931c71da2478d4bc30"
+    },
+    {
+      "file": "PP-OCRv5_mobile_rec.tar",
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/official_inference_model/paddle3.0.0/PP-OCRv5_mobile_rec_onnx_infer.tar",
+      "bytes": 16701440,
+      "sha256": "f7e792bc836f36e7ef895ad47c426d75b0b75b1650caa6d63fe9418441ffba8c"
+    }
+  ]
+}

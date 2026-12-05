@@ -159,21 +159,21 @@
     if (!["main", "sub", "attack"].includes(kind)) throw new Error("请选择主属性、副属性或攻击明细");
     const values={}, warnings=[];
     const labels={
-      fixed: /%\s*(?:VALUE|数值|數值)?\s*(?:NOT APPLIED|未套用|未应用|未應用)|(?:未套用|未应用|未應用).*?(?:%|百分比)|不(?:受|套用|适用|適用|吃).*?(?:百分比|%|增加)|(?:不受百分比影响|不套用百分比|不套用能力值%|百分比未套用|未套用百分比|固定增加|固定值|固定属性|固定屬性|非百分比)|UNAFFECTED BY|NOT AFFECTED BY|FLAT INCREASE/i,
-      pct: /%\s*(?:VALUE|数值|數值)|百分比(?:增加|加成|总和|總和)?|(?:能力值|属性|屬性|攻[擊击]力|魔攻|物攻)\s*%|(?:增加|提高|提升)\s*(?:率|比例)|PERCENTAGE/i,
+      fixed: /%\s*(?:VALUE|数值|數值|值)?\s*(?:NOT APPLIED|未套用|未应用|未應用)|(?:未套用|未应用|未應用).*?(?:%|百分比)|(?:未套用|未应用|未應用)(?:数值|數值|值)|不(?:受|套用|适用|適用|吃).*?(?:百分比|%|增加)|(?:不受百分比影响|不套用百分比|不套用能力值%|百分比未套用|未套用百分比|固定增加|固定值|固定属性|固定屬性|非百分比)|UNAFFECTED BY|NOT AFFECTED BY|FLAT INCREASE/i,
+      pct: /%\s*(?:VALUE|数值|數值|值)|百分比(?:增加|加成|总和|總和)?|(?:能力值|属性|屬性|攻[擊击]力|魔攻|物攻)\s*%|(?:增加|提高|提升)\s*(?:率|比例)|PERCENTAGE/i,
       base: /基本(?:能力值|数值|數值|属性|屬性|攻[擊击]力)?|基[础礎](?:值|能力值|属性|屬性|攻[擊击]力)?|受%影响的基础值|BASE(?: VALUE)?/i,
       total: /合[计計]|[总總](?:和|值|属性|屬性|攻[擊击]力|能力值)|最[终終](?:值|能力值|属性|屬性|攻[擊击]力)|TOTAL/i
     };
     let textLines=String(text).normalize("NFKC").replace(/[,，](?=\d{3}(?:\D|$))/g,"").split(/\r?\n/);
     const compact=line=>line.replace(/\s+/g,"");
-    const applied=textLines.findIndex(line=>/套用(?:中的?)?(?:数值|數值)|应用(?:的?)?数值|應用(?:的?)?數值|APPLIEDVALUE/i.test(compact(line)));
+    const applied=textLines.findIndex(line=>/套用(?:中的?)?(?:数值|數值|值)|应用(?:的?)?数值|應用(?:的?)?數值|APPLIEDVALUE/i.test(compact(line)));
     if(applied>=0){textLines=textLines.slice(applied+1);const end=textLines.findIndex(line=>/^[\[【(]?(?:基本(?:数值|數值|值)|BASEVALUE|%(?:VALUE|数值|數值|未套用數值|未套用数值))[\]】)]?$/i.test(compact(line)));if(end>=0)textLines=textLines.slice(0,end);}
     for(const sourceLine of textLines){
       const line=compact(sourceLine);
       if(/增加量|戰鬥力|战斗力|COMBATPOWER/i.test(line))continue;
       if(applied>=0 && line.startsWith("%")){
         const number=line.match(/[:：]\+?(-?\d+(?:\.\d+)?)(%?)$/)||line.match(/(?:VALUE|数值|數值|APPLIED)(-?\d+(?:\.\d+)?)(%?)$/i);
-        if(number){const key=number[2]==="%"?"pct":"fixed";if(key in values)warnings.push(`明细中有重复${key}，请核对后手动填写`);else values[key]=Number(number[1]);if(!/(?:VALUE|数值|數值)/i.test(line))warnings.push("百分比标签不清晰，按汇总行格式提取，请核对");}
+        if(number){const key=number[2]==="%"?"pct":"fixed";if(key in values)warnings.push(`明细中有重复${key}，请核对后手动填写`);else values[key]=Number(number[1]);if(!/(?:VALUE|数值|數值|值)/i.test(line))warnings.push("百分比标签不清晰，按汇总行格式提取，请核对");}
         continue;
       }
       const entry=Object.entries(labels).find(([,re])=>re.test(sourceLine)||re.test(line));
@@ -212,5 +212,5 @@
     const meso = p.kills * p.baseMeso * p.bagRate / 100 * p.pickup / 100 * p.mesoMultiplier;
     return {exp, meso, expPerHour: exp / p.hours, mesoPerHour: meso / p.hours};
   }
-  return {lines, replaceIed, replaceFinal, emptyEquipment, replace, factors, index, compare, parseText, parseBreakdown, validateBreakdown, farm, bossGroup, bossOrder};
+  return {version:"20261206-paddle1", lines, replaceIed, replaceFinal, emptyEquipment, replace, factors, index, compare, parseText, parseBreakdown, validateBreakdown, farm, bossGroup, bossOrder};
 });

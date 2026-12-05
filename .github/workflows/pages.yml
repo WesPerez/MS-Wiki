@@ -32,7 +32,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Verify damage formulas and versioned data
-        run: node --test tests/calculator-core.test.cjs
+        run: node --test tests/calculator-core.test.cjs tests/screenshot-ocr.test.cjs
 
       - name: Verify menu filtering, full-text search and deep links (DOM only)
         run: |
@@ -80,7 +80,10 @@ jobs:
               "assets/screenshot-ocr.js",
               "assets/data/levels.json",
               "assets/data/bosses.json",
-              "assets/vendor/ocr/chi_tra.traineddata",
+              "assets/vendor/paddle/paddleocr.js",
+              "assets/vendor/paddle/PP-OCRv5_mobile_det.tar",
+              "assets/vendor/paddle/PP-OCRv5_mobile_rec.tar",
+              "assets/vendor/paddle/ort-wasm-simd-threaded.jsep.wasm",
               "assets/luna-pet-flow.svg",
               "assets/janus-map-placements.svg",
               "assets/s4-frenzy-flow.svg",

@@ -8,7 +8,7 @@ const bundle=process.env.MS_WIKI_NODE_MODULES;
 const requireBundle=bundle?createRequire(path.join(bundle,'__mswiki__.cjs')):require;
 const {chromium}=requireBundle('playwright');
 const root=path.resolve(__dirname,'../docs');
-const mime={'.js':'text/javascript','.css':'text/css','.json':'application/json','.wasm':'application/wasm','.png':'image/png'};
+const mime={'.mjs':'text/javascript','.js':'text/javascript','.css':'text/css','.json':'application/json','.wasm':'application/wasm','.png':'image/png'};
 const server=http.createServer(async(req,res)=>{
   try{
     if(req.url==='/fixture'){
@@ -40,11 +40,11 @@ const server=http.createServer(async(req,res)=>{
     await next.getByRole('button',{name:'粘贴截图 ›'}).click();
     const gear=page.getByRole('dialog',{name:'准备替换的装备识图'});
     await gear.locator('textarea').fill('BOSS傷害 : +30%');await gear.getByRole('button',{name:'从文字提取并填入'}).click();
-    await gear.getByRole('button',{name:'确认替换这件装备'}).click();assert.equal(await next.locator('[data-field="boss"]').inputValue(),'30');
+    await gear.locator('.ms-import-approval input').check();await gear.getByRole('button',{name:'确认替换这件装备'}).click();assert.equal(await next.locator('[data-field="boss"]').inputValue(),'30');
     await next.getByRole('button',{name:'粘贴截图 ›'}).click();await gear.locator('textarea').fill('DEX : +100');await gear.getByRole('button',{name:'从文字提取并填入'}).click();
-    assert.equal(await gear.locator('[data-field="boss"]').inputValue(),'0');
+    assert.equal(await gear.locator('[data-field="boss"]').inputValue(),'');
     await gear.locator('textarea').fill('攻擊力 +41\nSET\n2套裝效果\n攻擊力 +20');await gear.getByRole('button',{name:'从文字提取并填入'}).click();
-    assert.match(await gear.locator('.ms-paste [role="status"]').textContent(),/套装面板/);assert.equal(await gear.locator('[data-field="main"]').inputValue(),'0');
+    assert.match(await gear.locator('.ms-paste [role="status"]').textContent(),/套装面板/);assert.equal(await gear.locator('[data-field="main"]').inputValue(),'');
     await gear.getByRole('button',{name:'关闭 ×'}).click();
     await farm.getByRole('button',{name:'选择怪物 ›'}).click();const picker=page.getByRole('dialog',{name:'选择练级怪物'});
     await picker.locator('[data-field="query"]').fill('8645123');assert.equal(await picker.locator('.ms-monster-row').count(),1);
@@ -69,14 +69,14 @@ const server=http.createServer(async(req,res)=>{
       else{const canvas=document.createElement('canvas');canvas.width=900;canvas.height=330;const c=canvas.getContext('2d');c.fillStyle='#15263b';c.fillRect(0,0,900,330);c.fillStyle='#fff';c.font='bold 34px Microsoft JhengHei';['[套用中的數值]','基本數值 : 4731','% 數值 : 185%','% 未套用數值 : 27940'].forEach((t,i)=>c.fillText(t,25,55+i*70));blob=await new Promise(r=>canvas.toBlob(r));}
       const dt=new DataTransfer();dt.items.add(new File([blob],'stat.png',{type:blob.type}));document.querySelector('[aria-label="主属性悬浮明细"] .ms-paste').dispatchEvent(new ClipboardEvent('paste',{clipboardData:dt,bubbles:true,cancelable:true}));
     },{data:photo?.toString('base64')});
-    await page.waitForFunction(()=>/置信度|识别失败/.test(document.querySelector('[aria-label="主属性悬浮明细"] .ms-paste [role="status"]').textContent),null,{timeout:120000});
+    await page.waitForFunction(()=>/已提取|识别失败|未找到/.test(document.querySelector('[aria-label="主属性悬浮明细"] .ms-paste [role="status"]').textContent),null,{timeout:120000});
     if(photo){
-      const img=detail.locator('.ms-paste img');const rect=await img.boundingBox();
+      const img=detail.locator('.ms-paste img');await img.scrollIntoViewIfNeeded();const rect=await img.boundingBox();
       // Actual drag selection, original photo 1280x1700; only the applied block.
       await page.mouse.move(rect.x+rect.width*316/1280,rect.y+rect.height*715/1700);await page.mouse.down();
       await page.mouse.move(rect.x+rect.width*966/1280,rect.y+rect.height*917/1700,{steps:10});await page.mouse.up();
       await detail.getByRole('button',{name:'识别框选区域'}).click();
-      await page.waitForFunction(()=>/置信度|识别失败/.test(document.querySelector('[aria-label="主属性悬浮明细"] .ms-paste [role="status"]').textContent),null,{timeout:120000});
+      await page.waitForFunction(()=>/已提取|识别失败|未找到/.test(document.querySelector('[aria-label="主属性悬浮明细"] .ms-paste [role="status"]').textContent),null,{timeout:120000});
     }
     console.log('OCR:',await detail.locator('.ms-paste [role="status"]').textContent());console.log('OCR raw:',await detail.locator('textarea').inputValue());
     await detail.getByRole('button',{name:'从文字提取并填入'}).click();
