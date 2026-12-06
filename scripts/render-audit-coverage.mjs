@@ -24,6 +24,7 @@ const pages={
  'grinding/maps-285-plus.md':['选图与摆球','海外怪数、坐标和编辑建议明确限定；V284现行逐图配置未取得'],
  'combat/bosses.md':['90个难度','2026社区逐格记录与官方改动核对；不再显示旧基准乘近似降幅为现版HP'],
  'combat/items.md':['图标与说明','名称／说明／属性／图片来源分别记录；新简称按原图识别，旧属性不批量升级版本'],
+ 'combat/consumables.md':['攻魔／经验消耗品及冲突','12/7补核134项：经济与战斗秘药分组、VIP追加经验排除、公会药停用、便当数值与每日限制；旧食品配对、完整灵药台服属性及部分现行获取仍有缺口'],
  'cash-shop/mileage.md':['里程商品','区分标价、支付资格与货架日期；年底完整货架尚缺'],
  'cash-shop/death-and-wheel.md':['死亡／纺车','规则实施年份、2026玩家操作与第三方文案分开；纺车特殊功能仍缺证据'],
  'events/challenger-s4.md':['挑战服任务与交易','等级／BOSS积分、连接内潜规则与本期官方对照；交易边界未实测'],
@@ -41,7 +42,7 @@ await writeFile(new URL('docs/assets/data/audit-coverage.json',root),JSON.string
 const current=bosses.rows.filter(b=>b.currentCommunitySource).length,hp=bosses.rows.filter(b=>b.currentCommunityHp).length,rewards=bosses.rows.reduce((n,b)=>n+(b.currentCommunityRewards||[]).length,0);
 let page=`# 资料核查记录
 
-**核查基准：台服PC V284.2，2026-12-06。** 已按下列范围重新审查来源、版本和冲突，并修正得到证据支持的结论。**这不表示每个字段都已取得现行台服原始资料。** 剩余缺口在原页和[待核实清单](pending-verification.md)同步列出。
+**核查基准：台服PC V284.2，2026-12-06；消耗品、电浆与S4补核于12-07。** 已按下列范围重新审查来源、版本和冲突，并修正得到证据支持的结论。**这不表示每个字段都已取得现行台服原始资料。** 剩余缺口在原页和[待核实清单](pending-verification.md)同步列出。
 
 ## 数据覆盖
 

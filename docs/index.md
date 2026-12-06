@@ -17,12 +17,13 @@
 | **宠物系统** | [登记与共享](pets/luna-skills.md) · [P 宠图鉴](pets/generations.md) · [续命与剪刀](pets/lifewater-scissors.md) |
 | **练级刷图** | [经验与枫币](grinding/exp-meso.md) · [260+ 怪物](grinding/monsters-260-plus.md) · [285+ 地图](grinding/maps-285-plus.md) · [五宠实测](pets/grinding-videos.md) · [空打重置](character/afk-attack-reset.md) |
 | **商城消费** | [里程购物](cash-shop/mileage.md) |
-| **战斗生存** | [BOSS 难度／血量／奖励](combat/bosses.md) · [死亡与复活](cash-shop/death-and-wheel.md) |
+| **战斗生存** | [BOSS 难度／血量／奖励](combat/bosses.md) · [药水与增益](combat/consumables.md) · [道具图鉴](combat/items.md) · [死亡与复活](cash-shop/death-and-wheel.md) |
 | **限时活动** | [S4 挑战服](events/challenger-s4.md) · [S4 升到 280](events/leveling-280.md) · [S4 装备规划](events/challenger-s4-equipment.md) |
 | **资料维护** | [检索与来源指引](reference/research-guide.md) · [待核实](reference/pending-verification.md) |
 
 ## 常用问题
 
+- **攻击药、经验药哪些能一起吃？** 倍券、公园金药、VIP经验15%、经验秘药与一种追加经验效果可组成练级药单；追加券与追加天气择一，公会祝福已停用。详见[药水与增益](combat/consumables.md)。
 - **本期怎么快速到 280？** 先参加 MAX 与冲刺班，260 级指定 BEYOND，再做六转和雅努斯支援；每天、每周与领奖步骤见 [S4 升到 280](events/leveling-280.md)。
 - **电浆升级会清掉旧心脏的卷吗？** 合资格心脏的卷轴强化、星力阶段与潜能均继承；基础属性、材料与本期获取见 [电浆之心](gear/plasma-heart.md)。
 - **P 宠登记会不会锁交易？** 登记不可撤销，每只登记宠物都不能再用宠物神奇剪刀；仅放入共享栏位不需登记。[登记规则](pets/luna-skills.md)
