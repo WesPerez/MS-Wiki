@@ -9,7 +9,7 @@ const unit=n=>n>=1e12?`${Number((n/1e12).toPrecision(3))} 兆`:n>=1e8?`${Number(
 const levels=await read("docs/assets/data/levels.json");
 const counts=levels.coverage.nameCounts;
 const evidenceLabel=kind=>({'historical-TMS-community':'台服社区历史资料','historical-TMS-client':'旧台服客户端'}[kind]||kind);
-const nameLabel=m=>m.nameStatus==='provisional-zh'?'〔台服名称待核实〕':m.nameStatus==='TMS-community-correlated'?'〔台服社区名〕':'〔旧台服同ID名〕';
+const nameLabel=m=>m.currentEvidence?'〔TMS284基础字段对照〕':m.nameStatus==='provisional-zh'?'〔台服名称待核实〕':m.nameStatus==='TMS-community-correlated'?'〔台服社区名〕':'〔旧台服同ID名〕';
 let monsters=`# 260+ 怪物
 
 适用：台服选图参考 · 名称核对 ${levels.nameCheckedAt||levels.verifiedAt}，数值快照 ${levels.verifiedAt}。数值为 **GMS270 海外快照**，不是台服 V284 官方现行表。已枚举 ${levels.monsters.length} 种普通练级怪、${levels.coverage.mapCount} 张关联地图；包含格兰蒂斯${levels.coverage.grandisSpecies}种与利曼${levels.coverage.liminaSpecies}种。
@@ -19,6 +19,10 @@ let monsters=`# 260+ 怪物
 <div data-ms-tool="monsters"></div>
 
 在[经验与枫币计算器](exp-meso.md)点“选择怪物”，可同时填入基础经验与平均每袋金币。这里的金币是海外公式估算：**每袋6L～9L，均值7.5L；基础60%掉袋时，每只怪期望4.5L**，不代表每只保证掉该金额。未含枫币加成、等级差与漏捡。完整逐级表见[每级金币参考](exp-meso.md#每级基础金币参考)。
+
+## 当前交叉核查
+
+2026-12-06已逐字段核对 ${levels.currentAudit.clientCorroboratedMonsters} 种怪物的TMS284第三方页面，HP／EXP与原记录一致。仅认证实际读取的基础字段；页面掉落仍来自旧表，地图配置不在本次确认范围。
 
 ## 范围与台服名称
 
@@ -33,7 +37,7 @@ let monsters=`# 260+ 怪物
 `;
 for(const region of [...new Set(levels.monsters.map(m=>m.region))]){
   monsters+=`### ${region}\n\n| 等级／怪物 | HP | 基础经验 | 基础每袋枫币：范围／均值 |\n|---|---:|---:|---:|\n`;
-  for(const m of levels.monsters.filter(m=>m.region===region))monsters+=`| Lv.${m.level} [${m.name}](https://maplestory.io/api/GMS/270/mob/${m.id})${nameLabel(m)} | ${fmt(m.hp)} | ${fmt(m.exp)} | ${fmt(m.baseMesoMin)}～${fmt(m.baseMesoMax)}／${fmt(m.baseMesoAverage)} |\n`;
+  for(const m of levels.monsters.filter(m=>m.region===region))monsters+=`| Lv.${m.level} [${m.name}](${m.currentEvidence?.source||`https://maplestory.io/api/GMS/270/mob/${m.id}`})${nameLabel(m)} | ${fmt(m.hp)} | ${fmt(m.exp)} | ${fmt(m.baseMesoMin)}～${fmt(m.baseMesoMax)}／${fmt(m.baseMesoAverage)} |\n`;
   monsters+="\n";
   monsters+=`???+ note "${region}地图、检索名与名称依据"\n`;
   for(const m of levels.monsters.filter(m=>m.region===region)){
@@ -79,64 +83,58 @@ await writeFile(expPath,expOutput);
 const bosses=await read("docs/assets/data/bosses.json");
 let doc=`# BOSS 图鉴
 
-适用：台服电脑版 · V284 · ${bosses.checkedAt} 核验。按难度列主要奖励和血量口径；可搜索 BOSS、难度、道具。
+**台服 V284.2 · 核查日期 ${bosses.checkedAt}。** 当前表优先采用 2026 年台服社区整理，并逐项对照官方改动。图标支持悬停查看、点击固定说明。
 
 ## 先看结论
 
-- **V284 大量 BOSS 降血并改为20分钟限时。** 下列“约”是历史基准乘官方近似降幅；没有当前客户端精确值的条目显示待核实，旧值只作参考。
-- “进度分”取 S4 官方单人任务点数，作为由低到高的阶段参考。同分不分绝对先后，职业、机制、装备、AUT和组队会改变实际难度。没有S4分数的每日／新王单独列出。
-- 奖励已补入原资料的消耗品、名誉、药水、卷轴和箱子分类。**尚无完整现行逐难度官方清单**；2024记录与海外资料保留标记，个人／共享、直掉／兑换及概率不得混同。带「系列」的图标是来源使用的代表部件。
-- 图标可悬停查看、点击固定详情，显示说明、基础属性与限制；[道具图鉴](items.md)可按名称查找。追加经验值50%券是经验加成，不是 BUFF 持续时间加成。
-- 简单西格诺斯已删除；困难希拉、混沌粉豆、普通西格诺斯调整为每日王。结晶新价自2026-12-03起，黑魔法师延至2027-01-01。
-- **培罗德列为历史、现行状态未核实**，从默认现行查询中排除；旧台服客户端写「培羅德」，另保留培洛德／裴洛德／贝洛德／Gollux检索别名。未找到直接移除公告，不能宣称已核实停开日期。**贝萝娜有12/31相关击破活动预告**，与培罗德为不同首领。
+- **血量标为“社区参考”**：数值取自今年维护的台服表，记录分页与单元格；不把旧血量乘官方近似降幅当成精确现版 HP。回血、护盾、召唤物与共享血量另看口径。
+- **奖励分三类**：官方明确的本难度奖励、2026 社区记录、尚未分配难度的公告战利品。社区表并非官方完整掉落表，未列出不代表绝不掉落；概率和个人／共享归属不作推定。
+- S4 分数是官方单人任务分，用于进度参考；同分不代表职业和组队条件下难度完全相同。
+- 简单西格诺斯已删除；困难希拉、混沌粉豆、普通西格诺斯改为每日。结晶新价自2026-12-03起，黑魔法师延至2027-01-01，下面保留生效日期。
+- 梅琳属于本期S4。贝萝娜有12/31击破活动预告；培罗德在今年社区表列为已删除，凯伊为S3赛季记录，均不混入默认当前查询。
 
 ## 查询
 
 <div data-ms-tool="bosses"></div>
 
-## 新版方块奖励
+## 新版消耗品
 
-<div data-ms-items="记忆白银方块|记忆黄金方块|记忆青铜附加方块"></div>
+<div data-ms-items="记忆白银方块|记忆黄金方块|记忆青铜附加方块|玲珑月光药水|追加经验值50%券"></div>
 
-[台服官方改版](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)确认新增银色、黄金及铜附加方块，并将BOSS可疑附加方块奖励改为记忆青铜附加方块。使用记忆强化道具后，装备锁定交易30天；详细限制点图标查看。
+[2026台服官方系统改善](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)将BOSS可疑附加方块改为记忆青铜附加方块；记忆强化道具会使装备30天不可交易。新版数量取自当前社区表的对应难度，未沿用2024旧方块数量。
 
-[2026年台服玩家掉落实录](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037604)列出记忆白银／黄金／青铜附加方块，图片采用该文真实库存裁图。逐难度种类和数量尚未核全，**不能把2024年的可疑方块数量直接替换为新方块数量**。另有[低阶王不再掉可疑主潜方块的玩家记录](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037414)，本页不把旧主潜方块列为现行奖励。
+同一公告确认终极受选的赛莲、监视者卡洛斯、咖凌、最初的敌对者可获得玲珑月光药水；封印箱不再产出。追加经验值50%券是经验加成。
 
 ## 数值与奖励文字表
 
-浏览器工具之外保留可被全站搜索命中的文字。阶段HP与备注见每王展开；“历史”不代表现版HP。历史条目单独置于末尾。
-
 `;
-const groupOf=b=>b.availability==='historical-unverified'?4:C.bossGroup(b);
-const rows=[...bosses.rows].sort((a,b)=>groupOf(a)-groupOf(b)||C.bossOrder(a,b));
-let previousGroup;
+const rows=[...bosses.rows].sort(C.bossOrder);let previousGroup;
 for(const b of rows){
-  const group=groupOf(b);
-  if(group!==previousGroup){doc+=`## ${["每日起步","S4 单人进度（官方任务分从低到高）","其他周／月与高阶王（历史血量参考顺序）","已预告（尚未开放）","历史条目（现行可挑战状态未核实）"][group]}\n\n`;previousGroup=group;}
-  const label=`${b.boss} · ${b.difficulty}`;
-  const hp=b.availability==='historical-unverified'?`历史 HP **${unit(b.historicalHp)}**；现行可挑战状态与HP均待核实`:b.currentHpEstimate?`现版研究估算约 **${unit(b.currentHpEstimate)}**（历史基准 ${unit(b.historicalHp)}；官方降幅 ${b.currentHpReductionPercent}%）`:`现版 **待核实**${b.historicalHp?`；历史参考 ${unit(b.historicalHp)}`:""}`;
-  doc+=`### ${label}\n\n${b.s4?`**进度分 ${b.s4.points}** · `:""}${b.period||"重置待核实"}${b.timeLimitMinutes?` · 限时 ${b.timeLimitMinutes} 分钟`:""}。${hp}。\n\n主要奖励${b.availability==='historical-unverified'?'（历史资料）':''}：${b.representativeDrops?.join("、")||"待核实"}。\n\n`;
-  if(b.publishedRewards?.length)doc+=`公告战利品（难度分配见说明）：${b.publishedRewards.join("、")}。\n\n${b.publishedRewardScope}\n\n`;
-  if(b.additionalDrops?.length)doc+=`补充奖励（2024记录，现行待核实）：${b.additionalDrops.join("、")}。\n\n`;
-  if(b.dropScope&&b.dropScope!==b.publishedRewardScope)doc+=`${b.dropScope}\n\n`;
-  if(b.historicalRewardCounts?.values.hexa)doc+=`艾尔达气息：2024旧表记录 ${b.historicalRewardCounts.values.hexa}，现行数量待核实。\n\n`;
-  if(b.availabilityStatus)doc+=`状态：${b.availabilityStatus}\n\n`;
-  if(b.traditionalName)doc+=`台服历史名称（繁体检索）：${b.traditionalName}。\n\n`;
-  if(b.aliases?.length)doc+=`旧资料／检索别名：${b.aliases.join("、")}。\n\n`;
-  if(b.crystalMeso)doc+=`结晶价格参考：**${fmt(b.crystalMeso)} 枫币**（生效 ${b.crystalEffectiveFrom}；个人实际收入另看队伍分摊／当期规则）。\n\n`;
-  if(b.phaseReference?.length||b.caveats?.length){doc+=`???+ note "阶段与口径"\n`;
-    for(const p of b.phaseReference||[])doc+=`    - ${p.name||"阶段"}：历史 HP ${p.hpText||fmt(p.hp)}${p.level?`，Lv.${p.level}`:""}${p.defense?`，防御 ${p.defense}`:""}。\n`;
-    for(const note of b.caveats||[])doc+=`    - ${note}\n`;doc+="\n";}
-  if(b.dropNameEvidence)doc+=`名称依据：${b.dropNameEvidence.scope} ${b.dropNameEvidence.sources.map((s,i)=>`[旧台服同ID${i+1}](${s})`).join(' · ')}\n\n`;
-  if(b.sourceEvidence)doc+=b.sourceEvidence.map(s=>`- [${evidenceLabel(s.kind)}](${s.url})：${s.scope}`).join('\n')+'\n\n';
-  doc+=`${(b.sources||[]).map((s,i)=>`[来源${i+1}](${s})`).join(" · ")}\n\n`;
+ const group=C.bossGroup(b);
+ if(group!==previousGroup){doc+=`## ${["每日起步","S4 单人进度","其他高阶王","已预告","历史与旧赛季"][group]}\n\n`;previousGroup=group;}
+ const historical=group===4,announced=group===3,current=b.currentCommunitySource;
+ doc+=`### ${b.boss} · ${b.difficulty}\n\n${b.s4?`**S4 ${b.s4.points} 分** · `:""}${b.period||"重置待核实"}${b.timeLimitMinutes?` · 限时 ${b.timeLimitMinutes} 分钟`:""}。\n\n`;
+ if(b.currentCommunityHp&&!historical&&!announced)doc+=`2026 台服社区 HP 参考：**约 ${unit(b.currentCommunityHp)}**。${b.hpEvidence.scope}\n\n`;
+ else doc+=`${historical?'历史条目':announced?'尚未开放':'当前HP尚未裁定'}；详见来源口径。\n\n`;
+ for(const note of b.currentCommunityCaveats||[])doc+=`${note}\n\n`;
+ if(b.availabilityStatus)doc+=`${b.availabilityStatus}\n\n`;
+ if(b.aliases?.length)doc+=`检索别名：${b.aliases.join('、')}。\n\n`;
+ if(b.officialCurrentRewards?.length)doc+=`官方明确本难度奖励：${b.officialCurrentRewards.map(r=>`[${r.name}](${r.source})`).join('、')}（数量／概率未公开）。\n\n`;
+ if(!historical&&!announced&&b.currentCommunityRewards?.length)doc+=`2026 社区奖励记录：${b.currentCommunityRewards.map(r=>`${r.name}${r.quantity?` ×${r.quantity}`:''}`).join('、')}。\n\n`;
+ if(b.publishedRewards?.length)doc+=`公告公开战利品：${b.publishedRewards.join('、')}。${b.publishedRewardScope||'公告未分配难度。'}\n\n`;
+ if(current){
+  doc+=`[2026台服社区来源](${current.url})：分页「${current.sheet}」、区块 ${current.block}，读取 ${current.retrievedAt}。社区表未逐字段注明更新日。\n\n`;
+  if(b.currentCommunityPhases?.length){doc+=`???+ note "社区阶段值与单元格"\n`;for(const p of b.currentCommunityPhases)doc+=`    - ${p.name}：${fmt(p.hp)}（${p.cell}）。\n`;doc+='\n';}
+  if(b.currentCommunityRewardGaps?.length)doc+=`来源还有 ${b.currentCommunityRewardGaps.length} 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。\n\n`;
+ }
+ if(b.crystalMeso)doc+=`官方结晶价格：**${fmt(b.crystalMeso)} 枫币**，生效 **${b.crystalEffectiveFrom}**；个人收入还须按队伍分摊。\n\n`;
+ doc+=`???+ note "历史参考与原始依据"\n`;
+ if(b.historicalHp)doc+=`    - 旧表 HP：${fmt(b.historicalHp)}。不作为当前HP。\n`;
+ if(b.representativeDrops?.length)doc+=`    - 原主要奖励记录：${b.representativeDrops.join('、')}。现行对应以本条上方记录为准。\n`;
+ if(b.additionalDrops?.length)doc+=`    - 2024补充记录：${b.additionalDrops.join('、')}。未据此保证当前掉落。\n`;
+ for(const s of b.sources||[])doc+=`    - [原始来源](${s})\n`;
+ doc+='\n';
 }
-doc+=`## 新版血量缺口
-
-咖凌阶段／共享血量口径、普通赛莲历史基准冲突均未强行估算。官方台服写“简单拉图斯降低31.3%”，韩服对应更新写混沌，保留矛盾，等待台服更正／客户端证据。已预告新王与海外新难度不当作台服今天已开放；历史首领旧掉落不能证明当前入场或取得方式。
-
-[台服 V284 官方降血／结晶表](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [S4 官方任务顺序](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382) · [原始数据与完整版本说明](../assets/data/bosses.json) · [待核实清单](../reference/pending-verification.md)。
-`;
-const mark="## 数值与奖励文字表";doc=doc.replace(mark,'<div class="ms-reference" markdown="1" tabindex="0" aria-label="BOSS文字参考">\n\n'+mark)+"\n</div>\n";
+doc+=`## 来源范围\n\n[2026台服总表及作者说明](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329) · [20分钟版本交叉表](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1026092) · [台服V284官方调整](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [S4官方](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)。两份社区表相互引用，不视为完全独立证据。\n\n终极赛莲、终极黑魔法师、浓姬、梅琳仍有数值冲突；共享HP、完整逐难度掉落及概率还有缺口。详见[核查记录](../reference/current-audit.md)与[待核实](../reference/pending-verification.md)。\n`;
 await writeFile(new URL("docs/combat/bosses.md",root),doc);
-console.log(`Rendered ${levels.monsters.length} monsters, ${levels.mesosReference.byLevel.length} meso levels and ${bosses.rows.length} boss difficulties`);
+console.log(`Rendered ${levels.monsters.length} monsters and ${bosses.rows.length} boss difficulties`);

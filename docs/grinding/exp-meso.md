@@ -10,6 +10,12 @@
 - 金币量由**击杀数 × 掉钱袋概率 × 每袋金额 × 拾取率**决定。掉宝率会影响钱袋出现，枫币获得量影响袋内金额，P 宠主要改善拾取效率，轮回影响刷怪与击杀。
 - 完整台服 V284 官方 260–299 数字表本轮未找到；以下升级经验为 **StrategyWiki New Age 海外参考**，怪物为 **GMS270**，不能称为台服官方现行表。可用游戏战斗分析覆盖基础值和倍率。
 
+## 今年资料交叉核查
+
+[冒险者小屋TMS栏目](https://www.maplerhouse.com/zh-tw/guide/basic/experience-table)标示2026-08-12更新，原始引用为[2026-06-03 MapleSEA表](https://www.whackybeanz.com/calc/everything-exp/exp-tnl)，两者属于同一转载链。32级与下表一致；286–288、293–297有个位数至十余点尾数差，未取得台服原始常数裁决。
+
+[2026官方经验调整](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)范围为210–259，不能据此推导260–299新值。
+
 ## 升级经验文字参考
 
 <div class="ms-reference" markdown="1" tabindex="0" aria-label="升级经验文字表">

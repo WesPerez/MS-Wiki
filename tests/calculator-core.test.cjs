@@ -84,7 +84,7 @@ test('reviewed game images match manifest hashes and current labels',()=>{
   const assets=path.resolve(__dirname,'../docs/assets'),visuals=require('../docs/assets/data/visuals.json');
   const levels=require('../docs/assets/data/levels.json'),bosses=require('../docs/assets/data/bosses.json');
   for(const m of levels.monsters)assert.ok(visuals.monsters[m.id]?.image,`Missing monster ${m.id}`);
-  for(const b of bosses.rows){assert.ok(visuals.bosses[b.boss]||Object.values(visuals.bosses).some(x=>x.aliases?.includes(b.boss)),`Missing boss mapping ${b.boss}`);for(const name of [...(b.representativeDrops||[]),...(b.additionalDrops||[]),...(b.publishedRewards||[])]){assert.ok(visuals.items[name]?.image,`Missing item image ${name}`);assert.ok(visuals.items[name]?.description,`Missing item description ${name}`);}}
+  for(const b of bosses.rows){assert.ok(visuals.bosses[b.boss]||Object.values(visuals.bosses).some(x=>x.aliases?.includes(b.boss)),`Missing boss mapping ${b.boss}`);for(const name of [...(b.representativeDrops||[]),...(b.additionalDrops||[]),...(b.publishedRewards||[]),...(b.currentCommunityRewards||[]).map(r=>r.name),...(b.officialCurrentRewards||[]).map(r=>r.name)]){assert.ok(visuals.items[name]?.image,`Missing item image ${name}`);assert.ok(visuals.items[name]?.description,`Missing item description ${name}`);}}
   for(const [name,r] of Object.entries(visuals.items)){for(const member of r.members||[]){assert.ok(visuals.items[member]?.image,`Missing ${name} member ${member}`);assert.ok(visuals.items[member]?.description,`Missing member description ${member}`);}}
   const seen=new Set();
   for(const record of [...Object.values(visuals.monsters),...Object.values(visuals.bosses),...Object.values(visuals.items)]){
@@ -94,6 +94,38 @@ test('reviewed game images match manifest hashes and current labels',()=>{
     assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),record.sha256,record.image);
   }
   assert.ok(seen.size>=236,'Existing image coverage must not regress');
+});
+
+test('current boss HP and rewards retain evidence and never revive historical estimates',()=>{
+  const {rows}=require('../docs/assets/data/bosses.json');
+  for(const b of rows){
+    const label=b.boss+' '+b.difficulty;
+    assert.ok(!b.currentHpEstimate,`Historical approximation remains current: ${label}`);
+    if(b.currentCommunityHp){
+      assert.ok(C.bossGroup(b)<3,label);
+      assert.equal(b.hpEvidence.status,'current-community-reference',label);
+      assert.ok(b.currentCommunitySource?.url,label);
+      assert.equal(b.currentCommunityHp,b.currentCommunityPhases.reduce((sum,p)=>sum+p.hp,0),label);
+      assert.deepEqual(b.hpEvidence.cells,b.currentCommunityPhases.map(p=>p.cell),label);
+    }
+    const rewards=b.currentCommunityRewards||[];
+    assert.equal(new Set(rewards.map(r=>r.name+'|'+r.cell)).size,rewards.length,label);
+    for(const r of rewards){
+      assert.ok(b.currentCommunitySource?.sheet,label);
+      assert.match(r.cell,/^[A-Z]+\d+$/,label);
+      assert.ok(r.quantity==null||Number.isFinite(r.quantity)&&r.quantity>0,label);
+    }
+    for(const r of b.officialCurrentRewards||[])assert.match(r.source,/^https:\/\/maplestory-event\.beanfun\.com\//);
+  }
+  for(const [boss,difficulty] of [['受选的赛莲','终极'],['黑魔法师','终极'],['浓姬','普通'],['灿烂的凶星','普通'],['梅琳','普通'],['梅琳','困难']]){
+    const b=rows.find(b=>b.boss===boss&&b.difficulty===difficulty);assert.ok(b, boss);assert.ok(!b.currentCommunityHp,boss);assert.ok(b.currentCommunityCaveats?.length,boss);
+  }
+  for(const [difficulty,cell]of[['普通','D57'],['困难','D109']]){
+    const b=rows.find(b=>b.boss==='林波'&&b.difficulty===difficulty);assert.ok(!b.currentCommunityHp);assert.ok(b.currentCommunityPhases.some(p=>p.cell===cell&&p.name==='幽灵D'));
+  }
+  assert.equal(C.bossGroup(rows.find(b=>b.boss==='凯伊')),4);
+  const moon=rows.filter(b=>b.officialCurrentRewards?.some(r=>r.name==='玲珑月光药水'));
+  assert.deepEqual(moon.map(b=>b.boss).sort(),['受选的赛莲','监视者卡洛斯','咖凌','最初的敌对者'].sort());assert.ok(moon.every(b=>b.difficulty==='终极'));
 });
 
 test('real TMS applied blocks stop before breakdown sources and preserve unknowns',()=>{

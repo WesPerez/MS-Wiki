@@ -11,7 +11,9 @@ import io
 import json
 from pathlib import Path
 import time
+import threading
 import urllib.request
+import zipfile
 
 from PIL import Image
 
@@ -19,6 +21,35 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "docs" / "assets"
 MANIFEST = ASSETS / "data" / "visuals.json"
+ARCHIVES = {}
+ARCHIVE_LOCK = threading.Lock()
+MAX_IMAGE_BYTES = 5 * 1024 * 1024
+
+
+def download(url, limit):
+    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(request, timeout=25) as response:
+        payload = response.read(limit + 1)
+    if len(payload) > limit:
+        raise ValueError(f"Download exceeds {limit} bytes")
+    return payload
+
+
+def image_payload(record):
+    archive = record.get("imageArchive")
+    if not archive:
+        return download(record["imageUrl"], MAX_IMAGE_BYTES)
+    # Workbook icons are embedded PNGs, not the linked full-size tooltip images.
+    # Share one bounded download across concurrent missing icons.
+    with ARCHIVE_LOCK:
+        if archive["url"] not in ARCHIVES:
+            ARCHIVES[archive["url"]] = download(archive["url"], 64 * 1024 * 1024)
+        payload = ARCHIVES[archive["url"]]
+    with zipfile.ZipFile(io.BytesIO(payload)) as workbook:
+        member = workbook.getinfo(archive["member"])
+        if member.file_size > MAX_IMAGE_BYTES:
+            raise ValueError("Embedded image exceeds 5 MB")
+        return workbook.read(member)
 
 
 def reviewed_manifest(mapping):
@@ -71,11 +102,7 @@ def fetch(record):
     last_error = None
     for attempt in range(3):
         try:
-            request = urllib.request.Request(record["imageUrl"], headers={"User-Agent": "Mozilla/5.0"})
-            with urllib.request.urlopen(request, timeout=25) as response:
-                payload = response.read(5 * 1024 * 1024 + 1)
-            if len(payload) > 5 * 1024 * 1024:
-                raise ValueError("Image exceeds 5 MB")
+            payload = image_payload(record)
             metadata = validate(payload, record)
             destination.parent.mkdir(parents=True, exist_ok=True)
             destination.write_bytes(payload)
@@ -83,7 +110,7 @@ def fetch(record):
         except Exception as error:
             last_error = error
             time.sleep(attempt + 1)
-    raise RuntimeError(f"{record['imageUrl']}: {last_error}")
+    raise RuntimeError(f"{record['image']}: {last_error}")
 
 
 def main():

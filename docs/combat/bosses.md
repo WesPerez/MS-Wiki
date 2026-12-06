@@ -1,1816 +1,2351 @@
 # BOSS 图鉴
 
-适用：台服电脑版 · V284 · 2026-12-06 核验。按难度列主要奖励和血量口径；可搜索 BOSS、难度、道具。
+**台服 V284.2 · 核查日期 2026-12-06。** 当前表优先采用 2026 年台服社区整理，并逐项对照官方改动。图标支持悬停查看、点击固定说明。
 
 ## 先看结论
 
-- **V284 大量 BOSS 降血并改为20分钟限时。** 下列“约”是历史基准乘官方近似降幅；没有当前客户端精确值的条目显示待核实，旧值只作参考。
-- “进度分”取 S4 官方单人任务点数，作为由低到高的阶段参考。同分不分绝对先后，职业、机制、装备、AUT和组队会改变实际难度。没有S4分数的每日／新王单独列出。
-- 奖励已补入原资料的消耗品、名誉、药水、卷轴和箱子分类。**尚无完整现行逐难度官方清单**；2024记录与海外资料保留标记，个人／共享、直掉／兑换及概率不得混同。带「系列」的图标是来源使用的代表部件。
-- 图标可悬停查看、点击固定详情，显示说明、基础属性与限制；[道具图鉴](items.md)可按名称查找。追加经验值50%券是经验加成，不是 BUFF 持续时间加成。
-- 简单西格诺斯已删除；困难希拉、混沌粉豆、普通西格诺斯调整为每日王。结晶新价自2026-12-03起，黑魔法师延至2027-01-01。
-- **培罗德列为历史、现行状态未核实**，从默认现行查询中排除；旧台服客户端写「培羅德」，另保留培洛德／裴洛德／贝洛德／Gollux检索别名。未找到直接移除公告，不能宣称已核实停开日期。**贝萝娜有12/31相关击破活动预告**，与培罗德为不同首领。
+- **血量标为“社区参考”**：数值取自今年维护的台服表，记录分页与单元格；不把旧血量乘官方近似降幅当成精确现版 HP。回血、护盾、召唤物与共享血量另看口径。
+- **奖励分三类**：官方明确的本难度奖励、2026 社区记录、尚未分配难度的公告战利品。社区表并非官方完整掉落表，未列出不代表绝不掉落；概率和个人／共享归属不作推定。
+- S4 分数是官方单人任务分，用于进度参考；同分不代表职业和组队条件下难度完全相同。
+- 简单西格诺斯已删除；困难希拉、混沌粉豆、普通西格诺斯改为每日。结晶新价自2026-12-03起，黑魔法师延至2027-01-01，下面保留生效日期。
+- 梅琳属于本期S4。贝萝娜有12/31击破活动预告；培罗德在今年社区表列为已删除，凯伊为S3赛季记录，均不混入默认当前查询。
 
 ## 查询
 
 <div data-ms-tool="bosses"></div>
 
-## 新版方块奖励
+## 新版消耗品
 
-<div data-ms-items="记忆白银方块|记忆黄金方块|记忆青铜附加方块"></div>
+<div data-ms-items="记忆白银方块|记忆黄金方块|记忆青铜附加方块|玲珑月光药水|追加经验值50%券"></div>
 
-[台服官方改版](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)确认新增银色、黄金及铜附加方块，并将BOSS可疑附加方块奖励改为记忆青铜附加方块。使用记忆强化道具后，装备锁定交易30天；详细限制点图标查看。
+[2026台服官方系统改善](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)将BOSS可疑附加方块改为记忆青铜附加方块；记忆强化道具会使装备30天不可交易。新版数量取自当前社区表的对应难度，未沿用2024旧方块数量。
 
-[2026年台服玩家掉落实录](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037604)列出记忆白银／黄金／青铜附加方块，图片采用该文真实库存裁图。逐难度种类和数量尚未核全，**不能把2024年的可疑方块数量直接替换为新方块数量**。另有[低阶王不再掉可疑主潜方块的玩家记录](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037414)，本页不把旧主潜方块列为现行奖励。
-
-<div class="ms-reference" markdown="1" tabindex="0" aria-label="BOSS文字参考">
+同一公告确认终极受选的赛莲、监视者卡洛斯、咖凌、最初的敌对者可获得玲珑月光药水；封印箱不再产出。追加经验值50%券是经验加成。
 
 ## 数值与奖励文字表
-
-浏览器工具之外保留可被全站搜索命中的文字。阶段HP与备注见每王展开；“历史”不代表现版HP。历史条目单独置于末尾。
 
 ## 每日起步
 
 ### 残暴炎魔 · 简单
 
-简单/普通 每日1次。现版 **待核实**；历史参考 4,787,520。
+简单/普通 每日1次。
 
-主要奖励：凝聚力量的结晶石、水中信纸眼饰、残暴炎魔头盔、残暴炎魔的树枝。
+2026 台服社区 HP 参考：**约 2,200,000**。社区记录的本体HP；不含手臂／石像，不是全战斗伤害。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、特殊药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+检索别名：容易。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：凝聚力量的结晶石、水中信纸眼饰、残暴炎魔头盔、残暴炎魔的树枝。
 
-旧资料／检索别名：容易。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「殘暴炎魔」、区块 B24，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 弱化的残暴炎魔：历史 HP 478万7520，Lv.55，防御 25%。
-    - 血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。
+???+ note "社区阶段值与单元格"
+    - 弱化的残暴炎魔：2,200,000（D28）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：4,787,520。不作为当前HP。
+    - 原主要奖励记录：凝聚力量的结晶石、水中信纸眼饰、残暴炎魔头盔、残暴炎魔的树枝。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、特殊药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 残暴炎魔 · 普通
 
-简单/普通 每日1次。现版 **待核实**；历史参考 7,000,000。
+简单/普通 每日1次。
 
-主要奖励：残暴炎魔系列武器、凝聚力量的结晶石、水中信纸眼饰、残暴炎魔头盔、残暴炎魔的树枝。
+2026 台服社区 HP 参考：**约 7,000,000**。社区记录的本体HP；不含手臂／石像，不是全战斗伤害。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：残暴炎魔系列武器、凝聚力量的结晶石、水中信纸眼饰、残暴炎魔头盔、残暴炎魔的树枝。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「殘暴炎魔」、区块 B59，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 残暴炎魔：历史 HP 700万，Lv.110，防御 40%。
-    - 血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。
+???+ note "社区阶段值与单元格"
+    - 残暴炎魔：7,000,000（D63）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：7,000,000。不作为当前HP。
+    - 原主要奖励记录：残暴炎魔系列武器、凝聚力量的结晶石、水中信纸眼饰、残暴炎魔头盔、残暴炎魔的树枝。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 比艾乐 · 普通
 
-每日1次。现版 **待核实**；历史参考 3.15 亿。
+每日1次。
 
-主要奖励：开心的比艾乐、比艾乐帽。
+2026 台服社区 HP 参考：**约 3.15 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章、名誉勋章(10)、一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：比艾乐帽。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「比艾樂」、区块 B23，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 比艾乐：历史 HP 3.15亿，Lv.120，防御 50%。
+???+ note "社区阶段值与单元格"
+    - 比艾乐：315,000,000（D27）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：315,000,000。不作为当前HP。
+    - 原主要奖励记录：开心的比艾乐、比艾乐帽。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章、名誉勋章(10)、一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 血腥皇后 · 普通
 
-每日1次。现版 **待核实**；历史参考 3.15 亿。
+每日1次。
 
-主要奖励：怕怕皇后、皇后的皇冠。
+2026 台服社区 HP 参考：**约 3.15 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章、名誉勋章(10)、一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：皇后的皇冠。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「血腥皇后」、区块 B23，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 血腥皇后：历史 HP 3.15亿，Lv.120，防御 50%。
+???+ note "社区阶段值与单元格"
+    - 血腥皇后：315,000,000（D27）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：315,000,000。不作为当前HP。
+    - 原主要奖励记录：怕怕皇后、皇后的皇冠。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章、名誉勋章(10)、一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 斑斑 · 普通
 
-每日1次。现版 **待核实**；历史参考 3.15 亿。
+每日1次。
 
-主要奖励：与斑斑一起、斑斑头盔。
+2026 台服社区 HP 参考：**约 3.15 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章、名誉勋章(10)、一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：斑斑头盔。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「斑斑」、区块 B23，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 斑斑：历史 HP 3.15亿，Lv.120，防御 50%。
+???+ note "社区阶段值与单元格"
+    - 斑斑：315,000,000（D27）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：315,000,000。不作为当前HP。
+    - 原主要奖励记录：与斑斑一起、斑斑头盔。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章、名誉勋章(10)、一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 拉图斯 · 简单
 
-简单/普通 每日1次。现版研究估算约 **2.75 亿**（历史基准 4 亿；官方降幅 31.3%）。
+简单/普通 每日1次。
 
-主要奖励：待核实。
+2026 台服社区 HP 参考：**约 4 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章。
+检索别名：容易。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「拉圖斯」、区块 B24，读取 2026-12-06。社区表未逐字段注明更新日。
 
-旧资料／检索别名：容易。
+???+ note "社区阶段值与单元格"
+    - 拉图斯的时钟：300,000,000（D28）。
+    - 拉图斯：100,000,000（D31）。
 
-???+ note "阶段与口径"
-    - 拉图斯的时钟：历史 HP 3亿，Lv.125，防御 50%。
-    - 拉图斯：历史 HP 1亿，Lv.125，防御 50%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：400,000,000。不作为当前HP。
+    - 2024补充记录：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 梅格耐斯 · 简单
 
-简单/普通 每日1次。现版 **待核实**；历史参考 4 亿。
+简单/普通 每日1次。
 
-主要奖励：水晶温杜斯胸章、皇家暗黑合金护肩、凯撒、超新星系列腰带、超新星系列鞋子、超新星系列披风、赫力席母精锐系列腰带。
+2026 台服社区 HP 参考：**约 4 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章、影子商团金币、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+检索别名：容易。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：水晶温杜斯胸章、皇家暗黑合金护肩、凯撒、超新星系列腰带、超新星系列鞋子、超新星系列披风、赫力席母精锐系列腰带。
 
-旧资料／检索别名：容易。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「梅格耐斯」、区块 B24，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 梅格耐斯：历史 HP 4亿，Lv.110，防御 50%。
+???+ note "社区阶段值与单元格"
+    - 梅格耐斯：400,000,000（D28）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：400,000,000。不作为当前HP。
+    - 原主要奖励记录：水晶温杜斯胸章、皇家暗黑合金护肩、凯撒、超新星系列腰带、超新星系列鞋子、超新星系列披风、赫力席母精锐系列腰带。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章、影子商团金币、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 希拉 · 普通
 
-每日1次。现版 **待核实**；历史参考 5 亿。
+每日1次。
 
-主要奖励：附魔系列武器、附魔系列帽子、附魔系列套服、附魔系列鞋子、附魔系列手套、永生之石、暗黑之魂。
+2026 台服社区 HP 参考：**约 5 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火120级、特殊药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：附魔系列武器、附魔系列帽子、附魔系列套服、附魔系列鞋子、附魔系列手套、永生之石。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「希拉」、区块 B23，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 希拉：历史 HP 5亿，Lv.110，防御 50%。
+???+ note "社区阶段值与单元格"
+    - 希拉：500,000,000（D27）。
 
-名称依据：同ID确认附魔长剑、帽子、套装、手套与鞋子名称；系列为装备组概括，不是单件物品全名。 [旧台服同ID1](https://maplestory.io/api/TWMS/256/item/1302213) · [旧台服同ID2](https://maplestory.io/api/TWMS/256/item/1004214) · [旧台服同ID3](https://maplestory.io/api/TWMS/256/item/1052784) · [旧台服同ID4](https://maplestory.io/api/TWMS/256/item/1082593) · [旧台服同ID5](https://maplestory.io/api/TWMS/256/item/1072952)
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：500,000,000。不作为当前HP。
+    - 原主要奖励记录：附魔系列武器、附魔系列帽子、附魔系列套服、附魔系列鞋子、附魔系列手套、永生之石、暗黑之魂。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火120级、特殊药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 贝伦 · 普通
 
-每日1次。现版 **待核实**；历史参考 5.5 亿。
+每日1次。
 
-主要奖励：奇岩矿石之椅、贝伦的头盔。
+2026 台服社区 HP 参考：**约 5.5 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章、名誉勋章(10)、一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：贝伦的头盔。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「貝倫」、区块 B23，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 贝伦：历史 HP 5.5亿，Lv.130，防御 55%。
+???+ note "社区阶段值与单元格"
+    - 贝伦：550,000,000（D27）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：550,000,000。不作为当前HP。
+    - 原主要奖励记录：奇岩矿石之椅、贝伦的头盔。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章、名誉勋章(10)、一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 凡雷恩 · 简单
 
-全模式 每日1次。现版 **待核实**；历史参考 7 亿。
+全模式 每日1次。
 
-主要奖励：待核实。
+2026 台服社区 HP 参考：**约 7 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火120级、超级药水、头目名誉勋章、狮子王的皇家奖牌、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+检索别名：容易。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：狮子王的皇家奖牌。
 
-旧资料／检索别名：容易。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「凡雷恩」、区块 B24，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 凡雷恩：历史 HP 7亿，Lv.120，防御 50%。
+???+ note "社区阶段值与单元格"
+    - 凡雷恩：700,000,000（D28）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：700,000,000。不作为当前HP。
+    - 2024补充记录：咒文的痕迹、轮回星火120级、超级药水、头目名誉勋章、狮子王的皇家奖牌、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 森兰丸 · 普通
 
-全模式 每日1次。现版 **待核实**；历史参考 10 亿。
+全模式 每日1次。
 
-主要奖励：凝聚力量的结晶石、水中信纸眼饰。
+2026 台服社区 HP 参考：**约 10 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：轮回星火110级、特殊药水、头目名誉勋章。
+2026 社区奖励记录：凝聚力量的结晶石、水中信纸眼饰。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「森蘭丸」、区块 B23，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 森兰丸：历史 HP 10亿，Lv.129，防御 物55% / 魔52%。
+???+ note "社区阶段值与单元格"
+    - 森兰丸：1,000,000,000（D27）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：1,000,000,000。不作为当前HP。
+    - 原主要奖励记录：凝聚力量的结晶石、水中信纸眼饰。现行对应以本条上方记录为准。
+    - 2024补充记录：轮回星火110级、特殊药水、头目名誉勋章。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 闇黑龙王 · 简单
 
-全模式 每日1次。现版 **待核实**；历史参考 10.2 亿。
+全模式 每日1次。
 
-主要奖励：戴雅希杜斯耳环、银花戒指。
+2026 台服社区 HP 参考：**约 10.2 亿**。社区所列左右前置头＋本体合计，不是已实测全战斗伤害。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火120级、特殊药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+检索别名：容易。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：戴雅希杜斯耳环、银花戒指。
 
-旧资料／检索别名：容易。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「闇黑龍王」、区块 B24，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 闇黑龙王：历史 HP 8亿1760万，Lv.130，防御 40%。
-    - 闇黑龙王的左头：历史 HP 1亿，Lv.130，防御 40%。
-    - 闇黑龙王的右头：历史 HP 1亿，Lv.130，防御 40%。
-    - 血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。
+???+ note "社区阶段值与单元格"
+    - 闇黑龙王的左头：100,000,000（D28）。
+    - 闇黑龙王的右头：100,000,000（D31）。
+    - 闇黑龙王：817,600,000（D34）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：1,017,600,000。不作为当前HP。
+    - 原主要奖励记录：戴雅希杜斯耳环、银花戒指。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火120级、特殊药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 卡翁 · 普通
 
-每日1次。现版 **待核实**；历史参考 16.8 亿。
+每日1次。
 
-主要奖励：卡翁零件(2~8个)、卡翁吸尘器。
+2026 台服社区 HP 参考：**约 16.8 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「卡翁」、区块 B22，读取 2026-12-06。社区表未逐字段注明更新日。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+???+ note "社区阶段值与单元格"
+    - 卡翁：1,680,000,000（D26）。
 
-???+ note "阶段与口径"
-    - 卡翁：历史 HP 16.8亿，Lv.180，防御 60%。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：1,680,000,000。不作为当前HP。
+    - 原主要奖励记录：卡翁零件(2~8个)、卡翁吸尘器。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火110级、特殊药水、头目名誉勋章。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 粉豆 · 普通
 
-每日1次。现版 **待核实**；历史参考 21 亿。
+每日1次。
 
-主要奖励：金花草腰带、粉红圣杯、黑豆标记。
+2026 台服社区 HP 参考：**约 21 亿**。社区记录的本体HP；不含手臂／石像，不是全战斗伤害。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火120级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+检索别名：皮卡啾、Pink Bean。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：金花草腰带、粉红圣杯、黑豆标记。
 
-旧资料／检索别名：皮卡啾、Pink Bean。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「粉豆」、区块 B23，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 皮卡啾：历史 HP 21亿，Lv.180，防御 70%。
-    - 血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。
+???+ note "社区阶段值与单元格"
+    - 粉豆：2,100,000,000（D38）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：2,100,000,000。不作为当前HP。
+    - 原主要奖励记录：金花草腰带、粉红圣杯、黑豆标记。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火120级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 阿卡伊农 · 简单
 
-全模式 每日1次。现版 **待核实**；历史参考 21 亿。
+全模式 每日1次。
 
-主要奖励：梅克奈特坠饰。
+2026 台服社区 HP 参考：**约 21 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火130级、特殊药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+检索别名：容易。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：梅克奈特坠饰、太初之精髓。
 
-旧资料／检索别名：容易。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「阿卡伊農」、区块 B29，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 阿卡伊农：历史 HP 21亿，Lv.130，防御 60%。
+???+ note "社区阶段值与单元格"
+    - 阿卡伊农：2,100,000,000（D33）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+来源还有 2 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：2,100,000,000。不作为当前HP。
+    - 原主要奖励记录：梅克奈特坠饰。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火130级、特殊药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 闇黑龙王 · 普通
 
-全模式 每日1次。现版 **待核实**；历史参考 27.5 亿。
+全模式 每日1次。
 
-主要奖励：戴雅希杜斯耳环、闇黑龙王项链、银花戒指。
+2026 台服社区 HP 参考：**约 27.5 亿**。社区所列左右前置头＋本体合计，不是已实测全战斗伤害。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火120级、特殊药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：戴雅希杜斯耳环、闇黑龙王项链、银花戒指。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「闇黑龍王」、区块 B61，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 闇黑龙王：历史 HP 20.9亿，Lv.160，防御 40%。
-    - 闇黑龙王的左头：历史 HP 3.3亿，Lv.160，防御 40%。
-    - 闇黑龙王的右头：历史 HP 3.3亿，Lv.160，防御 40%。
-    - 血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。
+???+ note "社区阶段值与单元格"
+    - 闇黑龙王的左头：330,000,000（D65）。
+    - 闇黑龙王的右头：330,000,000（D68）。
+    - 闇黑龙王：2,090,000,000（D71）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：2,750,000,000。不作为当前HP。
+    - 原主要奖励记录：戴雅希杜斯耳环、闇黑龙王项链、银花戒指。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火120级、特殊药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 梅格耐斯 · 普通
 
-简单/普通 每日1次。现版 **待核实**；历史参考 60 亿。
+简单/普通 每日1次。
 
-主要奖励：水晶温杜斯胸章、皇家暗黑合金护肩、凯撒、超新星系列腰带、超新星系列鞋子、超新星系列披风、赫力席母精锐系列腰带。
+2026 台服社区 HP 参考：**约 60 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火110级、超级药水、头目名誉勋章、影子商团金币、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：水晶温杜斯胸章、皇家暗黑合金护肩、凯撒、超新星系列腰带、超新星系列鞋子、超新星系列披风、赫力席母精锐系列腰带。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「梅格耐斯」、区块 B60，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 梅格耐斯：历史 HP 60亿，Lv.130，防御 50%。
+???+ note "社区阶段值与单元格"
+    - 梅格耐斯：6,000,000,000（D64）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：6,000,000,000。不作为当前HP。
+    - 原主要奖励记录：水晶温杜斯胸章、皇家暗黑合金护肩、凯撒、超新星系列腰带、超新星系列鞋子、超新星系列披风、赫力席母精锐系列腰带。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火110级、超级药水、头目名誉勋章、影子商团金币、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 凡雷恩 · 普通
 
-全模式 每日1次。现版 **待核实**；历史参考 63 亿。
+全模式 每日1次。
 
-主要奖励：待核实。
+2026 台服社区 HP 参考：**约 63 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火120级、超级药水、头目名誉勋章、狮子王的皇家奖牌、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：狮子王的皇家奖牌。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「凡雷恩」、区块 B65，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 凡雷恩：历史 HP 63亿，Lv.120，防御 80%。
+???+ note "社区阶段值与单元格"
+    - 凡雷恩：6,300,000,000（D69）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：6,300,000,000。不作为当前HP。
+    - 2024补充记录：咒文的痕迹、轮回星火120级、超级药水、头目名誉勋章、狮子王的皇家奖牌、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 凡雷恩 · 困难
 
-全模式 每日1次。现版 **待核实**；历史参考 105 亿。
+全模式 每日1次。
 
-主要奖励：皇家凡雷恩系列武器、皇家凡雷恩系列帽子、皇家凡雷恩系列套服、皇家凡雷恩系列鞋子、皇家凡雷恩系列手套、皇家凡雷恩系列披风、伊菲亚的戒指、伊菲亚的耳环、伊菲亚的项链、冻结的狮子雕像。
+2026 台服社区 HP 参考：**约 105 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火130级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：皇家凡雷恩系列武器、皇家凡雷恩系列帽子、皇家凡雷恩系列套服、皇家凡雷恩系列鞋子、皇家凡雷恩系列手套、皇家凡雷恩系列披风、伊菲亚的戒指、伊菲亚的耳环、伊菲亚的项链。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「凡雷恩」、区块 B106，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 凡雷恩：历史 HP 105亿，Lv.120，防御 90%。
+???+ note "社区阶段值与单元格"
+    - 凡雷恩：10,500,000,000（D110）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：10,500,000,000。不作为当前HP。
+    - 原主要奖励记录：皇家凡雷恩系列武器、皇家凡雷恩系列帽子、皇家凡雷恩系列套服、皇家凡雷恩系列鞋子、皇家凡雷恩系列手套、皇家凡雷恩系列披风、伊菲亚的戒指、伊菲亚的耳环、伊菲亚的项链、冻结的狮子雕像。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火130级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 森兰丸 · 困难
 
-全模式 每日1次。现版 **待核实**；历史参考 105 亿。
+全模式 每日1次。
 
-主要奖励：战国系列武器、战国系列帽子、战国系列套服、战国系列鞋子、战国系列手套、战国系列披风、战国系列腰带、战国系列肩膀。
+2026 台服社区 HP 参考：**约 840 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：轮回星火130级、超级药水、头目名誉勋章。
+2026 社区奖励记录：战国系列武器、战国系列帽子、战国系列套服、战国系列鞋子、战国系列手套、战国系列披风、战国系列腰带、战国系列肩膀。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「森蘭丸」、区块 B54，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 森兰丸：历史 HP 105亿，Lv.195，防御 物55% / 魔52%。
+???+ note "社区阶段值与单元格"
+    - 森兰丸：84,000,000,000（D58）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：10,500,000,000。不作为当前HP。
+    - 原主要奖励记录：战国系列武器、战国系列帽子、战国系列套服、战国系列鞋子、战国系列手套、战国系列披风、战国系列腰带、战国系列肩膀。现行对应以本条上方记录为准。
+    - 2024补充记录：轮回星火130级、超级药水、头目名誉勋章。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 阿卡伊农 · 普通
 
-全模式 每日1次。现版 **待核实**；历史参考 126 亿。
+全模式 每日1次。
 
-主要奖励：支配者坠饰、梅克奈特坠饰。
+2026 台服社区 HP 参考：**约 126 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火130级、超级药水、头目名誉勋章、太初的水滴石、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：支配者坠饰、梅克奈特坠饰、太初之精髓。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「阿卡伊農」、区块 B63，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 阿卡伊农：历史 HP 126亿，Lv.170，防御 90%。
+???+ note "社区阶段值与单元格"
+    - 阿卡伊农：12,600,000,000（D67）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+来源还有 2 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：12,600,000,000。不作为当前HP。
+    - 原主要奖励记录：支配者坠饰、梅克奈特坠饰。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火130级、超级药水、头目名誉勋章、太初的水滴石、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 拉图斯 · 普通
 
-简单/普通 每日1次。现版 **待核实**；历史参考 166 亿。
+简单/普通 每日1次。
 
-主要奖励：拉图斯的时间椅子。
+2026 台服社区 HP 参考：**约 166 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火110级、超级药水、头目名誉勋章。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「拉圖斯」、区块 B55，读取 2026-12-06。社区表未逐字段注明更新日。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+???+ note "社区阶段值与单元格"
+    - 拉图斯的时钟：12,450,000,000（D59）。
+    - 拉图斯：4,150,000,000（D62）。
 
-???+ note "阶段与口径"
-    - 拉图斯的时钟：历史 HP 124.5亿，Lv.155，防御 90%。
-    - 拉图斯：历史 HP 41.5亿，Lv.155，防御 90%。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：16,600,000,000。不作为当前HP。
+    - 原主要奖励记录：拉图斯的时间椅子。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火110级、超级药水、头目名誉勋章。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 希拉 · 困难
 
-每日1次（V284调整）。现版 **待核实**；历史参考 168 亿。
+每日1次（V284调整）。
 
-主要奖励：地狱火耳环、附魔系列武器、附魔系列帽子、附魔系列套服、附魔系列鞋子、附魔系列手套、永生之石、希拉方尖碑造型立灯、暗黑之魂。
+2026 台服社区 HP 参考：**约 168 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火130级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：地狱火耳环、附魔系列武器、附魔系列帽子、附魔系列套服、附魔系列鞋子、附魔系列手套、永生之石。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「希拉」、区块 B62，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**1,336,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 白发的希拉：16,800,000,000（D66）。
 
-???+ note "阶段与口径"
-    - 白发的希拉：历史 HP 168亿，Lv.190，防御 100%。
-    - V284改为每日王，移除神秘气息奖励。
+官方结晶价格：**1,336,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-名称依据：同ID确认附魔长剑、帽子、套装、手套与鞋子名称；系列为装备组概括，不是单件物品全名。 [旧台服同ID1](https://maplestory.io/api/TWMS/256/item/1302213) · [旧台服同ID2](https://maplestory.io/api/TWMS/256/item/1004214) · [旧台服同ID3](https://maplestory.io/api/TWMS/256/item/1052784) · [旧台服同ID4](https://maplestory.io/api/TWMS/256/item/1082593) · [旧台服同ID5](https://maplestory.io/api/TWMS/256/item/1072952)
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：16,800,000,000。不作为当前HP。
+    - 原主要奖励记录：地狱火耳环、附魔系列武器、附魔系列帽子、附魔系列套服、附魔系列鞋子、附魔系列手套、永生之石、希拉方尖碑造型立灯、暗黑之魂。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火130级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 闇黑龙王 · 混沌
 
-全模式 每日1次。现版 **待核实**；历史参考 266 亿。
+全模式 每日1次。
 
-主要奖励：戴雅希杜斯耳环、混沌闇黑龙王的项链、银花戒指、闇黑龙王喷泉。
+2026 台服社区 HP 参考：**约 266 亿**。社区所列左右前置头＋本体合计，不是已实测全战斗伤害。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火120级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：戴雅希杜斯耳环、混沌闇黑龙王的项链、银花戒指。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「闇黑龍王」、区块 B99，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 闇黑龙王：历史 HP 200亿，Lv.160，防御 50%。
-    - 闇黑龙王的左头：历史 HP 33亿，Lv.160，防御 50%。
-    - 闇黑龙王的右头：历史 HP 33亿，Lv.160，防御 50%。
-    - 血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。
+???+ note "社区阶段值与单元格"
+    - 闇黑龙王的左头：3,300,000,000（D103）。
+    - 闇黑龙王的右头：3,300,000,000（D106）。
+    - 混沌闇黑龙王：20,000,000,000（D109）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：26,600,000,000。不作为当前HP。
+    - 原主要奖励记录：戴雅希杜斯耳环、混沌闇黑龙王的项链、银花戒指、闇黑龙王喷泉。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火120级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 西格诺斯 · 普通
 
-每日1次（V284调整）。现版 **待核实**；历史参考 630 亿。
+每日1次（V284调整）。
 
-主要奖励：黑色破坏的碎片、黑色守护的碎片、女皇系列肩膀、西格诺斯娃娃置物架。
+2026 台服社区 HP 参考：**约 630 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火140级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：黑色破坏的碎片、黑色守护的碎片、女皇系列肩膀。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「西格諾斯」、区块 B80，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**1,742,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 西格诺斯：63,000,000,000（D84）。
 
-???+ note "阶段与口径"
-    - 西格诺斯：历史 HP 630亿，Lv.190，防御 100%。
-    - 血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。
-    - V284改为每日王，移除神秘气息奖励。普通西格诺斯也移除魂之碎片。
+官方结晶价格：**1,742,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：63,000,000,000。不作为当前HP。
+    - 原主要奖励记录：黑色破坏的碎片、黑色守护的碎片、女皇系列肩膀、西格诺斯娃娃置物架。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火140级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 粉豆 · 混沌
 
-每日1次（V284调整）。现版 **待核实**；历史参考 693 亿。
+每日1次（V284调整）。
 
-主要奖励：金花草腰带、粉红圣杯、黑豆标记、混沌皮卡啾帽、黑啾帽、混沌皮卡啾套装、黑啾套装、皮卡啾沙发。
+2026 台服社区 HP 参考：**约 693 亿**。社区记录的本体HP；不含手臂／石像，不是全战斗伤害。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火130级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+检索别名：皮卡啾、Pink Bean。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：金花草腰带、粉红圣杯、黑豆标记、混沌皮卡啾帽、混沌皮卡啾套装。
 
-旧资料／检索别名：皮卡啾、Pink Bean。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「粉豆」、区块 B66，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**1,526,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 混沌粉豆：69,300,000,000（D81）。
 
-???+ note "阶段与口径"
-    - 混沌皮卡啾：历史 HP 693亿，Lv.180，防御 180%。
-    - 血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。
-    - V284改为每日王，移除神秘气息奖励。黑豆标记、金花草腰带、粉红圣杯掉率降低。
+来源还有 2 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+官方结晶价格：**1,526,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-## S4 单人进度（官方任务分从低到高）
+???+ note "历史参考与原始依据"
+    - 旧表 HP：69,300,000,000。不作为当前HP。
+    - 原主要奖励记录：金花草腰带、粉红圣杯、黑豆标记、混沌皮卡啾帽、黑啾帽、混沌皮卡啾套装、黑啾套装、皮卡啾沙发。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火130级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+
+## S4 单人进度
 
 ### 残暴炎魔 · 混沌
 
-**进度分 100** · 每周1次 · 限时 20 分钟。现版研究估算约 **567 亿**（历史基准 840 亿；官方降幅 32.5%）。
+**S4 100 分** · 每周1次 · 限时 20 分钟。
 
-主要奖励：愤怒的残暴炎魔的头盔、愤怒的残暴炎魔的披风、愤怒的残暴炎魔的腰带、残暴炎魔系列武器、凝聚力量的结晶石、水中信纸眼饰、混沌残暴炎魔头盔、混沌残暴炎魔的树枝、炎魔之手、炎魔之手桌子。
+2026 台服社区 HP 参考：**约 567 亿**。社区记录的本体HP；不含手臂／石像，不是全战斗伤害。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火110级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：愤怒的残暴炎魔的头盔、愤怒的残暴炎魔的披风、愤怒的残暴炎魔的腰带、残暴炎魔系列武器、凝聚力量的结晶石、混沌残暴炎魔头盔、水中信纸眼饰、混沌残暴炎魔的树枝。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「殘暴炎魔」、区块 B95，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**6,354,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 混沌残暴炎魔：56,700,000,000（D99）。
 
-???+ note "阶段与口径"
-    - 混沌残暴炎魔：历史 HP 840亿，Lv.180，防御 100%。
-    - 血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
+官方结晶价格：**6,354,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：84,000,000,000。不作为当前HP。
+    - 原主要奖励记录：愤怒的残暴炎魔的头盔、愤怒的残暴炎魔的披风、愤怒的残暴炎魔的腰带、残暴炎魔系列武器、凝聚力量的结晶石、水中信纸眼饰、混沌残暴炎魔头盔、混沌残暴炎魔的树枝、炎魔之手、炎魔之手桌子。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火110级、超级药水、头目名誉勋章、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 比艾乐 · 混沌
 
-**进度分 200** · 每周1次 · 限时 20 分钟。现版 **待核实**；历史参考 800 亿。
+**S4 200 分** · 每周1次 · 限时 20 分钟。
 
-主要奖励：嘲弄的碎片、开心的比艾乐、比艾乐帽、混沌比艾乐帽、比艾乐伞架。
+2026 台服社区 HP 参考：**约 800 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、头目名誉勋章、一格多拉世轮石头、混炎一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：记忆青铜附加方块 ×1、嘲弄的碎片、混沌比艾乐帽、比艾乐帽。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「比艾樂」、区块 B54，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**6,582,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 混沌比艾乐：80,000,000,000（D58）。
 
-???+ note "阶段与口径"
-    - 混沌比艾乐：历史 HP 800亿，Lv.190，防御 80%。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**6,582,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：80,000,000,000。不作为当前HP。
+    - 原主要奖励记录：嘲弄的碎片、开心的比艾乐、比艾乐帽、混沌比艾乐帽、比艾乐伞架。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、头目名誉勋章、一格多拉世轮石头、混炎一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 斑斑 · 混沌
 
-**进度分 200** · 每周1次 · 限时 20 分钟。现版 **待核实**；历史参考 1000 亿。
+**S4 200 分** · 每周1次 · 限时 20 分钟。
 
-主要奖励：时间碎片、与斑斑一起、斑斑头盔、混沌斑斑头盔、斑斑的发条钟。
+2026 台服社区 HP 参考：**约 1000 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、头目名誉勋章、一格多拉世轮石头、混炎一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：记忆青铜附加方块 ×1、时间碎片、混沌斑斑头盔、斑斑头盔。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「斑斑」、区块 B54，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**6,924,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 混沌斑斑：100,000,000,000（D58）。
 
-???+ note "阶段与口径"
-    - 混沌斑斑：历史 HP 1000亿，Lv.190，防御 100%。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**6,924,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：100,000,000,000。不作为当前HP。
+    - 原主要奖励记录：时间碎片、与斑斑一起、斑斑头盔、混沌斑斑头盔、斑斑的发条钟。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、头目名誉勋章、一格多拉世轮石头、混炎一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 血腥皇后 · 混沌
 
-**进度分 200** · 每周1次 · 限时 20 分钟。现版 **待核实**；历史参考 1400 亿。
+**S4 200 分** · 每周1次 · 限时 20 分钟。
 
-主要奖励：呐喊的碎片、怕怕皇后、皇后的皇冠、混沌皇后的皇冠、血腥皇后梳妆台。
+2026 台服社区 HP 参考：**约 1400 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、头目名誉勋章、一格多拉世轮石头、混炎一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：记忆青铜附加方块 ×1、呐喊的碎片、混沌皇后的皇冠、皇后的皇冠。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「血腥皇后」、区块 B56，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**6,914,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 混沌血腥皇后：140,000,000,000（D60）。
 
-???+ note "阶段与口径"
-    - 混沌血腥皇后：历史 HP 1400亿，Lv.190，防御 120%。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**6,914,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：140,000,000,000。不作为当前HP。
+    - 原主要奖励记录：呐喊的碎片、怕怕皇后、皇后的皇冠、混沌皇后的皇冠、血腥皇后梳妆台。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、头目名誉勋章、一格多拉世轮石头、混炎一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 梅格耐斯 · 困难
 
-**进度分 250** · 每周1次 · 限时 20 分钟。现版研究估算约 **820 亿**（历史基准 1200 亿；官方降幅 31.7%）。
+**S4 250 分** · 每周1次 · 限时 20 分钟。
 
-主要奖励：被诅咒的凯撒利恩、塔兰特系列披风、水晶温杜斯胸章、皇家暗黑合金护肩、凯撒、超新星系列腰带、超新星系列鞋子、超新星系列披风、赫力席母精锐系列腰带、梅格耐斯尖角椅子。
+2026 台服社区 HP 参考：**约 820 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、头目名誉勋章、梅格耐斯金币、影子商团金币、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：被诅咒的凯撒利恩、塔兰特系列披风、水晶温杜斯胸章、皇家暗黑合金护肩、凯撒、超新星系列腰带、超新星系列鞋子、超新星系列披风、赫力席母精锐系列腰带。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「梅格耐斯」、区块 B96，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**7,937,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 梅格耐斯：81,960,000,000（D100）。
 
-???+ note "阶段与口径"
-    - 梅格耐斯：历史 HP 1200亿，Lv.190，防御 120%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+来源还有 2 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+官方结晶价格：**7,937,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：120,000,000,000。不作为当前HP。
+    - 原主要奖励记录：被诅咒的凯撒利恩、塔兰特系列披风、水晶温杜斯胸章、皇家暗黑合金护肩、凯撒、超新星系列腰带、超新星系列鞋子、超新星系列披风、赫力席母精锐系列腰带、梅格耐斯尖角椅子。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、头目名誉勋章、梅格耐斯金币、影子商团金币、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 贝伦 · 混沌
 
-**进度分 250** · 每周1次 · 限时 20 分钟。现版 **待核实**；历史参考 2000 亿。
+**S4 250 分** · 每周1次 · 限时 20 分钟。
 
-主要奖励：破灭的碎片、奇岩矿石之椅、贝伦的头盔、混沌贝伦的头盔、贝伦熔岩浴缸。
+2026 台服社区 HP 参考：**约 2000 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、头目名誉勋章、一格多拉世轮石头、混炎一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。
+2026 社区奖励记录：记忆青铜附加方块 ×1、破灭的碎片、混沌贝伦的头盔、贝伦的头盔。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「貝倫」、区块 B54，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**8,163,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 混沌贝伦：200,000,000,000（D58）。
 
-???+ note "阶段与口径"
-    - 混沌贝伦：历史 HP 2000亿，Lv.190，防御 200%。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**8,163,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：200,000,000,000。不作为当前HP。
+    - 原主要奖励记录：破灭的碎片、奇岩矿石之椅、贝伦的头盔、混沌贝伦的头盔、贝伦熔岩浴缸。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、头目名誉勋章、一格多拉世轮石头、混炎一格多拉世轮石头、祈祷精髓(枫币减免)、祈祷精髓(固定潜能)。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 拉图斯 · 混沌
 
-**进度分 300** · 每周1次 · 限时 20 分钟。现版 **待核实**；历史参考 5040 亿。
+**S4 300 分** · 每周1次 · 限时 20 分钟。
 
-主要奖励：拉图斯的时间椅子、拉图斯标志、拉图斯壁钟。
+2026 台服社区 HP 参考：**约 3460 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火110级、超级药水、头目名誉勋章。
+2026 社区奖励记录：拉图斯标志。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「拉圖斯」、区块 B88，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**12,053,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 拉图斯的时钟：259,686,000,000（D92）。
+    - 拉图斯：86,562,000,000（D95）。
 
-???+ note "阶段与口径"
-    - 拉图斯的时钟：历史 HP 3780亿，Lv.190，防御 250%。
-    - 拉图斯：历史 HP 1260亿，Lv.190，防御 250%。
-    - 台服V284公告写「简单」拉图斯，KMS对应公告写「混沌」，存在源文冲突；不自动推算混沌现行HP。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**12,053,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：504,000,000,000。不作为当前HP。
+    - 原主要奖励记录：拉图斯的时间椅子、拉图斯标志、拉图斯壁钟。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火110级、超级药水、头目名誉勋章。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 戴米安 · 普通
 
-**进度分 400** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **8220 亿**（历史基准 1.2 兆；官方降幅 31.5%）。
+**S4 400 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：毁灭力量盾牌、扭曲烙印的灵魂石。
+2026 台服社区 HP 参考：**约 8220 亿**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、记忆青铜附加方块 ×3、绿玉的BOSS戒指箱子、毁灭力量盾牌、扭曲烙印的灵魂石、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「戴米安」、区块 B32，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**17,306,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 戴米安：575,400,000,000（D36）。
+    - 戴米安：246,600,000,000（D39）。
 
-???+ note "阶段与口径"
-    - 戴米安(一阶)：历史 HP 8400亿，Lv.210，防御 300%。
-    - 戴米安(二阶)：历史 HP 3600亿，Lv.210，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**17,306,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：1,200,000,000,000。不作为当前HP。
+    - 原主要奖励记录：毁灭力量盾牌、扭曲烙印的灵魂石。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 史乌 · 普通
 
-**进度分 400** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **1.07 兆**（历史基准 1.57 兆；官方降幅 31.6%）。
+**S4 400 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：特殊能量硬币(S级)。
+2026 台服社区 HP 参考：**约 1.07 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、记忆青铜附加方块 ×3、绿玉的BOSS戒指箱子、特殊能量硬币(S级)、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「史烏」、区块 B36，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**16,324,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 史乌：321,400,000,000（D40）。
+    - 史乌：321,400,000,000（D44）。
+    - 史乌：430,900,000,000（D47）。
 
-???+ note "阶段与口径"
-    - 史乌第1阶：历史 HP 470000000000，Lv.210，防御 300%。
-    - 史乌第2阶：历史 HP 470000000000，Lv.210，防御 300%。
-    - 史乌第3阶：历史 HP 630000000000，Lv.210，防御 300%。
-    - 2024台服快照早于史乌重制；历史基准改采用KMS正式服1.2.390，仍需核对后续台服调整。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**16,324,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/) · [来源4](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：1,570,000,000,000。不作为当前HP。
+    - 原主要奖励记录：特殊能量硬币(S级)。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 守护天使绿水灵 · 普通
 
-**进度分 500** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **3.43 兆**（历史基准 5 兆；官方降幅 31.4%）。
+**S4 500 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：守护者天使戒指。
+2026 台服社区 HP 参考：**约 3.43 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、记忆青铜附加方块 ×3、绿玉的BOSS戒指箱子、守护者天使戒指、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「守護天使綠水靈」、区块 B23，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**25,800,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 守护天使绿水灵：3,430,000,000,000（D27）。
 
-???+ note "阶段与口径"
-    - 守护天使绿水灵：历史 HP 5兆，Lv.220，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**25,800,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：5,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：守护者天使戒指。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 露希妲 · 简单
 
-**进度分 500** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **8.22 兆**（历史基准 12 兆；官方降幅 31.5%）。
+**S4 500 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：待核实。
+2026 台服社区 HP 参考：**约 8.22 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。
+检索别名：容易。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、记忆青铜附加方块 ×3、绿玉的BOSS戒指箱子、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-旧资料／检索别名：容易。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「露希妲」、区块 B37，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**32,280,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 露希妲：4,110,000,000,000（D45）。
+    - 露希妲：4,110,000,000,000（D52）。
 
-???+ note "阶段与口径"
-    - 露希妲(一阶)：历史 HP 6兆，Lv.230，防御 300%。
-    - 露希妲(二阶)：历史 HP 6兆，Lv.230，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**32,280,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：12,000,000,000,000。不作为当前HP。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 威尔 · 简单
 
-**进度分 500** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **11.3 兆**（历史基准 16.8 兆；官方降幅 32.9%）。
+**S4 500 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：待核实。
+2026 台服社区 HP 参考：**约 11.3 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。
+检索别名：容易。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、记忆青铜附加方块 ×3、绿玉的BOSS戒指箱子、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-旧资料／检索别名：容易。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「威爾」、区块 B36，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**34,440,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 威尔：3,757,600,000,000（D45）。
+    - 威尔：2,818,200,000,000（D48）。
+    - 威尔：4,697,000,000,000（D51）。
 
-???+ note "阶段与口径"
-    - 威尔(一阶)：历史 HP 5.6兆 (两区各2.8兆)，Lv.235，防御 300%。
-    - 威尔(二阶)：历史 HP 4.2兆，Lv.235，防御 300%。
-    - 威尔(三阶)：历史 HP 7兆，Lv.235，防御 300%。
-    - 第一阶段计两个空间合计；机制锁血、测试和回复会改变实际输出要求。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**34,440,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：16,800,000,000,000。不作为当前HP。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 露希妲 · 普通
 
-**进度分 1000** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **16.4 兆**（历史基准 24 兆；官方降幅 31.5%）。
+**S4 1000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：暮光印记、蝴蝶翅膀水滴石。
+2026 台服社区 HP 参考：**约 16.4 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、记忆青铜附加方块 ×5、绿玉的BOSS戒指箱子、暮光印记、蝴蝶翅膀水滴石、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「露希妲」、区块 B78，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**38,580,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 露希妲：8,220,000,000,000（D86）。
+    - 露希妲：8,220,000,000,000（D93）。
 
-???+ note "阶段与口径"
-    - 露希妲(一阶)：历史 HP 12兆，Lv.230，防御 300%。
-    - 露希妲(二阶)：历史 HP 12兆，Lv.230，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**38,580,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：24,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：暮光印记、蝴蝶翅膀水滴石。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 威尔 · 普通
 
-**进度分 1000** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **16.9 兆**（历史基准 25.2 兆；官方降幅 32.9%）。
+**S4 1000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：暮光印记、克伯威水滴石。
+2026 台服社区 HP 参考：**约 16.9 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、记忆青铜附加方块 ×5、绿玉的BOSS戒指箱子、暮光印记、克伯威水滴石、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「威爾」、区块 B75，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**44,520,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 威尔：5,636,400,000,000（D84）。
+    - 威尔：4,227,300,000,000（D87）。
+    - 威尔：7,045,500,000,000（D90）。
 
-???+ note "阶段与口径"
-    - 威尔(一阶)：历史 HP 8.4兆 (两区各4.2兆)，Lv.250，防御 300%。
-    - 威尔(二阶)：历史 HP 6.3兆，Lv.250，防御 300%。
-    - 威尔(三阶)：历史 HP 10.5兆，Lv.250，防御 300%。
-    - 第一阶段计两个空间合计；机制锁血、测试和回复会改变实际输出要求。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**44,520,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：25,200,000,000,000。不作为当前HP。
+    - 原主要奖励记录：暮光印记、克伯威水滴石。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 戴斯克 · 普通
 
-**进度分 1000** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **17.3 兆**（历史基准 25.5 兆；官方降幅 32.3%）。
+**S4 1000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：星耀耳环、心愿的火焰。
+2026 台服社区 HP 参考：**约 17.2 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、记忆青铜附加方块 ×5、绿玉的BOSS戒指箱子、星耀耳环、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「戴斯克」、区块 B32，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**47,700,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 戴斯克：17,197,000,000,000（D39）。
 
-???+ note "阶段与口径"
-    - 戴斯克：历史 HP 25.5兆，Lv.255，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**47,700,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：25,500,000,000,000。不作为当前HP。
+    - 原主要奖励记录：星耀耳环、心愿的火焰。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 顿凯尔 · 普通
 
-**进度分 1000** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **17.9 兆**（历史基准 26 兆；官方降幅 31.3%）。
+**S4 1000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：星耀耳环、心愿的火焰。
+2026 台服社区 HP 参考：**约 17.8 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、记忆青铜附加方块 ×5、绿玉的BOSS戒指箱子、星耀耳环、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「頓凱爾」、区块 B29，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**50,820,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 亲卫队长顿凯尔：17,800,000,000,000（D36）。
 
-???+ note "阶段与口径"
-    - 亲卫队长顿凯尔：历史 HP 26兆，Lv.250，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**50,820,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
-
-### 凯伊 · 普通
-
-**进度分 1000** · 当前重置条件待核实。现版 **待核实**。
-
-主要奖励：待核实。
-
-???+ note "阶段与口径"
-    - 官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。
-
-[来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：26,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：星耀耳环、心愿的火焰。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、绿玉的BOSS戒指箱子。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 史乌 · 困难
 
-**进度分 1500** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **22.9 兆**（历史基准 33.5 兆；官方降幅 31.6%）。
+**S4 1500 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：口红控制器标志、受损的黑心脏、史乌机器人、航海师武器箱、航海师防具箱、特殊能量硬币(S级)、杀人鲸兔子娃娃抱枕。
+2026 台服社区 HP 参考：**约 22.8 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、红玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、记忆白银方块 ×1、记忆青铜附加方块 ×6、红玉的BOSS戒指箱子、口红控制器标志、史乌机器人、航海师武器箱、航海师防具箱、特殊能量硬币(S级)、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「史烏」、区块 B73，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 50，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 史乌：6,840,000,000,000（D77）。
+    - 史乌：6,840,000,000,000（D81）。
+    - 史乌：9,120,000,000,000（D84）。
 
-结晶价格参考：**64,330,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**64,330,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 史乌第1阶：历史 HP 10000000000000，Lv.210，防御 300%。
-    - 史乌第2阶：历史 HP 10000000000000，Lv.210，防御 300%。
-    - 史乌第3阶：历史 HP 13500000000000，Lv.210，防御 300%。
-    - 2024台服快照早于史乌重制；历史基准改采用KMS正式服1.2.390，仍需核对后续台服调整。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/) · [来源4](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：33,500,000,000,000。不作为当前HP。
+    - 原主要奖励记录：口红控制器标志、受损的黑心脏、史乌机器人、航海师武器箱、航海师防具箱、特殊能量硬币(S级)、杀人鲸兔子娃娃抱枕。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、红玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 戴米安 · 困难
 
-**进度分 1500** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **24.7 兆**（历史基准 36 兆；官方降幅 31.5%）。
+**S4 1500 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：附有魔力的眼罩、毁灭力量盾牌、戴米安机器人、航海师武器箱、航海师防具箱、扭曲烙印的灵魂石、戴米安的剑。
+2026 台服社区 HP 参考：**约 24.7 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、红玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、记忆白银方块 ×1、记忆青铜附加方块 ×6、红玉的BOSS戒指箱子、附有魔力的眼罩、毁灭力量盾牌、戴米安机器人、航海师武器箱、航海师防具箱、扭曲烙印的灵魂石、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「戴米安」、区块 B66，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 50，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 戴米安：17,262,000,000,000（D70）。
+    - 戴米安：7,398,000,000,000（D73）。
 
-结晶价格参考：**59,990,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**59,990,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 戴米安(一阶)：历史 HP 25.2兆，Lv.210，防御 300%。
-    - 戴米安(二阶)：历史 HP 10.8兆，Lv.210，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：36,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：附有魔力的眼罩、毁灭力量盾牌、戴米安机器人、航海师武器箱、航海师防具箱、扭曲烙印的灵魂石、戴米安的剑。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、红玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 真希拉 · 普通
 
-**进度分 2000** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **60.4 兆**（历史基准 88 兆；官方降幅 31.4%）。
+**S4 2000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：破晓坠饰、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱。
+2026 台服社区 HP 参考：**约 61.2 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、匠人的气息、红玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆白银方块 ×1、记忆青铜附加方块 ×5、红玉的BOSS戒指箱子、破晓坠饰、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「真希拉」、区块 B31，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 70，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 真希拉：61,225,500,000,000（D52）。
 
-结晶价格参考：**87,080,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**87,080,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 真希拉：历史 HP 88兆，Lv.250，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：88,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：破晓坠饰、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、匠人的气息、红玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 露希妲 · 困难
 
-**进度分 2000** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **84.1 兆**（历史基准 118 兆；官方降幅 28.5%）。
+**S4 2000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：梦幻的腰带、暮光印记、露希妲机器人、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、蝴蝶翅膀水滴石、露希妲床铺。
+2026 台服社区 HP 参考：**约 87.7 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、匠人的气息、红玉的BOSS戒指箱子、艾尔达气息。
+初始阶段合计不包含第三阶段约6400亿回血；不能把含回血的88.34兆标题当初始最大HP。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆白银方块 ×2、记忆青铜附加方块 ×8、红玉的BOSS戒指箱子、梦幻的腰带、暮光印记、露希妲机器人、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、蝴蝶翅膀水滴石、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-艾尔达气息：2024旧表记录 50，现行数量待核实。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「露希妲」、区块 B122，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**71,680,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 露希妲：36,322,000,000,000（D131）。
+    - 露希妲：38,610,000,000,000（D138）。
+    - 露希妲：12,800,000,000,000（D143）。
 
-???+ note "阶段与口径"
-    - 露希妲(一阶)：历史 HP 50.8兆，Lv.230，防御 300%。
-    - 露希妲(二阶)：历史 HP 54兆，Lv.230，防御 300%。
-    - 露希妲(三阶)：历史 HP 12兆8079亿，Lv.230，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**71,680,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：117,607,900,000,000。不作为当前HP。
+    - 原主要奖励记录：梦幻的腰带、暮光印记、露希妲机器人、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、蝴蝶翅膀水滴石、露希妲床铺。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、匠人的气息、红玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 守护天使绿水灵 · 混沌
 
-**进度分 2500** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **61.7 兆**（历史基准 90 兆；官方降幅 31.4%）。
+**S4 2500 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：守护者天使戒指、守护天使绿水灵喷泉。
+2026 台服社区 HP 参考：**约 61.7 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、黑玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆白银方块 ×2、记忆青铜附加方块 ×8、黑玉的BOSS戒指箱子、守护者天使戒指、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、太初之精髓。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「守護天使綠水靈」、区块 B54，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 70，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 守护天使绿水灵：61,740,000,000,000（D58）。
 
-结晶价格参考：**88,550,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**88,550,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 守护天使绿水灵：历史 HP 90兆，Lv.220，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：90,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：守护者天使戒指、守护天使绿水灵喷泉。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、黑玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 威尔 · 困难
 
-**进度分 2500** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **84.5 兆**（历史基准 126 兆；官方降幅 32.9%）。
+**S4 2500 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：受诅咒的魔导书选择箱、暮光印记、镜子世界的核心宝石、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、克伯威水滴石、威尔的蜘蛛网状吊椅。
+2026 台服社区 HP 参考：**约 84.5 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、匠人的气息、红玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆白银方块 ×2、记忆青铜附加方块 ×8、红玉的BOSS戒指箱子、受诅咒的魔导书选择箱、暮光印记、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、镜子世界的核心宝石、克伯威水滴石、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「威爾」、区块 B117，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 50，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 威尔：28,182,000,000,000（D126）。
+    - 威尔：21,136,500,000,000（D129）。
+    - 威尔：35,227,500,000,000（D132）。
 
-结晶价格参考：**89,180,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**89,180,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 威尔(一阶)：历史 HP 42兆 (两区各21兆)，Lv.250，防御 300%。
-    - 威尔(二阶)：历史 HP 31.5兆，Lv.250，防御 300%。
-    - 威尔(三阶)：历史 HP 52.5兆，Lv.250，防御 300%。
-    - 第一阶段计两个空间合计；机制锁血、测试和回复会改变实际输出要求。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：126,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：受诅咒的魔导书选择箱、暮光印记、镜子世界的核心宝石、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、克伯威水滴石、威尔的蜘蛛网状吊椅。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、饰品卷轴、惊讶的混沌卷轴、匠人的气息、红玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 戴斯克 · 混沌
 
-**进度分 2500** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **86.3 兆**（历史基准 128 兆；官方降幅 32.3%）。
+**S4 2500 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：巨大的恐怖、星耀耳环、心愿的火焰、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、戴斯克黑暗懒骨头。
+2026 台服社区 HP 参考：**约 86 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、黑玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆白银方块 ×2、记忆青铜附加方块 ×8、黑玉的BOSS戒指箱子、巨大的恐怖、星耀耳环、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、太初之精髓。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「戴斯克」、区块 B69，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 100，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 戴斯克：86,000,000,000,000（D76）。
 
-结晶价格参考：**77,840,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**77,840,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 戴斯克：历史 HP 127.5兆，Lv.255，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：127,500,000,000,000。不作为当前HP。
+    - 原主要奖励记录：巨大的恐怖、星耀耳环、心愿的火焰、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、戴斯克黑暗懒骨头。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、黑玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 顿凯尔 · 困难
 
-**进度分 3000** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **108 兆**（历史基准 158 兆；官方降幅 31.3%）。
+**S4 3000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：指挥官力量耳环、星耀耳环、心愿的火焰、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、顿凯尔的头盔装饰。
+2026 台服社区 HP 参考：**约 108 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、黑玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆白银方块 ×2、记忆青铜附加方块 ×8、黑玉的BOSS戒指箱子、指挥官力量耳环、星耀耳环、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、太初之精髓。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「頓凱爾」、区块 B64，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 120，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 亲卫队长顿凯尔：108,200,000,000,000（D71）。
 
-结晶价格参考：**93,388,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**93,388,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 亲卫队长顿凯尔：历史 HP 157.5兆，Lv.265，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：157,500,000,000,000。不作为当前HP。
+    - 原主要奖励记录：指挥官力量耳环、星耀耳环、心愿的火焰、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、顿凯尔的头盔装饰。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、黑玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 真希拉 · 困难
 
-**进度分 3000** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **121 兆**（历史基准 176 兆；官方降幅 31.4%）。
+**S4 3000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：苦痛的根源、破晓坠饰、黑暗力量的气息、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、灵魂燃烧的蜡烛。
+2026 台服社区 HP 参考：**约 122 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、黑玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆白银方块 ×2、记忆青铜附加方块 ×8、黑玉的BOSS戒指箱子、苦痛的根源、破晓坠饰、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、太初之精髓。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「真希拉」、区块 B86，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 100，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 真希拉：122,451,000,000,000（D109）。
 
-结晶价格参考：**101,640,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**101,640,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 真希拉：历史 HP 176兆，Lv.250，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：176,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：苦痛的根源、破晓坠饰、黑暗力量的气息、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、灵魂燃烧的蜡烛。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、黑玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 梅琳 · 普通
 
-**进度分 5000** · 当前重置条件待核实。现版 **待核实**。
+**S4 5000 分** · 当前重置条件待核实。
 
-主要奖励：待核实。
+当前HP尚未裁定；详见来源口径。
 
-公告战利品（难度分配见说明）：改变命运的碎片、梅琳的永恒防具箱、梅琳的漆黑饰品箱、梅琳的高级灵魂艾尔达碎片箱子、命运的引导：终焉终结特效交换券。
+表中普通117.85兆／困难580兆，与12/4作者答复118.3兆／568.75兆不一致，未采纳总量。
 
-官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。
+挑战者赛季首领，2026-12-02～2027-04-06。
 
-状态：挑战者赛季首领，2026-12-02～2027-04-06。
+公告公开战利品：改变命运的碎片、梅琳的永恒防具箱、梅琳的漆黑饰品箱、梅琳的高级灵魂艾尔达碎片箱子、命运的引导：终焉终结特效交换券。官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。
 
-???+ note "阶段与口径"
-    - 官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。
-    - 仅挑战者服务器、仅单人；普通Lv270以上，困难Lv280以上。任务奖励与首领战利品分开计算，前十名及重复击破奖励见官方活动。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「挑戰者S4－梅琳」、区块 B23，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+???+ note "社区阶段值与单元格"
+    - 梅琳：58,925,000,000,000（D27）。
+    - 梅琳：58,925,000,000,000（D30）。
+
+???+ note "历史参考与原始依据"
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
 
 ### 受选的赛莲 · 普通
 
-**进度分 6000** · 全模式 每周1次 · 限时 20 分钟。现版 **待核实**；历史参考 208 兆。
+**S4 6000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：破晓坠饰。
+2026 台服社区 HP 参考：**约 141 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、黑玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆黄金方块 ×1、记忆青铜附加方块 ×5、黑玉的BOSS戒指箱子、破晓坠饰、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、太初之精髓。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「受選的賽蓮」、区块 B24，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 150，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 受选的赛莲：35,600,000,000,000（D37）。
+    - 受选的赛莲：105,600,000,000,000（D40）。
 
-结晶价格参考：**127,330,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**127,330,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 受选的赛莲 (一阶)：历史 HP 52.5兆，Lv.270，防御 380%。
-    - 受选的赛莲 (二阶)：历史 HP 155.5兆，Lv.270，防御 380%。
-    - 旧台服JSON二阶155.5兆与其他常见157.5兆记录冲突，当前HP留空待复核。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：208,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：破晓坠饰。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、黑玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 黑魔法师 · 困难
 
-**进度分 6000** · 全模式 每月1次 · 限时 20 分钟。现版研究估算约 **167 兆**（历史基准 476 兆；官方降幅 64.9%）。
+**S4 6000 分** · 全模式 每月1次 · 限时 20 分钟。
 
-主要奖励：创世的胸章、黑魔法师的片断、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、黑魔法师的镜子。
+2026 台服社区 HP 参考：**约 166 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆黄金方块 ×8、记忆青铜附加方块 ×24、白玉的BOSS戒指箱子、创世的胸章、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、太初之精髓。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「黑魔法師」、区块 B46，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 300，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 创造的伊恩：22,113,000,000,000（D56）。
+    - 黑魔法师：40,540,500,000,000（D62）。
+    - 黑魔法师：55,282,500,000,000（D67）。
+    - 黑魔法师：47,911,500,000,000（D72）。
 
-结晶价格参考：**600,000,000 枫币**（生效 2027-01-01；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**600,000,000 枫币**，生效 **2027-01-01**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 创造的伊恩 破坏的亚达巴特：历史 HP 63兆，Lv.265，防御 300%。
-    - 黑魔法师(二阶)：历史 HP 115.5兆，Lv.275，防御 300%。
-    - 黑魔法师(三阶)：历史 HP 157.5兆，Lv.275，防御 300%。
-    - 黑魔法师(四阶)：历史 HP 140兆，Lv.265，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：476,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：创世的胸章、黑魔法师的片断、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、黑魔法师的镜子。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 玛丽西亚 · 普通
 
-**进度分 6000** · 当前重置条件待核实。现版 **待核实**。
+**S4 6000 分** · 当前重置条件待核实。
 
-主要奖励：待核实。
+当前HP尚未裁定；详见来源口径。
 
-公告战利品（难度分配见说明）：神圣月亮精华、月之泪、闪耀的龙鳞片、追加经验值50%券。
+多个目标与共享HP口径尚未解决，未将各行相加。
 
-首发公告战利品与2026维护公告记录；50%经验券的逐难度归属未注明，其余现行分配待核实。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆黄金方块 ×1、记忆青铜附加方块 ×8、黑玉的BOSS戒指箱子、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-结晶价格参考：**150,000,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+公告公开战利品：神圣月亮精华、月之泪、闪耀的龙鳞片、追加经验值50%券。首发公告战利品与2026维护公告记录；50%经验券的逐难度归属未注明，其余现行分配待核实。
 
-???+ note "阶段与口径"
-    - 官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。
-    - 玛丽西亚灵魂宝珠已于V281移除掉落；不列入当前奖励。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「瑪麗西亞」、区块 B23，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382) · [来源3](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1033748) · [来源4](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037844) · [来源5](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038113)
+???+ note "社区阶段值与单元格"
+    - 玛丽西亚：30,380,000,000,000（D27）。
+    - 暴走玛丽西亚：34,720,000,000,000（D33）。
+    - 受困的玛丽西亚：15,000,000,000,000（D36）。
+    - 凶物佩伦：17,360,000,000,000（D39）。
+
+官方结晶价格：**150,000,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1033748)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037844)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038113)
 
 ### 监视者卡洛斯 · 简单
 
-**进度分 7000** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **238 兆**（历史基准 357 兆；官方降幅 33.2%）。
+**S4 7000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：遗留的卡洛斯意志碎片。
+2026 台服社区 HP 参考：**约 238 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。
+检索别名：容易。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆黄金方块 ×2、记忆青铜附加方块 ×8、白玉的BOSS戒指箱子、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、太初之精髓。
 
-艾尔达气息：2024旧表记录 200，现行数量待核实。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「監視者卡洛斯」、区块 B36，读取 2026-12-06。社区表未逐字段注明更新日。
 
-旧资料／检索别名：容易。
+???+ note "社区阶段值与单元格"
+    - 监视者卡洛斯：63,100,000,000,000（D45）。
+    - 监视者卡洛斯：175,200,000,000,000（D48）。
 
-结晶价格参考：**225,055,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**225,055,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 监视者卡洛斯 (一阶)：历史 HP 94.5兆，Lv.270，防御 330%。
-    - 监视者卡洛斯 (二阶)：历史 HP 262.5兆，Lv.270，防御 330%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：357,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：遗留的卡洛斯意志碎片。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 受选的赛莲 · 困难
 
-**进度分 7000** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **330 兆**（历史基准 486 兆；官方降幅 32.1%）。
+**S4 7000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：米特拉的愤怒选择箱、破晓坠饰、米特拉的核心宝石、圣剑壁挂装饰。
+2026 台服社区 HP 参考：**约 328 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆黄金方块 ×2、记忆青铜附加方块 ×8、白玉的BOSS戒指箱子、米特拉的愤怒选择箱、破晓坠饰、米特拉的核心宝石、大型BOSS名誉勋章、小型高浓缩经验累积秘药。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「受選的賽蓮」、区块 B68，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 220，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 受选的赛莲：85,600,000,000,000（D81）。
+    - 受选的赛莲：242,400,000,000,000（D84）。
 
-结晶价格参考：**249,872,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**249,872,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 受选的赛莲(一阶)：历史 HP 126兆，Lv.275，防御 380%。
-    - 受选的赛莲(二阶)：历史 HP 360兆，Lv.275，防御 380%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：486,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：米特拉的愤怒选择箱、破晓坠饰、米特拉的核心宝石、圣剑壁挂装饰。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 最初的敌对者 · 简单
 
-**进度分 7000** · 每周1次 · 限时 20 分钟。现版研究估算约 **386 兆**（历史基准 570 兆；官方降幅 32.2%）。
+**S4 7000 分** · 每周1次 · 限时 20 分钟。
 
-主要奖励：世代传承的远古决心碎片。
+2026 台服社区 HP 参考：**约 387 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。
+检索别名：容易。
 
-旧资料／检索别名：容易。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆黄金方块 ×2、记忆青铜附加方块 ×8、白玉的BOSS戒指箱子、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法。
 
-结晶价格参考：**240,065,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「最初的敵對者」、区块 B36，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 第1阶：历史 HP 171,000,000,000,000，Lv.270，防御 380%。
-    - 第2阶：历史 HP 171,000,000,000,000，Lv.270，防御 380%。
-    - 第3阶：历史 HP 228,000,000,000,000，Lv.270，防御 380%。
-    - 历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。
+???+ note "社区阶段值与单元格"
+    - 敌对者的勇气：116,000,000,000,000（D45）。
+    - 敌对者的信念：116,000,000,000,000（D48）。
+    - 最初的敌对者：154,500,000,000,000（D51）。
 
-[来源1](https://orangemushroom.net/2025/08/23/kms-ver-1-2-406-maplestory-assemble-the-first-adversary/) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+官方结晶价格：**240,065,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：570,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：世代传承的远古决心碎片。现行对应以本条上方记录为准。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://orangemushroom.net/2025/08/23/kms-ver-1-2-406-maplestory-assemble-the-first-adversary/)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 监视者卡洛斯 · 普通
 
-**进度分 9000** · 全模式 每周1次 · 限时 20 分钟。现版研究估算约 **705 兆**（历史基准 1060 兆；官方降幅 33.2%）。
+**S4 9000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：遗留的卡洛斯意志、尼基机器人、卡洛斯吊扇。
+2026 台服社区 HP 参考：**约 705 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、遗留的卡洛斯意志碎片、尼基机器人、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、生命研磨石、太初之精髓。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「監視者卡洛斯」、区块 B74，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 250，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 监视者卡洛斯：224,400,000,000,000（D87）。
+    - 监视者卡洛斯：480,400,000,000,000（D90）。
 
-结晶价格参考：**284,280,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**284,280,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 监视者卡洛斯 (一阶)：历史 HP 336兆，Lv.275，防御 330%。
-    - 监视者卡洛斯 (二阶)：历史 HP 720兆，Lv.280，防御 380%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：1,056,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：遗留的卡洛斯意志、尼基机器人、卡洛斯吊扇。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 最初的敌对者 · 普通
 
-**进度分 9000** · 每周1次 · 限时 20 分钟。现版研究估算约 **1120 兆**（历史基准 1650 兆；官方降幅 32.2%）。
+**S4 9000 分** · 每周1次 · 限时 20 分钟。
 
-主要奖励：世代传承的远古决心（完整材料；译名待核实）。
+2026 台服社区 HP 参考：**约 1120 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、生命研磨石。
 
-结晶价格参考：**305,000,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「最初的敵對者」、区块 B75，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 第1阶：历史 HP 495,000,000,000,000，Lv.280，防御 380%。
-    - 第2阶：历史 HP 495,000,000,000,000，Lv.280，防御 380%。
-    - 第3阶：历史 HP 660,000,000,000,000，Lv.280，防御 380%。
-    - 历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。
+???+ note "社区阶段值与单元格"
+    - 敌对者的勇气：335,000,000,000,000（D84）。
+    - 敌对者的信念：335,000,000,000,000（D87）。
+    - 最初的敌对者：445,200,000,000,000（D90）。
 
-[来源1](https://orangemushroom.net/2025/08/23/kms-ver-1-2-406-maplestory-assemble-the-first-adversary/) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+来源还有 5 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**305,000,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：1,650,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：世代传承的远古决心（完整材料；译名待核实）。现行对应以本条上方记录为准。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://orangemushroom.net/2025/08/23/kms-ver-1-2-406-maplestory-assemble-the-first-adversary/)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 咖凌 · 简单
 
-**进度分 9000** · 全模式 每周1次 · 限时 20 分钟。现版 **待核实**。
+**S4 9000 分** · 全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：交织的凶兽之环碎片。
+2026 台服社区 HP 参考：**约 531 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。
+检索别名：容易。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、记忆黄金方块 ×2、记忆青铜附加方块 ×8、白玉的BOSS戒指箱子、交织的凶兽之环碎片、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、太初之精髓。
 
-艾尔达气息：2024旧表记录 300，现行数量待核实。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「咖凌」、区块 B42，读取 2026-12-06。社区表未逐字段注明更新日。
 
-旧资料／检索别名：容易。
+???+ note "社区阶段值与单元格"
+    - 檮杌：65,495,000,000,000（D51）。
+    - 混沌：65,495,000,000,000（D53）。
+    - 穷奇：65,495,000,000,000（D55）。
+    - 咖凌：71,190,000,000,000（D59）。
+    - 暴走的咖凌：73,750,000,000,000（D62）。
+    - 被死亡围绕的檮杌：63,220,000,000,000（D64）。
+    - 被死亡围绕的混沌：63,220,000,000,000（D66）。
+    - 被死亡围绕的穷奇：63,220,000,000,000（D68）。
 
-结晶价格参考：**258,300,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**258,300,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 檮杌：历史 HP 96兆，Lv.275，防御 380%。
-    - 混沌：历史 HP 96兆，Lv.275，防御 380%。
-    - 穷奇：历史 HP 96兆，Lv.275，防御 380%。
-    - 咖凌(二阶)：历史 HP 105兆，Lv.275，防御 380%。
-    - 咖凌(三阶)：历史 HP 132兆，Lv.275，防御 380%。
-    - 被死亡围绕的 檮杌：历史 HP 132兆，Lv.275，防御 380%。
-    - 被死亡围绕的 混沌：历史 HP 132兆，Lv.275，防御 380%。
-    - 被死亡围绕的 穷奇：历史 HP 132兆，Lv.275，防御 380%。
-    - 包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 原主要奖励记录：交织的凶兽之环碎片。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 梅琳 · 困难
 
-**进度分 9000** · 当前重置条件待核实。现版 **待核实**。
+**S4 9000 分** · 当前重置条件待核实。
 
-主要奖励：待核实。
+当前HP尚未裁定；详见来源口径。
 
-公告战利品（难度分配见说明）：改变命运的碎片、梅琳的永恒防具箱、梅琳的漆黑饰品箱、梅琳的高级灵魂艾尔达碎片箱子、命运的引导：终焉终结特效交换券。
+表中普通117.85兆／困难580兆，与12/4作者答复118.3兆／568.75兆不一致，未采纳总量。
 
-官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。
+挑战者赛季首领，2026-12-02～2027-04-06。
 
-状态：挑战者赛季首领，2026-12-02～2027-04-06。
+公告公开战利品：改变命运的碎片、梅琳的永恒防具箱、梅琳的漆黑饰品箱、梅琳的高级灵魂艾尔达碎片箱子、命运的引导：终焉终结特效交换券。官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。
 
-???+ note "阶段与口径"
-    - 官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。
-    - 仅挑战者服务器、仅单人；普通Lv270以上，困难Lv280以上。任务奖励与首领战利品分开计算，前十名及重复击破奖励见官方活动。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「挑戰者S4－梅琳」、区块 B58，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+???+ note "社区阶段值与单元格"
+    - 梅琳：290,000,000,000,000（D62）。
+    - 梅琳：290,000,000,000,000（D65）。
 
-## 其他周／月与高阶王（历史血量参考顺序）
+来源还有 1 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+???+ note "历史参考与原始依据"
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+
+## 其他高阶王
 
 ### 浓姬 · 普通
 
-每周1次 · 限时 20 分钟。现版研究估算约 **1340 亿**（历史基准 2000 亿；官方降幅 33.2%）。
+每周1次 · 限时 20 分钟。
 
-主要奖励：魅惑的碎片、浓姬特效交换券、妖蝶姬之座椅、浓姬伤害字型。
+当前HP尚未裁定；详见来源口径。
 
-补充奖励（2024记录，现行待核实）：超级药水、头目名誉勋章、轮回星火140级、轮回星火150级。
+2026实时表5000亿与20分钟版PDF3345亿不一致，未采纳总量。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026 社区奖励记录：魅惑的碎片。
 
-结晶价格参考：**11,100,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「濃姬」、区块 B22，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 浓姬：历史 HP 2000亿，Lv.160，防御 100%。
-    - 血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 原表写140级或150级星火，具体等级分配未核实。
+???+ note "社区阶段值与单元格"
+    - 浓姬：500,000,000,000（D26）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+官方结晶价格：**11,100,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：200,000,000,000。不作为当前HP。
+    - 原主要奖励记录：魅惑的碎片、浓姬特效交换券、妖蝶姬之座椅、浓姬伤害字型。现行对应以本条上方记录为准。
+    - 2024补充记录：超级药水、头目名誉勋章、轮回星火140级、轮回星火150级。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 史乌 · 终极
 
-每周1次 · 限时 20 分钟。现版研究估算约 **1230 兆**（历史基准 1810 兆；官方降幅 32.2%）。
+每周1次 · 限时 20 分钟。
 
-主要奖励：完全控制心脏〔暂译；Total Control〕（台服名称待核验）、口红控制器标志、受损的黑心脏、史乌机器人。
+2026 台服社区 HP 参考：**约 1230 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。
+检索别名：极限、Extreme。
 
-旧资料／检索别名：极限、Extreme。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、口红控制器标志、航海师武器箱、航海师防具箱、特殊能量硬币(S级)、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、太初之精髓。
 
-结晶价格参考：**323,500,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「史烏」、区块 B115，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 第1阶：历史 HP 545,000,000,000,000，Lv.285，防御 380%。
-    - 第2阶：历史 HP 545,000,000,000,000，Lv.285，防御 380%。
-    - 第3阶：历史 HP 720,000,000,000,000，Lv.285，防御 380%。
-    - 历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。
+???+ note "社区阶段值与单元格"
+    - 史乌：369,500,000,000,000（D119）。
+    - 史乌：369,500,000,000,000（D123）。
+    - 史乌：488,200,000,000,000（D126）。
 
-[来源1](https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+来源还有 2 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**323,500,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：1,810,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：完全控制心脏〔暂译；Total Control〕（台服名称待核验）、口红控制器标志、受损的黑心脏、史乌机器人。现行对应以本条上方记录为准。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 黑魔法师 · 终极
 
-全模式 每月1次 · 限时 20 分钟。现版研究估算约 **4050 兆**（历史基准 5990 兆；官方降幅 32.3%）。
+全模式 每月1次 · 限时 20 分钟。
 
-主要奖励：创世的胸章、梦魇碎片、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、黑魔法师的镜子。
+当前HP尚未裁定；详见来源口径。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。
+2026两份表的第三阶段869.945兆与890兆不一致，未采纳总量。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+检索别名：极限、Extreme。
 
-艾尔达气息：2024旧表记录 600，现行数量待核实。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、创世的胸章、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、太初之精髓。
 
-旧资料／检索别名：极限、Extreme。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「黑魔法師」、区块 B103，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**2,400,000,000 枫币**（生效 2027-01-01；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 创造的伊恩：798,860,000,000,000（D113）。
+    - 黑魔法师：806,307,000,000,000（D119）。
+    - 黑魔法师：869,945,000,000,000（D124）。
+    - 黑魔法师：781,935,000,000,000（D129）。
 
-???+ note "阶段与口径"
-    - 创造的伊恩 破坏的亚达巴特：历史 HP 1260兆，Lv.275，防御 300%。
-    - 黑魔法师(二阶)：历史 HP 1470兆，Lv.280，防御 300%。
-    - 黑魔法师(三阶)：历史 HP 1575兆，Lv.280，防御 300%。
-    - 黑魔法师(四阶)：历史 HP 1680兆，Lv.280，防御 300%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**2,400,000,000 枫币**，生效 **2027-01-01**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：5,985,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：创世的胸章、梦魇碎片、神秘冥界幽灵武器箱、神秘冥界幽灵防具箱、黑魔法师的镜子。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 监视者卡洛斯 · 混沌
 
-全模式 每周1次 · 限时 20 分钟。现版研究估算约 **4010 兆**（历史基准 6000 兆；官方降幅 33.2%）。
+全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：遗留的卡洛斯意志x2、尼基机器人、卡洛斯吊扇。
+2026 台服社区 HP 参考：**约 3420 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、遗留的卡洛斯意志、尼基机器人、大型BOSS名誉勋章、小型高浓缩经验累积秘药、生命的BOSS戒指箱子、生命研磨石。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「監視者卡洛斯」、区块 B123，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 400，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 监视者卡洛斯：708,000,000,000,000（D132）。
+    - 监视者卡洛斯：2,712,000,000,000,000（D135）。
 
-结晶价格参考：**550,732,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+来源还有 1 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
 
-???+ note "阶段与口径"
-    - 监视者卡洛斯 (一阶)：历史 HP 1200兆，Lv.285，防御 380%。
-    - 监视者卡洛斯 (二阶)：历史 HP 4800兆，Lv.285，防御 380%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**550,732,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：6,000,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：遗留的卡洛斯意志x2、尼基机器人、卡洛斯吊扇。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 林波 · 普通
 
-每周1次 · 限时 20 分钟。现版研究估算约 **4510 兆**（历史基准 6680 兆；官方降幅 32.5%）。
+每周1次 · 限时 20 分钟。
 
-主要奖励：扭曲欲望的结晶（译名待核验）、林波机器人、林波灵魂碎片。
+当前HP尚未裁定；详见来源口径。
 
-海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。
+共享血量按来源阶段列示，不擅自合计。
 
-结晶价格参考：**525,000,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、林波机器人、大型BOSS名誉勋章、小型高浓缩经验累积秘药、生命的BOSS戒指箱子、混沌的漆黑饰品箱、信念的研磨石。
 
-???+ note "阶段与口径"
-    - 第1阶：历史 HP 1,950,000,000,000,000，Lv.285，防御 380%。
-    - 第2阶：历史 HP 2,100,000,000,000,000，Lv.285，防御 380%。
-    - 第3阶：历史 HP 2,625,000,000,000,000，Lv.285，防御 380%。
-    - 历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「林波」、区块 B41，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[来源1](https://orangemushroom.net/2024/07/19/kms-ver-1-2-393-maplestory-milestone-limbo/) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "社区阶段值与单元格"
+    - 幽灵A：1,301,500,000,000,000（D50）。
+    - 幽灵C：655,200,000,000,000（D55）。
+    - 幽灵D：655,200,000,000,000（D57）。
+    - 到达真理的林波黑：1,747,400,000,000,000（D60）。
+
+来源还有 3 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**525,000,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：6,675,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：扭曲欲望的结晶（译名待核验）、林波机器人、林波灵魂碎片。现行对应以本条上方记录为准。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://orangemushroom.net/2024/07/19/kms-ver-1-2-393-maplestory-milestone-limbo/)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 受选的赛莲 · 终极
 
-全模式 每周1次 · 限时 20 分钟。现版研究估算约 **4950 兆**（历史基准 7290 兆；官方降幅 32.1%）。
+全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：米特拉的愤怒选择箱、破晓坠饰、米特拉的核心宝石、重力模组、圣剑壁挂装饰。
+当前HP尚未裁定；详见来源口径。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。
+来源D131的阿拉伯数字为3053.6兆，中文括注为3503.6兆；未采纳总量。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+检索别名：极限、Extreme。
 
-艾尔达气息：2024旧表记录 560，现行数量待核实。
+官方明确本难度奖励：[玲珑月光药水](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)（数量／概率未公开）。
 
-旧资料／检索别名：极限、Extreme。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、米特拉的愤怒选择箱、破晓坠饰、米特拉的核心宝石、大型BOSS名誉勋章、小型高浓缩经验累积秘药、玲珑月光药水。
 
-结晶价格参考：**818,346,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「受選的賽蓮」、区块 B115，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 受选的赛莲(一阶)：历史 HP 1489兆，Lv.275，防御 380%。
-    - 受选的赛莲(二阶)：历史 HP 5800兆，Lv.280，防御 380%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+???+ note "社区阶段值与单元格"
+    - 受选的赛莲：896,300,000,000,000（D128）。
+    - 受选的赛莲：3,053,600,000,000,000（D131）。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+官方结晶价格：**818,346,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：7,289,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：米特拉的愤怒选择箱、破晓坠饰、米特拉的核心宝石、重力模组、圣剑壁挂装饰。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 巴德利斯 · 普通
 
-每周1次 · 限时 20 分钟。现版研究估算约 **6040 兆**（历史基准 8910 兆；官方降幅 32.2%）。
+每周1次 · 限时 20 分钟。
 
-主要奖励：永恒忠诚的痕迹（译名待核验）、巴德利斯机器人、巴德利斯灵魂碎片。
+当前HP尚未裁定；详见来源口径。
 
-海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。
+共享血量按来源阶段列示，不擅自合计。
 
-结晶价格参考：**694,400,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、巴德利斯机器人、大型BOSS名誉勋章、小型高浓缩经验累积秘药、生命的BOSS戒指箱子、混沌的漆黑饰品箱、信念的研磨石。
 
-???+ note "阶段与口径"
-    - 第1阶：历史 HP 2,380,000,000,000,000，Lv.290，防御 380%。
-    - 第2阶：历史 HP 2,530,000,000,000,000，Lv.290，防御 380%。
-    - 第3阶：历史 HP 4,000,000,000,000,000，Lv.290，防御 380%。
-    - 历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。
-    - 源文历史HP本身为约数。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「巴德利斯」、区块 B37，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[来源1](https://orangemushroom.net/2025/02/20/kms-ver-1-2-400-maplestory-next-sword-of-the-god-king-baldrix/) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "社区阶段值与单元格"
+    - 巴德利斯：1,612,900,000,000,000（D46）。
+    - 吸收魔力的巴德利斯：1,716,000,000,000,000（D54）。
+    - 完全武装的巴德利斯：2,292,900,000,000,000（D57）。
+
+来源还有 3 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**694,400,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：8,910,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：永恒忠诚的痕迹（译名待核验）、巴德利斯机器人、巴德利斯灵魂碎片。现行对应以本条上方记录为准。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://orangemushroom.net/2025/02/20/kms-ver-1-2-400-maplestory-next-sword-of-the-god-king-baldrix/)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 最初的敌对者 · 困难
 
-每周1次 · 限时 20 分钟。现版研究估算约 **7090 兆**（历史基准 10500 兆；官方降幅 32.2%）。
+每周1次 · 限时 20 分钟。
 
-主要奖励：不朽传承勋章〔暂译；Immortal Legacy〕（台服名称待核验）、古代永恒防具箱（帽/上/下/肩；译名待核验）。
+2026 台服社区 HP 参考：**约 7180 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、大型BOSS名誉勋章、小型高浓缩经验累积秘药、生命的BOSS戒指箱子、生命研磨石。
 
-结晶价格参考：**763,840,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「最初的敵對者」、区块 B121，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 第1阶：历史 HP 3,135,000,000,000,000，Lv.285，防御 380%。
-    - 第2阶：历史 HP 3,135,000,000,000,000，Lv.285，防御 380%。
-    - 第3阶：历史 HP 4,180,000,000,000,000，Lv.285，防御 380%。
-    - 历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。
+???+ note "社区阶段值与单元格"
+    - 敌对者的勇气：2,156,000,000,000,000（D130）。
+    - 敌对者的信念：2,156,000,000,000,000（D133）。
+    - 最初的敌对者：2,865,900,000,000,000（D136）。
 
-[来源1](https://orangemushroom.net/2025/08/23/kms-ver-1-2-406-maplestory-assemble-the-first-adversary/) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+来源还有 7 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**763,840,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：10,450,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：不朽传承勋章〔暂译；Immortal Legacy〕（台服名称待核验）、古代永恒防具箱（帽/上/下/肩；译名待核验）。现行对应以本条上方记录为准。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://orangemushroom.net/2025/08/23/kms-ver-1-2-406-maplestory-assemble-the-first-adversary/)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 林波 · 困难
 
-每周1次 · 限时 20 分钟。现版研究估算约 **9460 兆**（历史基准 14000 兆；官方降幅 32.5%）。
+每周1次 · 限时 20 分钟。
 
-主要奖励：源头低语戒指〔暂译；Whisper of the Source〕（台服名称待核验）、欲望永恒防具箱（鞋/手套/披风；译名待核验）、扭曲欲望的结晶（译名待核验）、林波机器人。
+当前HP尚未裁定；详见来源口径。
 
-海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。
+共享血量按来源阶段列示，不擅自合计。
 
-结晶价格参考：**898,800,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、林波机器人、大型BOSS名誉勋章、小型高浓缩经验累积秘药、生命的BOSS戒指箱子、混沌的漆黑饰品箱、信念的研磨石。
 
-???+ note "阶段与口径"
-    - 第1阶：历史 HP 4,200,000,000,000,000，Lv.285，防御 380%。
-    - 第2阶：历史 HP 4,200,000,000,000,000，Lv.285，防御 380%。
-    - 第3阶：历史 HP 5,610,000,000,000,000，Lv.285，防御 380%。
-    - 历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「林波」、区块 B93，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[来源1](https://orangemushroom.net/2024/07/19/kms-ver-1-2-393-maplestory-milestone-limbo/) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "社区阶段值与单元格"
+    - 幽灵A：2,547,400,000,000,000（D102）。
+    - 幽灵C：1,273,700,000,000,000（D107）。
+    - 幽灵D：1,273,700,000,000,000（D109）。
+    - 到达真理的林波黑：3,296,700,000,000,000（D112）。
+
+来源还有 5 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**898,800,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：14,010,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：源头低语戒指〔暂译；Whisper of the Source〕（台服名称待核验）、欲望永恒防具箱（鞋/手套/披风；译名待核验）、扭曲欲望的结晶（译名待核验）、林波机器人。现行对应以本条上方记录为准。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://orangemushroom.net/2024/07/19/kms-ver-1-2-393-maplestory-milestone-limbo/)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 巴德利斯 · 困难
 
-每周1次 · 限时 20 分钟。现版研究估算约 **13700 兆**（历史基准 20300 兆；官方降幅 32.2%）。
+每周1次 · 限时 20 分钟。
 
-主要奖励：死亡誓约坠饰〔暂译；Oath of Death〕（台服名称待核验）、誓约永恒防具箱（鞋/手套/披风；译名待核验）、永恒忠诚的痕迹（译名待核验）。
+当前HP尚未裁定；详见来源口径。
 
-海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。
+共享血量按来源阶段列示，不擅自合计。
 
-结晶价格参考：**1,108,800,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、巴德利斯机器人、大型BOSS名誉勋章、小型高浓缩经验累积秘药、生命的BOSS戒指箱子、混沌的漆黑饰品箱、信念的研磨石。
 
-???+ note "阶段与口径"
-    - 第1阶：历史 HP 5,350,000,000,000,000，Lv.290，防御 380%。
-    - 第2阶：历史 HP 5,690,000,000,000,000，Lv.290，防御 380%。
-    - 第3阶：历史 HP 9,240,000,000,000,000，Lv.290，防御 380%。
-    - 历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。
-    - 源文历史HP本身为约数。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「巴德利斯」、区块 B87，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[来源1](https://orangemushroom.net/2025/02/20/kms-ver-1-2-400-maplestory-next-sword-of-the-god-king-baldrix/) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "社区阶段值与单元格"
+    - 巴德利斯：3,620,500,000,000,000（D96）。
+    - 吸收魔力的巴德利斯：3,856,400,000,000,000（D104）。
+    - 完全武装的巴德利斯：5,152,800,000,000,000（D107）。
+
+来源还有 5 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**1,108,800,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：20,280,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：死亡誓约坠饰〔暂译；Oath of Death〕（台服名称待核验）、誓约永恒防具箱（鞋/手套/披风；译名待核验）、永恒忠诚的痕迹（译名待核验）。现行对应以本条上方记录为准。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://orangemushroom.net/2025/02/20/kms-ver-1-2-400-maplestory-next-sword-of-the-god-king-baldrix/)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 监视者卡洛斯 · 终极
 
-全模式 每周1次 · 限时 20 分钟。现版研究估算约 **20500 兆**（历史基准 30700 兆；官方降幅 33.2%）。
+全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：遗留的卡洛斯意志x3、尼基机器人、毁灭的凭证、卡洛斯吊扇。
+2026 台服社区 HP 参考：**约 14400 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。
+检索别名：极限、Extreme。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+官方明确本难度奖励：[玲珑月光药水](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)（数量／概率未公开）。
 
-艾尔达气息：2024旧表记录 700，现行数量待核实。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、遗留的卡洛斯意志、尼基机器人、大型BOSS名誉勋章、小型高浓缩经验累积秘药、玲珑月光药水、生命的BOSS戒指箱子、生命研磨石。
 
-旧资料／检索别名：极限、Extreme。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「監視者卡洛斯」、区块 B169，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**1,583,488,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 监视者卡洛斯：3,987,900,000,000,000（D178）。
+    - 监视者卡洛斯：10,420,800,000,000,000（D181）。
 
-???+ note "阶段与口径"
-    - 监视者卡洛斯 (一阶)：历史 HP 6720兆，Lv.285，防御 380%。
-    - 监视者卡洛斯 (二阶)：历史 HP 2京4000兆，Lv.285，防御 380%。
-    - 现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+来源还有 1 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+官方结晶价格：**1,583,488,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：30,720,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：遗留的卡洛斯意志x3、尼基机器人、毁灭的凭证、卡洛斯吊扇。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 最初的敌对者 · 终极
 
-每周1次 · 限时 20 分钟。现版研究估算约 **21500 兆**（历史基准 31700 兆；官方降幅 32.2%）。
+每周1次 · 限时 20 分钟。
 
-主要奖励：不朽传承勋章〔暂译；Immortal Legacy〕（台服名称待核验）、卓越勋章锤〔暂译；Exceptional Hammer (Medal)〕（台服名称待核验）、古代永恒防具箱（帽/上/下/肩；译名待核验）。
+2026 台服社区 HP 参考：**约 22800 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。
+检索别名：极限、Extreme。
 
-旧资料／检索别名：极限、Extreme。
+官方明确本难度奖励：[玲珑月光药水](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)（数量／概率未公开）。
 
-结晶价格参考：**1,814,400,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、大型BOSS名誉勋章、小型高浓缩经验累积秘药、玲珑月光药水、生命的BOSS戒指箱子、生命研磨石。
 
-???+ note "阶段与口径"
-    - 第1阶：历史 HP 9,655,000,000,000,000，Lv.290，防御 380%。
-    - 第2阶：历史 HP 9,195,000,000,000,000，Lv.290，防御 380%。
-    - 第3阶：历史 HP 12,870,000,000,000,000，Lv.290，防御 380%。
-    - 历史基准来自KMS正式服资料，现版仅按台服官方近似降幅估算，不能当作台服精确HP。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「最初的敵對者」、区块 B169，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[来源1](https://orangemushroom.net/2025/08/23/kms-ver-1-2-406-maplestory-assemble-the-first-adversary/) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+???+ note "社区阶段值与单元格"
+    - 敌对者的勇气：6,834,000,000,000,000（D178）。
+    - 敌对者的信念：6,834,000,000,000,000（D181）。
+    - 最初的敌对者：9,085,200,000,000,000（D184）。
+
+来源还有 7 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**1,814,400,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 旧表 HP：31,720,000,000,000,000。不作为当前HP。
+    - 原主要奖励记录：不朽传承勋章〔暂译；Immortal Legacy〕（台服名称待核验）、卓越勋章锤〔暂译；Exceptional Hammer (Medal)〕（台服名称待核验）、古代永恒防具箱（帽/上/下/肩；译名待核验）。现行对应以本条上方记录为准。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://orangemushroom.net/2025/08/23/kms-ver-1-2-406-maplestory-assemble-the-first-adversary/)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
 
 ### 咖凌 · 普通
 
-全模式 每周1次 · 限时 20 分钟。现版 **待核实**。
+全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：交织的凶兽之环、咖凌机器人。
+2026 台服社区 HP 参考：**约 2250 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、交织的凶兽之环碎片、咖凌机器人、大型BOSS名誉勋章、小型高浓缩经验累积秘药的制作法、混沌的漆黑饰品箱、生命研磨石、太初之精髓。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「咖凌」、区块 B97，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 300，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 檮杌：270,500,000,000,000（D106）。
+    - 混沌：270,500,000,000,000（D108）。
+    - 穷奇：270,500,000,000,000（D110）。
+    - 咖凌：317,300,000,000,000（D114）。
+    - 暴走的咖凌：313,200,000,000,000（D117）。
+    - 被死亡围绕的檮杌：270,700,000,000,000（D119）。
+    - 被死亡围绕的混沌：270,700,000,000,000（D121）。
+    - 被死亡围绕的穷奇：270,700,000,000,000（D123）。
 
-结晶价格参考：**405,104,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+官方结晶价格：**405,104,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-???+ note "阶段与口径"
-    - 檮杌：历史 HP 400兆，Lv.285，防御 380%。
-    - 混沌：历史 HP 400兆，Lv.285，防御 380%。
-    - 穷奇：历史 HP 400兆，Lv.285，防御 380%。
-    - 咖凌(二阶)：历史 HP 468兆，Lv.285，防御 380%。
-    - 咖凌(三阶)：历史 HP 536兆，Lv.285，防御 380%。
-    - 被死亡围绕的 檮杌：历史 HP 536兆，Lv.285，防御 380%。
-    - 被死亡围绕的 混沌：历史 HP 536兆，Lv.285，防御 380%。
-    - 被死亡围绕的 穷奇：历史 HP 536兆，Lv.285，防御 380%。
-    - 包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 原主要奖励记录：交织的凶兽之环、咖凌机器人。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 咖凌 · 困难
 
-全模式 每周1次 · 限时 20 分钟。现版 **待核实**。
+全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：交织的凶兽之环x2、咖凌机器人。
+2026 台服社区 HP 参考：**约 6870 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、交织的凶兽之环、咖凌机器人、大型BOSS名誉勋章、小型高浓缩经验累积秘药、生命的BOSS戒指箱子、混沌的漆黑饰品箱、信念的研磨石。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「咖凌」、区块 B154，读取 2026-12-06。社区表未逐字段注明更新日。
 
-艾尔达气息：2024旧表记录 500，现行数量待核实。
+???+ note "社区阶段值与单元格"
+    - 檮杌：621,700,000,000,000（D163）。
+    - 混沌：621,700,000,000,000（D165）。
+    - 穷奇：621,700,000,000,000（D167）。
+    - 咖凌：957,300,000,000,000（D171）。
+    - 暴走的咖凌：1,179,000,000,000,000（D174）。
+    - 被死亡围绕的檮杌：957,300,000,000,000（D176）。
+    - 被死亡围绕的混沌：957,300,000,000,000（D178）。
+    - 被死亡围绕的穷奇：957,300,000,000,000（D180）。
 
-结晶价格参考：**807,632,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+来源还有 1 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
 
-???+ note "阶段与口径"
-    - 檮杌：历史 HP 1400兆，Lv.285，防御 380%。
-    - 混沌：历史 HP 1400兆，Lv.285，防御 380%。
-    - 穷奇：历史 HP 1400兆，Lv.285，防御 380%。
-    - 咖凌(二阶)：历史 HP 2500兆，Lv.285，防御 380%。
-    - 咖凌(三阶)：历史 HP 5000兆，Lv.285，防御 380%。
-    - 被死亡围绕的 檮杌：历史 HP 2500兆，Lv.285，防御 380%。
-    - 被死亡围绕的 混沌：历史 HP 2500兆，Lv.285，防御 380%。
-    - 被死亡围绕的 穷奇：历史 HP 2500兆，Lv.285，防御 380%。
-    - 包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+官方结晶价格：**807,632,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+???+ note "历史参考与原始依据"
+    - 原主要奖励记录：交织的凶兽之环x2、咖凌机器人。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 咖凌 · 终极
 
-全模式 每周1次 · 限时 20 分钟。现版 **待核实**。
+全模式 每周1次 · 限时 20 分钟。
 
-主要奖励：交织的凶兽之环x3、咖凌机器人、忠贞的头盔。
+2026 台服社区 HP 参考：**约 28700 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-补充奖励（2024记录，现行待核实）：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。
+检索别名：极限、Extreme。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+官方明确本难度奖励：[玲珑月光药水](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)（数量／概率未公开）。
 
-艾尔达气息：2024旧表记录 800，现行数量待核实。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、交织的凶兽之环、咖凌机器人、大型BOSS名誉勋章、小型高浓缩经验累积秘药、玲珑月光药水、生命的BOSS戒指箱子、混沌的漆黑饰品箱、信念的研磨石。
 
-旧资料／检索别名：极限、Extreme。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「咖凌」、区块 B212，读取 2026-12-06。社区表未逐字段注明更新日。
 
-结晶价格参考：**2,020,620,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+???+ note "社区阶段值与单元格"
+    - 檮杌：3,672,180,000,000,000（D221）。
+    - 混沌：3,672,180,000,000,000（D223）。
+    - 穷奇：3,672,180,000,000,000（D225）。
+    - 咖凌：4,228,650,000,000,000（D229）。
+    - 暴走的咖凌：3,964,140,000,000,000（D232）。
+    - 被死亡围绕的檮杌：3,171,510,000,000,000（D234）。
+    - 被死亡围绕的混沌：3,171,510,000,000,000（D236）。
+    - 被死亡围绕的穷奇：3,171,510,000,000,000（D238）。
 
-???+ note "阶段与口径"
-    - 檮杌：历史 HP 9500兆，Lv.285，防御 380%。
-    - 混沌：历史 HP 9500兆，Lv.285，防御 380%。
-    - 穷奇：历史 HP 9500兆，Lv.285，防御 380%。
-    - 咖凌(二阶)：历史 HP ?，Lv.285，防御 380%。
-    - 咖凌(三阶)：历史 HP ?，Lv.285，防御 380%。
-    - 被死亡围绕的 檮杌：历史 HP ?，Lv.285，防御 380%。
-    - 被死亡围绕的 混沌：历史 HP ?，Lv.285，防御 380%。
-    - 被死亡围绕的 穷奇：历史 HP ?，Lv.285，防御 380%。
-    - 包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。
-    - 历史台服表将忠贞的头盔列在本难度；其海外说明描述顿凯尔力量及指挥官力量耳环强化，当前台服掉落归属需再核实。
-    - 2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。
+来源还有 1 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
+官方结晶价格：**2,020,620,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - 原主要奖励记录：交织的凶兽之环x3、咖凌机器人、忠贞的头盔。现行对应以本条上方记录为准。
+    - 2024补充记录：咒文的痕迹、轮回星火150级、超级药水、太初的水滴石、名誉奖励（原表简称，种类待核实）、小型经验累积秘药、追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、艾尔达气息。未据此保证当前掉落。
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
 
 ### 灿烂的凶星 · 普通
 
-当前重置条件待核实。现版 **待核实**。
+当前重置条件待核实。
 
-主要奖励：待核实。
+当前HP尚未裁定；详见来源口径。
 
-结晶价格参考：**397,959,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+来源D43阿拉伯数字2235.84兆与中文括注2236.84兆冲突，未采用总量。
 
-???+ note "阶段与口径"
-    - 官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、白玉的BOSS戒指箱子、大型BOSS名誉勋章、小型高浓缩经验累积秘药、混沌的漆黑饰品箱、生命研磨石。
 
-[来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「燦爛的凶星」、区块 B34，读取 2026-12-06。社区表未逐字段注明更新日。
+
+???+ note "社区阶段值与单元格"
+    - 灿烂的凶星：2,235,840,000,000,000（D43）。
+
+来源还有 5 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**397,959,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
 
 ### 尤比太 · 普通
 
-当前重置条件待核实。现版 **待核实**。
+当前重置条件待核实。
 
-主要奖励：待核实。
+2026 台服社区 HP 参考：**约 6980 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-结晶价格参考：**789,600,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、大型BOSS名誉勋章、小型高浓缩经验累积秘药、生命的BOSS戒指箱子、混沌的漆黑饰品箱、信念的研磨石。
 
-???+ note "阶段与口径"
-    - 官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「尤比太」、区块 B34，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+???+ note "社区阶段值与单元格"
+    - 尤比太：6,980,800,000,000,000（D43）。
+
+来源还有 4 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**789,600,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
 
 ### 灿烂的凶星 · 困难
 
-当前重置条件待核实。现版 **待核实**。
+当前重置条件待核实。
 
-主要奖励：待核实。
+2026 台服社区 HP 参考：**约 10000 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-结晶价格参考：**981,012,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、大型BOSS名誉勋章、小型高浓缩经验累积秘药、生命的BOSS戒指箱子、混沌的漆黑饰品箱、信念的研磨石。
 
-???+ note "阶段与口径"
-    - 官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「燦爛的凶星」、区块 B74，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+???+ note "社区阶段值与单元格"
+    - 灿烂的凶星：10,023,200,000,000,000（D83）。
+
+来源还有 7 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**981,012,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
 
 ### 尤比太 · 困难
 
-当前重置条件待核实。现版 **待核实**。
+当前重置条件待核实。
 
-主要奖励：待核实。
+2026 台服社区 HP 参考：**约 32000 兆**。社区记录的本体／主阶段合计，不含反复回血、护盾或召唤物；不是官方精确值。
 
-结晶价格参考：**1,941,520,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、大型BOSS名誉勋章、小型高浓缩经验累积秘药、生命的BOSS戒指箱子、混沌的漆黑饰品箱、信念的研磨石。
 
-???+ note "阶段与口径"
-    - 官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「尤比太」、区块 B86，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+???+ note "社区阶段值与单元格"
+    - 尤比太：32,000,000,000,000,000（D95）。
+
+来源还有 6 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**1,941,520,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
 
 ### 玛丽西亚 · 终极
 
-当前重置条件待核实。现版 **待核实**。
+当前重置条件待核实。
 
-主要奖励：待核实。
+当前HP尚未裁定；详见来源口径。
 
-公告战利品（难度分配见说明）：神圣月亮精华、月之泪、闪耀的龙鳞片、追加经验值50%券、月亮的意志、恶意永恒防具箱。
+多个目标与共享HP口径尚未解决，未将各行相加。
 
-首发公告战利品与2026维护公告记录；50%经验券的逐难度归属未注明，其余现行分配待核实。
+检索别名：极限、Extreme。
 
-旧资料／检索别名：极限、Extreme。
+2026 社区奖励记录：追加经验值50%券、闪闪发亮的蓝色星星药水、闪闪发亮的红色星星药水、优质武器卷轴、优质饰品卷轴、优质宠物装备卷轴、饰品卷轴、惊讶的混沌卷轴、匠人的气息、恶意永恒防具箱、大型BOSS名誉勋章、小型高浓缩经验累积秘药、生命的BOSS戒指箱子、信念的研磨石。
 
-结晶价格参考：**2,175,000,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+公告公开战利品：神圣月亮精华、月之泪、闪耀的龙鳞片、追加经验值50%券、月亮的意志、恶意永恒防具箱。首发公告战利品与2026维护公告记录；50%经验券的逐难度归属未注明，其余现行分配待核实。
 
-???+ note "阶段与口径"
-    - 官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。
-    - 玛丽西亚灵魂宝珠已于V281移除掉落；不列入当前奖励。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「瑪麗西亞」、区块 B67，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382) · [来源3](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1033748) · [来源4](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037844) · [来源5](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038113)
+???+ note "社区阶段值与单元格"
+    - 玛丽西亚：8,870,960,000,000,000（D71）。
+    - 暴走玛丽西亚：13,193,000,000,000,000（D77）。
+    - 受困的玛丽西亚：66,960,000,000,000,000（D80）。
+    - 凶物佩伦：7,936,000,000,000,000（D83）。
 
-## 已预告（尚未开放）
+来源还有 1 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**2,175,000,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1033748)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037844)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038113)
+
+## 已预告
 
 ### 贝萝娜 · 简单
 
-已预告：2026-12-31起。现版 **待核实**。
+已预告：2026-12-31起。
 
-主要奖励：待核实。
+尚未开放；详见来源口径。
 
-公告战利品（难度分配见说明）：被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）、饥饿的血色冤魂（具体难度分配待核实）。
+台服尚未开放，社区预览不能作为现行HP。
 
-官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。
+官方预告2026-12-31起开放；核验日尚未开放。
 
-状态：官方预告2026-12-31起开放；核验日尚未开放。
+检索别名：容易。
 
-旧资料／检索别名：容易。
+公告公开战利品：被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）、饥饿的血色冤魂（具体难度分配待核实）。官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。
 
-结晶价格参考：**268,500,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「貝蘿娜」、区块 B35，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。
+???+ note "社区阶段值与单元格"
+    - 贝萝娜：316,000,000,000,000（D44）。
+    - 贝萝娜：463,000,000,000,000（D47）。
 
-[来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20385)
+来源还有 2 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**268,500,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20385)
 
 ### 贝萝娜 · 普通
 
-已预告：2026-12-31起。现版 **待核实**。
+已预告：2026-12-31起。
 
-主要奖励：待核实。
+尚未开放；详见来源口径。
 
-公告战利品（难度分配见说明）：被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）、饥饿的血色冤魂（具体难度分配待核实）。
+台服尚未开放，社区预览不能作为现行HP。
 
-官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。
+官方预告2026-12-31起开放；核验日尚未开放。
 
-状态：官方预告2026-12-31起开放；核验日尚未开放。
+公告公开战利品：被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）、饥饿的血色冤魂（具体难度分配待核实）。官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。
 
-结晶价格参考：**500,000,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「貝蘿娜」、区块 B71，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。
+???+ note "社区阶段值与单元格"
+    - 贝萝娜：1,652,000,000,000,000（D80）。
+    - 贝萝娜：2,470,000,000,000,000（D83）。
 
-[来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20385)
+来源还有 8 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
+
+官方结晶价格：**500,000,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20385)
 
 ### 贝萝娜 · 困难
 
-已预告：2026-12-31起。现版 **待核实**。
+已预告：2026-12-31起。
 
-主要奖励：待核实。
+尚未开放；详见来源口径。
 
-公告战利品（难度分配见说明）：被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）、饥饿的血色冤魂（具体难度分配待核实）。
+台服尚未开放，社区预览不能作为现行HP。
 
-官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。
+官方预告2026-12-31起开放；核验日尚未开放。
 
-状态：官方预告2026-12-31起开放；核验日尚未开放。
+公告公开战利品：被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）、饥饿的血色冤魂（具体难度分配待核实）。官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。
 
-结晶价格参考：**1,055,000,000 枫币**（生效 2026-12-03；个人实际收入另看队伍分摊／当期规则）。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「貝蘿娜」、区块 B113，读取 2026-12-06。社区表未逐字段注明更新日。
 
-???+ note "阶段与口径"
-    - 官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。
+???+ note "社区阶段值与单元格"
+    - 贝萝娜：5,564,000,000,000,000（D122）。
+    - 贝萝娜：8,152,000,000,000,000（D125）。
 
-[来源1](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [来源2](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382) · [来源3](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20385)
+来源还有 11 个简称／道具对应缺口，未猜测种类；原单元格保留在[逐条数据](../assets/data/bosses.json)。
 
-## 历史条目（现行可挑战状态未核实）
+官方结晶价格：**1,055,000,000 枫币**，生效 **2026-12-03**；个人收入还须按队伍分摊。
+
+???+ note "历史参考与原始依据"
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20385)
+
+## 历史与旧赛季
 
 ### 培罗德 · 初级
 
-历史资料：全模式每日1次；现行状态待核实。历史 HP **1.1 亿**；现行可挑战状态与HP均待核实。
+历史资料：全模式每日1次；现行状态待核实。
 
-主要奖励（历史资料）：初级培罗德烙印坠饰、初级培罗德戒指、初级培罗德烙印腰带、初级培罗德耳环、培罗德初级硬币(10~20个)。
+历史条目；详见来源口径。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026台服社区总表明确列入“培羅德(已刪除)”；维持历史分类。尚未取得官方移除日期。
 
-状态：历史条目；台服现行可挑战状态与移除时间未取得直接官方证据，默认现行列表不列入。
+检索别名：培洛德、裴洛德、贝洛德、Gollux。
 
-台服历史名称（繁体检索）：培羅德。
-
-旧资料／检索别名：培洛德、裴洛德、贝洛德、Gollux。
-
-???+ note "阶段与口径"
-    - 培罗德(一阶)：历史 HP 5000万，Lv.200，防御 250%。
-    - 培罗德(二阶)：历史 HP 5000万，Lv.210，防御 250%。
-    - 培罗德(三阶)：历史 HP 1000万，Lv.210，防御 250%。
-    - 未取得台服移除公告或当期入场证据；不声明已核实移除日期。
-    - 旧台服同ID沿用「培罗德」名称；培洛德、裴洛德、贝洛德保留为检索别名。
-
-- [台服社区历史资料](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)：历史血量、阶段与代表奖励；不能证明2026-12仍可挑战。
-- [旧台服客户端](https://maplestory.io/api/TWMS/256/mob/9390600)：旧台服同ID名称「培罗德的头」（简体转写），只核名称与图像。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：110,000,000。不作为当前HP。
+    - 原主要奖励记录：初级培罗德烙印坠饰、初级培罗德戒指、初级培罗德烙印腰带、初级培罗德耳环、培罗德初级硬币(10~20个)。现行对应以本条上方记录为准。
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
 
 ### 培罗德 · 中级
 
-历史资料：全模式每日1次；现行状态待核实。历史 HP **66 亿**；现行可挑战状态与HP均待核实。
+历史资料：全模式每日1次；现行状态待核实。
 
-主要奖励（历史资料）：中级培罗德烙印坠饰、中级培罗德戒指、中级培罗德烙印腰带、中级培罗德耳环、初级培罗德烙印坠饰、初级培罗德戒指、初级培罗德烙印腰带、初级培罗德耳环、培罗德初级硬币(10~20个)。
+历史条目；详见来源口径。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026台服社区总表明确列入“培羅德(已刪除)”；维持历史分类。尚未取得官方移除日期。
 
-状态：历史条目；台服现行可挑战状态与移除时间未取得直接官方证据，默认现行列表不列入。
+检索别名：培洛德、裴洛德、贝洛德、Gollux。
 
-台服历史名称（繁体检索）：培羅德。
-
-旧资料／检索别名：培洛德、裴洛德、贝洛德、Gollux。
-
-???+ note "阶段与口径"
-    - 培罗德(一阶)：历史 HP 30亿，Lv.200，防御 250%。
-    - 培罗德(二阶)：历史 HP 30亿，Lv.210，防御 250%。
-    - 培罗德(三阶)：历史 HP 6亿，Lv.210，防御 250%。
-    - 未取得台服移除公告或当期入场证据；不声明已核实移除日期。
-    - 旧台服同ID沿用「培罗德」名称；培洛德、裴洛德、贝洛德保留为检索别名。
-
-- [台服社区历史资料](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)：历史血量、阶段与代表奖励；不能证明2026-12仍可挑战。
-- [旧台服客户端](https://maplestory.io/api/TWMS/256/mob/9390600)：旧台服同ID名称「培罗德的头」（简体转写），只核名称与图像。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：6,600,000,000。不作为当前HP。
+    - 原主要奖励记录：中级培罗德烙印坠饰、中级培罗德戒指、中级培罗德烙印腰带、中级培罗德耳环、初级培罗德烙印坠饰、初级培罗德戒指、初级培罗德烙印腰带、初级培罗德耳环、培罗德初级硬币(10~20个)。现行对应以本条上方记录为准。
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
 
 ### 培罗德 · 高级
 
-历史资料：全模式每日1次；现行状态待核实。历史 HP **1650 亿**；现行可挑战状态与HP均待核实。
+历史资料：全模式每日1次；现行状态待核实。
 
-主要奖励（历史资料）：高级培罗德烙印腰带、高级培罗德耳环、中级培罗德烙印腰带、中级培罗德耳环、初级培罗德烙印腰带、初级培罗德耳环、培罗德硬币(15~20个)。
+历史条目；详见来源口径。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026台服社区总表明确列入“培羅德(已刪除)”；维持历史分类。尚未取得官方移除日期。
 
-状态：历史条目；台服现行可挑战状态与移除时间未取得直接官方证据，默认现行列表不列入。
+检索别名：培洛德、裴洛德、贝洛德、Gollux。
 
-台服历史名称（繁体检索）：培羅德。
-
-旧资料／检索别名：培洛德、裴洛德、贝洛德、Gollux。
-
-???+ note "阶段与口径"
-    - 培罗德(一阶)：历史 HP 750亿，Lv.200，防御 250%。
-    - 培罗德(二阶)：历史 HP 750亿，Lv.210，防御 250%。
-    - 培罗德(三阶)：历史 HP 150亿，Lv.210，防御 250%。
-    - 未取得台服移除公告或当期入场证据；不声明已核实移除日期。
-    - 旧台服同ID沿用「培罗德」名称；培洛德、裴洛德、贝洛德保留为检索别名。
-
-- [台服社区历史资料](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)：历史血量、阶段与代表奖励；不能证明2026-12仍可挑战。
-- [旧台服客户端](https://maplestory.io/api/TWMS/256/mob/9390600)：旧台服同ID名称「培罗德的头」（简体转写），只核名称与图像。
-
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+???+ note "历史参考与原始依据"
+    - 旧表 HP：165,000,000,000。不作为当前HP。
+    - 原主要奖励记录：高级培罗德烙印腰带、高级培罗德耳环、中级培罗德烙印腰带、中级培罗德耳环、初级培罗德烙印腰带、初级培罗德耳环、培罗德硬币(15~20个)。现行对应以本条上方记录为准。
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
 
 ### 培罗德 · 顶级
 
-历史资料：全模式每日1次；现行状态待核实。历史 HP **7700 亿**；现行可挑战状态与HP均待核实。
+历史资料：全模式每日1次；现行状态待核实。
 
-主要奖励（历史资料）：顶级培罗德烙印腰带、顶级培罗德耳环、高级培罗德烙印腰带、高级培罗德耳环、中级培罗德烙印腰带、中级培罗德耳环、初级培罗德烙印腰带、初级培罗德耳环、培罗德硬币(20~30个)、真正守护者的终章、培罗德长木椅、培罗德堕落钥匙。
+历史条目；详见来源口径。
 
-装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。
+2026台服社区总表明确列入“培羅德(已刪除)”；维持历史分类。尚未取得官方移除日期。
 
-状态：历史条目；台服现行可挑战状态与移除时间未取得直接官方证据，默认现行列表不列入。
+检索别名：培洛德、裴洛德、贝洛德、Gollux。
 
-台服历史名称（繁体检索）：培羅德。
+???+ note "历史参考与原始依据"
+    - 旧表 HP：770,000,000,000。不作为当前HP。
+    - 原主要奖励记录：顶级培罗德烙印腰带、顶级培罗德耳环、高级培罗德烙印腰带、高级培罗德耳环、中级培罗德烙印腰带、中级培罗德耳环、初级培罗德烙印腰带、初级培罗德耳环、培罗德硬币(20~30个)、真正守护者的终章、培罗德长木椅、培罗德堕落钥匙。现行对应以本条上方记录为准。
+    - [原始来源](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
 
-旧资料／检索别名：培洛德、裴洛德、贝洛德、Gollux。
+### 凯伊 · 普通
 
-???+ note "阶段与口径"
-    - 培罗德(一阶)：历史 HP 3500亿，Lv.200，防御 250%。
-    - 培罗德(二阶)：历史 HP 3500亿，Lv.210，防御 250%。
-    - 培罗德(三阶)：历史 HP 700亿，Lv.210，防御 250%。
-    - 未取得台服移除公告或当期入场证据；不声明已核实移除日期。
-    - 旧台服同ID沿用「培罗德」名称；培洛德、裴洛德、贝洛德保留为检索别名。
+**S4 1000 分** · 当前重置条件待核实。
 
-- [台服社区历史资料](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)：历史血量、阶段与代表奖励；不能证明2026-12仍可挑战。
-- [旧台服客户端](https://maplestory.io/api/TWMS/256/mob/9390600)：旧台服同ID名称「培罗德的头」（简体转写），只核名称与图像。
+历史条目；详见来源口径。
 
-[来源1](https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json)
+历史S3赛季记录。
 
-## 新版血量缺口
+挑战者S3赛季记录；不列为S4现行首领。
 
-咖凌阶段／共享血量口径、普通赛莲历史基准冲突均未强行估算。官方台服写“简单拉图斯降低31.3%”，韩服对应更新写混沌，保留矛盾，等待台服更正／客户端证据。已预告新王与海外新难度不当作台服今天已开放；历史首领旧掉落不能证明当前入场或取得方式。
+[2026台服社区来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)：分页「挑戰者S3－凱伊」、区块 B23，读取 2026-12-06。社区表未逐字段注明更新日。
 
-[台服 V284 官方降血／结晶表](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [S4 官方任务顺序](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382) · [原始数据与完整版本说明](../assets/data/bosses.json) · [待核实清单](../reference/pending-verification.md)。
+???+ note "社区阶段值与单元格"
+    - 凯伊：63,000,000,000,000（D27）。
+    - 凯伊：63,000,000,000,000（D30）。
 
-</div>
+???+ note "历史参考与原始依据"
+    - [原始来源](https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit)
+    - [原始来源](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)
+    - [原始来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+
+## 来源范围
+
+[2026台服总表及作者说明](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1025329) · [20分钟版本交叉表](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1026092) · [台服V284官方调整](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389) · [S4官方](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)。两份社区表相互引用，不视为完全独立证据。
+
+终极赛莲、终极黑魔法师、浓姬、梅琳仍有数值冲突；共享HP、完整逐难度掉落及概率还有缺口。详见[核查记录](../reference/current-audit.md)与[待核实](../reference/pending-verification.md)。

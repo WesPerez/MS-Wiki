@@ -39,9 +39,9 @@
     | **普通直售时装、透明时装** | 依单件标价 | 玩家实测涵盖武器、帽子、眼饰、脸饰、长袍、上衣、裤裙、披风、手套、鞋子、饰品与透明区；2026 年仍有玩家记录透明点装可全额买。10 月 21 日起原四季轮换直售时装已改常态上架。**例外**：部分友情／爱情饰品（如对戒）、联动套组、抽奖箱与特定商品（如特殊月光水晶官方明文限乐豆点）。 |
     | **飞镖外观、部分表情、特效、伤害字型** | 依单件标价 | 飞镖外观有 2025–2026 年玩家记录；其余有旧版分类截图，逐件须以结账画面为准。 |
     | **普通直售宠物、对应宠装** | 宠物 **100**／普通宠装旧记录 **50** | 粉红兔子有 100 里程新版结账实机画面。**不可兑换宠物硬币**。 |
-    | **优质生命水** | **45／瓶** | V283 图鉴标价 45，2026 年有玩家全里程购买记录。合资格宠物续 90 天（最多延至 365 天），**排除奇幻宠物**。详见 [生命水、宠物硬币与宠物剪刀](../pets/lifewater-scissors.md)。 |
+    | **优质生命水** | **45／瓶** | TMS284 资料库（2026-12-02 更新）标价 45，2026 年有玩家全里程购买记录。合资格宠物续 90 天（最多延至 365 天），**排除奇幻宠物**。详见 [生命水、宠物硬币与宠物剪刀](../pets/lifewater-scissors.md)。 |
     | **护身符** | **10／个、90／10 个** | V283 标价；2026 年 7 月有玩家记录全里程结账。用于立即解除野外死亡经验／掉宝 −80% 惩罚。 |
-    | **小魔女、漫天花雨** | 两者均标 **40／5 个** | V283 效果相同：**当前地图所有角色物攻、魔攻 +30，持续 15 分钟**（可附文字）。游戏内搜「漫天花**雨**」。2025 年讨论提及里程用途，**近期全额里程结账画面待核实**。 |
+    | **小魔女、漫天花雨** | 两者均标 **40／5 个** | TMS284 资料库效果相同：**当前地图所有角色物攻、魔攻 +30，持续 15 分钟**（可附文字）。游戏内搜「漫天花**雨**」。2025 年讨论提及里程用途，**近期全额里程结账画面待核实**。 |
     | **仓库扩充** | **180／8 格** | 普通商城有玩家全里程购买记录，独立里程商店亦直接列出。 |
 
 ???+ note "里程商店：完整货架与价格"
@@ -77,5 +77,5 @@
     - [旧版萌兽卡牌包失效处理公告（bid=78785）](https://maplestory.beanfun.com/bulletin?bid=78785)
     - [2026 年新版里程商店实机货架：第一屏](https://www.youtube.com/watch?v=ZP9e6ftebQY&t=270s) · [第二屏](https://www.youtube.com/watch?v=ZP9e6ftebQY&t=294s) · [时装剪刀 30% 折抵](https://www.youtube.com/watch?v=ZP9e6ftebQY&t=325s)
     - [普通商城粉红兔子全额 100 里程结账实机](https://www.youtube.com/watch?v=_nG_IJlKv2M&t=184s)
-    - [V283 资料库：优质生命水](https://mxd.dvg.cn/cash_shop_info.php?sn=170200021&region=TMS&v=283) · [护身符单个](https://mxd.dvg.cn/cash_shop_info.php?sn=140700003&region=TMS&v=283) · [小魔女](https://mxd.dvg.cn/cash_shop_info.php?sn=140400008&region=TMS&v=283) · [漫天花雨](https://mxd.dvg.cn/cash_shop_info.php?sn=140400022&region=TMS&v=283) · [与自己分享名牌](https://mxd.dvg.cn/item_info.php?id=5521000&region=TMS&v=283)
+    - [TMS284 资料库：优质生命水](https://mxd.dvg.cn/cash_shop_info.php?sn=170200021&region=TMS&v=284) · [护身符单个](https://mxd.dvg.cn/cash_shop_info.php?sn=140700003&region=TMS&v=283) · [小魔女](https://mxd.dvg.cn/cash_shop_info.php?sn=140400008&region=TMS&v=284) · [漫天花雨](https://mxd.dvg.cn/cash_shop_info.php?sn=140400022&region=TMS&v=284) · [与自己分享名牌](https://mxd.dvg.cn/item_info.php?id=5521000&region=TMS&v=284)
     - [巴哈姆特玩家记录：里程折抵规则](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1008969) · [透明点装／生命水全里程](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037571) · [护身符全里程](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037737) · [2026 Q4 肥猫记录](https://home.gamer.com.tw/artwork.php?sn=6410719)

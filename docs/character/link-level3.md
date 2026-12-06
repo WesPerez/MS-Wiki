@@ -6,7 +6,7 @@
 
 ## 去哪里查看
 
-**0 转 → Link 管理**：看右上已装备、右下完整技能列表，把鼠标放到对应职业图标上查看等级与数值。**左上只显示当前登录角色自己的 Link**，不能用它判断另一个角色有没有升级。
+**技能 UI 下方「连结技能」按钮 → Link 管理**（V284 新入口）：看右上已装备、右下完整技能列表，把鼠标放到对应职业图标上查看等级与数值。**左上只显示当前登录角色自己的 Link**，不能用它判断另一个角色有没有升级。
 
 冒险弓三角色原本合计 Lv.6，一只升级后显示 **Lv.7**；凯内西斯爆伤 **4%→6%**，精灵游侠额外经验 **15%→20%**。
 
@@ -51,6 +51,7 @@
 ???+ info "参考来源"
     - [台服官方 3 级 Link「灿烂英雄的证据」与物品搜寻说明（eventadid=17655）](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)
     - [台服官方「角色变更」快捷切换说明（eventadid=12274）](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=12274)
+    - [台服 V284 技能 UI 改善](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389)：连结技能入口。
     - [韩服 Link 管理介面与 NPC 亚乌尔两种对话实拍](https://m.blog.naver.com/garukahi/224466319977)
-    - [中文 Link 技能属性对照表](https://www.maplerhouse.com/zh-tw/guide/basic/link-skills) · [韩服官方冒险弓逐级效果表](https://maplestory.nexon.com/Guide/N23GameInformation/Articles/406)
+    - [2026台服逐级整理](https://forum.gamer.com.tw/C.php?bsn=7650&snA=987437)；技能原文与来源范围见[完整 Link 表](links.md#核对来源与范围)。
     - [游戏橘子线上客服表单](https://games.crm.gamania.com/hc/zh-tw/requests/new)

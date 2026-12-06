@@ -43,7 +43,7 @@ extra_javascript:
   - assets/wiki-search.js
   - assets/calculator-core.js?v=20261206-import3
   - assets/screenshot-ocr.js?v=20261206-import3
-  - assets/calculators.js?v=20261206-import3
+  - assets/calculators.js?v=20261206-audit1
 
 plugins:
   - search:
@@ -97,5 +97,6 @@ nav:
       - S4 装备规划: events/challenger-s4-equipment.md
   - 资料维护:
       - 检索与来源: reference/research-guide.md
+      - 核查记录: reference/current-audit.md
   - 待核实: reference/pending-verification.md
 

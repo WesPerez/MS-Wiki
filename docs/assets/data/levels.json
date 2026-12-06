@@ -221,7 +221,20 @@
       "baseMesoExpectedAt60Percent": 1170,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645010",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645010"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645010",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645010&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645123,
@@ -262,7 +275,20 @@
       "baseMesoExpectedAt60Percent": 1170,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645123",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645123"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645123",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645123&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645124,
@@ -303,7 +329,20 @@
       "baseMesoExpectedAt60Percent": 1170,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645124",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645124"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645124",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645124&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645125,
@@ -352,7 +391,20 @@
       "baseMesoExpectedAt60Percent": 1170,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645125",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645125"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645125",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645125&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645012,
@@ -409,7 +461,20 @@
       "baseMesoExpectedAt60Percent": 1174.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645012",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645012"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645012",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645012&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645126,
@@ -458,7 +523,20 @@
       "baseMesoExpectedAt60Percent": 1174.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645126",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645126"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645126",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645126&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645127,
@@ -507,7 +585,20 @@
       "baseMesoExpectedAt60Percent": 1174.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645127",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645127"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645127",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645127&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645128,
@@ -556,7 +647,20 @@
       "baseMesoExpectedAt60Percent": 1174.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645128",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645128"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645128",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645128&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645011,
@@ -613,7 +717,20 @@
       "baseMesoExpectedAt60Percent": 1179,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645011",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645011"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645011",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645011&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645070,
@@ -646,7 +763,20 @@
       "baseMesoExpectedAt60Percent": 1179,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645070",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645070"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645070",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645070&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645131,
@@ -687,7 +817,20 @@
       "baseMesoExpectedAt60Percent": 1179,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645131",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645131"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645131",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645131&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645132,
@@ -728,7 +871,20 @@
       "baseMesoExpectedAt60Percent": 1179,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645132",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645132"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645132",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645132&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645023,
@@ -801,7 +957,20 @@
       "baseMesoExpectedAt60Percent": 1183.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645023",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645023"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645023",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645023&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645071,
@@ -834,7 +1003,20 @@
       "baseMesoExpectedAt60Percent": 1183.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645071",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645071"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645071",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645071&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645133,
@@ -883,7 +1065,20 @@
       "baseMesoExpectedAt60Percent": 1183.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645133",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645133"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645133",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645133&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645134,
@@ -932,7 +1127,20 @@
       "baseMesoExpectedAt60Percent": 1183.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645134",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645134"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645134",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645134&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645022,
@@ -989,7 +1197,20 @@
       "baseMesoExpectedAt60Percent": 1188,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645022",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645022"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645022",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645022&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645072,
@@ -1022,7 +1243,20 @@
       "baseMesoExpectedAt60Percent": 1188,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645072",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645072"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645072",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645072&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645129,
@@ -1071,7 +1305,20 @@
       "baseMesoExpectedAt60Percent": 1188,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645129",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645129"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645129",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645129&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645130,
@@ -1120,7 +1367,20 @@
       "baseMesoExpectedAt60Percent": 1188,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645130",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645130"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645130",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645130&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645200,
@@ -1161,7 +1421,20 @@
       "baseMesoExpectedAt60Percent": 1192.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645200",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645200"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645200",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645200&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645201,
@@ -1202,7 +1475,20 @@
       "baseMesoExpectedAt60Percent": 1192.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645201",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645201"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645201",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645201&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645202,
@@ -1251,7 +1537,20 @@
       "baseMesoExpectedAt60Percent": 1197,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645202",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645202"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645202",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645202&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645203,
@@ -1300,7 +1599,20 @@
       "baseMesoExpectedAt60Percent": 1201.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645203",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645203"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645203",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645203&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645204,
@@ -1349,7 +1661,20 @@
       "baseMesoExpectedAt60Percent": 1206,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645204",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645204"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645204",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645204&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645205,
@@ -1398,7 +1723,20 @@
       "baseMesoExpectedAt60Percent": 1210.5,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645205",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645205"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645205",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645205&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645290,
@@ -1439,7 +1777,20 @@
       "baseMesoExpectedAt60Percent": 1215,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645290",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645290"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645290",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645290&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645291,
@@ -1480,7 +1831,20 @@
       "baseMesoExpectedAt60Percent": 1215,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645291",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645291"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645291",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645291&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645292,
@@ -1521,7 +1885,20 @@
       "baseMesoExpectedAt60Percent": 1215,
       "mesoStatus": "overseas-formula-estimate",
       "source": "https://maplestory.io/api/GMS/270/mob/8645292",
-      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645292"
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645292",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645292&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
     },
     {
       "id": 8645293,
@@ -1575,6 +1952,19 @@
         "traditionalName": "安格洛機器人 A型",
         "source": "https://maplestory.io/api/TWMS/256/mob/8645293",
         "status": "TWMS256-client"
+      },
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645293&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
       }
     },
     {
@@ -1637,6 +2027,19 @@
         "traditionalName": "安格洛機器人 B型",
         "source": "https://maplestory.io/api/TWMS/256/mob/8645294",
         "status": "TWMS256-client"
+      },
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645294&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
       }
     },
     {
@@ -6014,5 +6417,23 @@
       "foundAt": []
     }
   ],
-  "nameCheckedAt": "2026-12-06"
+  "nameCheckedAt": "2026-12-06",
+  "currentAudit": {
+    "checkedAt": "2026-12-06",
+    "clientCorroboratedMonsters": 31,
+    "mapConfiguration": "V284地形及配置已改动，旧地图只数未升级为现行",
+    "expSource": "https://www.maplerhouse.com/zh-tw/guide/basic/experience-table",
+    "expSourceUpdated": "2026-08-12",
+    "expSourceScope": "TMS栏目沿用MapleSEA来源链，不是独立台服客户端证据",
+    "expConflicts": [
+      286,
+      287,
+      288,
+      293,
+      294,
+      295,
+      296,
+      297
+    ]
+  }
 }
