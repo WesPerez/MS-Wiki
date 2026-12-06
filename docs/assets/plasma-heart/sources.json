@@ -1,0 +1,38 @@
+[
+  {
+    "path": "plasma-heart/official-upgrade-slide.jpg",
+    "source": "https://truth.bahamut.com.tw/s01/202604/forum/7650/8678c9ae09b1d569122dfa49c63702a1.JPG",
+    "page": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1036651",
+    "checkedAt": "2026-12-07",
+    "size": [
+      1366,
+      768
+    ],
+    "sha256": "ee17565725181622c9c881c213a80d505a799a9adcf7665d9088d2ccf0283f15",
+    "transform": "original"
+  },
+  {
+    "path": "plasma-heart/module-shop-202612.png",
+    "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796150576319.png",
+    "page": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20384",
+    "checkedAt": "2026-12-07",
+    "size": [
+      403,
+      944
+    ],
+    "sha256": "a2721477aa77114aae62b5a9ed9041a6e7a416ce749e5748bb3a0790b9aecc1c",
+    "transform": "right-hand shop panel crop"
+  },
+  {
+    "path": "plasma-heart/meso-shop-202612.png",
+    "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796150582678.png",
+    "page": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20384",
+    "checkedAt": "2026-12-07",
+    "size": [
+      759,
+      994
+    ],
+    "sha256": "0ef416db19c5230a41a4c97fa33bfaee2e4e8086c1527f72d5a26c08dfd3dbdc",
+    "transform": "original"
+  }
+]

@@ -13,16 +13,18 @@
 | 分类 | 查什么 |
 |---|---|
 | **角色养成** | [内潜配置](character/inner-ability.md) · [角色卡](character/legion.md) · [Link 效果](character/links.md) · [3 级 Link](character/link-level3.md) |
-| **装备强化** | [伤害与换装计算](gear/damage-calculator.md) · [图腾属性与获取](gear/totems.md) · [星火选择](gear/flames-overview.md) · [星火数值](gear/flames-tables.md) |
+| **装备强化** | [伤害与换装计算](gear/damage-calculator.md) · [图腾属性与获取](gear/totems.md) · [电浆之心](gear/plasma-heart.md) · [星火选择](gear/flames-overview.md) · [星火数值](gear/flames-tables.md) |
 | **宠物系统** | [登记与共享](pets/luna-skills.md) · [P 宠图鉴](pets/generations.md) · [续命与剪刀](pets/lifewater-scissors.md) |
 | **练级刷图** | [经验与枫币](grinding/exp-meso.md) · [260+ 怪物](grinding/monsters-260-plus.md) · [285+ 地图](grinding/maps-285-plus.md) · [五宠实测](pets/grinding-videos.md) · [空打重置](character/afk-attack-reset.md) |
 | **商城消费** | [里程购物](cash-shop/mileage.md) |
 | **战斗生存** | [BOSS 难度／血量／奖励](combat/bosses.md) · [死亡与复活](cash-shop/death-and-wheel.md) |
-| **限时活动** | [S4 挑战服](events/challenger-s4.md) · [S4 装备规划](events/challenger-s4-equipment.md) |
+| **限时活动** | [S4 挑战服](events/challenger-s4.md) · [S4 升到 280](events/leveling-280.md) · [S4 装备规划](events/challenger-s4-equipment.md) |
 | **资料维护** | [检索与来源指引](reference/research-guide.md) · [待核实](reference/pending-verification.md) |
 
 ## 常用问题
 
+- **本期怎么快速到 280？** 先参加 MAX 与冲刺班，260 级指定 BEYOND，再做六转和雅努斯支援；每天、每周与领奖步骤见 [S4 升到 280](events/leveling-280.md)。
+- **电浆升级会清掉旧心脏的卷吗？** 合资格心脏的卷轴强化、星力阶段与潜能均继承；基础属性、材料与本期获取见 [电浆之心](gear/plasma-heart.md)。
 - **P 宠登记会不会锁交易？** 登记不可撤销，每只登记宠物都不能再用宠物神奇剪刀；仅放入共享栏位不需登记。[登记规则](pets/luna-skills.md)
 - **五宠能半小时不操作吗？** 五宠延长雅努斯续航，现有实录仍需间歇攻击，并处理空打限制。[实测视频](pets/grinding-videos.md)
 - **创世弓 58 攻要不要洗？** 已是普通星火 T3 上限，结合另外三条有效属性判断。[留装例子](gear/flames-tables.md)

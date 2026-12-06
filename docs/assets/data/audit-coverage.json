@@ -54,6 +54,11 @@
       "result": "按常驻商店、S4、本年释出交易库存与已结束奖励区分；公会城入口、S4攻魔、商店价格与套装仍有证据缺口"
     },
     {
+      "path": "gear/plasma-heart.md",
+      "topic": "电浆属性／继承／获取",
+      "result": "12/7补核：台服发布简报、白金锤修复与TMS284字段对照；本期商店图已核，购买前置及部分特殊强化仍待核实"
+    },
+    {
       "path": "pets/luna-skills.md",
       "topic": "登记与月光技能",
       "result": "官方规则与2026社区支持累计15／30／60；完整登记白名单仍缺"
@@ -61,7 +66,7 @@
     {
       "path": "pets/generations.md",
       "topic": "历代P宠",
-      "result": "2026官方3宠套组攻魔改为18；套组名与后续台服代数仍有缺口"
+      "result": "官方第3档攻魔18及TMS284技能8／10／18；纠正公告编辑日期，补小铃兰椅子任务与月光道具；旧任务当前可接状态仍缺实测"
     },
     {
       "path": "pets/lifewater-scissors.md",
@@ -114,9 +119,14 @@
       "result": "等级／BOSS积分、连接内潜规则与本期官方对照；交易边界未实测"
     },
     {
+      "path": "events/leveling-280.md",
+      "topic": "S4创角至280流程",
+      "result": "12/7补核：四篇本期官方活动、免费／付费奖励及重置日逐项对照；秘药燃烧兼容、农场细则与部分实机步骤未确认"
+    },
+    {
       "path": "events/challenger-s4-equipment.md",
       "topic": "配装／每周预算",
-      "result": "撤销额外10箱；神秘气息旧配图明确限定"
+      "result": "撤销额外10箱；12/7按台服证据补正心脏继承；神秘气息旧配图仍有限定"
     },
     {
       "path": "reference/research-guide.md",
@@ -16470,6 +16480,64 @@
         "acquisition": {
           "url": "https://maplestory.beanfun.com/bulletin?bid=78814",
           "scope": "ended-event-not-currently-newly-obtainable"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "电浆之心",
+      "id": 1672099,
+      "descriptionKind": "editorial-current-system-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1672099&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://truth.bahamut.com.tw/s01/202604/forum/7650/8678c9ae09b1d569122dfa49c63702a1.JPG",
+          "scope": "Taiwan-release-slide-cross-checked"
+        },
+        "description": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1672099&region=TMS&v=284",
+          "scope": "editorial-summary-of-TMS-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1672099.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20384",
+          "scope": "current-event-shop-image"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "心脏升级模组：电浆",
+      "id": 2350026,
+      "descriptionKind": "editorial-current-system-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2350026&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://truth.bahamut.com.tw/s01/202604/forum/7650/8678c9ae09b1d569122dfa49c63702a1.JPG",
+          "scope": "Taiwan-release-slide-cross-checked"
+        },
+        "description": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2350026&region=TMS&v=284",
+          "scope": "editorial-summary-of-TMS-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/2350026.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20384",
+          "scope": "current-event-shop-image"
         }
       },
       "fullyCurrent": false

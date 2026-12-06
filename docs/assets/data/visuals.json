@@ -37837,6 +37837,148 @@
         "status": "scoped-field-review",
         "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
       }
+    },
+    "电浆之心": {
+      "name": "电浆之心",
+      "nativeName": "電漿之心",
+      "id": 1672099,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1672099&region=TMS&v=284",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20384",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1672099.png",
+      "width": 31,
+      "height": 32,
+      "image": "game/item-dvg-1672099.png",
+      "sha256": "3af692c21da16ad2d051c130abd90ed3600bf179c8a0d1dd02574a7a4db481d9",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-current-system-summary",
+      "imageNote": "同ID共享资料库图标；名称与主要属性另按台服发布简报核对。",
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "scoped-field-review",
+        "note": "本期商店购买资格、特殊继承细节尚缺游戏内验证。"
+      },
+      "description": "130级机械心脏。由合资格不可交换心脏用电浆模组升级；卷轴强化、次数、星力及两种潜能继承。本期枫币商店标价30亿、图示数量5，首次购买资格另看游戏提示。",
+      "itemType": "装备 · 机械心脏",
+      "requirements": [
+        "Lv.130",
+        "搭配可使用该等级心脏的机器人"
+      ],
+      "stats": [
+        {
+          "label": "STR／DEX／INT／LUK各",
+          "value": 10
+        },
+        {
+          "label": "最大HP／MP各",
+          "value": 500
+        },
+        {
+          "label": "攻击力／魔法攻击力各",
+          "value": 5
+        },
+        {
+          "label": "无视怪物防御率",
+          "value": "15%"
+        },
+        {
+          "label": "基础可升级次数",
+          "value": 10
+        },
+        {
+          "label": "星力上限",
+          "value": 20
+        }
+      ],
+      "restrictions": [
+        "无法交易；升级后不能用剪刀转卖",
+        "无法使用星火追加属性强化",
+        "继承不会重置为全新10次卷轴"
+      ],
+      "detailNote": "基础值已与台服发布简报交叉核对；不是20星满卷成品。商店标价不等于首次购买没有前置条件。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1672099&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://truth.bahamut.com.tw/s01/202604/forum/7650/8678c9ae09b1d569122dfa49c63702a1.JPG",
+          "scope": "Taiwan-release-slide-cross-checked"
+        },
+        "description": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1672099&region=TMS&v=284",
+          "scope": "editorial-summary-of-TMS-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1672099.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20384",
+          "scope": "current-event-shop-image"
+        }
+      }
+    },
+    "心脏升级模组：电浆": {
+      "name": "心脏升级模组：电浆",
+      "nativeName": "心臟升級模組：電漿",
+      "id": 2350026,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=2350026&region=TMS&v=284",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20384",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2350026.png",
+      "width": 30,
+      "height": 34,
+      "image": "game/item-dvg-2350026.png",
+      "sha256": "468e82db4d77abbbd788f36e59daced47de73268361e1ec5daa09425e60a3a95",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-current-system-summary",
+      "imageNote": "同ID共享资料库图标；名称与主要属性另按台服发布简报核对。",
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "scoped-field-review",
+        "note": "本期商店购买资格、特殊继承细节尚缺游戏内验证。"
+      },
+      "description": "将不可交换状态的妖精之心、钛之心或液体金属爱心升级为电浆之心；消耗原心脏。S4钻石50000分给1个；终末任务高级悬赏商店标价5枚上级悬赏金硬币、图示数量1。",
+      "itemType": "消耗品 · 心脏升级",
+      "requirements": [
+        "不可交换的指定三类心脏"
+      ],
+      "stats": [],
+      "restrictions": [
+        "菇菇通行证专用心脏不在适用名单",
+        "模组期限与移动规则看实际领取物品",
+        "本期商店购买前置尚未验证"
+      ],
+      "detailNote": "适用心脏与继承以台服发布简报、TMS284说明及白金锤官方修复公告核对。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2350026&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://truth.bahamut.com.tw/s01/202604/forum/7650/8678c9ae09b1d569122dfa49c63702a1.JPG",
+          "scope": "Taiwan-release-slide-cross-checked"
+        },
+        "description": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2350026&region=TMS&v=284",
+          "scope": "editorial-summary-of-TMS-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/2350026.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20384",
+          "scope": "current-event-shop-image"
+        }
+      }
     }
   }
 }
