@@ -36326,6 +36326,1517 @@
         "url": "https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/export?format=xlsx",
         "member": "xl/media/image57.png"
       }
+    },
+    "贝奥武夫的痕迹": {
+      "name": "贝奥武夫的痕迹",
+      "nativeName": "貝奧武夫的痕跡",
+      "id": 1202237,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202237&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=78775",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202237.png",
+      "width": 31,
+      "height": 32,
+      "image": "game/item-dvg-1202237.png",
+      "sha256": "5a29230c843aedbeb1e076f4a9e872c6381804fabcfa54765a4fe0e1831fa069",
+      "description": "从怪物公园硬币商店的艾芙特领域图腾选择箱子选择取得；艾芙特任务已于2026-04-08关闭。商店现价及台服三件套原文尚未核实，下面只列单件值。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 20
+        },
+        {
+          "label": "攻击力",
+          "value": 7
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 7
+        }
+      ],
+      "requirements": [
+        "等级 90"
+      ],
+      "restrictions": [
+        "无法交易",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202237&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202237&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202237.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "current-shop-route-with-2026-player-corroboration"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "万事的痕迹": {
+      "name": "万事的痕迹",
+      "nativeName": "萬事的痕跡",
+      "id": 1202238,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202238&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=78775",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202238.png",
+      "width": 32,
+      "height": 32,
+      "image": "game/item-dvg-1202238.png",
+      "sha256": "9c461d2fc6a12ec365fe9f10061c0ea3f77a360a9bc864799d2424c0474f2885",
+      "description": "从怪物公园硬币商店的艾芙特领域图腾选择箱子选择取得；艾芙特任务已于2026-04-08关闭。商店现价及台服三件套原文尚未核实，下面只列单件值。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "幸运 LUK",
+          "value": 20
+        },
+        {
+          "label": "攻击力",
+          "value": 7
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 7
+        }
+      ],
+      "requirements": [
+        "等级 90"
+      ],
+      "restrictions": [
+        "无法交易",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202238&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202238&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202238.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "current-shop-route-with-2026-player-corroboration"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "阿德勒的痕迹": {
+      "name": "阿德勒的痕迹",
+      "nativeName": "阿德勒的痕跡",
+      "id": 1202239,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202239&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=78775",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202239.png",
+      "width": 26,
+      "height": 33,
+      "image": "game/item-dvg-1202239.png",
+      "sha256": "9d993b1d76d50da80d570479b6969136f58ddabf4528132d25c70af51f049822",
+      "description": "从怪物公园硬币商店的艾芙特领域图腾选择箱子选择取得；艾芙特任务已于2026-04-08关闭。商店现价及台服三件套原文尚未核实，下面只列单件值。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "智力 INT",
+          "value": 20
+        },
+        {
+          "label": "攻击力",
+          "value": 7
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 7
+        }
+      ],
+      "requirements": [
+        "等级 90"
+      ],
+      "restrictions": [
+        "无法交易",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202239&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202239&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202239.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "current-shop-route-with-2026-player-corroboration"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "柏林的痕迹": {
+      "name": "柏林的痕迹",
+      "nativeName": "柏林的痕跡",
+      "id": 1202240,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202240&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=78775",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202240.png",
+      "width": 32,
+      "height": 34,
+      "image": "game/item-dvg-1202240.png",
+      "sha256": "0e011571fbfe6fe366ec1082ffe0742eee19c85bcb5d560ccef0fb741a005419",
+      "description": "从怪物公园硬币商店的艾芙特领域图腾选择箱子选择取得；艾芙特任务已于2026-04-08关闭。商店现价及台服三件套原文尚未核实，下面只列单件值。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "敏捷 DEX",
+          "value": 20
+        },
+        {
+          "label": "攻击力",
+          "value": 7
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 7
+        }
+      ],
+      "requirements": [
+        "等级 90"
+      ],
+      "restrictions": [
+        "无法交易",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202240&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202240&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202240.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "current-shop-route-with-2026-player-corroboration"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "艾芙特领域图腾箱子": {
+      "name": "艾芙特领域图腾箱子",
+      "nativeName": "艾芙特領域圖騰箱子",
+      "id": 2831669,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=2831669&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=78775",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2831669.png",
+      "width": 36,
+      "height": 35,
+      "image": "game/item-dvg-2831669.png",
+      "sha256": "bc8310fe70303355b39c964b696ef96c13b8f45ce52c22c8626cd7e478b8ff48",
+      "description": "官方称艾芙特领域图腾选择箱子：在怪物公园硬币商店取得，使用后从贝奥武夫、万事、阿德勒、柏林的痕迹中选择一个。当前硬币价格未取得原图。",
+      "itemType": "消耗品 · 选择箱",
+      "stats": [],
+      "requirements": [],
+      "restrictions": [
+        "箱子与开出装备的期限分别查看"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2831669&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2831669&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/2831669.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "current-shop-route"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "公会城蓝胸章": {
+      "name": "公会城蓝胸章",
+      "nativeName": "公會城藍胸章",
+      "id": 1202305,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202305&region=TMS&v=284",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202305.png",
+      "width": 34,
+      "height": 34,
+      "image": "game/item-dvg-1202305.png",
+      "sha256": "4f8d05dd78c036108c093bc73ae4c013bb0bcf8eb8678a16f268ebf9bd9a857f",
+      "description": "第三方TMS284收录的公会城图腾；台服公会城系统当前仍开放，但这三件物品的当前兑换入口、价格、研究前置未取得证据，不能据数据库存在认定现在可获得。套装栏混有国服名称，未计入单件值。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 7
+        },
+        {
+          "label": "敏捷 DEX",
+          "value": 7
+        },
+        {
+          "label": "智力 INT",
+          "value": 7
+        },
+        {
+          "label": "幸运 LUK",
+          "value": 7
+        },
+        {
+          "label": "攻击力",
+          "value": 7
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 7
+        }
+      ],
+      "requirements": [
+        "等级 100"
+      ],
+      "restrictions": [
+        "无法交易",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202305&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202305&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202305.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+          "scope": "system-current-item-acquisition-unverified"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "公会城红胸章": {
+      "name": "公会城红胸章",
+      "nativeName": "公會城紅胸章",
+      "id": 1202306,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202306&region=TMS&v=284",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202306.png",
+      "width": 34,
+      "height": 34,
+      "image": "game/item-dvg-1202306.png",
+      "sha256": "33ba539e7309fe0d67b473b6f3e27bd03e205a94d66fc20e51ee809f50d23002",
+      "description": "第三方TMS284收录的公会城图腾；台服公会城系统当前仍开放，但这三件物品的当前兑换入口、价格、研究前置未取得证据，不能据数据库存在认定现在可获得。套装栏混有国服名称，未计入单件值。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 7
+        },
+        {
+          "label": "敏捷 DEX",
+          "value": 7
+        },
+        {
+          "label": "智力 INT",
+          "value": 7
+        },
+        {
+          "label": "幸运 LUK",
+          "value": 7
+        },
+        {
+          "label": "攻击力",
+          "value": 7
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 7
+        }
+      ],
+      "requirements": [
+        "等级 100"
+      ],
+      "restrictions": [
+        "无法交易",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202306&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202306&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202306.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+          "scope": "system-current-item-acquisition-unverified"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "公会城绿胸章": {
+      "name": "公会城绿胸章",
+      "nativeName": "公會城綠胸章",
+      "id": 1202307,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202307&region=TMS&v=284",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202307.png",
+      "width": 34,
+      "height": 34,
+      "image": "game/item-dvg-1202307.png",
+      "sha256": "413ab8e97b54a06542ce36bb90554c35f593f93ad58b371cfc5eb8b62c68f3f7",
+      "description": "第三方TMS284收录的公会城图腾；台服公会城系统当前仍开放，但这三件物品的当前兑换入口、价格、研究前置未取得证据，不能据数据库存在认定现在可获得。套装栏混有国服名称，未计入单件值。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 7
+        },
+        {
+          "label": "敏捷 DEX",
+          "value": 7
+        },
+        {
+          "label": "智力 INT",
+          "value": 7
+        },
+        {
+          "label": "幸运 LUK",
+          "value": 7
+        },
+        {
+          "label": "攻击力",
+          "value": 7
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 7
+        }
+      ],
+      "requirements": [
+        "等级 100"
+      ],
+      "restrictions": [
+        "无法交易",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202307&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202307&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202307.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+          "scope": "system-current-item-acquisition-unverified"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "命运挑战者的图腾": {
+      "name": "命运挑战者的图腾",
+      "nativeName": "命運挑戰者的圖騰",
+      "id": 1202341,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202341&region=TMS&v=284",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202341.png",
+      "width": 34,
+      "height": 31,
+      "image": "game/item-dvg-1202341.png",
+      "sha256": "608518cf4b552241d2a0ff9c48a12cfb0aa3ace745f059ec62d058daf22c9e15",
+      "description": "S4黄金15,000分兑换；活动2026-12-02至2027-04-06。白金20,000、翡翠30,000、钻石50,000各发一张专用强化卷，最多强化3次。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 25
+        },
+        {
+          "label": "敏捷 DEX",
+          "value": 25
+        },
+        {
+          "label": "智力 INT",
+          "value": 25
+        },
+        {
+          "label": "幸运 LUK",
+          "value": 25
+        },
+        {
+          "label": "指定地区狩猎追加经验",
+          "value": "初始赛尔尼温 +10%"
+        },
+        {
+          "label": "攻击／魔法攻击力",
+          "value": "官方图未列；第三方列各+5，冲突未裁定"
+        }
+      ],
+      "requirements": [],
+      "restrictions": [
+        "同世界角色间移动一次，转移后不可交换",
+        "不能同时装备勇敢／时空／命运挑战者图腾",
+        "不可星力、追加属性、潜能或附加潜能强化"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "全属性25及初始经验10%取自官方图；攻魔与第三方冲突，不将满卷全40／攻魔20写成已确认值。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202341&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060525236.png",
+          "scope": "official-tooltip-confirmed-fields-only",
+          "conflictUrl": "https://mxd.dvg.cn/item_info.php?id=1202341&region=TMS&v=284",
+          "conflict": "Official image omits attack/magic; third-party lists +5 each."
+        },
+        "description": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202341.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+          "scope": "current-S4-event"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "命运挑战者的图腾强化卷轴": {
+      "name": "命运挑战者的图腾强化卷轴",
+      "nativeName": "命運挑戰者的圖騰強化卷軸",
+      "id": 2618002,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=2618002&region=TMS&v=284",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2618002.png",
+      "width": 36,
+      "height": 32,
+      "image": "game/item-dvg-2618002.png",
+      "sha256": "19ca8893af797098e0c91d2be2befcd0d934295622e614fa7aaa0bd1c72412de",
+      "description": "S4白金、翡翠、钻石奖励，各1张。只用于命运挑战者的图腾；与商城变更经验地区和倍率的图腾属性卷轴不同。",
+      "itemType": "消耗品 · 专用强化卷",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 5
+        },
+        {
+          "label": "敏捷 DEX",
+          "value": 5
+        },
+        {
+          "label": "智力 INT",
+          "value": 5
+        },
+        {
+          "label": "幸运 LUK",
+          "value": 5
+        },
+        {
+          "label": "攻击力",
+          "value": 5
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 5
+        },
+        {
+          "label": "成功率",
+          "value": "100%（第三方字段）"
+        }
+      ],
+      "requirements": [],
+      "restrictions": [
+        "本体最多强化3次",
+        "卷轴期限依实际领取物品；本体攻魔冲突未裁定"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "卷轴增量来自第三方TMS284字段，尚缺台服卷轴原图；不据此确认本体满卷攻魔。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2618002&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2618002&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/2618002.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+          "scope": "current-S4-event"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "赤之宝石图腾": {
+      "name": "赤之宝石图腾",
+      "nativeName": "赤之寶石圖騰",
+      "id": 1202295,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202295&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=82340",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202295.png",
+      "width": 34,
+      "height": 34,
+      "image": "game/item-dvg-1202295.png",
+      "sha256": "e93136ae0ce204053b050fa25edcb381fac3ba8e05187e97b4f7da28c3bbdfaa",
+      "description": "2026年8月黄金苹果曾释出；12月2日至16日奖池未列。现在寻找可交易库存，同一种不能重复装备；不保证市场现货。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 45
+        },
+        {
+          "label": "攻击力",
+          "value": 12
+        }
+      ],
+      "requirements": [
+        "等级 0"
+      ],
+      "restrictions": [
+        "装备后不可交易",
+        "说明列可用白金宿命剪刀开放一次交易；购买时核对实际交易状态",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202295&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202295&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202295.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "ended-issuance-eligible-trading-stock-only"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "绿之宝石图腾": {
+      "name": "绿之宝石图腾",
+      "nativeName": "綠之寶石圖騰",
+      "id": 1202296,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202296&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=82340",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202296.png",
+      "width": 34,
+      "height": 34,
+      "image": "game/item-dvg-1202296.png",
+      "sha256": "9d62ff24ffcdc1b6cf22ee1d5b2e0b7a69f2f8dc92cfa8a6c1be8e4ef214b50e",
+      "description": "2026年8月黄金苹果曾释出；12月2日至16日奖池未列。现在寻找可交易库存，同一种不能重复装备；不保证市场现货。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "敏捷 DEX",
+          "value": 45
+        },
+        {
+          "label": "攻击力",
+          "value": 12
+        }
+      ],
+      "requirements": [
+        "等级 0"
+      ],
+      "restrictions": [
+        "装备后不可交易",
+        "说明列可用白金宿命剪刀开放一次交易；购买时核对实际交易状态",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202296&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202296&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202296.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "ended-issuance-eligible-trading-stock-only"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "青之宝石图腾": {
+      "name": "青之宝石图腾",
+      "nativeName": "青之寶石圖騰",
+      "id": 1202297,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202297&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=82340",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202297.png",
+      "width": 34,
+      "height": 34,
+      "image": "game/item-dvg-1202297.png",
+      "sha256": "26ce973be3184fe0dcea776e3b8a9c8a7fd5e558754dd0df8b6658bbd75f9d69",
+      "description": "2026年8月黄金苹果曾释出；12月2日至16日奖池未列。现在寻找可交易库存，同一种不能重复装备；不保证市场现货。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "智力 INT",
+          "value": 45
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 12
+        }
+      ],
+      "requirements": [
+        "等级 0"
+      ],
+      "restrictions": [
+        "装备后不可交易",
+        "说明列可用白金宿命剪刀开放一次交易；购买时核对实际交易状态",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202297&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202297&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202297.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "ended-issuance-eligible-trading-stock-only"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "黄之宝石图腾": {
+      "name": "黄之宝石图腾",
+      "nativeName": "黃之寶石圖騰",
+      "id": 1202298,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202298&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=82340",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202298.png",
+      "width": 35,
+      "height": 34,
+      "image": "game/item-dvg-1202298.png",
+      "sha256": "e7a7b17c9c9a5cc7f91d14b730c2a049b24dc4c1ff871496716ba97f37c0fd22",
+      "description": "2026年8月黄金苹果曾释出；12月2日至16日奖池未列。现在寻找可交易库存，同一种不能重复装备；不保证市场现货。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "幸运 LUK",
+          "value": 45
+        },
+        {
+          "label": "攻击力",
+          "value": 12
+        }
+      ],
+      "requirements": [
+        "等级 0"
+      ],
+      "restrictions": [
+        "装备后不可交易",
+        "说明列可用白金宿命剪刀开放一次交易；购买时核对实际交易状态",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202298&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202298&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202298.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "ended-issuance-eligible-trading-stock-only"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "彩虹月石宝石图腾": {
+      "name": "彩虹月石宝石图腾",
+      "nativeName": "彩虹月石寶石圖騰",
+      "id": 1202299,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202299&region=TMS&v=284",
+      "ruleSource": "https://mxd.dvg.cn/quest_info.php?id=66469&region=TMS&v=284",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202299.png",
+      "width": 34,
+      "height": 36,
+      "image": "game/item-dvg-1202299.png",
+      "sha256": "e17dc49e355cc73492b37b90a052be637c96d7c53684671a975b232dfca81cfe",
+      "description": "现在寻找可交易库存。本期黄金苹果未列。第三方任务66469记录向尤莉亚交四色宝石图腾各1换此物；当前任务入口尚未直接验证。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 45
+        },
+        {
+          "label": "敏捷 DEX",
+          "value": 45
+        },
+        {
+          "label": "智力 INT",
+          "value": 45
+        },
+        {
+          "label": "幸运 LUK",
+          "value": 45
+        },
+        {
+          "label": "攻击力",
+          "value": 17
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 17
+        }
+      ],
+      "requirements": [
+        "等级 0"
+      ],
+      "restrictions": [
+        "装备后不可交易",
+        "说明列可用白金宿命剪刀开放一次交易；购买时核对实际交易状态"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202299&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202299&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://mxd.dvg.cn/quest_info.php?id=66469&region=TMS&v=284",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202299.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://mxd.dvg.cn/quest_info.php?id=66469&region=TMS&v=284",
+          "scope": "client-exchange-record-current-entry-unverified"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "轮回碑石": {
+      "name": "轮回碑石",
+      "nativeName": "輪迴碑石",
+      "id": 1202193,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202193&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=80970",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202193.png",
+      "width": 27,
+      "height": 34,
+      "image": "game/item-dvg-1202193.png",
+      "sha256": "a1118317a8437ea7c8b7783cce15a984c9d62a3678fae13ca246e16f28a0cc16",
+      "description": "2026年6月黄金苹果曾释出；12月2日至16日奖池未列。现在通过符合条件的拍卖／玩家库存交易取得，不保证现货。技能刷怪参数未以海外说明代入台服。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 40
+        },
+        {
+          "label": "敏捷 DEX",
+          "value": 40
+        },
+        {
+          "label": "智力 INT",
+          "value": 40
+        },
+        {
+          "label": "幸运 LUK",
+          "value": 40
+        },
+        {
+          "label": "攻击力",
+          "value": 15
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 15
+        },
+        {
+          "label": "装备获得技能",
+          "value": "轮回（80011261）"
+        }
+      ],
+      "requirements": [
+        "等级 0"
+      ],
+      "restrictions": [
+        "装备后不可交易",
+        "说明列可用白金宿命剪刀开放一次交易；购买时核对实际交易状态"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202193&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202193&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=80970",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202193.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=80970",
+          "scope": "ended-issuance-eligible-trading-stock-only"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "芙莉莲图腾（带属性版）": {
+      "name": "芙莉莲图腾（带属性版）",
+      "nativeName": "芙莉蓮圖騰",
+      "id": 1202320,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202320&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=83829",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202320.png",
+      "width": 30,
+      "height": 30,
+      "image": "game/item-dvg-1202320.png",
+      "sha256": "79993847716b804e09357b6b5fdebc013ceb9d4d4deacc3968647b2acda0860b",
+      "description": "2026年9月至10月联动付费奖池的带属性版本，活动已结束。目前找尚未装备的可交易库存；同名无属性版本不是这件，购买前核对四属性50／攻魔15。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 50
+        },
+        {
+          "label": "敏捷 DEX",
+          "value": 50
+        },
+        {
+          "label": "智力 INT",
+          "value": 50
+        },
+        {
+          "label": "幸运 LUK",
+          "value": 50
+        },
+        {
+          "label": "攻击力",
+          "value": 15
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 15
+        }
+      ],
+      "requirements": [
+        "等级 10"
+      ],
+      "restrictions": [
+        "装备后无法交易，不能使用剪刀再次交易",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "芙莉莲／费伦全50与攻魔15及不可剪刀有2026官方说明；修塔尔克数值按同ID第三方TMS284字段。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202320&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "official-2026-stats-and-trade-rule"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202320.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "ended-collaboration-unbound-stock-only"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "费伦图腾（带属性版）": {
+      "name": "费伦图腾（带属性版）",
+      "nativeName": "費倫圖騰",
+      "id": 1202321,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202321&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=83829",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202321.png",
+      "width": 30,
+      "height": 30,
+      "image": "game/item-dvg-1202321.png",
+      "sha256": "2f90101ba11eda667719e29280f3f36ac52483e04350f5bda429b6eea15e5635",
+      "description": "2026年9月至10月联动付费奖池的带属性版本，活动已结束。目前找尚未装备的可交易库存；同名无属性版本不是这件，购买前核对四属性50／攻魔15。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 50
+        },
+        {
+          "label": "敏捷 DEX",
+          "value": 50
+        },
+        {
+          "label": "智力 INT",
+          "value": 50
+        },
+        {
+          "label": "幸运 LUK",
+          "value": 50
+        },
+        {
+          "label": "攻击力",
+          "value": 15
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 15
+        }
+      ],
+      "requirements": [
+        "等级 10"
+      ],
+      "restrictions": [
+        "装备后无法交易，不能使用剪刀再次交易",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "芙莉莲／费伦全50与攻魔15及不可剪刀有2026官方说明；修塔尔克数值按同ID第三方TMS284字段。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202321&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "official-2026-stats-and-trade-rule"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202321.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "ended-collaboration-unbound-stock-only"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "修塔尔克图腾（带属性版）": {
+      "name": "修塔尔克图腾（带属性版）",
+      "nativeName": "修塔爾克圖騰",
+      "id": 1202322,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202322&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=83829",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202322.png",
+      "width": 30,
+      "height": 32,
+      "image": "game/item-dvg-1202322.png",
+      "sha256": "7e52b302ee23e0af6fa8ddd0a8609b736a9edc54eb74dad46eed596fc966c07e",
+      "description": "2026年9月至10月联动付费奖池的带属性版本，活动已结束。目前找尚未装备的可交易库存；同名无属性版本不是这件，购买前核对四属性50／攻魔15。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 50
+        },
+        {
+          "label": "敏捷 DEX",
+          "value": 50
+        },
+        {
+          "label": "智力 INT",
+          "value": 50
+        },
+        {
+          "label": "幸运 LUK",
+          "value": 50
+        },
+        {
+          "label": "攻击力",
+          "value": 15
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 15
+        }
+      ],
+      "requirements": [
+        "等级 10"
+      ],
+      "restrictions": [
+        "装备后无法交易，不能使用剪刀再次交易",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "芙莉莲／费伦全50与攻魔15及不可剪刀有2026官方说明；修塔尔克数值按同ID第三方TMS284字段。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202322&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202322&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202322.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "ended-collaboration-unbound-stock-only"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
+    },
+    "古代石板复制品": {
+      "name": "古代石板复制品",
+      "nativeName": "古代石板複製品",
+      "id": 1202287,
+      "status": "verified-image",
+      "region": "TMS",
+      "version": 284,
+      "source": "https://mxd.dvg.cn/item_info.php?id=1202287&region=TMS&v=284",
+      "ruleSource": "https://maplestory.beanfun.com/bulletin?bid=78814",
+      "scope": "shared-database-item-image",
+      "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1202287.png",
+      "width": 30,
+      "height": 30,
+      "image": "game/item-dvg-1202287.png",
+      "sha256": "320e4174fc30e9a490d19f49480190c0eb88e96e28965bea4d2b1020f77eccc5",
+      "description": "2026深渊远征队S5（2月25日至4月7日）曾提供选择奖励，活动已结束，未核实到当前常驻新取得路线。可用喷出岩轮回星火赋予追加属性，下列为未加星火基础值。",
+      "itemType": "装备 · 图腾",
+      "stats": [
+        {
+          "label": "力量 STR",
+          "value": 20
+        },
+        {
+          "label": "敏捷 DEX",
+          "value": 20
+        },
+        {
+          "label": "智力 INT",
+          "value": 20
+        },
+        {
+          "label": "幸运 LUK",
+          "value": 20
+        },
+        {
+          "label": "攻击力",
+          "value": 5
+        },
+        {
+          "label": "魔法攻击力",
+          "value": 5
+        }
+      ],
+      "requirements": [
+        "等级 200"
+      ],
+      "restrictions": [
+        "无法交易",
+        "同一种不能重复装备"
+      ],
+      "detailStatus": "current-source-reviewed-with-limits",
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailNote": "基础值：第三方 TMS284 字段；取得／限制另按所列官方来源。不是游戏内实测。",
+      "imageNote": "同 ID 共享资料库图标；图像不证明当前奖池或掉落。",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202287&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202287&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78814",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202287.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78814",
+          "scope": "ended-event-not-currently-newly-obtainable"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-06",
+        "status": "scoped-field-review",
+        "note": "当前取得路线与基础属性分开记录；套装、市场库存与冲突字段不推断为已核实。"
+      }
     }
   }
 }

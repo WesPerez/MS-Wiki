@@ -63,6 +63,7 @@ jobs:
               "cash-shop/death-and-wheel/index.html",
               "gear/flames-overview/index.html",
               "gear/flames-tables/index.html",
+              "gear/totems/index.html",
               "character/inner-ability/index.html",
               "character/afk-attack-reset/index.html",
               "character/link-level3/index.html",

@@ -49,6 +49,11 @@
       "result": "复查说明；沿用已完成的13图、17导入、两组换装验收，不重复声称新OCR实测"
     },
     {
+      "path": "gear/totems.md",
+      "topic": "18种图腾／20个图标",
+      "result": "按常驻商店、S4、本年释出交易库存与已结束奖励区分；公会城入口、S4攻魔、商店价格与套装仍有证据缺口"
+    },
+    {
       "path": "pets/luna-skills.md",
       "topic": "登记与月光技能",
       "result": "官方规则与2026社区支持累计15／30／60；完整登记白名单仍缺"
@@ -1233,7 +1238,7 @@
     {
       "boss": "培罗德",
       "difficulty": "初级",
-      "availability": "historical-unverified",
+      "availability": "removed",
       "hpStatus": "unresolved",
       "source": null,
       "rewards": 0,
@@ -1242,7 +1247,7 @@
     {
       "boss": "培罗德",
       "difficulty": "中级",
-      "availability": "historical-unverified",
+      "availability": "removed",
       "hpStatus": "unresolved",
       "source": null,
       "rewards": 0,
@@ -1251,7 +1256,7 @@
     {
       "boss": "培罗德",
       "difficulty": "高级",
-      "availability": "historical-unverified",
+      "availability": "removed",
       "hpStatus": "unresolved",
       "source": null,
       "rewards": 0,
@@ -1260,7 +1265,7 @@
     {
       "boss": "培罗德",
       "difficulty": "顶级",
-      "availability": "historical-unverified",
+      "availability": "removed",
       "hpStatus": "unresolved",
       "source": null,
       "rewards": 0,
@@ -15883,6 +15888,588 @@
           "scope": "workbook xl/media/image57.png",
           "archiveUrl": "https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/export?format=xlsx",
           "member": "xl/media/image57.png"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "贝奥武夫的痕迹",
+      "id": 1202237,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202237&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202237&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202237.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "current-shop-route-with-2026-player-corroboration"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "万事的痕迹",
+      "id": 1202238,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202238&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202238&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202238.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "current-shop-route-with-2026-player-corroboration"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "阿德勒的痕迹",
+      "id": 1202239,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202239&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202239&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202239.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "current-shop-route-with-2026-player-corroboration"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "柏林的痕迹",
+      "id": 1202240,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202240&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202240&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202240.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "current-shop-route-with-2026-player-corroboration"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "艾芙特领域图腾箱子",
+      "id": 2831669,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2831669&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2831669&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/2831669.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "scope": "current-shop-route"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "公会城蓝胸章",
+      "id": 1202305,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202305&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202305&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202305.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+          "scope": "system-current-item-acquisition-unverified"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "公会城红胸章",
+      "id": 1202306,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202306&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202306&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202306.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+          "scope": "system-current-item-acquisition-unverified"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "公会城绿胸章",
+      "id": 1202307,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202307&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202307&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202307.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+          "scope": "system-current-item-acquisition-unverified"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运挑战者的图腾",
+      "id": 1202341,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202341&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060525236.png",
+          "scope": "official-tooltip-confirmed-fields-only",
+          "conflictUrl": "https://mxd.dvg.cn/item_info.php?id=1202341&region=TMS&v=284",
+          "conflict": "Official image omits attack/magic; third-party lists +5 each."
+        },
+        "description": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202341.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+          "scope": "current-S4-event"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运挑战者的图腾强化卷轴",
+      "id": 2618002,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2618002&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2618002&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/2618002.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+          "scope": "current-S4-event"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "赤之宝石图腾",
+      "id": 1202295,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202295&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202295&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202295.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "ended-issuance-eligible-trading-stock-only"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "绿之宝石图腾",
+      "id": 1202296,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202296&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202296&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202296.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "ended-issuance-eligible-trading-stock-only"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "青之宝石图腾",
+      "id": 1202297,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202297&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202297&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202297.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "ended-issuance-eligible-trading-stock-only"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "黄之宝石图腾",
+      "id": 1202298,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202298&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202298&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202298.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=82340",
+          "scope": "ended-issuance-eligible-trading-stock-only"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "彩虹月石宝石图腾",
+      "id": 1202299,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202299&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202299&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://mxd.dvg.cn/quest_info.php?id=66469&region=TMS&v=284",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202299.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://mxd.dvg.cn/quest_info.php?id=66469&region=TMS&v=284",
+          "scope": "client-exchange-record-current-entry-unverified"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "轮回碑石",
+      "id": 1202193,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202193&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202193&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=80970",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202193.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=80970",
+          "scope": "ended-issuance-eligible-trading-stock-only"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "芙莉莲图腾（带属性版）",
+      "id": 1202320,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202320&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "official-2026-stats-and-trade-rule"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202320.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "ended-collaboration-unbound-stock-only"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "费伦图腾（带属性版）",
+      "id": 1202321,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202321&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "official-2026-stats-and-trade-rule"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202321.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "ended-collaboration-unbound-stock-only"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "修塔尔克图腾（带属性版）",
+      "id": 1202322,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202322&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202322&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202322.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=83829",
+          "scope": "ended-collaboration-unbound-stock-only"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "古代石板复制品",
+      "id": 1202287,
+      "descriptionKind": "editorial-acquisition-summary",
+      "detailStatus": "current-source-reviewed-with-limits",
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202287&region=TMS&v=284",
+          "scope": "TMS-name-field"
+        },
+        "stats": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1202287&region=TMS&v=284",
+          "scope": "third-party-TMS284-fields"
+        },
+        "description": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78814",
+          "scope": "editorial-summary-of-linked-rules"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1202287.png",
+          "scope": "shared-database-icon"
+        },
+        "acquisition": {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78814",
+          "scope": "ended-event-not-currently-newly-obtainable"
         }
       },
       "fullyCurrent": false

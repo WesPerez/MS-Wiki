@@ -10918,7 +10918,7 @@
         }
       ],
       "entryLevel": "180",
-      "period": "历史资料：全模式每日1次；现行状态待核实",
+      "period": "已于2026-04-08关闭；旧记录为全模式每日1次",
       "timeLimitMinutes": null,
       "representativeDrops": [
         "初级培罗德烙印坠饰",
@@ -10933,10 +10933,11 @@
       "s4": null,
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit"
+        "https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit",
+        "https://maplestory.beanfun.com/bulletin?bid=78775"
       ],
       "caveats": [
-        "未取得台服移除公告或当期入场证据；不声明已核实移除日期。",
+        "官方V278公告确认2026-04-08关闭BOSS培罗德；相关装备改由怪物公园硬币商店选择箱释出。",
         "旧台服同ID沿用「培罗德」名称；培洛德、裴洛德、贝洛德保留为检索别名。"
       ],
       "traditionalName": "培羅德",
@@ -10946,8 +10947,8 @@
         "贝洛德",
         "Gollux"
       ],
-      "availability": "historical-unverified",
-      "availabilityStatus": "2026台服社区总表明确列入“培羅德(已刪除)”；维持历史分类。尚未取得官方移除日期。",
+      "availability": "removed",
+      "availabilityStatus": "官方V278公告确认2026-04-08关闭BOSS培罗德；相关装备改由怪物公园硬币商店选择箱释出。",
       "availabilityCheckedAt": "2026-12-06",
       "sourceEvidence": [
         {
@@ -10960,6 +10961,13 @@
           "url": "https://maplestory.io/api/TWMS/256/mob/9390600",
           "kind": "historical-TMS-client",
           "scope": "旧台服同ID名称「培罗德的头」（简体转写），只核名称与图像。"
+        },
+        {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "kind": "official-TMS-removal",
+          "publishedAt": "2026-02-13",
+          "effectiveAt": "2026-04-08",
+          "scope": "V278关闭培罗德及装备替代取得路线；不验证旧HP。"
         }
       ],
       "additionalDrops": [],
@@ -10968,7 +10976,8 @@
         "status": "unresolved",
         "checkedAt": "2026-12-06",
         "scope": "尚无现行台服精确服务器HP证据"
-      }
+      },
+      "removedAt": "2026-04-08"
     },
     {
       "boss": "培罗德",
@@ -11001,7 +11010,7 @@
         }
       ],
       "entryLevel": "180",
-      "period": "历史资料：全模式每日1次；现行状态待核实",
+      "period": "已于2026-04-08关闭；旧记录为全模式每日1次",
       "timeLimitMinutes": null,
       "representativeDrops": [
         "中级培罗德烙印坠饰",
@@ -11020,10 +11029,11 @@
       "s4": null,
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit"
+        "https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit",
+        "https://maplestory.beanfun.com/bulletin?bid=78775"
       ],
       "caveats": [
-        "未取得台服移除公告或当期入场证据；不声明已核实移除日期。",
+        "官方V278公告确认2026-04-08关闭BOSS培罗德；相关装备改由怪物公园硬币商店选择箱释出。",
         "旧台服同ID沿用「培罗德」名称；培洛德、裴洛德、贝洛德保留为检索别名。"
       ],
       "traditionalName": "培羅德",
@@ -11033,8 +11043,8 @@
         "贝洛德",
         "Gollux"
       ],
-      "availability": "historical-unverified",
-      "availabilityStatus": "2026台服社区总表明确列入“培羅德(已刪除)”；维持历史分类。尚未取得官方移除日期。",
+      "availability": "removed",
+      "availabilityStatus": "官方V278公告确认2026-04-08关闭BOSS培罗德；相关装备改由怪物公园硬币商店选择箱释出。",
       "availabilityCheckedAt": "2026-12-06",
       "sourceEvidence": [
         {
@@ -11047,6 +11057,13 @@
           "url": "https://maplestory.io/api/TWMS/256/mob/9390600",
           "kind": "historical-TMS-client",
           "scope": "旧台服同ID名称「培罗德的头」（简体转写），只核名称与图像。"
+        },
+        {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "kind": "official-TMS-removal",
+          "publishedAt": "2026-02-13",
+          "effectiveAt": "2026-04-08",
+          "scope": "V278关闭培罗德及装备替代取得路线；不验证旧HP。"
         }
       ],
       "additionalDrops": [],
@@ -11055,7 +11072,8 @@
         "status": "unresolved",
         "checkedAt": "2026-12-06",
         "scope": "尚无现行台服精确服务器HP证据"
-      }
+      },
+      "removedAt": "2026-04-08"
     },
     {
       "boss": "培罗德",
@@ -11088,7 +11106,7 @@
         }
       ],
       "entryLevel": "180",
-      "period": "历史资料：全模式每日1次；现行状态待核实",
+      "period": "已于2026-04-08关闭；旧记录为全模式每日1次",
       "timeLimitMinutes": null,
       "representativeDrops": [
         "高级培罗德烙印腰带",
@@ -11105,10 +11123,11 @@
       "s4": null,
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit"
+        "https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit",
+        "https://maplestory.beanfun.com/bulletin?bid=78775"
       ],
       "caveats": [
-        "未取得台服移除公告或当期入场证据；不声明已核实移除日期。",
+        "官方V278公告确认2026-04-08关闭BOSS培罗德；相关装备改由怪物公园硬币商店选择箱释出。",
         "旧台服同ID沿用「培罗德」名称；培洛德、裴洛德、贝洛德保留为检索别名。"
       ],
       "traditionalName": "培羅德",
@@ -11118,8 +11137,8 @@
         "贝洛德",
         "Gollux"
       ],
-      "availability": "historical-unverified",
-      "availabilityStatus": "2026台服社区总表明确列入“培羅德(已刪除)”；维持历史分类。尚未取得官方移除日期。",
+      "availability": "removed",
+      "availabilityStatus": "官方V278公告确认2026-04-08关闭BOSS培罗德；相关装备改由怪物公园硬币商店选择箱释出。",
       "availabilityCheckedAt": "2026-12-06",
       "sourceEvidence": [
         {
@@ -11132,6 +11151,13 @@
           "url": "https://maplestory.io/api/TWMS/256/mob/9390600",
           "kind": "historical-TMS-client",
           "scope": "旧台服同ID名称「培罗德的头」（简体转写），只核名称与图像。"
+        },
+        {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "kind": "official-TMS-removal",
+          "publishedAt": "2026-02-13",
+          "effectiveAt": "2026-04-08",
+          "scope": "V278关闭培罗德及装备替代取得路线；不验证旧HP。"
         }
       ],
       "additionalDrops": [],
@@ -11140,7 +11166,8 @@
         "status": "unresolved",
         "checkedAt": "2026-12-06",
         "scope": "尚无现行台服精确服务器HP证据"
-      }
+      },
+      "removedAt": "2026-04-08"
     },
     {
       "boss": "培罗德",
@@ -11173,7 +11200,7 @@
         }
       ],
       "entryLevel": "180",
-      "period": "历史资料：全模式每日1次；现行状态待核实",
+      "period": "已于2026-04-08关闭；旧记录为全模式每日1次",
       "timeLimitMinutes": null,
       "representativeDrops": [
         "顶级培罗德烙印腰带",
@@ -11195,10 +11222,11 @@
       "s4": null,
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit"
+        "https://docs.google.com/spreadsheets/d/10uivwMBqQac4koV5_Ub9OHBEMZIW2fgOhbkdp89os_s/edit",
+        "https://maplestory.beanfun.com/bulletin?bid=78775"
       ],
       "caveats": [
-        "未取得台服移除公告或当期入场证据；不声明已核实移除日期。",
+        "官方V278公告确认2026-04-08关闭BOSS培罗德；相关装备改由怪物公园硬币商店选择箱释出。",
         "旧台服同ID沿用「培罗德」名称；培洛德、裴洛德、贝洛德保留为检索别名。"
       ],
       "traditionalName": "培羅德",
@@ -11208,8 +11236,8 @@
         "贝洛德",
         "Gollux"
       ],
-      "availability": "historical-unverified",
-      "availabilityStatus": "2026台服社区总表明确列入“培羅德(已刪除)”；维持历史分类。尚未取得官方移除日期。",
+      "availability": "removed",
+      "availabilityStatus": "官方V278公告确认2026-04-08关闭BOSS培罗德；相关装备改由怪物公园硬币商店选择箱释出。",
       "availabilityCheckedAt": "2026-12-06",
       "sourceEvidence": [
         {
@@ -11222,6 +11250,13 @@
           "url": "https://maplestory.io/api/TWMS/256/mob/9390600",
           "kind": "historical-TMS-client",
           "scope": "旧台服同ID名称「培罗德的头」（简体转写），只核名称与图像。"
+        },
+        {
+          "url": "https://maplestory.beanfun.com/bulletin?bid=78775",
+          "kind": "official-TMS-removal",
+          "publishedAt": "2026-02-13",
+          "effectiveAt": "2026-04-08",
+          "scope": "V278关闭培罗德及装备替代取得路线；不验证旧HP。"
         }
       ],
       "additionalDrops": [],
@@ -11230,7 +11265,8 @@
         "status": "unresolved",
         "checkedAt": "2026-12-06",
         "scope": "尚无现行台服精确服务器HP证据"
-      }
+      },
+      "removedAt": "2026-04-08"
     },
     {
       "boss": "史乌",
@@ -14815,7 +14851,7 @@
         }
       ],
       "availability": "historical-unverified",
-      "availabilityStatus": "挑战者S3赛季记录；不列为S4现行首领。",
+      "availabilityStatus": "保留S3历史记录；S4官方积分表仍列普通凯伊，但当前可挑战状态缺直接证据，不列默认当前首领。",
       "currentCommunityCaveats": [
         "历史S3赛季记录。"
       ],
@@ -15898,5 +15934,5 @@
       "checkedAt": "2026-12-06"
     }
   ],
-  "scope": "台服 V284；依S4官方任务分由低到高，其余按历史血量参考排列。培罗德单列历史、现行可挑战状态未核实；贝萝娜为12/31预告。现版HP为待核实或近似研究估算，奖励不保证必掉。"
+  "scope": "台服 V284；依S4官方任务分由低到高，其余按历史血量参考排列。培罗德按官方2026-04-08关闭，单列历史；贝萝娜为12/31预告。现版HP为待核实或近似研究估算，奖励不保证必掉。"
 }

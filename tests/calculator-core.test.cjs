@@ -72,7 +72,7 @@ test('TMS name evidence keeps unresolved IDs and historical bosses out of curren
   assert.equal(levels.monsters.find(m=>m.id===8645294).traditionalName,'安格洛近距型試驗機');
   const historical=bosses.rows.filter(b=>b.boss==='培罗德');
   assert.equal(historical.length,4);
-  assert.ok(historical.every(b=>b.availability==='historical-unverified'&&b.aliases.includes('培洛德')&&C.bossGroup(b)===4));
+  assert.ok(historical.every(b=>b.availability==='removed'&&b.removedAt==='2026-04-08'&&b.aliases.includes('培洛德')&&C.bossGroup(b)===4));
   assert.ok(historical.every(b=>!b.sources.some(url=>url.includes('eventadid=20389'))));
   assert.ok(bosses.rows.filter(b=>b.boss==='贝萝娜').every(b=>b.availability==='announced'));
   assert.deepEqual(levels.mesosReference.byLevel.map(r=>r.level),Array.from({length:40},(_,i)=>260+i));
