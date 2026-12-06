@@ -40,12 +40,12 @@ const server=http.createServer(async(req,res)=>{
     await next.getByRole('button',{name:'粘贴截图 ›'}).click();
     const gear=page.getByRole('dialog',{name:'准备替换的装备识图'});
     await gear.locator('textarea').fill('BOSS傷害 : +30%');await gear.getByRole('button',{name:'从文字提取并填入'}).click();
-    await gear.locator('.ms-import-approval input').check();await gear.getByRole('button',{name:'确认替换这件装备'}).click();assert.equal(await next.locator('[data-field="boss"]').inputValue(),'30');
+    assert.equal(await gear.locator('input[type=checkbox]').count(),0);assert.equal(await gear.locator('[data-field="attack"]').inputValue(),'0');await gear.getByRole('button',{name:'确认替换这件装备'}).click();assert.equal(await next.locator('[data-field="boss"]').inputValue(),'30');
     await next.getByRole('button',{name:'粘贴截图 ›'}).click();await gear.locator('textarea').fill('DEX : +100');await gear.getByRole('button',{name:'从文字提取并填入'}).click();
-    assert.equal(await gear.locator('[data-field="boss"]').inputValue(),'');
+    assert.equal(await gear.locator('[data-field="boss"]').inputValue(),'0');
     await gear.locator('textarea').fill('攻擊力 +41\nSET\n2套裝效果\n攻擊力 +20');await gear.getByRole('button',{name:'从文字提取并填入'}).click();
     assert.match(await gear.locator('.ms-paste [role="status"]').textContent(),/套装面板/);assert.equal(await gear.locator('[data-field="main"]').inputValue(),'');
-    await gear.getByRole('button',{name:'关闭 ×'}).click();
+    await gear.getByRole('button',{name:'确认替换这件装备'}).click();assert.ok(await gear.isVisible());assert.equal(await next.locator('[data-field="boss"]').inputValue(),'30');await gear.getByRole('button',{name:'关闭 ×'}).click();
     await farm.getByRole('button',{name:'选择怪物 ›'}).click();const picker=page.getByRole('dialog',{name:'选择练级怪物'});
     await picker.locator('[data-field="query"]').fill('8645123');assert.equal(await picker.locator('.ms-monster-row').count(),1);
     await picker.getByRole('button',{name:'选用',exact:true}).click();assert.equal(await farm.locator('.ms-editor [data-field="baseExp"]').inputValue(),'1725461');assert.equal(await farm.locator('.ms-editor [data-field="baseMeso"]').inputValue(),'1950');
@@ -73,6 +73,32 @@ const server=http.createServer(async(req,res)=>{
     assert.equal(await detail.isVisible(),false);
     assert.equal(await damage.locator('.ms-split [data-field="mainBase"]').inputValue(),'5687');
     await damage.locator('.ms-profile [data-field="main"]').fill('41423');
+    await damage.locator('.ms-profile [data-field="attack"]').fill('4099');
+    await damage.locator('.ms-split-row[data-kind="attack"] button').click();
+    const attackDetail=page.getByRole('dialog',{name:'攻击／魔攻悬浮明细'});
+    assert.equal(await attackDetail.locator('[data-field="fixed"]').inputValue(),'0');
+    await attackDetail.locator('textarea').fill('[套用中的數值]\n基本數值:2060\n%數值:99%');
+    await attackDetail.getByRole('button',{name:'从文字提取并填入'}).click();
+    assert.equal(await attackDetail.locator('[data-field="fixed"]').inputValue(),'0');
+    await attackDetail.getByRole('button',{name:'核对并填回明细'}).click();
+    assert.equal(await attackDetail.isVisible(),false);
+    assert.equal(await damage.locator('.ms-split [data-field="attackBase"]').inputValue(),'2060');
+    assert.equal(await damage.locator('.ms-split [data-field="fixedAttack"]').inputValue(),'0');
+    // Default zero does not bypass required data or total consistency checks.
+    await damage.locator('.ms-split-row[data-kind="attack"] button').click();
+    await attackDetail.locator('textarea').fill('[套用中的數值]\n基本數值:2060');
+    await attackDetail.getByRole('button',{name:'从文字提取并填入'}).click();
+    assert.equal(await attackDetail.locator('[data-field="pct"]').inputValue(),'');
+    await attackDetail.getByRole('button',{name:'核对并填回明细'}).click();assert.ok(await attackDetail.isVisible());
+    await attackDetail.getByRole('button',{name:'关闭 ×'}).click();
+    await damage.locator('.ms-split-row[data-kind="main"] button').click();
+    await detail.locator('textarea').fill('[套用中的數值]\n基本值:4731\n%值:185%');
+    await detail.getByRole('button',{name:'从文字提取并填入'}).click();
+    assert.equal(await detail.locator('[data-field="fixed"]').inputValue(),'0');
+    await detail.getByRole('button',{name:'核对并填回明细'}).click();
+    assert.ok(await detail.isVisible());assert.match(await detail.locator('.ms-panel-footer').textContent(),/无法还原/);
+    assert.equal(await damage.locator('.ms-split [data-field="fixedMain"]').inputValue(),'27940');
+    await detail.getByRole('button',{name:'关闭 ×'}).click();
     // Real clipboard event and WASM OCR. Optional user photo stays outside the repo.
     await damage.locator('.ms-split-row[data-kind="main"] button').click();
     let photo=process.env.MS_WIKI_TEST_PHOTO?await fs.readFile(process.env.MS_WIKI_TEST_PHOTO):null;

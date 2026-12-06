@@ -231,5 +231,5 @@
     const meso = p.kills * p.baseMeso * p.bagRate / 100 * p.pickup / 100 * p.mesoMultiplier;
     return {exp, meso, expPerHour: exp / p.hours, mesoPerHour: meso / p.hours};
   }
-  return {version:"20261206-items1", lines, replaceIed, replaceFinal, emptyEquipment, replace, factors, index, compare, parseText, parseBreakdown, validateBreakdown, farm, bossGroup, bossOrder};
+  return {version:"20261206-import3", lines, replaceIed, replaceFinal, emptyEquipment, replace, factors, index, compare, parseText, parseBreakdown, validateBreakdown, farm, bossGroup, bossOrder};
 });

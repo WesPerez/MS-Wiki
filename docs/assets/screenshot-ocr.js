@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  const version="20261206-items1";
+  const version="20261206-import3";
   if(window.MSScreenshotOCR?.version===version)return;
   const base=new URL("vendor/paddle/",document.currentScript.src);
   let engine,chain=Promise.resolve();

@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  const version="20261206-items1";
+  const version="20261206-import3";
   if (window.__msCalculators===version) return;
   if (window.__msCalculators) { location.reload(); return; }
   window.__msCalculators = version;
@@ -61,7 +61,7 @@
     const open=event=>{closeItem();trigger=event?.currentTarget||document.activeElement;document.querySelectorAll(".ms-side-panel").forEach(p=>p.hidden=true);panel.hidden=false;panel.querySelector("button")?.focus();};
     build(body,close,footer);return {open,close,body,panel};
   }
-  function pasteBox(parent, mode, label, destination, selectors, onChange, parseOverride) {
+  function pasteBox(parent, mode, label, destination, selectors, onChange, parseOverride, defaults={}) {
     destination.classList.add("ms-import-draft");destination.setAttribute("aria-label",`${label}待确认草稿`);
     const draftTitle=element("strong","待确认草稿","ms-draft-title"),draftStatus=element("p","识别或提取后，结果会显示在这里；核对后点击底部确认按钮。","ms-draft-status");draftStatus.setAttribute("role","status");destination.prepend(draftTitle,draftStatus);
     const revealDraft=key=>{const input=key&&destination.querySelector(`[data-field="${key}"]`);destination.scrollIntoView({block:"start"});if(input){input.focus({preventScroll:true});input.scrollIntoView({block:"center"});}};
@@ -91,7 +91,7 @@
       const notices=[...new Set([...warnings,...(parsed.warnings||[])])];
       if(parsed.blocked||!Object.keys(parsed.values).length){status.textContent=notices.join("；")||"没有识别到可填字段，请核对原文或手动填写";draftStatus.textContent=`本次未填入可用草稿：${status.textContent}`;return;}
       for(const input of destination.querySelectorAll("[data-field]"))if(mode!=="breakdown"||input.dataset.field!=="total")input.value="";
-      setValues(destination,parsed.values);
+      setValues(destination,{...defaults,...parsed.values});
       const total=destination.querySelector('[data-field="total"]');
       const missingTotal=mode==="breakdown"&&!total?.value.trim();
       status.textContent = `已提取 ${Object.keys(parsed.values).length} 项到待确认草稿。${notices.join("；")}`;
@@ -125,7 +125,7 @@
       } else if(event.target!==raw){const text=event.clipboardData?.getData("text/plain");if(text){event.preventDefault();stopPending();ready=false;raw.value=text;status.textContent="已粘贴文字，检查后点击提取";}}
     });
     parent.append(box);
-    return {canConfirm:()=>ready,showDraft:revealDraft,allowManual:()=>{stopPending();ready=true;},invalidate:()=>{stopPending();ready=false;for(const input of destination.querySelectorAll("[data-field]"))input.value="";draftStatus.textContent="角色或属性类型已更改，请重新识别或填写本项草稿。";}};
+    return {canConfirm:()=>ready,showDraft:revealDraft,allowManual:()=>{stopPending();ready=true;},invalidate:()=>{stopPending();ready=false;for(const input of destination.querySelectorAll("[data-field]"))input.value="";setValues(destination,defaults);draftStatus.textContent="角色或属性类型已更改，请重新识别或填写本项草稿。";}};
   }
   const equipmentFields = [["main","平主属性"],["sub","平副属性"],["all","平全属性"],["attack","平攻／魔攻"],["mainPct","主属性 %"],["subPct","副属性 %"],["allPct","全属性 %"],["attackPct","攻击力 %"],["damage","伤害 %"],["boss","BOSS 伤 %"],["normal","一般怪物伤 %"],["critRate","爆率 %"],["critDamage","爆伤 %"],["fixedMain","不吃%主属"],["fixedSub","不吃%副属"],["fixedAttack","不吃%攻击"]];
   function mountDamage(root) {
@@ -151,11 +151,11 @@
       const panel=sidePanel(root,label+"悬浮明细",(body,close,footer)=>{
         body.append(element("p",`在游戏角色能力值页，把鼠标移到${label}数值上，截取弹出的悬浮提示框。需要“套用中的数值”里的基本数值、% 数值、% 未套用数值；不是再截整张能力值面板。`,"ms-hint"));
         const draft=element("div",undefined,"ms-grid");body.append(draft);
-        for(const [k,l]of[["total","当前面板合计"],["base","受%影响的基础值"],["pct","总百分比 %"],["fixed","不吃%的固定值"]])field(draft,k,l,"");
+        for(const [k,l]of[["total","当前面板合计"],["base","受%影响的基础值"],["pct","总百分比 %"],["fixed","不吃%的固定值"]])field(draft,k,l,k==="fixed"?0:"");
         const message=element("p","识别后请核对草稿；当前面板合计须来自自己的角色面板。","ms-hint");message.setAttribute("role","status");footer.append(message);
-        const importer=pasteBox(body,"breakdown",label+"提示截图",draft,()=>read(top),()=>{message.className="ms-hint";message.textContent="草稿已填入，请核对后确认。合计缺失时，请从角色能力值面板补填。";},text=>{const total=draft.querySelector('[data-field="total"]');if(!total.value.trim()&&!demo)total.value=profile.querySelector(`[data-field="${kind}"]`).value;return C.parseBreakdown(text,kind);});
+        const importer=pasteBox(body,"breakdown",label+"提示截图",draft,()=>read(top),()=>{message.className="ms-hint";message.textContent="草稿已填入；固定值未列出时默认为 0。核对后点“填回明细”。";},text=>{const total=draft.querySelector('[data-field="total"]');if(!total.value.trim()&&!demo)total.value=profile.querySelector(`[data-field="${kind}"]`).value;return C.parseBreakdown(text,kind);},{fixed:0});
         breakdownImporters.set(kind,importer);contextImporters.add(importer);
-        body.append(element("p","没有显示某项时，先确认游戏确实未套用，再填 0；不可把识别缺失当成 0。百分比显示取整可能导致小幅差异。","ms-hint"));
+        body.append(element("p","不吃%的固定值默认 0，截图有数值时自动覆盖。合计、基础和百分比须填写实际值；填回时会校验明细与面板是否相符。","ms-hint"));
         button(footer,"核对并填回明细",()=>{try{
           if(!importer.canConfirm())throw new Error("请先提取本次截图／文字，或手动核对并修改明细后确认");
           const raw=Object.fromEntries([...draft.querySelectorAll("input")].map(i=>[i.dataset.field,i.value]));
@@ -175,13 +175,11 @@
       equipmentFields.forEach(([k,l])=>field(inputs,k,l,0));field(inputs,"ied","独立无视 %","","多条逗号分隔，如 30,20","text");field(inputs,"final","独立终伤 %","","独立来源，非面板总值","text");
       const panel=sidePanel(root,title+"识图",(body,close,footer)=>{
         const draft=element("div",undefined,"ms-grid");
-        const cells=element("p","请逐项核对草稿；缺失属性不会自动补齐。灵魂、套装与特殊效果需另行确认。","ms-hint");
-        const blankLabel=element("label",undefined,"ms-import-approval"),blankApproval=document.createElement("input");blankApproval.type="checkbox";blankLabel.append(blankApproval,document.createTextNode("我已核对：草稿中的空白项在这件装备上确实没有，按 0／无独立来源处理"));
-        const importer=pasteBox(body,"equipment",title,draft,()=>read(top),()=>{blankApproval.checked=false;cells.textContent="草稿已填入，请核对数值与空白项，再点击底部确认。";});
+        const cells=element("p","装备未列出的数值默认 0；独立无视／终伤留空表示没有该来源。灵魂、套装与特殊效果需另行核对。","ms-hint");
+        const importer=pasteBox(body,"equipment",title,draft,()=>read(top),()=>{cells.textContent="草稿已填入，未列出的数值已补 0；核对后点一次按钮即可填回。";},undefined,C.emptyEquipment());
         contextImporters.add(importer);
-        draft.addEventListener("input",()=>{blankApproval.checked=false;});
-        equipmentFields.forEach(([k,l])=>field(draft,k,l,""));field(draft,"ied","独立无视 %","",null,"text");field(draft,"final","独立终伤 %","",null,"text");body.append(draft,blankLabel);footer.append(cells);
-        button(footer,"确认替换这件装备",()=>{if(!importer.canConfirm()){cells.textContent="请先提取本次截图／文字，或手动核对并修改草稿后确认";importer.showDraft();return;}const missing=[...draft.querySelectorAll("[data-field]")].some(i=>!i.value.trim());if(missing&&!blankApproval.checked){cells.textContent="还有未填写的属性。请对照装备补填；确认这些项确实没有时，勾选草稿下方的空白项说明。";blankLabel.scrollIntoView({block:"center"});blankApproval.focus({preventScroll:true});return;}setValues(inputs,{...C.emptyEquipment(),...read(draft)});status.textContent=`已将核对后的${title}草稿填回计算器`;calculate();close();});
+        equipmentFields.forEach(([k,l])=>field(draft,k,l,0));field(draft,"ied","独立无视 %","","无则留空，无需填写","text");field(draft,"final","独立终伤 %","","无则留空，无需填写","text");body.append(draft);footer.append(cells);
+        button(footer,"确认替换这件装备",()=>{if(!importer.canConfirm()){cells.textContent="请先提取本次截图／文字，或手动核对并修改草稿后确认";importer.showDraft();return;}setValues(inputs,{...C.emptyEquipment(),...read(draft)});status.textContent=`已将核对后的${title}草稿填回计算器`;calculate();close();});
       });button(actions,"粘贴截图 ›",panel.open);button(actions,"清空",()=>{setValues(inputs,C.emptyEquipment());calculate();});return inputs;
     }
     const old=equipmentCard("当前装备"),next=equipmentCard("准备替换的装备");
@@ -191,7 +189,7 @@
     const error=element("p","","ms-error");error.setAttribute("role","alert");const output=element("output");output.setAttribute("aria-live","polite");rail.append(element("h3","即时结果"));button(rail,"重新计算",()=>calculate());rail.append(error,output);
     const more=sidePanel(root,"单项属性收益",body=>{body.append(element("p","以当前角色为基准，单独增加一项；不是把本次换装后的模板再增加。","ms-hint"));});button(rail,"查看各属性收益 ›",()=>{calculate();more.open();});
     rail.append(element("p","普通单主属性职业的平均伤害比例。若更换冷却、攻速、技能等级、武器类型、AUT/ARC或触发机制，请另核对；不是实战 DPS。","ms-hint"));
-    function startOwn(){demo=false;for(const importer of breakdownImporters.values())importer.invalidate();for(const area of [profile,split])for(const i of area.querySelectorAll("input"))i.value="";status.textContent="自己的角色 · 请补全面板与三项明细；确认没有的值填 0";output.replaceChildren();}
+    function startOwn(){demo=false;for(const importer of breakdownImporters.values())importer.invalidate();for(const area of [profile,split])for(const i of area.querySelectorAll("input"))i.value=i.dataset.field.startsWith("fixed")?0:"";status.textContent="自己的角色 · 请补全面板与三项明细，固定值默认 0";output.replaceChildren();}
     function calculate(){error.textContent="";output.replaceChildren();more.body.querySelectorAll(".ms-scroll").forEach(x=>x.remove());
       const missing=[];
       for(const step of stepButtons){const values=read(split),total=profile.querySelector(`[data-field="${step.kind}"]`).value;const complete=[step.kind+"Base",step.kind+"Pct",step.fixed].every(k=>split.querySelector(`[data-field="${k}"]`).value.trim());let valid=false;
@@ -229,7 +227,7 @@
       const b=button(tabs,title,()=>{panels.forEach((p,j)=>p.hidden=i!==j);tabButtons.forEach((b,j)=>{b.setAttribute("aria-selected",String(i===j));b.tabIndex=i===j?0:-1;});});b.setAttribute("role","tab");b.setAttribute("aria-controls",section.id);b.setAttribute("aria-selected",String(i===0));b.tabIndex=i===0?0:-1;tabButtons.push(b);
     }
     tabs.addEventListener("keydown",e=>{if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;e.preventDefault();const i=tabButtons.indexOf(document.activeElement),n=e.key==="Home"?0:e.key==="End"?2:(i+(e.key==="ArrowRight"?1:2))%3;tabButtons[n].click();tabButtons[n].focus();});
-    top.addEventListener("change",e=>{const kind={mainStat:"main",subStat:"sub",attackType:"attack"}[e.target.dataset.field];if(kind){for(const importer of contextImporters)importer.invalidate();setValues(profile,{[kind]:""});const fixed=splitKinds.find(x=>x[0]===kind)[2];setValues(split,{[kind+"Base"]:"",[kind+"Pct"]:"",[fixed]:""});demo=false;status.textContent="属性类型已更改 · 请重新录入对应面板合计与悬浮明细";}});
+    top.addEventListener("change",e=>{const kind={mainStat:"main",subStat:"sub",attackType:"attack"}[e.target.dataset.field];if(kind){for(const importer of contextImporters)importer.invalidate();setValues(profile,{[kind]:""});const fixed=splitKinds.find(x=>x[0]===kind)[2];setValues(split,{[kind+"Base"]:"",[kind+"Pct"]:"",[fixed]:0});demo=false;status.textContent="属性类型已更改 · 请重新录入对应面板合计与悬浮明细";}});
     profile.addEventListener("input",e=>{breakdownImporters.get(e.target.dataset.field)?.invalidate();});
     editor.addEventListener("input",calculate);editor.addEventListener("change",calculate);calculate();
   }
@@ -281,7 +279,7 @@
     if(record?.restrictions?.length)itemTip.append(element("p",record.restrictions.join(" · "),"ms-item-restrictions"));
     if(record?.detailNote||record?.imageNote)itemTip.append(element("p",[record.detailNote,record.imageNote].filter(Boolean).join(" "),"ms-item-evidence"));
     if(record?.source){const a=element("a","查看道具来源 ↗");a.href=record.source;a.target="_blank";a.rel="noopener";itemTip.append(a);}
-    if(record?.members?.length){const a=element("a",`查看系列装备（${record.members.length}件） ›`,"ms-item-family-link");a.href=new URL("../combat/items/?series="+encodeURIComponent(name),assetBase).href;itemTip.append(a);}
+    if(record?.members?.length){const a=element("a",`查看系列装备（${record.members.length}件） ›`,"ms-item-family-link");a.href=new URL("../combat/items/?series="+encodeURIComponent(name),assetBase).href;a.target="_self";itemTip.append(a);}
     if(record?.ruleSource){const a=element("a"," · 台服规则 ↗");a.href=record.ruleSource;a.target="_blank";a.rel="noopener";itemTip.append(a);}
     itemTip.hidden=false;placeItem();
   }
@@ -346,7 +344,9 @@
   }
   async function mountItems(root){
     const search=field(root,"query","道具名称／说明／属性","",null,"search"),status=element("p","载入中…","ms-hint"),area=element("div");root.append(status,area);
-    try{const visuals=await loadVisuals(),entries=Object.entries(visuals.items||{}),series=new URLSearchParams(location.search).get("series"),members=visuals.items[series]?.members;if(members){root.prepend(element("p",`${series} · ${members.length}件；旧台服客户端成员，现行逐件掉落待核实。`,"ms-tag"));const all=element("a","查看全部道具 ›");all.href=new URL("../combat/items/",assetBase).href;root.append(all);}const render=()=>{closeItem();area.replaceChildren();const q=search.value.trim().toLowerCase(),selected=entries.filter(([name,r])=>(!members||members.includes(name))&&[name,r.nativeName,r.description,...(r.stats||[]).map(s=>s.label)].join(" ").toLowerCase().includes(q));status.textContent=`${selected.length} / ${entries.length} 个道具条目；悬停查看，点击固定详情。`;rewardIcons(area,selected.map(([name])=>name),visuals);};search.addEventListener("input",render);render();}catch(e){status.textContent=e.message;}
+    // Material instant navigation can ignore clearing a query on the same path.
+    // Native same-tab navigation makes series selection and returning reliable.
+    try{const visuals=await loadVisuals(),entries=Object.entries(visuals.items||{}),series=new URLSearchParams(location.search).get("series"),members=visuals.items[series]?.members;if(members){root.prepend(element("p",`${series} · ${members.length}件；旧台服客户端成员，现行逐件掉落待核实。`,"ms-tag"));const all=element("a","查看全部道具 ›");all.href=new URL("../combat/items/",assetBase).href;all.target="_self";root.append(all);}const render=()=>{closeItem();area.replaceChildren();const q=search.value.trim().toLowerCase(),selected=entries.filter(([name,r])=>(!members||members.includes(name))&&[name,r.nativeName,r.description,...(r.stats||[]).map(s=>s.label)].join(" ").toLowerCase().includes(q));status.textContent=`${selected.length} / ${entries.length} 个道具条目；悬停查看，点击固定详情。`;rewardIcons(area,selected.map(([name])=>name),visuals);};search.addEventListener("input",render);render();}catch(e){status.textContent=e.message;}
   }
   function quickLinks(){
     if(document.querySelector(".ms-quick-links"))return;const article=document.querySelector(".md-content__inner");if(!article)return;
