@@ -43,7 +43,7 @@ extra_javascript:
   - assets/wiki-search.js
   - assets/calculator-core.js?v=20261206-import3
   - assets/screenshot-ocr.js?v=20261206-import3
-  - assets/calculators.js?v=20261206-audit1
+  - assets/calculators.js?v=20261206-totems1
 
 plugins:
   - search:

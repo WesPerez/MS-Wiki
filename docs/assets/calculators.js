@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  const version="20261206-import3";
+  const version="20261206-totems1";
   if (window.__msCalculators===version) return;
   if (window.__msCalculators) { location.reload(); return; }
   window.__msCalculators = version;
@@ -248,6 +248,7 @@
   }
   let activeItem=null,itemPinned=false,itemCloseTimer,itemTip,suppressHoverUntilMove=false;
   function closeItem(){clearTimeout(itemCloseTimer);if(activeItem)activeItem.setAttribute("aria-expanded","false");activeItem=null;itemPinned=false;if(itemTip)itemTip.hidden=true;}
+  function delayItemClose(){clearTimeout(itemCloseTimer);itemCloseTimer=setTimeout(()=>{if(!itemPinned)closeItem();},180);}
   function dismissItem(){suppressHoverUntilMove=true;closeItem();}
   function placeItem(){
     if(!activeItem?.isConnected||!activeItem.getClientRects().length){closeItem();return;}
@@ -261,9 +262,9 @@
     if(!itemTip){
       itemTip=element("div",undefined,"ms-item-tooltip");itemTip.id="ms-item-details";itemTip.hidden=true;document.body.append(itemTip);
       itemTip.addEventListener("pointerenter",()=>clearTimeout(itemCloseTimer));
-      itemTip.addEventListener("pointerleave",()=>{if(!itemPinned)itemCloseTimer=setTimeout(closeItem,180);});
+      itemTip.addEventListener("pointerleave",()=>{if(!itemPinned)delayItemClose();});
       document.addEventListener("pointerdown",e=>{if(activeItem&&!activeItem.contains(e.target)&&!itemTip.contains(e.target))closeItem();});
-      document.addEventListener("keydown",e=>{if(e.key==="Escape"&&activeItem){e.preventDefault();e.stopImmediatePropagation();const b=activeItem;closeItem();b.focus({preventScroll:true});closeItem();}},true);
+      document.addEventListener("keydown",e=>{if(e.key==="Escape"&&activeItem){e.preventDefault();e.stopImmediatePropagation();const b=activeItem;dismissItem();b.focus({preventScroll:true});closeItem();}},true);
       document.addEventListener("scroll",()=>{if(activeItem)placeItem();},true);window.addEventListener("resize",()=>{if(activeItem)placeItem();});
       document.addEventListener("pointermove",()=>{suppressHoverUntilMove=false;},{passive:true});
     }
@@ -290,9 +291,9 @@
       const b=button(row,"",()=>{if(activeItem===b&&itemPinned)closeItem();else itemDetails(b,name,record,true);});b.className="ms-item-icon";b.setAttribute("aria-label",name);b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","ms-item-details");
       const img=sprite(record,"","ms-item-image");b.append(img);
       b.addEventListener("mouseenter",()=>{if(!suppressHoverUntilMove)itemDetails(b,name,record);});b.addEventListener("focus",()=>itemDetails(b,name,record));
-      b.addEventListener("mouseleave",()=>{if(!itemPinned)itemCloseTimer=setTimeout(closeItem,180);});
+      b.addEventListener("mouseleave",()=>{if(!itemPinned)delayItemClose();});
       img.addEventListener("error",()=>{b.replaceWith(element("span",name,"ms-item-text"));},{once:true});
-      b.addEventListener("blur",()=>{if(!itemPinned)itemCloseTimer=setTimeout(closeItem,180);});
+      b.addEventListener("blur",()=>{if(!itemPinned)delayItemClose();});
     }
   }
   function nameStatus(m){return m.nameStatus==="provisional-zh"?"中文暂译，台服标准名待核实":/community/i.test(m.nameStatus||"")?"台服玩家资料名称对照":"旧台服客户端名称对照";}
