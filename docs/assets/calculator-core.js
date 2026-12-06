@@ -161,28 +161,47 @@
     const labels={
       fixed: /%\s*(?:VALUE|数值|數值|值)?\s*(?:NOT APPLIED|未套用|未应用|未應用)|(?:未套用|未应用|未應用).*?(?:%|百分比)|(?:未套用|未应用|未應用)(?:数值|數值|值)|不(?:受|套用|适用|適用|吃).*?(?:百分比|%|增加)|(?:不受百分比影响|不套用百分比|不套用能力值%|百分比未套用|未套用百分比|固定增加|固定值|固定属性|固定屬性|非百分比)|UNAFFECTED BY|NOT AFFECTED BY|FLAT INCREASE/i,
       pct: /%\s*(?:VALUE|数值|數值|值)|百分比(?:增加|加成|总和|總和)?|(?:能力值|属性|屬性|攻[擊击]力|魔攻|物攻)\s*%|(?:增加|提高|提升)\s*(?:率|比例)|PERCENTAGE/i,
-      base: /基本(?:能力值|数值|數值|属性|屬性|攻[擊击]力)?|基[础礎](?:值|能力值|属性|屬性|攻[擊击]力)?|受%影响的基础值|BASE(?: VALUE)?/i,
+      base: /基本(?:能力值|数值|數值|值|属性|屬性|攻[擊击]力)?|基[础礎](?:值|能力值|属性|屬性|攻[擊击]力)?|受%影响的基础值|BASE(?: VALUE)?/i,
       total: /合[计計]|[总總](?:和|值|属性|屬性|攻[擊击]力|能力值)|最[终終](?:值|能力值|属性|屬性|攻[擊击]力)|TOTAL/i
     };
     let textLines=String(text).normalize("NFKC").replace(/[,，](?=\d{3}(?:\D|$))/g,"").split(/\r?\n/);
     const compact=line=>line.replace(/\s+/g,"");
-    const applied=textLines.findIndex(line=>/套用(?:中的?)?(?:数值|數值|值)|应用(?:的?)?数值|應用(?:的?)?數值|APPLIEDVALUE/i.test(compact(line)));
-    if(applied>=0){textLines=textLines.slice(applied+1);const end=textLines.findIndex(line=>/^[\[【(]?(?:基本(?:数值|數值|值)|BASEVALUE|%(?:VALUE|数值|數值|未套用數值|未套用数值))[\]】)]?$/i.test(compact(line)));if(end>=0)textLines=textLines.slice(0,end);}
+    const applied=textLines.findIndex(line=>/^[\[【(]?(?:套用(?:中的?)?(?:数值|數值|值)|应用(?:的?)?数值|應用(?:的?)?數值|APPLIEDVALUE)[\]】)]?$/i.test(compact(line)));
+    if(applied>=0){textLines=textLines.slice(applied+1);const end=textLines.findIndex(line=>/^[\[【(]?(?:基本(?:数值|數值|值)|BASEVALUE|%?(?:VALUE|数值|數值|值|[未末]套用(?:数值|數值|值)))[\]】)]?$/i.test(compact(line)));if(end>=0)textLines=textLines.slice(0,end);}
+    const conflicts=new Set();
+    function add(key,value){
+      if(conflicts.has(key))return;
+      if(key in values){
+        warnings.push(`明细中有重复${key}，请核对后手动填写`);
+        if(values[key]!==value){delete values[key];conflicts.add(key);}
+      }else values[key]=value;
+    }
     for(const sourceLine of textLines){
       const line=compact(sourceLine);
       if(/增加量|戰鬥力|战斗力|COMBATPOWER/i.test(line))continue;
-      if(applied>=0 && line.startsWith("%")){
-        const number=line.match(/[:：]\+?(-?\d+(?:\.\d+)?)(%?)$/)||line.match(/(?:VALUE|数值|數值|APPLIED)(-?\d+(?:\.\d+)?)(%?)$/i);
-        if(number){const key=number[2]==="%"?"pct":"fixed";if(key in values)warnings.push(`明细中有重复${key}，请核对后手动填写`);else values[key]=Number(number[1]);if(!/(?:VALUE|数值|數值|值)/i.test(line))warnings.push("百分比标签不清晰，按汇总行格式提取，请核对");}
-        continue;
+      if(/\d\s+\d/.test(sourceLine)){warnings.push(`数字之间有空白，可能混入背景文字，已跳过：${sourceLine}`);continue;}
+      if(applied>=0){
+        // Classify by the label, never by a missing trailing percent sign.
+        // The short OCR label "值:185%" is accepted only inside this summary.
+        const m=line.match(/^(基本(?:数值|數值|值)|%?[未末]套用(?:数值|數值|值)|%(?:数值|數值|值)|(?:数值|數值|值))[:：]?\+?(-?\d+(?:\.\d+)?)(%?)$/);
+        if(m){
+          const label=m[1],key=/基本/.test(label)?"base":/[未末]套用/.test(label)?"fixed":"pct";
+          if(key==="pct"&&!label.startsWith("%")&&!m[3]){warnings.push("数值行缺少百分比标记，已留空，请核对原图");continue;}
+          if(key!=="pct"&&m[3]){warnings.push("基础或固定值带有百分号，已留空，请核对原图");continue;}
+          add(key,Number(m[2]));
+          if(key==="pct"&&(!label.startsWith("%")||!m[3]))warnings.push("百分比行标记不完整，按汇总标签及单位提取，请核对原图");
+          continue;
+        }
       }
-      const entry=Object.entries(labels).find(([,re])=>re.test(sourceLine)||re.test(line));
+      // All supported labels share the same full-row numeric check. A partial
+      // match must not turn background text such as 21040秒5%Bu into a value.
+      const candidates=[sourceLine.trim(),line];
+      const entry=Object.entries(labels).map(([key,re])=>({key,match:candidates.map(text=>({text,match:text.match(re)})).find(r=>r.match?.index===0)})).find(r=>r.match);
       if(!entry)continue;
-      const [key,re]=entry, matched=re.test(sourceLine)?sourceLine:line, tail=matched.slice(matched.search(re)+matched.match(re)[0].length);
-      const number=tail.match(/[:：\s+]*(-?\d+(?:\.\d+)?)\s*(%?)/);
-      if(!number)continue;
-      if(key in values){warnings.push(`明细中有重复${key}，请核对后手动填写`);continue;}
-      values[key]=Number(number[1]);
+      const {key,match:{text:matched,match}}=entry,tail=matched.slice(match[0].length);
+      const number=tail.match(/^[:：\s+]*(-?\d+(?:\.\d+)?)\s*(%?)$/);
+      if(!number||(key!=="pct"&&number[2])){warnings.push(`明细行含无法确认的文字或单位，已跳过：${sourceLine}`);continue;}
+      add(key,Number(number[1]));
     }
     if(!("total" in values))warnings.push("合计请填写实际角色面板值，不自动用拆分估算覆盖");
     return {values,warnings,missing:["total","base","pct","fixed"].filter(k=>!(k in values))};
@@ -212,5 +231,5 @@
     const meso = p.kills * p.baseMeso * p.bagRate / 100 * p.pickup / 100 * p.mesoMultiplier;
     return {exp, meso, expPerHour: exp / p.hours, mesoPerHour: meso / p.hours};
   }
-  return {version:"20261206-paddle1", lines, replaceIed, replaceFinal, emptyEquipment, replace, factors, index, compare, parseText, parseBreakdown, validateBreakdown, farm, bossGroup, bossOrder};
+  return {version:"20261206-paddle2", lines, replaceIed, replaceFinal, emptyEquipment, replace, factors, index, compare, parseText, parseBreakdown, validateBreakdown, farm, bossGroup, bossOrder};
 });

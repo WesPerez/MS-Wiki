@@ -36,14 +36,14 @@ theme:
 
 extra_css:
   - assets/wiki-search.css
-  - assets/calculators.css?v=20261206-paddle1
+  - assets/calculators.css?v=20261206-paddle2
 
 extra_javascript:
   - assets/search-core.js
   - assets/wiki-search.js
-  - assets/calculator-core.js?v=20261206-paddle1
-  - assets/screenshot-ocr.js?v=20261206-paddle1
-  - assets/calculators.js?v=20261206-paddle1
+  - assets/calculator-core.js?v=20261206-paddle2
+  - assets/screenshot-ocr.js?v=20261206-paddle2
+  - assets/calculators.js?v=20261206-paddle2
 
 plugins:
   - search:

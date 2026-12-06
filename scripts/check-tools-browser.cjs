@@ -60,6 +60,19 @@ const server=http.createServer(async(req,res)=>{
     await detail.getByRole('button',{name:'从文字提取并填入'}).click();assert.equal(await detail.locator('[data-field="total"]').inputValue(),'41423');
     await detail.getByRole('button',{name:'核对并填回明细'}).click();assert.equal(await damage.locator('.ms-split [data-field="mainBase"]').inputValue(),'4731');
     assert.equal(await damage.locator('.ms-profile [data-field="attack"]').inputValue(),'');
+    // Editing a panel total invalidates its old import draft, including the
+    // prefilled total; the next extraction must read the updated profile.
+    await damage.locator('.ms-profile [data-field="main"]').fill('44148');
+    await damage.locator('.ms-split-row[data-kind="main"] button').click();
+    assert.equal(await detail.locator('[data-field="total"]').inputValue(),'');
+    await detail.locator('textarea').fill('[套用中的數值]\n基本值:5687\n值:185%\n%未套用數值:27940');
+    await detail.getByRole('button',{name:'从文字提取并填入'}).click();
+    assert.equal(await detail.locator('[data-field="total"]').inputValue(),'44148');
+    assert.equal(await detail.locator('[data-field="pct"]').inputValue(),'185');
+    await detail.getByRole('button',{name:'核对并填回明细'}).click();
+    assert.equal(await detail.isVisible(),false);
+    assert.equal(await damage.locator('.ms-split [data-field="mainBase"]').inputValue(),'5687');
+    await damage.locator('.ms-profile [data-field="main"]').fill('41423');
     // Real clipboard event and WASM OCR. Optional user photo stays outside the repo.
     await damage.locator('.ms-split-row[data-kind="main"] button').click();
     let photo=process.env.MS_WIKI_TEST_PHOTO?await fs.readFile(process.env.MS_WIKI_TEST_PHOTO):null;

@@ -129,7 +129,27 @@ test('TMS gear totals, potentials, attack type and unsafe OCR records',()=>{
 });
 
 test('short OCR labels preserve applied totals without inventing missing fields',()=>{
- assert.deepEqual(C.parseBreakdown('[套用中的數值]\n基本值:2060 ABILITY\n%值:99%','attack').values,{base:2060,pct:99});
+ assert.deepEqual(C.parseBreakdown('[套用中的數值]\n基本值:2060\n%值:99%','attack').values,{base:2060,pct:99});
+ assert.deepEqual(C.parseBreakdown('[套用中的數值]\n基本值:2060 ABILITY\n%值:99%','attack').values,{pct:99});
  assert.deepEqual(C.parseBreakdown('[套用中的数值]\n基本数值:4731\n%值:185%\n%未套用值:27940\n[基本值]\n基本:1463').values,{base:4731,pct:185,fixed:27940});
  for(const total of [41203,44090])assert.throws(()=>C.validateBreakdown({total,base:4731,pct:185,fixed:27940}),/无法还原/);
+});
+
+test('applied labels recover missing OCR punctuation without merging background digits',()=>{
+ const block=rows=>'[套用中的數值]\n'+rows+'\n[基本數值]\n技能:999\n[%數值]\n裝備:175%';
+ for(const row of ['值:185%','數值:185%','%值185%','%數值:185','% 數值 : 185%']){
+  assert.deepEqual(C.parseBreakdown(block('基本值:5687\n'+row+'\n%未套用值:27940')).values,{base:5687,pct:185,fixed:27940},row);
+ }
+ for(const row of ['基本數值:21040秒5%Bu','%未套用數值:240 109','值:185','基本值:2104%','%未套用值:240%']){
+  assert.deepEqual(C.parseBreakdown(block(row)).values,{},row);
+ }
+ assert.deepEqual(C.parseBreakdown(block('基本值:2104\n%數值:113%')).values,{base:2104,pct:113});
+ assert.deepEqual(C.parseBreakdown(block('基本值:2104\n基本值:21040\n基本值:2104\n%值:113%')).values,{pct:113});
+ assert.deepEqual(C.parseBreakdown(block('基本值:2104\n基本值:2104')).values,{base:2104});
+ assert.deepEqual(C.parseBreakdown('TOTAL:44148\nBASE VALUE:5687\nPERCENTAGE:185%\nFLAT INCREASE:27940').values,{total:44148,base:5687,pct:185,fixed:27940});
+ for(const header of ['[APPLIED VALUE]','[套用中的數值]']){
+  assert.deepEqual(C.parseBreakdown(header+'\nBASE VALUE:5687\n% VALUE:185%\nFLAT INCREASE:27940\n[BASE VALUE]\n技能:1').values,{base:5687,pct:185,fixed:27940});
+  assert.deepEqual(C.parseBreakdown(header+'\n基本能力值:5687\nPERCENTAGE:185%\n固定值:27940').values,{base:5687,pct:185,fixed:27940});
+ }
+ for(const prefix of ['', '[套用中的數值]\n'])for(const row of ['基礎值:21040秒5%Bu','BASE VALUE:21040秒5%Bu','固定值:240%'])assert.deepEqual(C.parseBreakdown(prefix+row).values,{},prefix+row);
 });

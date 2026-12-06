@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  const version="20261206-paddle1";
+  const version="20261206-paddle2";
   if (window.__msCalculators===version) return;
   if (window.__msCalculators) { location.reload(); return; }
   window.__msCalculators = version;
@@ -230,6 +230,7 @@
     }
     tabs.addEventListener("keydown",e=>{if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;e.preventDefault();const i=tabButtons.indexOf(document.activeElement),n=e.key==="Home"?0:e.key==="End"?2:(i+(e.key==="ArrowRight"?1:2))%3;tabButtons[n].click();tabButtons[n].focus();});
     top.addEventListener("change",e=>{const kind={mainStat:"main",subStat:"sub",attackType:"attack"}[e.target.dataset.field];if(kind){for(const importer of contextImporters)importer.invalidate();setValues(profile,{[kind]:""});const fixed=splitKinds.find(x=>x[0]===kind)[2];setValues(split,{[kind+"Base"]:"",[kind+"Pct"]:"",[fixed]:""});demo=false;status.textContent="属性类型已更改 · 请重新录入对应面板合计与悬浮明细";}});
+    profile.addEventListener("input",e=>{breakdownImporters.get(e.target.dataset.field)?.invalidate();});
     editor.addEventListener("input",calculate);editor.addEventListener("change",calculate);calculate();
   }
   const dataCache=new Map();

@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  const version="20261206-paddle1";
+  const version="20261206-paddle2";
   if(window.MSScreenshotOCR?.version===version)return;
   const base=new URL("vendor/paddle/",document.currentScript.src);
   let engine,chain=Promise.resolve();
@@ -24,11 +24,21 @@
     ["一般怪物傷害",/^一般怪物[傷伤]害/],["爆擊傷害",/^[爆暴][擊击][傷伤]害/],
     ["爆擊機率",/^[爆暴][擊击](?:機率|机率|率)/],["傷害",/^[傷伤]害/]
   ];
-  function boxes(result){return result.items.map(i=>({...i,text:normalize(i.text),x:Math.min(...i.poly.map(p=>p[0])),y:Math.min(...i.poly.map(p=>p[1])),right:Math.max(...i.poly.map(p=>p[0])),bottom:Math.max(...i.poly.map(p=>p[1]))}));}
-  function rows(items){const groups=[];for(const i of [...items].sort((a,b)=>a.y-b.y)){
+  function boxes(result){return result.items.map(i=>({...i,rawText:i.text,text:normalize(i.text),x:Math.min(...i.poly.map(p=>p[0])),y:Math.min(...i.poly.map(p=>p[1])),right:Math.max(...i.poly.map(p=>p[0])),bottom:Math.max(...i.poly.map(p=>p[1]))}));}
+  function rows(items,raw=false){const groups=[];for(const i of [...items].sort((a,b)=>a.y-b.y)){
     const y=(i.y+i.bottom)/2,h=i.bottom-i.y;let r=groups.find(r=>Math.abs(r.y-y)<Math.min(r.h,h)*.55);
     if(!r){r={y,h,items:[]};groups.push(r);}r.items.push(i);
-  }return groups.sort((a,b)=>a.y-b.y).map(r=>({...r,text:r.items.sort((a,b)=>a.x-b.x).map(i=>i.text).join(" ")}));}
+  }return groups.sort((a,b)=>a.y-b.y).map(r=>({...r,text:r.items.sort((a,b)=>a.x-b.x).map(i=>raw?i.rawText:i.text).join(" ")}));}
+  function tooltipRow(all,i){
+    const h=i.bottom-i.y,same=[i];
+    // Continue a split label/value only across a nearby gap, never across
+    // the transparent tooltip to an unrelated number in the background.
+    for(const b of all.filter(b=>b!==i&&b.x>=i.x&&Math.abs((b.y+b.bottom-i.y-i.bottom)/2)<Math.min(h,b.bottom-b.y)*.55).sort((a,b)=>a.x-b.x)){
+      if(b.x-Math.max(...same.map(x=>x.right))>h*1.5)break;
+      same.push(b);
+    }
+    return same;
+  }
   function crop(source,rect,height=48){const [x,y,w,h]=rect,scale=Math.min(4,Math.max(1,height/h));const c=document.createElement("canvas");c.width=Math.ceil(w*scale+32);c.height=Math.ceil(h*scale+32);const ctx=c.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(source,x,y,w,h,16,16,w*scale,h*scale);return c;}
   async function predict(ocr,source,limit=2000){return (await ocr.predict(source,{textDetLimitSideLen:limit,textDetLimitType:"max",textRecScoreThresh:.5}))[0];}
   function reading(text,label,percent,profile){
@@ -51,9 +61,30 @@
     if(mode==="breakdown"){
       if(!applied)return {text:rows(all).map(r=>r.text).join("\n"),blocked:true,warnings:["未找到“套用中的数值”，请框选悬浮提示框中的汇总区域再识别。"]};
       const end=all.find(i=>i.y>applied.bottom&&Math.abs(i.x-applied.x)<80&&/^\[基本/.test(i.text));
-      const selected=all.filter(i=>(i.y+i.bottom)/2>(applied.y+applied.bottom)/2+5&&i.y<(end?.y??source.height)&&Math.abs(i.x-applied.x)<100&&/基本|%|未套用/.test(i.text));
+      const selected=all.filter(i=>(i.y+i.bottom)/2>(applied.y+applied.bottom)/2+5&&i.y<(end?.y??source.height)&&Math.abs(i.x-applied.x)<100&&/^(?:基本|%|[未末]套用|数值|數值|值)/.test(i.text));
       lines.push({text:"[套用中的數值]"});
-      for(const i of selected){const h=i.bottom-i.y,r=await predict(ocr,crop(source,[Math.max(0,i.x-8),Math.max(0,i.y-h*.15),Math.min(source.width-i.x,source.width*.6),h*1.3]));lines.push({text:rows(boxes(r)).map(x=>x.text).join(" ")});}
+      const used=new Set();
+      const parseRow=text=>window.MSCalc.parseBreakdown(`[套用中的數值]\n${text}`).values;
+      for(const i of selected){
+        if(used.has(i))continue;
+        const h=i.bottom-i.y,same=tooltipRow(all,i);
+        same.forEach(b=>used.add(b));
+        const original=same.sort((a,b)=>a.x-b.x).map(b=>b.rawText).join(" ");
+        // Keep the retry inside the detected text row. Wide transparent-tooltip
+        // crops expose background panel numbers and can append them to the total.
+        const x=Math.max(0,i.x-4),right=Math.min(source.width,Math.max(...same.map(b=>b.right))+Math.max(4,h*.25));
+        const rect=[x,Math.max(0,i.y-h*.15),right-x,h*1.3];
+        const retry=rows(boxes(await predict(ocr,crop(source,rect))),true).map(r=>r.text).join(" ");
+        const readings=[original,retry].map(text=>({text,values:parseRow(text)})).filter(r=>Object.keys(r.values).length===1);
+        const signature=r=>JSON.stringify(r.values);
+        let chosen=readings.at(-1);
+        if(readings.length===2&&signature(readings[0])!==signature(readings[1])){
+          const text=rows(boxes(await predict(ocr,crop(source,rect,72))),true).map(r=>r.text).join(" "),third={text,values:parseRow(text)};
+          chosen=readings.find(r=>signature(r)===signature(third));
+        }
+        if(chosen)lines.push({text:chosen.text});
+        else warnings.push(`明细行无法稳定读取，已留空：${original}`);
+      }
     }else{
       let candidates=all.map(i=>({...i,label:labels.find(([,re])=>re.test(i.text))})).filter(i=>i.label);
       if(mode==="profile"){
