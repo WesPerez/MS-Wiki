@@ -68,12 +68,15 @@ markdown_extensions:
 nav:
   - 首页: index.md
   - 角色养成:
+      - 公会城: character/guild-castle.md
       - 内潜配置: character/inner-ability.md
       - 角色卡: character/legion.md
       - Link 效果: character/links.md
       - 3 级 Link: character/link-level3.md
   - 装备强化:
       - 伤害与换装: gear/damage-calculator.md
+      - 永恒与灭龙: gear/eternal-vs-dragon.md
+      - 卷轴与修复: gear/scrolls.md
       - 图腾: gear/totems.md
       - 电浆之心: gear/plasma-heart.md
       - 星火选择: gear/flames-overview.md

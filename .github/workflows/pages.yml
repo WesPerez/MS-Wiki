@@ -32,7 +32,9 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Verify damage formulas and versioned data
-        run: node --test tests/calculator-core.test.cjs tests/screenshot-ocr.test.cjs
+        run: |
+          node --test tests/calculator-core.test.cjs tests/screenshot-ocr.test.cjs
+          node scripts/check-eternal-dragon.cjs
 
       - name: Verify menu filtering, full-text search and deep links (DOM only)
         run: |
@@ -64,6 +66,10 @@ jobs:
               "gear/flames-overview/index.html",
               "gear/flames-tables/index.html",
               "gear/totems/index.html",
+              "gear/eternal-vs-dragon/index.html",
+              "gear/scrolls/index.html",
+              "character/guild-castle/index.html",
+              "assets/data/eternal-dragon-cases.json",
               "gear/plasma-heart/index.html",
               "character/inner-ability/index.html",
               "character/afk-attack-reset/index.html",

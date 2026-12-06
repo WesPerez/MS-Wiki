@@ -4,6 +4,21 @@
   "scope": "来源及冲突审计；不是全部字段已取得现行原始证据",
   "pages": [
     {
+      "path": "character/guild-castle.md",
+      "topic": "公会城任务／研究／奖励",
+      "result": "12/7核对官方新旧覆盖关系、满研究奖励及玩家路线；33周／136周为规划，首次逐NPC及计时器尚缺实机"
+    },
+    {
+      "path": "gear/eternal-vs-dragon.md",
+      "topic": "永恒上下装与灭龙",
+      "result": "12/7拆分套装、星力、卷潜火与无视，12组2026工作簿案例独立复算；旧客户端基础字段不冒充V284完整提取"
+    },
+    {
+      "path": "gear/scrolls.md",
+      "topic": "攻魔／宠装卷轴与修复",
+      "result": "12/7核对S4当前商店图、苹果期限、黄金锤删除与各修复用途；历史卷家族与现行获取分开"
+    },
+    {
       "path": "index.md",
       "topic": "版本与入口",
       "result": "更新核查基准；不声称所有旧字段均为现版"
@@ -20276,6 +20291,2484 @@
         "rules": {
           "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=12274",
           "scope": "rule-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真。极电饰品攻击力卷轴",
+      "id": 2046887,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2046887",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2046887",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2046887/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真。极电饰品魔力卷轴",
+      "id": 2046888,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2046888",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2046888",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2046888/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真。极电宠物装备攻击力卷轴",
+      "id": 2048806,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048806",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048806",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048806/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真。极电宠物装备魔力卷轴",
+      "id": 2048807,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048807",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048807",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048807/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "RED宠物装备攻击力卷轴",
+      "id": 2048812,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048812",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048812",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048812/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "RED宠物装备魔力卷轴",
+      "id": 2048813,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048813",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048813",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048813/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "X宠物装备攻击力卷轴",
+      "id": 2048815,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048815",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048815",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048815/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "X宠物装备魔力卷轴",
+      "id": 2048816,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048816",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048816",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048816/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "V宠物装备攻击力卷轴",
+      "id": 2048819,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048819",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048819",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048819/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "V宠物装备魔力卷轴",
+      "id": 2048820,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048820",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048820",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048820/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "究极的黑暗宠物装备攻击力卷轴",
+      "id": 2048825,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048825",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048825",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048825/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "究极的黑暗宠物装备魔力卷轴",
+      "id": 2048826,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048826",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048826",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048826/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "荣耀宠物装备攻击力卷轴",
+      "id": 2048830,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048830",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048830",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048830/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "荣耀宠物装备魔力卷轴",
+      "id": 2048831,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048831",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048831",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048831/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运宠物装备攻击力卷轴",
+      "id": 2048848,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048848",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048848",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048848/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运宠物装备魔力卷轴",
+      "id": 2048849,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048849",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048849",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048849/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "救世宠物装备攻击力卷轴",
+      "id": 2048856,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048856",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048856",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048856/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "救世宠物装备魔力卷轴",
+      "id": 2048857,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048857",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048857",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048857/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真．极电双手武器攻击力卷轴",
+      "id": 2612011,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612011",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612011",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612011/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真．极电双手武器魔力卷轴",
+      "id": 2612012,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612012",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612012",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612012/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "RED双手武器攻击力卷轴",
+      "id": 2612019,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612019",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612019",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612019/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "RED双手武器魔力卷轴",
+      "id": 2612020,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612020",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612020",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612020/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "X双手武器攻击力卷轴",
+      "id": 2612055,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612055",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612055",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612055/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "X双手武器魔力卷轴",
+      "id": 2612056,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612056",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612056",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612056/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "V双手武器攻击力卷轴",
+      "id": 2612074,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612074",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612074",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612074/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "V双手武器魔力卷轴",
+      "id": 2612075,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612075",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612075",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612075/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "究极的黑暗双手武器攻击力卷轴",
+      "id": 2612080,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612080",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612080",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612080/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "究极的黑暗双手武器魔力卷轴",
+      "id": 2612081,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612081",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612081",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612081/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "荣耀双手武器攻击力卷轴",
+      "id": 2612082,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612082",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612082",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612082/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "荣耀双手武器魔力卷轴",
+      "id": 2612083,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612083",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612083",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612083/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运双手武器攻击力卷轴",
+      "id": 2612089,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612089",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612089",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612089/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运双手武器魔力卷轴",
+      "id": 2612090,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612090",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612090",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612090/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "救世双手武器攻击力卷轴",
+      "id": 2612099,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612099",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612099",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612099/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "救世双手武器魔力卷轴",
+      "id": 2612100,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612100",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612100",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612100/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真．极电单手武器攻击力卷轴",
+      "id": 2613005,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613005",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613005",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613005/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真．极电单手武器魔力卷轴",
+      "id": 2613006,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613006",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613006",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613006/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "RED单手武器攻击力卷轴",
+      "id": 2613012,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613012",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613012",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613012/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "RED单手武器魔力卷轴",
+      "id": 2613013,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613013",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613013",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613013/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "X单手武器攻击力卷轴",
+      "id": 2613048,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613048",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613048",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613048/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "X单手武器魔力卷轴",
+      "id": 2613049,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613049",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613049",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613049/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "V单手武器攻击力卷轴",
+      "id": 2613062,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613062",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613062",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613062/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "V单手武器魔力卷轴",
+      "id": 2613063,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613063",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613063",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613063/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "究极的黑暗单手武器攻击力卷轴",
+      "id": 2613068,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613068",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613068",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613068/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "究极的黑暗单手武器魔力卷轴",
+      "id": 2613069,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613069",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613069",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613069/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "荣耀单手武器攻击力卷轴",
+      "id": 2613070,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613070",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613070",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613070/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "荣耀单手武器魔力卷轴",
+      "id": 2613071,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613071",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613071",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613071/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运单手武器攻击力卷轴",
+      "id": 2613076,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613076",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613076",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613076/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运单手武器魔力卷轴",
+      "id": 2613077,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613077",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613077",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613077/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "救世单手武器攻击力卷轴",
+      "id": 2613086,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613086",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613086",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613086/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "救世单手武器魔力卷轴",
+      "id": 2613087,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613087",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613087",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613087/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "RED饰品攻击力卷轴",
+      "id": 2615005,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615005",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615005",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615005/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "RED饰品魔力卷轴",
+      "id": 2615006,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615006",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615006",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615006/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "X饰品攻击力卷轴",
+      "id": 2615029,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615029",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615029",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615029/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "X饰品魔力卷轴",
+      "id": 2615030,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615030",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615030",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615030/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "V饰品攻击力卷轴",
+      "id": 2615041,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615041",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615041",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615041/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "V饰品魔力卷轴",
+      "id": 2615042,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615042",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615042",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615042/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "究极的黑暗饰品攻击力卷轴",
+      "id": 2615051,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615051",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615051",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615051/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "究极的黑暗饰品魔力卷轴",
+      "id": 2615052,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615052",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615052",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615052/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "荣耀饰品攻击力卷轴",
+      "id": 2615054,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615054",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615054",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615054/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "荣耀饰品魔力卷轴",
+      "id": 2615055,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615055",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615055",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615055/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运饰品攻击力卷轴",
+      "id": 2615060,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615060",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615060",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615060/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运饰品魔力卷轴",
+      "id": 2615061,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615061",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615061",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615061/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "救世饰品攻击力卷轴",
+      "id": 2615070,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615070",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615070",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615070/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "救世饰品魔力卷轴",
+      "id": 2615071,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615071",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615071",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615071/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "RED防具攻击力卷轴",
+      "id": 2616000,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616000",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616000",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616000/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "RED防具魔力卷轴",
+      "id": 2616001,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616001",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616001",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616001/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真．极电防具攻击力卷轴",
+      "id": 2616002,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616002",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616002",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616002/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真．极电防具魔力卷轴",
+      "id": 2616003,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616003",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616003",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616003/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "X防具攻击力卷轴",
+      "id": 2616059,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616059",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616059",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616059/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "X防具魔力卷轴",
+      "id": 2616060,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616060",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616060",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616060/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "V防具攻击力卷轴",
+      "id": 2616072,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616072",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616072",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616072/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "V防具魔力卷轴",
+      "id": 2616073,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616073",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616073",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616073/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "究极的黑暗防具攻击力卷轴",
+      "id": 2616216,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616216",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616216",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616216/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "究极的黑暗防具魔力卷轴",
+      "id": 2616217,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616217",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616217",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616217/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "荣耀防具攻击力卷轴",
+      "id": 2616218,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616218",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616218",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616218/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "荣耀防具魔力卷轴",
+      "id": 2616219,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616219",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616219",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616219/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运防具攻击力卷轴",
+      "id": 2616224,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616224",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616224",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616224/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运防具魔力卷轴",
+      "id": 2616225,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616225",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616225",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616225/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "救世防具攻击力卷轴",
+      "id": 2616234,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616234",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616234",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616234/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "救世防具魔力卷轴",
+      "id": 2616235,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616235",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616235",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616235/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "纯白的卷轴100%",
+      "id": 2049025,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049025",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049025",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049025/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "回真卷轴100%",
+      "id": 2049610,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049610",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049610",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049610/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "亚克回真卷轴100%",
+      "id": 2049628,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049628",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049628",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049628/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "完美回真卷轴100%",
+      "id": 2049630,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049630",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049630",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049630/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "安全盾牌卷轴",
+      "id": 5064100,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064100",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064100",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064100/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "卷轴保护卡",
+      "id": 5064300,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064300",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064300",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064300/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "恢复卡",
+      "id": 5064400,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064400",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064400",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064400/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "宠物专用安全盾牌卷轴",
+      "id": 2532001,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2532001",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2532001",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2532001/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "宠物专用恢复卷轴",
+      "id": 2533001,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2533001",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2533001",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2533001/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "宠物装备能力值转移卷轴",
+      "id": 2537000,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2537000",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2537000",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2537000/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "2026-12-06-community-acquisition-record"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "宠物专用幸运日卷轴",
+      "id": 2530003,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2530003",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2530003",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2530003/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "卡勒马暗黑轮回星火",
+      "id": 2048766,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048766",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048766",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048766/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "核心宝石",
+      "id": 2435719,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2435719",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2435719",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2435719/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "选择秘法符文交换券",
+      "id": 2630437,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2630437",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2630437",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2630437/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "选择真实符文交换券",
+      "id": 2633616,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2633616",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2633616",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2633616/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "卡勒马恢复方块交换券",
+      "id": 2636222,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2636222",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2636222",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2636222/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "黑色传播者",
+      "id": 2702007,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2702007",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2702007",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2702007/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "永恒弓箭手连帽衫",
+      "id": 1042435,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1042435",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1042435",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1042435/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14409",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "永恒弓箭手裤",
+      "id": 1062287,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1062287",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1062287",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1062287/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14409",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "灭龙骑士盔甲",
+      "id": 1052723,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1052723",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1052723",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1052723/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14409",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "白金锤子",
+      "id": 2472000,
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2472000",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2472000",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2472000/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "灵魂艾尔达碎片",
+      "id": null,
+      "descriptionKind": "official-field-summary",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060654427.png",
+          "scope": "2026-12-official-shop-image"
+        },
+        "description": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "official-max-research-rewards"
+        },
+        "image": {
+          "url": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060654427.png",
+          "scope": "official-labeled-crop"
         }
       },
       "fullyCurrent": false

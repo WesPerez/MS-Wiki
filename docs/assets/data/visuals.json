@@ -6,7 +6,8 @@
     "Every successful image was decoded, checked for nonempty alpha bounds, and boss/monster sprite dimensions are >=16; HTTP200 alone is insufficient.",
     "Exact image identity does not establish that a boss currently drops the item.",
     "Item descriptions identify historical client, overseas translation, official summary or editorial scope. Family illustrations do not describe one specific equipment variant.",
-    "2026-12-07 consumables review is field-scoped. Same-ID overseas icons do not validate Taiwan effects; historical foods and untested pairings remain explicitly qualified."
+    "2026-12-07 consumables review is field-scoped. Same-ID overseas icons do not validate Taiwan effects; historical foods and untested pairings remain explicitly qualified.",
+    "2026-12-07 scroll, guild and armor guides: exact TWMS256 icons and historical tooltips kept distinct from current official acquisition/rule evidence."
   ],
   "monsters": {
     "8645010": {
@@ -45727,6 +45728,4581 @@
         "checkedAt": "2026-12-07",
         "status": "field-scoped-consumable-review",
         "note": "效果、获取、互斥与图片分别限定来源；不标记为全字段游戏实测。"
+      }
+    },
+    "真。极电饰品攻击力卷轴": {
+      "id": 2046887,
+      "name": "真。极电饰品攻击力卷轴",
+      "nativeName": "真。極電飾品攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2046887",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2046887/icon",
+      "image": "game/item-guide-2046887.png",
+      "sha256": "4d600fcef5db4a57123a3446e29a1021f6bda1d5f622ebd40e14ae2a409e6666",
+      "width": 36,
+      "height": 36,
+      "itemType": "卷轴／强化工具",
+      "description": "在饰品中追加攻击力向上属性。；成功率100%；攻击力+4 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2046887",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2046887",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2046887/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "真。极电饰品魔力卷轴": {
+      "id": 2046888,
+      "name": "真。极电饰品魔力卷轴",
+      "nativeName": "真。極電飾品魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2046888",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2046888/icon",
+      "image": "game/item-guide-2046888.png",
+      "sha256": "e0ccc09075fe7e9e4211ad7a2455e5cadf6105654675c1ae1070885ba5a6759c",
+      "width": 36,
+      "height": 36,
+      "itemType": "卷轴／强化工具",
+      "description": "在饰品中追加魔力向上属性。；成功率100%；魔力 +4 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2046888",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2046888",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2046888/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "真。极电宠物装备攻击力卷轴": {
+      "id": 2048806,
+      "name": "真。极电宠物装备攻击力卷轴",
+      "nativeName": "真。極電寵物裝備攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048806",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048806/icon",
+      "image": "game/item-guide-2048806.png",
+      "sha256": "edd165c677f0b1af9a4c3bcbf597acb99e472fb7b48bb35bb53a471ec2d31c74",
+      "width": 36,
+      "height": 36,
+      "itemType": "卷轴／强化工具",
+      "description": "在宠物装备中追加攻击力向上属性。；成功率100%；攻击力+4 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048806",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048806",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048806/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "真。极电宠物装备魔力卷轴": {
+      "id": 2048807,
+      "name": "真。极电宠物装备魔力卷轴",
+      "nativeName": "真。極電寵物裝備魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048807",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048807/icon",
+      "image": "game/item-guide-2048807.png",
+      "sha256": "678104ce431e8ff223494d0aeb0140015669e74d5c3af5db990e7404fedb6ede",
+      "width": 36,
+      "height": 36,
+      "itemType": "卷轴／强化工具",
+      "description": "在宠物装备中追加魔力向上属性。；成功率100%；魔力 +4 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048807",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048807",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048807/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "RED宠物装备攻击力卷轴": {
+      "id": 2048812,
+      "name": "RED宠物装备攻击力卷轴",
+      "nativeName": "RED寵物裝備攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048812",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048812/icon",
+      "image": "game/item-guide-2048812.png",
+      "sha256": "810548462b79a111a6c65511b7bb3ab665bc3a8e0345afbe9dad663dcc28aff8",
+      "width": 36,
+      "height": 35,
+      "itemType": "卷轴／强化工具",
+      "description": "在宠物装备中增加物攻属性。；成功率100%；攻击力+5 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048812",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048812",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048812/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "RED宠物装备魔力卷轴": {
+      "id": 2048813,
+      "name": "RED宠物装备魔力卷轴",
+      "nativeName": "RED寵物裝備魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048813",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048813/icon",
+      "image": "game/item-guide-2048813.png",
+      "sha256": "4177ce04ca9db230d2672f736cb04c61990c5192aa1ec072bd10d7acc4c65393",
+      "width": 36,
+      "height": 35,
+      "itemType": "卷轴／强化工具",
+      "description": "在宠物装备中增加魔攻属性。；成功率100%；魔法攻击力+5 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048813",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048813",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048813/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "X宠物装备攻击力卷轴": {
+      "id": 2048815,
+      "name": "X宠物装备攻击力卷轴",
+      "nativeName": "X寵物裝備攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048815",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048815/icon",
+      "image": "game/item-guide-2048815.png",
+      "sha256": "36cb7ee3db8f1d729f6800f1804ca6fff631aa089b6a0b24bbabc80aa42abb84",
+      "width": 30,
+      "height": 26,
+      "itemType": "卷轴／强化工具",
+      "description": "在宠物装备中增加物攻属性。；成功率100%；攻击力+7 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048815",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048815",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048815/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "X宠物装备魔力卷轴": {
+      "id": 2048816,
+      "name": "X宠物装备魔力卷轴",
+      "nativeName": "X寵物裝備魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048816",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048816/icon",
+      "image": "game/item-guide-2048816.png",
+      "sha256": "56432e1e03f8ca575e5dfbaaefbc1692cbe2bbc67786245aab0dfb78cd9df1c0",
+      "width": 30,
+      "height": 26,
+      "itemType": "卷轴／强化工具",
+      "description": "在宠物装备中增加魔攻属性。；成功率100%；魔法攻击力+7 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048816",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048816",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048816/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "V宠物装备攻击力卷轴": {
+      "id": 2048819,
+      "name": "V宠物装备攻击力卷轴",
+      "nativeName": "V寵物裝備攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048819",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048819/icon",
+      "image": "game/item-guide-2048819.png",
+      "sha256": "73545f840494ea78011b5145a53b2ff592820a7c3fe0f53bb7b288317f59986c",
+      "width": 34,
+      "height": 32,
+      "itemType": "卷轴／强化工具",
+      "description": "宠物装备上增加提升物攻的属性。；成功率100%；攻击力 +8 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048819",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048819",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048819/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "V宠物装备魔力卷轴": {
+      "id": 2048820,
+      "name": "V宠物装备魔力卷轴",
+      "nativeName": "V寵物裝備魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048820",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048820/icon",
+      "image": "game/item-guide-2048820.png",
+      "sha256": "d6a65f569d366d8c58110664b52a7fc233be6570ac89de438956fbfbe6f13679",
+      "width": 34,
+      "height": 32,
+      "itemType": "卷轴／强化工具",
+      "description": "宠物装备上增加提升魔攻的属性。；成功率100%；魔力 +8 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048820",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048820",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048820/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "究极的黑暗宠物装备攻击力卷轴": {
+      "id": 2048825,
+      "name": "究极的黑暗宠物装备攻击力卷轴",
+      "nativeName": "究極的黑暗寵物裝備攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048825",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048825/icon",
+      "image": "game/item-guide-2048825.png",
+      "sha256": "875d26c5a7e011038fa2d5604d5ccf8063ba83e79dbbf20f84ae1bc93033c24f",
+      "width": 41,
+      "height": 40,
+      "itemType": "卷轴／强化工具",
+      "description": "宠物装备上追加增加攻击力的属性。；成功率100%；攻击力+9 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048825",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048825",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048825/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "究极的黑暗宠物装备魔力卷轴": {
+      "id": 2048826,
+      "name": "究极的黑暗宠物装备魔力卷轴",
+      "nativeName": "究極的黑暗寵物裝備魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048826",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048826/icon",
+      "image": "game/item-guide-2048826.png",
+      "sha256": "f400d3da5bc817b1fc25b8657504efece5f294664e8d343bb16719da203e2ddc",
+      "width": 41,
+      "height": 40,
+      "itemType": "卷轴／强化工具",
+      "description": "宠物装备上追加增加魔力的属性。；成功率100%；魔力+9 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048826",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048826",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048826/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "荣耀宠物装备攻击力卷轴": {
+      "id": 2048830,
+      "name": "荣耀宠物装备攻击力卷轴",
+      "nativeName": "榮耀寵物裝備攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048830",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048830/icon",
+      "image": "game/item-guide-2048830.png",
+      "sha256": "a814f8cf71877106baf58d51825ffb6f8e2f8f8e55892d21ece79c5824245d10",
+      "width": 34,
+      "height": 31,
+      "itemType": "卷轴／强化工具",
+      "description": "在宠物装备追加攻击力提升属性。；成功率 100%；攻击力 +5~+15；；攻击力 +5 (1%)；攻击力 +6 (2%)；攻击力 +7 (4%)；攻击力 +8 (6%)；攻击力 +9 (31%)；攻击力 +10 (28%)；攻击力 +11 (13%)；攻击力 +12 (7%)；攻击力 +13 (5%)；攻击力 +14 (2%)；攻击力 +15 (1%) 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048830",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048830",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048830/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "荣耀宠物装备魔力卷轴": {
+      "id": 2048831,
+      "name": "荣耀宠物装备魔力卷轴",
+      "nativeName": "榮耀寵物裝備魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048831",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048831/icon",
+      "image": "game/item-guide-2048831.png",
+      "sha256": "e36ade4d71ed26b0e5b3930cab72642842eb00b0232b4f11063c7733acded2d4",
+      "width": 34,
+      "height": 31,
+      "itemType": "卷轴／强化工具",
+      "description": "在宠物装备追加魔法攻击力提升属性。；成功率 100%；魔法攻击力 +5~+15；；魔法攻击力 +5 (1%)；魔法攻击力 +6 (2%)；魔法攻击力 +7 (4%)；魔法攻击力 +8 (6%)；魔法攻击力 +9 (31%)；魔法攻击力 +10 (28%)；魔法攻击力 +11 (13%)；魔法攻击力 +12 (7%)；魔法攻击力 +13 (5%)；魔法攻击力 +14 (2%)；魔法攻击力 +15 (1%) 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048831",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048831",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048831/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "命运宠物装备攻击力卷轴": {
+      "id": 2048848,
+      "name": "命运宠物装备攻击力卷轴",
+      "nativeName": "命運寵物裝備攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048848",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048848/icon",
+      "image": "game/item-guide-2048848.png",
+      "sha256": "2f1db6ef612d34fc8a81361c5b3ac0979d65071be14e0fa029d27e6d9023c58e",
+      "width": 35,
+      "height": 34,
+      "itemType": "卷轴／强化工具",
+      "description": "在宠物装备追加攻击力提升属性。；仅限200等级以下(含)装备才可使用。；成功率100%；攻击力+7~+15；；+ 7 (4%)；+ 8 (6%)；+ 9 (31%)；+ 10 (30%)；+ 11 (14%)；+ 12 (7%)；+ 13 (5%)；+ 14 (2%)；+ 15 (1%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048848",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048848",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048848/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "命运宠物装备魔力卷轴": {
+      "id": 2048849,
+      "name": "命运宠物装备魔力卷轴",
+      "nativeName": "命運寵物裝備魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048849",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048849/icon",
+      "image": "game/item-guide-2048849.png",
+      "sha256": "d79574dedf62022771acdcc62db4cf1c37fdc564ef8c0d7439c50111482c93fe",
+      "width": 35,
+      "height": 34,
+      "itemType": "卷轴／强化工具",
+      "description": "在宠物装备追加魔力提升属性。；仅限200等级以下(含)装备才可使用。；成功率100%；魔力+7~+15；；+ 7 (4%)；+ 8 (6%)；+ 9 (31%)；+ 10 (30%)；+ 11 (14%)；+ 12 (7%)；+ 13 (5%)；+ 14 (2%)；+ 15 (1%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048849",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048849",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048849/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "救世宠物装备攻击力卷轴": {
+      "id": 2048856,
+      "name": "救世宠物装备攻击力卷轴",
+      "nativeName": "救世寵物裝備攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048856",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048856/icon",
+      "image": "game/item-guide-2048856.png",
+      "sha256": "d25096f77fbad093159a6649809b2d28084f7c01f5f484046ab15d770f3b1bbe",
+      "width": 41,
+      "height": 37,
+      "itemType": "卷轴／强化工具",
+      "description": "在宠物装备追加攻击力提升属性。；成功率 100%；攻击力 +10~+15；；+ 10 (35%)；+ 11 (30%)；+ 12 (15%)；+ 13 (8%)；+ 14 (7%)；+ 15 (5%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048856",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048856",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048856/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "救世宠物装备魔力卷轴": {
+      "id": 2048857,
+      "name": "救世宠物装备魔力卷轴",
+      "nativeName": "救世寵物裝備魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048857",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048857/icon",
+      "image": "game/item-guide-2048857.png",
+      "sha256": "c8719f1325e17dfe81b943dd2a5fc23d639097d0989f6c6b0ebebd757b9693ea",
+      "width": 41,
+      "height": 37,
+      "itemType": "卷轴／强化工具",
+      "description": "在宠物装备追加魔力提升属性。；成功率 100%；魔力 +10~+15；；+ 10 (35%)；+ 11 (30%)；+ 12 (15%)；+ 13 (8%)；+ 14 (7%)；+ 15 (5%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048857",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048857",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048857/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "真．极电双手武器攻击力卷轴": {
+      "id": 2612011,
+      "name": "真．极电双手武器攻击力卷轴",
+      "nativeName": "真．極電雙手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612011",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612011/icon",
+      "image": "game/item-guide-2612011.png",
+      "sha256": "044b4f0977da4d23822cb734f9f483ebeb61d7939faf0ca6f141672c196695a3",
+      "width": 36,
+      "height": 36,
+      "itemType": "卷轴／强化工具",
+      "description": "在双手武器中追加攻击力属性。；成功率100%；攻击力+9；力量+5；智力+5；敏捷+5；幸运+5 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612011",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612011",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612011/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "真．极电双手武器魔力卷轴": {
+      "id": 2612012,
+      "name": "真．极电双手武器魔力卷轴",
+      "nativeName": "真．極電雙手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612012",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612012/icon",
+      "image": "game/item-guide-2612012.png",
+      "sha256": "7e1e7cbb4b2e16fa8ada3a8ff3071acc1cf4d6ee88af2dbd55c13c08343faed3",
+      "width": 36,
+      "height": 36,
+      "itemType": "卷轴／强化工具",
+      "description": "在双手武器中追加魔力属性。；成功率100%；魔法攻击力+9；力量+5；智力+5；敏捷+5；幸运+5 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612012",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612012",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612012/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "RED双手武器攻击力卷轴": {
+      "id": 2612019,
+      "name": "RED双手武器攻击力卷轴",
+      "nativeName": "RED雙手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612019",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612019/icon",
+      "image": "game/item-guide-2612019.png",
+      "sha256": "ba8001659a7222c65ff3ef3e9fed3a436c56301c482050bde7df5060feaaab76",
+      "width": 36,
+      "height": 35,
+      "itemType": "卷轴／强化工具",
+      "description": "在双手武器上增加提升物攻的属性。；成功率100%；攻击力+10；力量+8；智力+8；敏捷+8；幸运+8 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612019",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612019",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612019/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "RED双手武器魔力卷轴": {
+      "id": 2612020,
+      "name": "RED双手武器魔力卷轴",
+      "nativeName": "RED雙手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612020",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612020/icon",
+      "image": "game/item-guide-2612020.png",
+      "sha256": "30489b97584034a6365a9ac0e23d44dd59454dae202b70f39ac25feaa7545779",
+      "width": 36,
+      "height": 35,
+      "itemType": "卷轴／强化工具",
+      "description": "在双手武器上增加提升魔攻的属性。；成功率100%；魔法攻击力+10；力量+8；智力+8；敏捷+8；幸运+8 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612020",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612020",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612020/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "X双手武器攻击力卷轴": {
+      "id": 2612055,
+      "name": "X双手武器攻击力卷轴",
+      "nativeName": "X雙手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612055",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612055/icon",
+      "image": "game/item-guide-2612055.png",
+      "sha256": "fbcce5db79fe13787cc3b265d41243d7c524c65578f258a739e874056bc5404b",
+      "width": 30,
+      "height": 26,
+      "itemType": "卷轴／强化工具",
+      "description": "在双手武器上增加提升物攻的属性。；成功率100%；攻击力+12；力量+10；智力+10；敏捷+10；幸运+10 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612055",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612055",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612055/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "X双手武器魔力卷轴": {
+      "id": 2612056,
+      "name": "X双手武器魔力卷轴",
+      "nativeName": "X雙手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612056",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612056/icon",
+      "image": "game/item-guide-2612056.png",
+      "sha256": "3a55b9d8a3abfab152b9db80f0b0cf18a93a2b83a1f9fb504ef82e36f556cb7a",
+      "width": 30,
+      "height": 26,
+      "itemType": "卷轴／强化工具",
+      "description": "在双手武器上增加提升魔攻的属性。；成功率100%；魔法攻击力+12；力量+10；智力+10；敏捷+10；幸运+10 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612056",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612056",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612056/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "V双手武器攻击力卷轴": {
+      "id": 2612074,
+      "name": "V双手武器攻击力卷轴",
+      "nativeName": "V雙手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612074",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612074/icon",
+      "image": "game/item-guide-2612074.png",
+      "sha256": "2a430bce19b241f8b3ec092c480fbf44172e55e58c13a4c9ebdf6b116533ba3a",
+      "width": 34,
+      "height": 32,
+      "itemType": "卷轴／强化工具",
+      "description": "双手武器上增加提升物攻的属性。；成功率100%；全属性 +11；攻击力 +13 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612074",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612074",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612074/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "V双手武器魔力卷轴": {
+      "id": 2612075,
+      "name": "V双手武器魔力卷轴",
+      "nativeName": "V雙手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612075",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612075/icon",
+      "image": "game/item-guide-2612075.png",
+      "sha256": "916a151f210f810b198c37aec7a6efb6c371592305c5a9b8b98da66db6711f09",
+      "width": 34,
+      "height": 32,
+      "itemType": "卷轴／强化工具",
+      "description": "双手武器上增加提升魔攻的属性。；成功率100%；全属性 +11；魔力 +13 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612075",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612075",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612075/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "究极的黑暗双手武器攻击力卷轴": {
+      "id": 2612080,
+      "name": "究极的黑暗双手武器攻击力卷轴",
+      "nativeName": "究極的黑暗雙手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612080",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612080/icon",
+      "image": "game/item-guide-2612080.png",
+      "sha256": "e48e2ac3a4f507b554ba72402ee32ca97a6a7566e07ae04cdc1ddf2d9c4f314b",
+      "width": 41,
+      "height": 40,
+      "itemType": "卷轴／强化工具",
+      "description": "双手武器上追加增加攻击力的属性。；成功率100%；攻击力+14；STR+14；DEX+14；INT+14；LUK+14 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612080",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612080",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612080/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "究极的黑暗双手武器魔力卷轴": {
+      "id": 2612081,
+      "name": "究极的黑暗双手武器魔力卷轴",
+      "nativeName": "究極的黑暗雙手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612081",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612081/icon",
+      "image": "game/item-guide-2612081.png",
+      "sha256": "1aafac68b8e692c3dd00fbb51abf669f8f175fb9c436f85bbdb60a1335f5d0ff",
+      "width": 41,
+      "height": 40,
+      "itemType": "卷轴／强化工具",
+      "description": "双手武器上追加增加魔力的属性。；成功率100%；魔力+14；STR+14；DEX+14；INT+14；LUK+14 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612081",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612081",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612081/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "荣耀双手武器攻击力卷轴": {
+      "id": 2612082,
+      "name": "荣耀双手武器攻击力卷轴",
+      "nativeName": "榮耀雙手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612082",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612082/icon",
+      "image": "game/item-guide-2612082.png",
+      "sha256": "c00ab4fd36f29c2d62d06da5c43123966915df1118a2946a3eafb54da864c296",
+      "width": 34,
+      "height": 31,
+      "itemType": "卷轴／强化工具",
+      "description": "在双手武器追加攻击力提升属性。；成功率100%；STR +10~+20；INT +10~+20；DEX +10~+20；LUK +10~+20；攻击力+10~+20；；各能力提升数值皆为相同机率。；+10 (1%)；+11 (2%)；+12 (4%)；+13 (6%)；+14 (31%)；+15 (28%)；+16 (13%)；+17 (7%)；+18 (5%)；+19 (2%)；+20 (1%) 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612082",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612082",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612082/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "荣耀双手武器魔力卷轴": {
+      "id": 2612083,
+      "name": "荣耀双手武器魔力卷轴",
+      "nativeName": "榮耀雙手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612083",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612083/icon",
+      "image": "game/item-guide-2612083.png",
+      "sha256": "8387cb4ff9f87c1899d68c1a091c2ae973ec7444dd6040e8712fa7d22392e27f",
+      "width": 34,
+      "height": 31,
+      "itemType": "卷轴／强化工具",
+      "description": "在双手武器追加攻魔法攻击力提升属性。；成功率100%；STR +10~+20；INT +10~+20；DEX +10~+20；LUK +10~+20；魔力+10~+20；；各能力提升数值皆为相同机率。；+10 (1%)；+11 (2%)；+12 (4%)；+13 (6%)；+14 (31%)；+15 (28%)；+16 (13%)；+17 (7%)；+18 (5%)；+19 (2%)；+20 (1%) 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612083",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612083",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612083/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "命运双手武器攻击力卷轴": {
+      "id": 2612089,
+      "name": "命运双手武器攻击力卷轴",
+      "nativeName": "命運雙手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612089",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612089/icon",
+      "image": "game/item-guide-2612089.png",
+      "sha256": "37859f5cefd7f2bcbdeaacdce12980e19f8a68fb65dfc554bbde31987e39fb77",
+      "width": 35,
+      "height": 34,
+      "itemType": "卷轴／强化工具",
+      "description": "在双手武器追加攻击力提升属性。；仅限200等级以下(含)装备才可使用。；成功率100%；STR +12~+20；INT +12~+20；DEX +12~+20；LUK +12~+20；攻击力+12~+20；；各能力提升数值皆为相同机率。；+ 12 (4%)；+ 13 (6%)；+ 14 (31%)；+ 15 (30%)；+ 16 (14%)；+ 17 (7%)；+ 18 (5%)；+ 19 (2%)；+ 20 (1%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612089",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612089",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612089/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "命运双手武器魔力卷轴": {
+      "id": 2612090,
+      "name": "命运双手武器魔力卷轴",
+      "nativeName": "命運雙手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612090",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612090/icon",
+      "image": "game/item-guide-2612090.png",
+      "sha256": "9241ace1a528ab579ed1cafbdcb061af7137bf67adb4a59c69b4a2a27b31c92a",
+      "width": 35,
+      "height": 34,
+      "itemType": "卷轴／强化工具",
+      "description": "在双手武器追加魔力提升属性。；仅限200等级以下(含)装备才可使用。；成功率100%；STR +12~+20；INT +12~+20；DEX +12~+20；LUK +12~+20；魔力+12~+20；；各能力提升数值皆为相同机率。；+ 12 (4%)；+ 13 (6%)；+ 14 (31%)；+ 15 (30%)；+ 16 (14%)；+ 17 (7%)；+ 18 (5%)；+ 19 (2%)；+ 20 (1%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612090",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612090",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612090/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "救世双手武器攻击力卷轴": {
+      "id": 2612099,
+      "name": "救世双手武器攻击力卷轴",
+      "nativeName": "救世雙手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612099",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612099/icon",
+      "image": "game/item-guide-2612099.png",
+      "sha256": "9cf65a8bb059d7c2bca627c291f8b96719c7fc6c00c343a05caa660a498df226",
+      "width": 41,
+      "height": 37,
+      "itemType": "卷轴／强化工具",
+      "description": "在双手武器追加攻击力提升属性。；成功率 100%；STR +15~+20；INT +15~+20；DEX +15~+20；LUK +15~+20；攻击力 +15~+20；；各能力提升数值皆为相同机率。；+ 15 (35%)；+ 16 (30%)；+ 17 (15%)；+ 18 (8%)；+ 19 (7%)；+ 20 (5%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612099",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612099",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612099/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "救世双手武器魔力卷轴": {
+      "id": 2612100,
+      "name": "救世双手武器魔力卷轴",
+      "nativeName": "救世雙手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2612100",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2612100/icon",
+      "image": "game/item-guide-2612100.png",
+      "sha256": "0ae0a3dfd4df4feb50dc809b91460be5f2ef3c8a9f4815d3161b531d0aedccc6",
+      "width": 41,
+      "height": 37,
+      "itemType": "卷轴／强化工具",
+      "description": "在双手武器追加魔力提升属性。；成功率 100%；STR +15~+20；INT +15~+20；DEX +15~+20；LUK +15~+20；魔力 +15~+20；；各能力提升数值皆为相同机率。；+ 15 (35%)；+ 16 (30%)；+ 17 (15%)；+ 18 (8%)；+ 19 (7%)；+ 20 (5%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612100",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612100",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2612100/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "真．极电单手武器攻击力卷轴": {
+      "id": 2613005,
+      "name": "真．极电单手武器攻击力卷轴",
+      "nativeName": "真．極電單手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613005",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613005/icon",
+      "image": "game/item-guide-2613005.png",
+      "sha256": "2c5ed9564d325d8480c142001ac584e94dd839ac94258f6c968d655190aee6e4",
+      "width": 36,
+      "height": 36,
+      "itemType": "卷轴／强化工具",
+      "description": "在单手武器中追加攻击力属性。；成功率100%；攻击力+9；力量+5；智力+5；敏捷+5；幸运+5 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613005",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613005",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613005/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "真．极电单手武器魔力卷轴": {
+      "id": 2613006,
+      "name": "真．极电单手武器魔力卷轴",
+      "nativeName": "真．極電單手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613006",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613006/icon",
+      "image": "game/item-guide-2613006.png",
+      "sha256": "604b28d27d4a3bada32b566969458b9e9a651d4f04fc83129bbb3816d30ea1c2",
+      "width": 36,
+      "height": 36,
+      "itemType": "卷轴／强化工具",
+      "description": "在单手武器中追加魔力属性。；成功率100%；魔法攻击力+9；力量+5；智力+5；敏捷+5；幸运+5 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613006",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613006",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613006/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "RED单手武器攻击力卷轴": {
+      "id": 2613012,
+      "name": "RED单手武器攻击力卷轴",
+      "nativeName": "RED單手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613012",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613012/icon",
+      "image": "game/item-guide-2613012.png",
+      "sha256": "19a409617fc7014563d72f4c009d2206504ae354883fb18505636e0274ffc0d2",
+      "width": 36,
+      "height": 35,
+      "itemType": "卷轴／强化工具",
+      "description": "在单手武器上增加提升物攻的属性。；成功率100%；攻击力+10；力量+8；智力+8；敏捷+8；幸运+8 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613012",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613012",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613012/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "RED单手武器魔力卷轴": {
+      "id": 2613013,
+      "name": "RED单手武器魔力卷轴",
+      "nativeName": "RED單手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613013",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613013/icon",
+      "image": "game/item-guide-2613013.png",
+      "sha256": "9626ec7d3d5842cb0e29a8c7712d639223ee12eef8a30d33b9afd68d5a7337fd",
+      "width": 36,
+      "height": 35,
+      "itemType": "卷轴／强化工具",
+      "description": "在单手武器上增加提升魔攻的属性。；成功率100%；魔法攻击力+10；力量+8；智力+8；敏捷+8；幸运+8 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613013",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613013",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613013/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "X单手武器攻击力卷轴": {
+      "id": 2613048,
+      "name": "X单手武器攻击力卷轴",
+      "nativeName": "X單手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613048",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613048/icon",
+      "image": "game/item-guide-2613048.png",
+      "sha256": "5ff71b63454710376465c3742039d5bd8424eb54dc08f464d5ee7485aac6e911",
+      "width": 30,
+      "height": 26,
+      "itemType": "卷轴／强化工具",
+      "description": "在单手武器上增加提升物攻的属性。；成功率100%；攻击力+12；力量+10；智力+10；敏捷+10；幸运+10 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613048",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613048",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613048/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "X单手武器魔力卷轴": {
+      "id": 2613049,
+      "name": "X单手武器魔力卷轴",
+      "nativeName": "X單手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613049",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613049/icon",
+      "image": "game/item-guide-2613049.png",
+      "sha256": "2dbf676d15d851afe644e1f165bd5c9ae0563c7b42dbf98575ba8a015115ecfe",
+      "width": 30,
+      "height": 26,
+      "itemType": "卷轴／强化工具",
+      "description": "在单手武器上增加提升魔攻的属性。；成功率100%；魔法攻击力+12；力量+10；智力+10；敏捷+10；幸运+10 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613049",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613049",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613049/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "V单手武器攻击力卷轴": {
+      "id": 2613062,
+      "name": "V单手武器攻击力卷轴",
+      "nativeName": "V單手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613062",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613062/icon",
+      "image": "game/item-guide-2613062.png",
+      "sha256": "f636cd72b99c4cb40ce42b1fc070f2b70d30818b798a4cc2d12e1783b28df13a",
+      "width": 34,
+      "height": 32,
+      "itemType": "卷轴／强化工具",
+      "description": "单手武器上增加提升物攻的属性。；成功率100%；全属性 +11；攻击力 +13 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613062",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613062",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613062/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "V单手武器魔力卷轴": {
+      "id": 2613063,
+      "name": "V单手武器魔力卷轴",
+      "nativeName": "V單手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613063",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613063/icon",
+      "image": "game/item-guide-2613063.png",
+      "sha256": "90775a0ed07421ca61172ad8bb6f10c912cc3d16f15b9cec8a0674d9e3f8b971",
+      "width": 34,
+      "height": 32,
+      "itemType": "卷轴／强化工具",
+      "description": "单手武器上增加提升魔攻的属性。；成功率100%；全属性 +11；魔力 +13 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613063",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613063",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613063/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "究极的黑暗单手武器攻击力卷轴": {
+      "id": 2613068,
+      "name": "究极的黑暗单手武器攻击力卷轴",
+      "nativeName": "究極的黑暗單手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613068",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613068/icon",
+      "image": "game/item-guide-2613068.png",
+      "sha256": "1537c4e8536aeb60094c30f700834573f893707dcbd050983e51a9f5aca15865",
+      "width": 41,
+      "height": 40,
+      "itemType": "卷轴／强化工具",
+      "description": "单手武器上追加增加攻击力的属性。；成功率100%；攻击力+14；STR+14；DEX+14；INT+14；LUK+14 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613068",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613068",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613068/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "究极的黑暗单手武器魔力卷轴": {
+      "id": 2613069,
+      "name": "究极的黑暗单手武器魔力卷轴",
+      "nativeName": "究極的黑暗單手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613069",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613069/icon",
+      "image": "game/item-guide-2613069.png",
+      "sha256": "e0f411b767b7eb76528f3f0fbf1570aede8430ea07a10410e4d38e40f89b343f",
+      "width": 41,
+      "height": 40,
+      "itemType": "卷轴／强化工具",
+      "description": "单手武器上追加增加魔力的属性。；成功率100%；魔力+14；STR+14；DEX+14；INT+14；LUK+14 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613069",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613069",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613069/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "荣耀单手武器攻击力卷轴": {
+      "id": 2613070,
+      "name": "荣耀单手武器攻击力卷轴",
+      "nativeName": "榮耀單手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613070",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613070/icon",
+      "image": "game/item-guide-2613070.png",
+      "sha256": "4acbe34d523b070e1202642887a58f2a295a76aa6e7d42b332f5a337e69ba60a",
+      "width": 34,
+      "height": 31,
+      "itemType": "卷轴／强化工具",
+      "description": "在单手武器追加攻击力提升属性。；成功率100%；STR +10~+20；INT +10~+20；DEX +10~+20；LUK +10~+20；攻击力+10~+20；；各能力提升数值皆为相同机率。；+10 (1%)；+11 (2%)；+12 (4%)；+13 (6%)；+14 (31%)；+15 (28%)；+16 (13%)；+17 (7%)；+18 (5%)；+19 (2%)；+20 (1%) 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613070",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613070",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613070/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "荣耀单手武器魔力卷轴": {
+      "id": 2613071,
+      "name": "荣耀单手武器魔力卷轴",
+      "nativeName": "榮耀單手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613071",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613071/icon",
+      "image": "game/item-guide-2613071.png",
+      "sha256": "5a0ac05ef0e6a51407e5ccf0602fb2cb81f0a496d0b26e6cc760831ab5763fb5",
+      "width": 34,
+      "height": 31,
+      "itemType": "卷轴／强化工具",
+      "description": "在单手武器追加魔法攻击力提升属性。；成功率100%；STR +10~+20；INT +10~+20；DEX +10~+20；LUK +10~+20；魔力+10~+20；；各能力提升数值皆为相同机率。；+10 (1%)；+11 (2%)；+12 (4%)；+13 (6%)；+14 (31%)；+15 (28%)；+16 (13%)；+17 (7%)；+18 (5%)；+19 (2%)；+20 (1%) 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613071",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613071",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613071/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "命运单手武器攻击力卷轴": {
+      "id": 2613076,
+      "name": "命运单手武器攻击力卷轴",
+      "nativeName": "命運單手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613076",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613076/icon",
+      "image": "game/item-guide-2613076.png",
+      "sha256": "601ff3448f9561d070974f9a06c4451a41c8b6137ad42d4c35319fec3aa34d2f",
+      "width": 35,
+      "height": 34,
+      "itemType": "卷轴／强化工具",
+      "description": "在单手武器追加攻击力提升属性。；仅限200等级以下(含)装备才可使用。；成功率100%；STR +12~+20；INT +12~+20；DEX +12~+20；LUK +12~+20；攻击力+12~+20；；各能力提升数值皆为相同机率。；+ 12 (4%)；+ 13 (6%)；+ 14 (31%)；+ 15 (30%)；+ 16 (14%)；+ 17 (7%)；+ 18 (5%)；+ 19 (2%)；+ 20 (1%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613076",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613076",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613076/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "命运单手武器魔力卷轴": {
+      "id": 2613077,
+      "name": "命运单手武器魔力卷轴",
+      "nativeName": "命運單手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613077",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613077/icon",
+      "image": "game/item-guide-2613077.png",
+      "sha256": "2e4f1f51df189df3aa40e5e6b89b9c04c9fc999f1051a151970f0f2c91d95219",
+      "width": 35,
+      "height": 34,
+      "itemType": "卷轴／强化工具",
+      "description": "在单手武器追加魔力提升属性。；仅限200等级以下(含)装备才可使用。；成功率100%；STR +12~+20；INT +12~+20；DEX +12~+20；LUK +12~+20；魔力+12~+20；；各能力提升数值皆为相同机率。；+ 12 (4%)；+ 13 (6%)；+ 14 (31%)；+ 15 (30%)；+ 16 (14%)；+ 17 (7%)；+ 18 (5%)；+ 19 (2%)；+ 20 (1%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613077",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613077",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613077/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "救世单手武器攻击力卷轴": {
+      "id": 2613086,
+      "name": "救世单手武器攻击力卷轴",
+      "nativeName": "救世單手武器攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613086",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613086/icon",
+      "image": "game/item-guide-2613086.png",
+      "sha256": "df1805658d71851abdace1144e05bad906bbeb1f4ece7533a5da7b6013b16a88",
+      "width": 41,
+      "height": 37,
+      "itemType": "卷轴／强化工具",
+      "description": "在单手武器追加攻击力提升属性。；成功率 100%；STR +15~+20；INT +15~+20；DEX +15~+20；LUK +15~+20；攻击力 +15~+20；；各能力提升数值皆为相同机率。；+ 15 (35%)；+ 16 (30%)；+ 17 (15%)；+ 18 (8%)；+ 19 (7%)；+ 20 (5%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613086",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613086",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613086/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "救世单手武器魔力卷轴": {
+      "id": 2613087,
+      "name": "救世单手武器魔力卷轴",
+      "nativeName": "救世單手武器魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2613087",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2613087/icon",
+      "image": "game/item-guide-2613087.png",
+      "sha256": "49c112842aeafb9935ab2872eadfe6143ae221e1a2712d6fe06b7a77e121b6c2",
+      "width": 41,
+      "height": 37,
+      "itemType": "卷轴／强化工具",
+      "description": "在单手武器追加魔力提升属性。；成功率 100%；STR +15~+20；INT +15~+20；DEX +15~+20；LUK +15~+20；魔力 +15~+20；；各能力提升数值皆为相同机率。；+ 15 (35%)；+ 16 (30%)；+ 17 (15%)；+ 18 (8%)；+ 19 (7%)；+ 20 (5%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613087",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613087",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2613087/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "RED饰品攻击力卷轴": {
+      "id": 2615005,
+      "name": "RED饰品攻击力卷轴",
+      "nativeName": "RED飾品攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615005",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615005/icon",
+      "image": "game/item-guide-2615005.png",
+      "sha256": "60a9de2fbff332e5004c0ef41e696a675d04ed0841827a8cae8e068b23fb80ef",
+      "width": 36,
+      "height": 35,
+      "itemType": "卷轴／强化工具",
+      "description": "在饰品上增加提升物攻的属性。；成功率100%；攻击力+5 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615005",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615005",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615005/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "RED饰品魔力卷轴": {
+      "id": 2615006,
+      "name": "RED饰品魔力卷轴",
+      "nativeName": "RED飾品魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615006",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615006/icon",
+      "image": "game/item-guide-2615006.png",
+      "sha256": "6d7dc8ceb90a589cc0ac30e021b31688b9d60437c761e768f8b2aa30a9f4ffea",
+      "width": 36,
+      "height": 35,
+      "itemType": "卷轴／强化工具",
+      "description": "在饰品上增加提升魔攻的属性。；成功率100%；魔法攻击力+5 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615006",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615006",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615006/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "X饰品攻击力卷轴": {
+      "id": 2615029,
+      "name": "X饰品攻击力卷轴",
+      "nativeName": "X飾品攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615029",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615029/icon",
+      "image": "game/item-guide-2615029.png",
+      "sha256": "9f0974be36aacbad1c753d40e8fba4c6e1fc943b0f0b0b027583c03d090820b7",
+      "width": 30,
+      "height": 26,
+      "itemType": "卷轴／强化工具",
+      "description": "在饰品上增加提升物攻的属性。；成功率100%；攻击力+7 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615029",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615029",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615029/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "X饰品魔力卷轴": {
+      "id": 2615030,
+      "name": "X饰品魔力卷轴",
+      "nativeName": "X飾品魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615030",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615030/icon",
+      "image": "game/item-guide-2615030.png",
+      "sha256": "94e75fc15b990bbd376db158d9aa40118d4ec7d5cbe352ff68ef5fcb2465ff63",
+      "width": 30,
+      "height": 26,
+      "itemType": "卷轴／强化工具",
+      "description": "在饰品上增加提升魔攻的属性。；成功率100%；魔法攻击力+7 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615030",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615030",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615030/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "V饰品攻击力卷轴": {
+      "id": 2615041,
+      "name": "V饰品攻击力卷轴",
+      "nativeName": "V飾品攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615041",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615041/icon",
+      "image": "game/item-guide-2615041.png",
+      "sha256": "eae7404a84bafb3d984ebc011bfec0c1fcfa8cf728b0cd5d73938ad6410127a7",
+      "width": 34,
+      "height": 32,
+      "itemType": "卷轴／强化工具",
+      "description": "装饰品上增加提升物攻的属性。；成功率100%；攻击力 +8 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615041",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615041",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615041/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "V饰品魔力卷轴": {
+      "id": 2615042,
+      "name": "V饰品魔力卷轴",
+      "nativeName": "V飾品魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615042",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615042/icon",
+      "image": "game/item-guide-2615042.png",
+      "sha256": "bbf321903e9c55937c96501f9c3acdc1e9f583d37f94f6e3a0f2eebc66d909da",
+      "width": 34,
+      "height": 32,
+      "itemType": "卷轴／强化工具",
+      "description": "装饰品上增加提升魔攻的属性。；成功率100%；魔力 +8 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615042",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615042",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615042/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "究极的黑暗饰品攻击力卷轴": {
+      "id": 2615051,
+      "name": "究极的黑暗饰品攻击力卷轴",
+      "nativeName": "究極的黑暗飾品攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615051",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615051/icon",
+      "image": "game/item-guide-2615051.png",
+      "sha256": "6e2a20a965c3b224714a927527dfd3269a5721720eda87b4f0827763671293f4",
+      "width": 41,
+      "height": 40,
+      "itemType": "卷轴／强化工具",
+      "description": "饰品上追加增加攻击力的属性。；成功率100%；攻击力+9 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615051",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615051",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615051/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "究极的黑暗饰品魔力卷轴": {
+      "id": 2615052,
+      "name": "究极的黑暗饰品魔力卷轴",
+      "nativeName": "究極的黑暗飾品魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615052",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615052/icon",
+      "image": "game/item-guide-2615052.png",
+      "sha256": "91ed776f97bac07bc51a53ce4fca8d25150e6b8fa8e90d1c24c4157f96d4c07d",
+      "width": 41,
+      "height": 40,
+      "itemType": "卷轴／强化工具",
+      "description": "饰品上追加增加魔力的属性。；成功率100%；魔力+9 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615052",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615052",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615052/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "荣耀饰品攻击力卷轴": {
+      "id": 2615054,
+      "name": "荣耀饰品攻击力卷轴",
+      "nativeName": "榮耀飾品攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615054",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615054/icon",
+      "image": "game/item-guide-2615054.png",
+      "sha256": "d752dbc80926366c6743335796973463eae193c1dca30f1ee4408d5e3e9da514",
+      "width": 34,
+      "height": 31,
+      "itemType": "卷轴／强化工具",
+      "description": "在饰品追加攻击力提升属性。；成功率100%；；攻击力 +5 (1%)；攻击力 +6 (2%)；攻击力 +7 (4%)；攻击力 +8 (6%)；攻击力 +9 (31%)；攻击力 +10 (28%)；攻击力 +11 (13%)；攻击力 +12 (7%)；攻击力 +13 (5%)；攻击力 +14 (2%)；攻击力 +15 (1%) 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615054",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615054",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615054/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "荣耀饰品魔力卷轴": {
+      "id": 2615055,
+      "name": "荣耀饰品魔力卷轴",
+      "nativeName": "榮耀飾品魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615055",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615055/icon",
+      "image": "game/item-guide-2615055.png",
+      "sha256": "3d983a9ab602a37bbbe22eee7e2b94dc4479fa485ca0dd944f7c1fd278f319e5",
+      "width": 34,
+      "height": 31,
+      "itemType": "卷轴／强化工具",
+      "description": "在饰品追加魔法攻击力提升属性。；成功率100%；；魔法攻击力 +5 (1%)；魔法攻击力 +6 (2%)；魔法攻击力 +7 (4%)；魔法攻击力 +8 (6%)；魔法攻击力 +9 (31%)；魔法攻击力 +10 (28%)；魔法攻击力 +11 (13%)；魔法攻击力 +12 (7%)；魔法攻击力 +13 (5%)；魔法攻击力 +14 (2%)；魔法攻击力 +15 (1%) 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615055",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615055",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615055/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "命运饰品攻击力卷轴": {
+      "id": 2615060,
+      "name": "命运饰品攻击力卷轴",
+      "nativeName": "命運飾品攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615060",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615060/icon",
+      "image": "game/item-guide-2615060.png",
+      "sha256": "4eb24aad1696aeffd1c5aec7835423e555781220edb47e5476777ad7800754fc",
+      "width": 35,
+      "height": 34,
+      "itemType": "卷轴／强化工具",
+      "description": "在饰品追加攻击力提升属性。；仅限200等级以下(含)装备才可使用。；成功率100%；攻击力+7~+15；；+ 7 (4%)；+ 8 (6%)；+ 9 (31%)；+ 10 (30%)；+ 11 (14%)；+ 12 (7%)；+ 13 (5%)；+ 14 (2%)；+ 15 (1%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615060",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615060",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615060/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "命运饰品魔力卷轴": {
+      "id": 2615061,
+      "name": "命运饰品魔力卷轴",
+      "nativeName": "命運飾品魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615061",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615061/icon",
+      "image": "game/item-guide-2615061.png",
+      "sha256": "1b4c7c662c03e434e84f8a1b37824ba367677e70d7b2f543c9ef5e5bf4a2e837",
+      "width": 35,
+      "height": 34,
+      "itemType": "卷轴／强化工具",
+      "description": "在饰品追加魔力提升属性。；仅限200等级以下(含)装备才可使用。；成功率100%；魔力+7~+15；；+ 7 (4%)；+ 8 (6%)；+ 9 (31%)；+ 10 (30%)；+ 11 (14%)；+ 12 (7%)；+ 13 (5%)；+ 14 (2%)；+ 15 (1%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615061",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615061",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615061/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "救世饰品攻击力卷轴": {
+      "id": 2615070,
+      "name": "救世饰品攻击力卷轴",
+      "nativeName": "救世飾品攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615070",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615070/icon",
+      "image": "game/item-guide-2615070.png",
+      "sha256": "3477b349062dd7f7d2685b6f140acdfb32cfe430911f32c668cb79bd8922cfd3",
+      "width": 41,
+      "height": 37,
+      "itemType": "卷轴／强化工具",
+      "description": "在饰品追加攻击力提升属性。；成功率 100%；攻击力 +10~+15；；+ 10 (35%)；+ 11 (30%)；+ 12 (15%)；+ 13 (8%)；+ 14 (7%)；+ 15 (5%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615070",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615070",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615070/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "救世饰品魔力卷轴": {
+      "id": 2615071,
+      "name": "救世饰品魔力卷轴",
+      "nativeName": "救世飾品魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2615071",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2615071/icon",
+      "image": "game/item-guide-2615071.png",
+      "sha256": "144b86353b920453f3dd97595f95cdd320e4e02f7a9958876baeb111a086346a",
+      "width": 41,
+      "height": 37,
+      "itemType": "卷轴／强化工具",
+      "description": "在饰品追加魔力提升属性。；成功率 100%；魔力 +10~+15；；+ 10 (35%)；+ 11 (30%)；+ 12 (15%)；+ 13 (8%)；+ 14 (7%)；+ 15 (5%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615071",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615071",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2615071/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "RED防具攻击力卷轴": {
+      "id": 2616000,
+      "name": "RED防具攻击力卷轴",
+      "nativeName": "RED防具攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616000",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616000/icon",
+      "image": "game/item-guide-2616000.png",
+      "sha256": "06ee35dbd10fd9225160ef2625bc32a215dd748231648131cd4d6f3583f81856",
+      "width": 36,
+      "height": 35,
+      "itemType": "卷轴／强化工具",
+      "description": "在防具上增加提升物攻的属性。；成功率100%；攻击力+5 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616000",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616000",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616000/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "RED防具魔力卷轴": {
+      "id": 2616001,
+      "name": "RED防具魔力卷轴",
+      "nativeName": "RED防具魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616001",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616001/icon",
+      "image": "game/item-guide-2616001.png",
+      "sha256": "be54f48ef62f91f39f94a98e85ec612febb25c61be39396a7075db92a3c4d1fe",
+      "width": 36,
+      "height": 35,
+      "itemType": "卷轴／强化工具",
+      "description": "在防具上增加提升魔攻的属性。；成功率100%；魔法攻击力+5 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616001",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616001",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616001/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "真．极电防具攻击力卷轴": {
+      "id": 2616002,
+      "name": "真．极电防具攻击力卷轴",
+      "nativeName": "真．極電防具攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616002",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616002/icon",
+      "image": "game/item-guide-2616002.png",
+      "sha256": "7150680c5b3104004189ab917bc7b43315d9ec09bb1419a40432abbc50deff28",
+      "width": 36,
+      "height": 36,
+      "itemType": "卷轴／强化工具",
+      "description": "在防具中追加攻击力属性。；成功率100%；攻击力+4 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616002",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616002",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616002/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "真．极电防具魔力卷轴": {
+      "id": 2616003,
+      "name": "真．极电防具魔力卷轴",
+      "nativeName": "真．極電防具魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616003",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616003/icon",
+      "image": "game/item-guide-2616003.png",
+      "sha256": "0e7241e65a83d0aa4132ffb5b6ae022c8e32a3ffb4d8d359e6351b5985653b0b",
+      "width": 36,
+      "height": 36,
+      "itemType": "卷轴／强化工具",
+      "description": "在防具中追加魔力属性。；成功率100%；魔法攻击力+4 取得说明：2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录本期枫币商店有RED／极电相关卷；不同类别、攻魔、限购须按实际货架核对，非每个ID均实机确认。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616003",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616003",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616003/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "X防具攻击力卷轴": {
+      "id": 2616059,
+      "name": "X防具攻击力卷轴",
+      "nativeName": "X防具攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616059",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616059/icon",
+      "image": "game/item-guide-2616059.png",
+      "sha256": "95cc6558e63c9c18cb6177bc42df11e119b9f510c4855f5e5e149be00301eede",
+      "width": 30,
+      "height": 26,
+      "itemType": "卷轴／强化工具",
+      "description": "在防具上增加提升物攻的属性。；成功率100%；攻击力+7 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616059",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616059",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616059/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "X防具魔力卷轴": {
+      "id": 2616060,
+      "name": "X防具魔力卷轴",
+      "nativeName": "X防具魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616060",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616060/icon",
+      "image": "game/item-guide-2616060.png",
+      "sha256": "ba67d7bce886fad1c2076009d89b526385e5d5106d0b6f35a440a2b01671b7a4",
+      "width": 30,
+      "height": 26,
+      "itemType": "卷轴／强化工具",
+      "description": "在防具上增加提升魔攻的属性。；成功率100%；魔法攻击力+7 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616060",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616060",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616060/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "V防具攻击力卷轴": {
+      "id": 2616072,
+      "name": "V防具攻击力卷轴",
+      "nativeName": "V防具攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616072",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616072/icon",
+      "image": "game/item-guide-2616072.png",
+      "sha256": "9176089c82f7cb7ec5f498e4461fd39e429d28f591a4bfc9cee4d36d85eb7882",
+      "width": 34,
+      "height": 32,
+      "itemType": "卷轴／强化工具",
+      "description": "防具上增加提升物攻的属性。；成功率100%；攻击力 +8 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616072",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616072",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616072/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "V防具魔力卷轴": {
+      "id": 2616073,
+      "name": "V防具魔力卷轴",
+      "nativeName": "V防具魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616073",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616073/icon",
+      "image": "game/item-guide-2616073.png",
+      "sha256": "0a8643554c6ad4c822a5973d67595074fe6eb5c5276baa077808a90368b275fe",
+      "width": 34,
+      "height": 32,
+      "itemType": "卷轴／强化工具",
+      "description": "防具上增加提升魔攻的属性。；成功率100%；魔力 +8 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616073",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616073",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616073/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "究极的黑暗防具攻击力卷轴": {
+      "id": 2616216,
+      "name": "究极的黑暗防具攻击力卷轴",
+      "nativeName": "究極的黑暗防具攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616216",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616216/icon",
+      "image": "game/item-guide-2616216.png",
+      "sha256": "90a011ec309b3bc81b657ea9e162e8f7a2be5d0443a0f180e32e1310db199422",
+      "width": 41,
+      "height": 40,
+      "itemType": "卷轴／强化工具",
+      "description": "防具上追加增加攻击力的属性。；成功率100%；攻击力+9；STR+2；DEX+2；INT+2；LUK+2 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616216",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616216",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616216/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "究极的黑暗防具魔力卷轴": {
+      "id": 2616217,
+      "name": "究极的黑暗防具魔力卷轴",
+      "nativeName": "究極的黑暗防具魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616217",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616217/icon",
+      "image": "game/item-guide-2616217.png",
+      "sha256": "f25d85e97547dec52f5954dd3ee1c2e7921156bdbdf790ad6484fda786758a94",
+      "width": 41,
+      "height": 40,
+      "itemType": "卷轴／强化工具",
+      "description": "防具上追加增加魔力的属性。；成功率100%；魔力+9；STR+2；DEX+2；INT+2；LUK+2 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616217",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616217",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616217/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "荣耀防具攻击力卷轴": {
+      "id": 2616218,
+      "name": "荣耀防具攻击力卷轴",
+      "nativeName": "榮耀防具攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616218",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616218/icon",
+      "image": "game/item-guide-2616218.png",
+      "sha256": "2008cce6a746276f250a6df0856ebb026bbb94db32faddf354efd6aee2487ecc",
+      "width": 34,
+      "height": 31,
+      "itemType": "卷轴／强化工具",
+      "description": "在防具追加攻击力提升属性。；成功率100%；；攻击力 +5 (1%)；攻击力 +6 (2%)；攻击力 +7 (4%)；攻击力 +8 (6%)；攻击力 +9 (31%)；攻击力 +10 (28%)；攻击力 +11 (13%)；攻击力 +12 (7%)；攻击力 +13 (5%)；攻击力 +14 (2%)；攻击力 +15 (1%) 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616218",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616218",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616218/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "荣耀防具魔力卷轴": {
+      "id": 2616219,
+      "name": "荣耀防具魔力卷轴",
+      "nativeName": "榮耀防具魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616219",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616219/icon",
+      "image": "game/item-guide-2616219.png",
+      "sha256": "279f1d5cb2d9b735a4c3e4cee59f6b5fd31eeab674854ad9061923d5eb1492e5",
+      "width": 34,
+      "height": 31,
+      "itemType": "卷轴／强化工具",
+      "description": "在防具追加魔法攻击力提升属性。；成功率100%；；魔法攻击力 +5 (1%)；魔法攻击力 +6 (2%)；魔法攻击力 +7 (4%)；魔法攻击力 +8 (6%)；魔法攻击力 +9 (31%)；魔法攻击力 +10 (28%)；魔法攻击力 +11 (13%)；魔法攻击力 +12 (7%)；魔法攻击力 +13 (5%)；魔法攻击力 +14 (2%)；魔法攻击力 +15 (1%) 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616219",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616219",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616219/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "命运防具攻击力卷轴": {
+      "id": 2616224,
+      "name": "命运防具攻击力卷轴",
+      "nativeName": "命運防具攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616224",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616224/icon",
+      "image": "game/item-guide-2616224.png",
+      "sha256": "2f71906ab862255f2dc2e864e1f90631315ec5cd19418c9d09349be33bb5c767",
+      "width": 35,
+      "height": 34,
+      "itemType": "卷轴／强化工具",
+      "description": "在防具追加攻击力提升属性。；仅限200等级以下(含)装备才可使用。；成功率100%；攻击力+7~+15；；+ 7 (4%)；+ 8 (6%)；+ 9 (31%)；+ 10 (30%)；+ 11 (14%)；+ 12 (7%)；+ 13 (5%)；+ 14 (2%)；+ 15 (1%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616224",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616224",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616224/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "命运防具魔力卷轴": {
+      "id": 2616225,
+      "name": "命运防具魔力卷轴",
+      "nativeName": "命運防具魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616225",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616225/icon",
+      "image": "game/item-guide-2616225.png",
+      "sha256": "195b25b46838bbb4a9fe724136d512cc8fd6ec33f0e78f46927d425b4fb92958",
+      "width": 35,
+      "height": 34,
+      "itemType": "卷轴／强化工具",
+      "description": "在防具追加魔力提升属性。；仅限200等级以下(含)装备才可使用。；成功率100%；魔力+7~+15；；+ 7 (4%)；+ 8 (6%)；+ 9 (31%)；+ 10 (30%)；+ 11 (14%)；+ 12 (7%)；+ 13 (5%)；+ 14 (2%)；+ 15 (1%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616225",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616225",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616225/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "救世防具攻击力卷轴": {
+      "id": 2616234,
+      "name": "救世防具攻击力卷轴",
+      "nativeName": "救世防具攻擊力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616234",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616234/icon",
+      "image": "game/item-guide-2616234.png",
+      "sha256": "40defaa845bc34d7a3a31b4053f44f5a201477903b44cfdb3f47789a7c810c08",
+      "width": 41,
+      "height": 37,
+      "itemType": "卷轴／强化工具",
+      "description": "在防具追加攻击力提升属性。；成功率 100%；攻击力 +10~+15；；+ 10 (35%)；+ 11 (30%)；+ 12 (15%)；+ 13 (8%)；+ 14 (7%)；+ 15 (5%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616234",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616234",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616234/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "救世防具魔力卷轴": {
+      "id": 2616235,
+      "name": "救世防具魔力卷轴",
+      "nativeName": "救世防具魔力卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2616235",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2616235/icon",
+      "image": "game/item-guide-2616235.png",
+      "sha256": "59f85d28b70e196a8f10fc8100fb409a43b3065e7f5b373384786e2cc528daba",
+      "width": 41,
+      "height": 37,
+      "itemType": "卷轴／强化工具",
+      "description": "在防具追加魔力提升属性。；成功率 100%；魔力 +10~+15；；+ 10 (35%)；+ 11 (30%)；+ 12 (15%)；+ 13 (8%)；+ 14 (7%)；+ 15 (5%) 取得说明：官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。",
+      "stats": [],
+      "restrictions": [
+        "官方七月画框发行已结束，该批命运／救世卷于2026-10-21到期，不能当作12月现行获取。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616235",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616235",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2616235/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "纯白的卷轴100%": {
+      "id": 2049025,
+      "name": "纯白的卷轴100%",
+      "nativeName": "純白的卷軸100%",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2049025",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2049025/icon",
+      "image": "game/item-guide-2049025.png",
+      "sha256": "105d6782277fa2c9d4c83dcc01ee5d032fbff7f5df9844de3dcd1592b72c5ce3",
+      "width": 30,
+      "height": 30,
+      "itemType": "卷轴／强化工具",
+      "description": "能够恢复卷轴套用失败所扣减的可升级次数，无法用于现金道具。成功率100%；恢复已扣除的可升级次数1 取得说明：本期S4官方商店确认同用途纯白／回真100%售卖；图片不证明发放的每个版本ID及交易期限相同。",
+      "stats": [],
+      "restrictions": [
+        "本期S4官方商店确认同用途纯白／回真100%售卖；图片不证明发放的每个版本ID及交易期限相同。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049025",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049025",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049025/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "回真卷轴100%": {
+      "id": 2049610,
+      "name": "回真卷轴100%",
+      "nativeName": "回真卷軸100%",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2049610",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2049610/icon",
+      "image": "game/item-guide-2049610.png",
+      "sha256": "32f7564646aeaef28ad2e6fe1cf2087f7d2a54e7837acdac209d25260306d1de",
+      "width": 30,
+      "height": 30,
+      "itemType": "卷轴／强化工具",
+      "description": "除了潜在能力外，将目标道具的所有属性初始化为标准能力值。只可对装备道具使用，若为成长型道具，可恢复为成长前的状态。附加属性的部分，不会进行初始化。；另外，无法对正在套用神奇剪刀状态与分享名字技术、封印之锁的道具使用。 取得说明：本期S4官方商店确认同用途纯白／回真100%售卖；图片不证明发放的每个版本ID及交易期限相同。",
+      "stats": [],
+      "restrictions": [
+        "本期S4官方商店确认同用途纯白／回真100%售卖；图片不证明发放的每个版本ID及交易期限相同。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049610",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049610",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049610/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "亚克回真卷轴100%": {
+      "id": 2049628,
+      "name": "亚克回真卷轴100%",
+      "nativeName": "亞克回真卷軸100%",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2049628",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2049628/icon",
+      "image": "game/item-guide-2049628.png",
+      "sha256": "f8348a226f1ec764121fedae9dd6d4ece9b722421120246c4d0ad3f8ca1d9d3c",
+      "width": 31,
+      "height": 29,
+      "itemType": "卷轴／强化工具",
+      "description": "除了潜在能力、星力强化及卓越强化之外，对象道具的所有属性会初始化至标准能力值。成长型道具则可能会回到成长前的状态。额外属性不会初始化，套用惊讶的装备强化卷轴的道具无法使用。；另外，无法对正在套用神奇剪刀状态与分享名字技术、封印之锁的道具使用。；成功率 100%；以道具的所有属性为标准进行初始化(潜在能力，星力强化，追加属性除外) 取得说明：2026-12-06台服玩家记录悬赏金硬币中级商店取得。",
+      "stats": [],
+      "restrictions": [
+        "2026-12-06台服玩家记录悬赏金硬币中级商店取得。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049628",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049628",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049628/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "完美回真卷轴100%": {
+      "id": 2049630,
+      "name": "完美回真卷轴100%",
+      "nativeName": "完美回真卷軸100%",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2049630",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2049630/icon",
+      "image": "game/item-guide-2049630.png",
+      "sha256": "c884f858921d30365c7d7f91ed41e93d95100634a3b21be4b9e65d901f0696b8",
+      "width": 30,
+      "height": 30,
+      "itemType": "卷轴／强化工具",
+      "description": "将潜在能力以外，对象道具的所有属性初始化成标准能力值。仅可使用于装备道具，成长型道具可恢复至成长前的状态。虽然也会初始化附加属性及剪刀限制次数，但无法使用剪刀的道具时，交换状态不会被初始化。；另外，无法对正在套用神奇剪刀状态与分享名字技术、封印之锁的道具使用。 取得说明：旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。",
+      "stats": [],
+      "restrictions": [
+        "旧家族资料；七月画框已结束，当前新发行未证实，不能默认可购买。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049630",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049630",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2049630/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "安全盾牌卷轴": {
+      "id": 5064100,
+      "name": "安全盾牌卷轴",
+      "nativeName": "安全盾牌卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/5064100",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/5064100/icon",
+      "image": "game/item-guide-5064100.png",
+      "sha256": "a8ba91e21b8158d474f2bd400dc51aa231654ea1d0cdb72313b408eed5689e73",
+      "width": 31,
+      "height": 29,
+      "itemType": "卷轴／强化工具",
+      "description": "使用于装备道具时，仅限1次，防止卷轴使用失败时，装备道具的可升级次数减少的安全盾牌卷轴。；但是，如果卷轴使用成功，安全盾牌保护效果也会消失。 取得说明：用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。",
+      "stats": [],
+      "restrictions": [
+        "用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064100",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064100",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064100/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "卷轴保护卡": {
+      "id": 5064300,
+      "name": "卷轴保护卡",
+      "nativeName": "卷軸保護卡",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/5064300",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/5064300/icon",
+      "image": "game/item-guide-5064300.png",
+      "sha256": "5bb9f2704b9966b11164648fb14892612d4fcbacfc68bb02206e15bc945eef55",
+      "width": 31,
+      "height": 29,
+      "itemType": "卷轴／强化工具",
+      "description": "使用于装备道具时，仅限1次，使用卷轴失败时可保留使用卷轴的卷轴保护卡。；但是，如果卷轴使用成功，卷轴保护效果也会消失。 取得说明：用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。",
+      "stats": [],
+      "restrictions": [
+        "用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064300",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064300",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064300/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "恢复卡": {
+      "id": 5064400,
+      "name": "恢复卡",
+      "nativeName": "恢復卡",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/5064400",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/5064400/icon",
+      "image": "game/item-guide-5064400.png",
+      "sha256": "2b2d98abf806d3dcb6ab0c57702906a681e0a1c6aa9bcbded0345a07fc53a24b",
+      "width": 29,
+      "height": 29,
+      "itemType": "卷轴／强化工具",
+      "description": "使用于装备道具时，仅限1次，成功使用卷轴时，可以选择将除了潜在能力以外的所有属性恢复到卷轴使用前状态的恢复卡。；但是，如果会扣除可升级次数的卷轴使用失败时，可升级次数会保留但恢复卡会消失。 取得说明：用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。",
+      "stats": [],
+      "restrictions": [
+        "用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064400",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064400",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/5064400/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8614",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "宠物专用安全盾牌卷轴": {
+      "id": 2532001,
+      "name": "宠物专用安全盾牌卷轴",
+      "nativeName": "寵物專用安全盾牌卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2532001",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2532001/icon",
+      "image": "game/item-guide-2532001.png",
+      "sha256": "688564a9351aa81218e17f1589daa478ee75055077fdfd83aab24afcb63d556c",
+      "width": 29,
+      "height": 28,
+      "itemType": "卷轴／强化工具",
+      "description": "使用于宠物装备道具时，仅限1次，防止卷轴使用失败时，装备道具的可升级次数减少的安全盾牌卷轴。；但是，如果卷轴使用成功，安全盾牌保护效果也会消失。 取得说明：用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。",
+      "stats": [],
+      "restrictions": [
+        "用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2532001",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2532001",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2532001/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "宠物专用恢复卷轴": {
+      "id": 2533001,
+      "name": "宠物专用恢复卷轴",
+      "nativeName": "寵物專用恢復卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2533001",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2533001/icon",
+      "image": "game/item-guide-2533001.png",
+      "sha256": "002ccd020d44f1fe3991bd467a9f55b7bdfeafb222f8baee7126b4b58c0e78c3",
+      "width": 29,
+      "height": 29,
+      "itemType": "卷轴／强化工具",
+      "description": "使用于宠物装备道具时，仅限1次，使用卷轴失败时可保留使用卷轴的卷轴保护卡。；但是，如果卷轴使用成功，卷轴保护效果也会消失。 取得说明：用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。",
+      "stats": [],
+      "restrictions": [
+        "用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2533001",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2533001",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2533001/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "宠物装备能力值转移卷轴": {
+      "id": 2537000,
+      "name": "宠物装备能力值转移卷轴",
+      "nativeName": "寵物裝備能力值轉移卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2537000",
+      "ruleSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2537000/icon",
+      "image": "game/item-guide-2537000.png",
+      "sha256": "622061c1433d3f166ed520fa9f6f74b8a3e89affe894363a0a823684ec40bb1f",
+      "width": 30,
+      "height": 31,
+      "itemType": "卷轴／强化工具",
+      "description": "可将想萃取的宠物装备能力值转移到想传授的宠物装备。包含萃取的宠物装备可升级次数在内，所有能力可转移至想传授的装备上。但萃取能力后的宠物装备将会消失。；宠物装备无法恢复卷轴次数。 取得说明：用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。",
+      "stats": [],
+      "restrictions": [
+        "用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2537000",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2537000",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2537000/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038940",
+          "scope": "2026-12-06-community-acquisition-record"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "宠物专用幸运日卷轴": {
+      "id": 2530003,
+      "name": "宠物专用幸运日卷轴",
+      "nativeName": "寵物專用幸運日卷軸",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2530003",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2530003/icon",
+      "image": "game/item-guide-2530003.png",
+      "sha256": "3d563afafcaabd48be4a6a60b87d6cf6b4d939fa50eb568823430a00dd187a47",
+      "width": 29,
+      "height": 29,
+      "itemType": "卷轴／强化工具",
+      "description": "下一个使用的卷轴成功机率提高10%。；附与潜在能力卷轴、强化卷轴不会套用效果。 只可使用在宠物装备的卷轴。；成功率100%；下次要使用的卷轴成功率上升 取得说明：用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。",
+      "stats": [],
+      "restrictions": [
+        "用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2530003",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2530003",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2530003/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "卡勒马暗黑轮回星火": {
+      "id": 2048766,
+      "name": "卡勒马暗黑轮回星火",
+      "nativeName": "卡勒馬暗黑輪迴星火",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2048766",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2048766/icon",
+      "image": "game/item-guide-2048766.png",
+      "sha256": "6b709bdd22edcce01fadb0e31ea28bd902c2108547e2dc2594456c1b51f0b31d",
+      "width": 30,
+      "height": 34,
+      "itemType": "公会城奖励／同名图像",
+      "description": "使用于无法交易状态的装备道具时，会按照机率重设该道具的追加属性。使用时道具附加属性重新设定后，可决定是否套用道具上所重新设定的附加属性。；可使用于装备 取得说明：公会城官方奖励表有此名称；该ID用于同名图像与旧用途辨认，不推定当前奖励期限／交易状态一致。",
+      "stats": [],
+      "restrictions": [
+        "公会城官方奖励表有此名称；该ID用于同名图像与旧用途辨认，不推定当前奖励期限／交易状态一致。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048766",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048766",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2048766/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "核心宝石": {
+      "id": 2435719,
+      "name": "核心宝石",
+      "nativeName": "核心寶石",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2435719",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2435719/icon",
+      "image": "game/item-guide-2435719.png",
+      "sha256": "7a72baafa9450f279947299e9009d2cb445c8379c0b0355e6f83e38719c930d9",
+      "width": 38,
+      "height": 38,
+      "itemType": "公会城奖励／同名图像",
+      "description": "点两下即可使用。可随机获得核心。 取得说明：公会城官方奖励表有此名称；该ID用于同名图像与旧用途辨认，不推定当前奖励期限／交易状态一致。",
+      "stats": [],
+      "restrictions": [
+        "公会城官方奖励表有此名称；该ID用于同名图像与旧用途辨认，不推定当前奖励期限／交易状态一致。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2435719",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2435719",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2435719/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "选择秘法符文交换券": {
+      "id": 2630437,
+      "name": "选择秘法符文交换券",
+      "nativeName": "選擇秘法符文交換券",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2630437",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2630437/icon",
+      "image": "game/item-guide-2630437.png",
+      "sha256": "0653b229acd4374b5c5ab94195d747e9a15601776a18efbfaa79dbc4c443b143",
+      "width": 34,
+      "height": 34,
+      "itemType": "公会城奖励／同名图像",
+      "description": "双击使用可选择获得完成最初配发任务的秘法符文。 取得说明：公会城官方奖励表有此名称；该ID用于同名图像与旧用途辨认，不推定当前奖励期限／交易状态一致。",
+      "stats": [],
+      "restrictions": [
+        "公会城官方奖励表有此名称；该ID用于同名图像与旧用途辨认，不推定当前奖励期限／交易状态一致。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2630437",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2630437",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2630437/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "选择真实符文交换券": {
+      "id": 2633616,
+      "name": "选择真实符文交换券",
+      "nativeName": "選擇真實符文交換券",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2633616",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2633616/icon",
+      "image": "game/item-guide-2633616.png",
+      "sha256": "15190ddde0df9cc144601cf24d300f0f78217d045d73873744d5c3170c28c457",
+      "width": 37,
+      "height": 38,
+      "itemType": "公会城奖励／同名图像",
+      "description": "双击使用就能选择获得完成首次发送任务的真实符文。 取得说明：公会城官方奖励表有此名称；该ID用于同名图像与旧用途辨认，不推定当前奖励期限／交易状态一致。",
+      "stats": [],
+      "restrictions": [
+        "公会城官方奖励表有此名称；该ID用于同名图像与旧用途辨认，不推定当前奖励期限／交易状态一致。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2633616",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2633616",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2633616/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "卡勒马恢复方块交换券": {
+      "id": 2636222,
+      "name": "卡勒马恢复方块交换券",
+      "nativeName": "卡勒馬恢復方塊交換券",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2636222",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2636222/icon",
+      "image": "game/item-guide-2636222.png",
+      "sha256": "6b616de77e49bbea6ad02761173cda5554e714ad9ee509155b0330f748cd206a",
+      "width": 32,
+      "height": 32,
+      "itemType": "公会城奖励／同名图像",
+      "description": "双击使用时，可以获得 卡勒马恢复方块(不可交换、7日)的交换券。 取得说明：公会城官方奖励表有此名称；该ID用于同名图像与旧用途辨认，不推定当前奖励期限／交易状态一致。",
+      "stats": [],
+      "restrictions": [
+        "公会城官方奖励表有此名称；该ID用于同名图像与旧用途辨认，不推定当前奖励期限／交易状态一致。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2636222",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2636222",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2636222/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "黑色传播者": {
+      "id": 2702007,
+      "name": "黑色传播者",
+      "nativeName": "黑色傳播者",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2702007",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2702007/icon",
+      "image": "game/item-guide-2702007.png",
+      "sha256": "29242dfbcf383f4b6101a920a5be25aba9ef1477636b41e19e4fbed1e79354cb",
+      "width": 38,
+      "height": 38,
+      "itemType": "公会城奖励／同名图像",
+      "description": "双击可重新设定角色能力，仅可使用于罕见等级以上的能力，等级与属性固定状态下仅重新设定数值，若仅保有无法重新设定的数值能力则无法使用。；；※ 但重新设定的数值可能变得更好、更坏或持平，可决定是否要套用重新设定的能力。 取得说明：公会城官方奖励表有此名称；该ID用于同名图像与旧用途辨认，不推定当前奖励期限／交易状态一致。",
+      "stats": [],
+      "restrictions": [
+        "公会城官方奖励表有此名称；该ID用于同名图像与旧用途辨认，不推定当前奖励期限／交易状态一致。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2702007",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2702007",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2702007/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "永恒弓箭手连帽衫": {
+      "id": 1042435,
+      "name": "永恒弓箭手连帽衫",
+      "nativeName": "永恆弓箭手連帽衫",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/1042435",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14409",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/1042435/icon",
+      "image": "game/item-guide-1042435.png",
+      "sha256": "83b038a08bedf8e8f678c2e4ad9e076ccc75e9633fb124e3fa3bc33db4c11765",
+      "width": 30,
+      "height": 28,
+      "itemType": "装备／上衣",
+      "description": "未强化基础值；详细星力、卷数、潜能、星火与创世套装对比见永恒上下装与灭龙专题。 取得说明：卷数按官方删除黄金铁锤后的自动加一规则修正；当前新获取路线不由此旧客户端条目证明。",
+      "stats": [
+        {
+          "label": "需求等级",
+          "value": 250
+        },
+        {
+          "label": "STR／DEX",
+          "value": 50
+        },
+        {
+          "label": "攻击力",
+          "value": 6
+        },
+        {
+          "label": "独立无视",
+          "value": "5%"
+        },
+        {
+          "label": "现行普通卷数",
+          "value": 8
+        }
+      ],
+      "restrictions": [
+        "卷数按官方删除黄金铁锤后的自动加一规则修正；当前新获取路线不由此旧客户端条目证明。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1042435",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1042435",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1042435/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14409",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "永恒弓箭手裤": {
+      "id": 1062287,
+      "name": "永恒弓箭手裤",
+      "nativeName": "永恆弓箭手褲",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/1062287",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14409",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/1062287/icon",
+      "image": "game/item-guide-1062287.png",
+      "sha256": "a325e51e040d81c2ac6b0de92fb22934c484270a895770b1fa5432b260868a3c",
+      "width": 30,
+      "height": 28,
+      "itemType": "装备／裤子",
+      "description": "未强化基础值；详细星力、卷数、潜能、星火与创世套装对比见永恒上下装与灭龙专题。 取得说明：卷数按官方删除黄金铁锤后的自动加一规则修正；当前新获取路线不由此旧客户端条目证明。",
+      "stats": [
+        {
+          "label": "需求等级",
+          "value": 250
+        },
+        {
+          "label": "STR／DEX",
+          "value": 50
+        },
+        {
+          "label": "攻击力",
+          "value": 6
+        },
+        {
+          "label": "独立无视",
+          "value": "5%"
+        },
+        {
+          "label": "现行普通卷数",
+          "value": 8
+        }
+      ],
+      "restrictions": [
+        "卷数按官方删除黄金铁锤后的自动加一规则修正；当前新获取路线不由此旧客户端条目证明。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1062287",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1062287",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1062287/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14409",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "灭龙骑士盔甲": {
+      "id": 1052723,
+      "name": "灭龙骑士盔甲",
+      "nativeName": "滅龍騎士盔甲",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/1052723",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14409",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/1052723/icon",
+      "image": "game/item-guide-1052723.png",
+      "sha256": "edd8b29da9dbd795cb3d2697a246234b6ac807b0de79e83c7aff512bfd87e013",
+      "width": 27,
+      "height": 32,
+      "itemType": "装备／连身装",
+      "description": "未强化基础值；详细星力、卷数、潜能、星火与创世套装对比见永恒上下装与灭龙专题。 取得说明：卷数按官方删除黄金铁锤后的自动加一规则修正；当前新获取路线不由此旧客户端条目证明。",
+      "stats": [
+        {
+          "label": "需求等级",
+          "value": 170
+        },
+        {
+          "label": "STR／DEX",
+          "value": 100
+        },
+        {
+          "label": "攻击力",
+          "value": 200
+        },
+        {
+          "label": "独立无视",
+          "value": "30%"
+        },
+        {
+          "label": "现行普通卷数",
+          "value": 11
+        },
+        {
+          "label": "INT／LUK",
+          "value": 100
+        },
+        {
+          "label": "魔力",
+          "value": 200
+        },
+        {
+          "label": "BOSS伤害",
+          "value": "30%"
+        }
+      ],
+      "restrictions": [
+        "卷数按官方删除黄金铁锤后的自动加一规则修正；当前新获取路线不由此旧客户端条目证明。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1052723",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1052723",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/1052723/icon",
+          "scope": "historical-exact-ID-icon"
+        },
+        "rules": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14409",
+          "scope": "field-specific-see-description"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "白金锤子": {
+      "id": 2472000,
+      "name": "白金锤子",
+      "nativeName": "白金鎚子",
+      "status": "verified-image",
+      "source": "https://maplestory.io/api/TWMS/256/item/2472000",
+      "imageUrl": "https://maplestory.io/api/TWMS/256/item/2472000/icon",
+      "image": "game/item-guide-2472000.png",
+      "sha256": "0babdd9db616386640ac021b19cc4756b17d9a1c9cc99718f2fa9766fb74a2c5",
+      "width": 32,
+      "height": 31,
+      "itemType": "卷轴／强化工具",
+      "description": "更加强力的白金锤子，使用在装备上时，追加强化次数可最多增加5次。； 失败时，不会消耗能强化的次数。；；成功率；0 -> 1 : 50%；1 -> 2 : 25%；2 -> 3 : 10%；3 -> 4 : 5%；4 -> 5 : 2% 取得说明：用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。",
+      "stats": [],
+      "restrictions": [
+        "用途按旧台服原文；年底新取得入口／价格并未完整复核，见卷轴与修复专题。"
+      ],
+      "descriptionKind": "historical-taiwan-client-with-current-rule-scope",
+      "detailStatus": "field-scoped-guide-review",
+      "detailNote": "旧台服TWMS256客户端说明及精确ID图标；不认证全部属性为V284，也不以数据库存在证明现在可新取得。",
+      "imageNote": "旧台服精确ID图标，不以图像认证当前物品发放ID。",
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2472000",
+          "scope": "historical-TWMS256"
+        },
+        "description": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2472000",
+          "scope": "historical-TWMS256"
+        },
+        "image": {
+          "url": "https://maplestory.io/api/TWMS/256/item/2472000/icon",
+          "scope": "historical-exact-ID-icon"
+        }
+      },
+      "currentReview": {
+        "checkedAt": "2026-12-07",
+        "status": "field-scoped-guide-review"
+      }
+    },
+    "灵魂艾尔达碎片": {
+      "name": "灵魂艾尔达碎片",
+      "nativeName": "靈魂艾爾達碎片",
+      "status": "verified-image",
+      "source": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+      "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+      "imageUrl": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060654427.png",
+      "image": "game/item-guild-soul-erda-fragment.png",
+      "sha256": "2751073c57177c4ff4e55b564f573c9609fb2f8b9ef88219bbc2c55c23741f19",
+      "width": 35,
+      "height": 37,
+      "itemType": "六转材料／公会城奖励",
+      "description": "六转HEXA培养相关材料。公会城全研究完成后，按能量1～5每周可得18～27／19～32／20～37／21～42／22～47个；不是零研究初始奖励。S4本期一般商店亦列此物品。",
+      "stats": [
+        {
+          "label": "公会城满研究每周",
+          "value": "能量1：18～27；能量5：22～47"
+        }
+      ],
+      "restrictions": [
+        "具体奖励版本期限、交易与账号移动按发放物品说明核对。"
+      ],
+      "descriptionKind": "official-field-summary",
+      "detailNote": "奖励数量来自官方9107的V275更新表；图片直接裁自2026-12 S4官方商店同名格，不推断奖励发放ID。",
+      "imageNote": "官方商店同名图标裁图，裁切范围23,413,58,450。",
+      "fieldSources": {
+        "name": {
+          "url": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060654427.png",
+          "scope": "2026-12-official-shop-image"
+        },
+        "description": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107",
+          "scope": "official-max-research-rewards"
+        },
+        "image": {
+          "url": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060654427.png",
+          "scope": "official-labeled-crop"
+        }
       }
     }
   }

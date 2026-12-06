@@ -4,6 +4,9 @@ const root=new URL('../',import.meta.url);
 const read=async p=>JSON.parse(await readFile(new URL(p,root),'utf8'));
 const bosses=await read('docs/assets/data/bosses.json'),levels=await read('docs/assets/data/levels.json'),visuals=await read('docs/assets/data/visuals.json');
 const pages={
+ 'character/guild-castle.md':['公会城任务／研究／奖励','12/7核对官方新旧覆盖关系、满研究奖励及玩家路线；33周／136周为规划，首次逐NPC及计时器尚缺实机'],
+ 'gear/eternal-vs-dragon.md':['永恒上下装与灭龙','12/7拆分套装、星力、卷潜火与无视，12组2026工作簿案例独立复算；旧客户端基础字段不冒充V284完整提取'],
+ 'gear/scrolls.md':['攻魔／宠装卷轴与修复','12/7核对S4当前商店图、苹果期限、黄金锤删除与各修复用途；历史卷家族与现行获取分开'],
  'index.md':['版本与入口','更新核查基准；不声称所有旧字段均为现版'],
  'character/links.md':['35组／52职业传授','改正菈菈、剑豪、阴阳师、墨玄、琳恩及条件效果；海盗／战士／皇家部分等级缺传授原文'],
  'character/legion.md':['52职业角色卡','V284制度按官方；数值用2026社区及实际API字段交叉核对，未完整认证全部等级'],
