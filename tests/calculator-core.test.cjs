@@ -84,7 +84,8 @@ test('reviewed game images match manifest hashes and current labels',()=>{
   const assets=path.resolve(__dirname,'../docs/assets'),visuals=require('../docs/assets/data/visuals.json');
   const levels=require('../docs/assets/data/levels.json'),bosses=require('../docs/assets/data/bosses.json');
   for(const m of levels.monsters)assert.ok(visuals.monsters[m.id]?.image,`Missing monster ${m.id}`);
-  for(const b of bosses.rows){assert.ok(visuals.bosses[b.boss]||Object.values(visuals.bosses).some(x=>x.aliases?.includes(b.boss)),`Missing boss mapping ${b.boss}`);for(const name of b.representativeDrops||[])assert.ok(visuals.items[name],`Missing item evidence ${name}`);}
+  for(const b of bosses.rows){assert.ok(visuals.bosses[b.boss]||Object.values(visuals.bosses).some(x=>x.aliases?.includes(b.boss)),`Missing boss mapping ${b.boss}`);for(const name of [...(b.representativeDrops||[]),...(b.additionalDrops||[]),...(b.publishedRewards||[])]){assert.ok(visuals.items[name]?.image,`Missing item image ${name}`);assert.ok(visuals.items[name]?.description,`Missing item description ${name}`);}}
+  for(const [name,r] of Object.entries(visuals.items)){for(const member of r.members||[]){assert.ok(visuals.items[member]?.image,`Missing ${name} member ${member}`);assert.ok(visuals.items[member]?.description,`Missing member description ${member}`);}}
   const seen=new Set();
   for(const record of [...Object.values(visuals.monsters),...Object.values(visuals.bosses),...Object.values(visuals.items)]){
     if(!record.image||seen.has(record.image))continue;seen.add(record.image);
@@ -92,7 +93,7 @@ test('reviewed game images match manifest hashes and current labels',()=>{
     const bytes=fs.readFileSync(path.join(assets,record.image));
     assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),record.sha256,record.image);
   }
-  assert.equal(seen.size,236);
+  assert.ok(seen.size>=236,'Existing image coverage must not regress');
 });
 
 test('real TMS applied blocks stop before breakdown sources and preserve unknowns',()=>{

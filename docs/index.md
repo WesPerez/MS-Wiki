@@ -12,7 +12,7 @@
 
 | 分类 | 查什么 |
 |---|---|
-| **角色养成** | [内潜配置](character/inner-ability.md) · [3 级 Link](character/link-level3.md) |
+| **角色养成** | [内潜配置](character/inner-ability.md) · [角色卡](character/legion.md) · [Link 效果](character/links.md) · [3 级 Link](character/link-level3.md) |
 | **装备强化** | [伤害与换装计算](gear/damage-calculator.md) · [星火选择](gear/flames-overview.md) · [星火数值](gear/flames-tables.md) |
 | **宠物系统** | [登记与共享](pets/luna-skills.md) · [P 宠图鉴](pets/generations.md) · [续命与剪刀](pets/lifewater-scissors.md) |
 | **练级刷图** | [经验与枫币](grinding/exp-meso.md) · [260+ 怪物](grinding/monsters-260-plus.md) · [285+ 地图](grinding/maps-285-plus.md) · [五宠实测](pets/grinding-videos.md) · [空打重置](character/afk-attack-reset.md) |

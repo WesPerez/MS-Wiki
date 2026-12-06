@@ -1,0 +1,44 @@
+// Searchable text mirrors the same reviewed records used by the icon detail cards.
+import {readFile,writeFile} from 'node:fs/promises';
+const root=new URL('../',import.meta.url);
+const {items}=JSON.parse(await readFile(new URL('docs/assets/data/visuals.json',root),'utf8'));
+const escape=s=>String(s).replace(/[<>]/g,c=>c==='<'?'&lt;':'&gt;');
+let page=`# 道具图鉴
+
+**台服资料整理 · 2026-12-06。** 收录已整理 BOSS 的装备、材料、消耗品与箱子。图标支持悬停、键盘聚焦和点击查看详细说明；点击后固定，可按 Esc 或点击外部关闭。
+
+装备数值是未强化基础值；不包含卷轴、星力、潜能、追加属性。每项说明标出旧台服客户端、海外译文或编辑说明；有图标不代表该物品现在仍由对应 BOSS 掉落。系列条目的图片是来源使用的代表部件，具体装备属性不同；系列详情的“查看系列装备”可打开成员图标列表。
+
+## 查询道具
+
+<div data-ms-tool="items"></div>
+
+## 经验券与名誉奖励
+
+**追加经验值50%券**：旧台服说明为 30 分钟经验获得量 +50%，与 MVP 天气、MVP 追加经验券等互斥。官方已将 BOSS 奖励的交换券改为直接取得经验券；这是经验加成，不是加持持续时间 +50%。
+
+**头目名誉勋章**：原来源写明的条目保留正式名称；另一个“名誉”简称栏没有注明种类，不能因为图标相同就认定为特殊名誉勋章或大型 BOSS 名誉勋章。
+
+[台服官方奖励改动](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655) · [BOSS 与难度查询](bosses.md)
+
+## 新版记忆方块
+
+记忆白银、黄金和青铜附加方块可在下方图标及文字条目查看用途与30天交易限制。图片来自台服玩家库存截图，保留原图数量与期限标记；图上数量不是单次掉落数量。旧可疑主潜方块没有证据可按数量一比一替换为新版白银方块。
+
+## 可搜索文字资料
+
+以下文字与图标详情使用同一份数据，便于全站搜索。
+
+`;
+for(const [name,r] of Object.entries(items)){
+  page+=`### ${escape(name)}\n\n`;
+  page+=`${escape(r.description)}\n\n`;
+  if(r.requirements?.length)page+=`需求：${r.requirements.map(escape).join('；')}。\n\n`;
+  if(r.stats?.length)page+=`基础／使用效果：${r.stats.map(s=>`${escape(s.label)} ${escape(s.value)}`).join('；')}。\n\n`;
+  if(r.restrictions?.length)page+=`限制：${r.restrictions.map(escape).join('；')}。\n\n`;
+  page+=`${escape(r.detailNote||r.imageNote||'来源尚待补充。')}\n\n`;
+  if(r.members?.length)page+=`系列成员：${r.members.map(escape).join("、")}。\n\n`;
+  if(r.source)page+=`[道具来源](${r.source})${r.ruleSource?` · [台服规则](${r.ruleSource})`:''}\n\n`;
+}
+await writeFile(new URL('docs/combat/items.md',root),page.trimEnd()+'\n');
+console.log(`Rendered ${Object.keys(items).length} searchable item records`);

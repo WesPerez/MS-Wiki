@@ -28,7 +28,7 @@
         "残暴炎魔头盔",
         "残暴炎魔的树枝"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -41,7 +41,22 @@
       ],
       "aliases": [
         "容易"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "特殊药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "残暴炎魔",
@@ -69,7 +84,7 @@
         "残暴炎魔头盔",
         "残暴炎魔的树枝"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -79,7 +94,23 @@
       ],
       "caveats": [
         "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火110级",
+        "特殊药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "残暴炎魔",
@@ -112,7 +143,7 @@
         "炎魔之手",
         "炎魔之手桌子"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 6354000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -127,7 +158,23 @@
       "caveats": [
         "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。",
         "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火110级",
+        "超级药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 12
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "希拉",
@@ -151,13 +198,13 @@
       "representativeDrops": [
         "附魔系列武器",
         "附魔系列帽子",
-        "附魔系列套装",
+        "附魔系列套服",
         "附魔系列鞋子",
         "附魔系列手套",
         "永生之石",
         "暗黑之魂"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -178,6 +225,22 @@
           "https://maplestory.io/api/TWMS/256/item/1072952"
         ],
         "scope": "同ID确认附魔长剑、帽子、套装、手套与鞋子名称；系列为装备组概括，不是单件物品全名。"
+      },
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火120级",
+        "特殊药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
       }
     },
     {
@@ -203,14 +266,14 @@
         "地狱火耳环",
         "附魔系列武器",
         "附魔系列帽子",
-        "附魔系列套装",
+        "附魔系列套服",
         "附魔系列鞋子",
         "附魔系列手套",
         "永生之石",
         "希拉方尖碑造型立灯",
         "暗黑之魂"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 1336000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -218,7 +281,9 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": [],
+      "caveats": [
+        "V284改为每日王，移除神秘气息奖励。"
+      ],
       "dropNameEvidence": {
         "status": "historical-TMS-client",
         "version": "TWMS256",
@@ -231,6 +296,22 @@
           "https://maplestory.io/api/TWMS/256/item/1072952"
         ],
         "scope": "同ID确认附魔长剑、帽子、套装、手套与鞋子名称；系列为装备组概括，不是单件物品全名。"
+      },
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火130级",
+        "超级药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 9
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
       }
     },
     {
@@ -256,7 +337,7 @@
         "卡翁零件(2~8个)",
         "卡翁吸尘器"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -264,7 +345,21 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": []
+      "caveats": [],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火110级",
+        "特殊药水",
+        "头目名誉勋章"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 2
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "拉图斯",
@@ -293,7 +388,7 @@
       "period": "简单/普通 每日1次",
       "timeLimitMinutes": null,
       "representativeDrops": [],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -306,7 +401,21 @@
       ],
       "aliases": [
         "容易"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火110级",
+        "特殊药水",
+        "头目名誉勋章"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "拉图斯",
@@ -337,7 +446,7 @@
       "representativeDrops": [
         "拉图斯的时间椅子"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -345,7 +454,21 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": []
+      "caveats": [],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火110级",
+        "超级药水",
+        "头目名誉勋章"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 3
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "拉图斯",
@@ -378,7 +501,7 @@
         "拉图斯标志",
         "拉图斯壁钟"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 12053000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -388,11 +511,28 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "台服V284公告写「简单」拉图斯，KMS对应公告写「混沌」，存在源文冲突；不自动推算混沌现行HP。"
-      ]
+        "台服V284公告写「简单」拉图斯，KMS对应公告写「混沌」，存在源文冲突；不自动推算混沌现行HP。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火110级",
+        "超级药水",
+        "头目名誉勋章"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 2,
+          "addcubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "比艾乐",
@@ -417,7 +557,7 @@
         "开心的比艾乐",
         "比艾乐帽"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -425,7 +565,25 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": []
+      "caveats": [],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火110级",
+        "特殊药水",
+        "头目名誉勋章",
+        "名誉勋章(10)",
+        "一格多拉世轮石头",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "比艾乐",
@@ -453,7 +611,7 @@
         "混沌比艾乐帽",
         "比艾乐伞架"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 6582000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -463,9 +621,31 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
-      "caveats": []
+      "caveats": [
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "头目名誉勋章",
+        "一格多拉世轮石头",
+        "混炎一格多拉世轮石头",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 13,
+          "addcubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "血腥皇后",
@@ -490,7 +670,7 @@
         "怕怕皇后",
         "皇后的皇冠"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -498,7 +678,25 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": []
+      "caveats": [],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火110级",
+        "特殊药水",
+        "头目名誉勋章",
+        "名誉勋章(10)",
+        "一格多拉世轮石头",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "血腥皇后",
@@ -526,7 +724,7 @@
         "混沌皇后的皇冠",
         "血腥皇后梳妆台"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 6914000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -536,9 +734,31 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
-      "caveats": []
+      "caveats": [
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "头目名誉勋章",
+        "一格多拉世轮石头",
+        "混炎一格多拉世轮石头",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 13,
+          "addcubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "斑斑",
@@ -563,7 +783,7 @@
         "与斑斑一起",
         "斑斑头盔"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -571,7 +791,25 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": []
+      "caveats": [],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火110级",
+        "特殊药水",
+        "头目名誉勋章",
+        "名誉勋章(10)",
+        "一格多拉世轮石头",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "斑斑",
@@ -599,7 +837,7 @@
         "混沌斑斑头盔",
         "斑斑的发条钟"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 6924000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -609,9 +847,31 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
-      "caveats": []
+      "caveats": [
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "头目名誉勋章",
+        "一格多拉世轮石头",
+        "混炎一格多拉世轮石头",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 13,
+          "addcubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "贝伦",
@@ -636,7 +896,7 @@
         "奇岩矿石之椅",
         "贝伦的头盔"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -644,7 +904,25 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": []
+      "caveats": [],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火110级",
+        "特殊药水",
+        "头目名誉勋章",
+        "名誉勋章(10)",
+        "一格多拉世轮石头",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "贝伦",
@@ -672,7 +950,7 @@
         "混沌贝伦的头盔",
         "贝伦熔岩浴缸"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 8163000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -682,9 +960,31 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
-      "caveats": []
+      "caveats": [
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "头目名誉勋章",
+        "一格多拉世轮石头",
+        "混炎一格多拉世轮石头",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 15,
+          "addcubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "闇黑龙王",
@@ -723,7 +1023,7 @@
         "戴雅希杜斯耳环",
         "银花戒指"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -736,7 +1036,23 @@
       ],
       "aliases": [
         "容易"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火120级",
+        "特殊药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "闇黑龙王",
@@ -776,7 +1092,7 @@
         "闇黑龙王项链",
         "银花戒指"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -786,7 +1102,23 @@
       ],
       "caveats": [
         "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火120级",
+        "特殊药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 2
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "闇黑龙王",
@@ -827,7 +1159,7 @@
         "银花戒指",
         "闇黑龙王喷泉"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -837,7 +1169,23 @@
       ],
       "caveats": [
         "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火120级",
+        "超级药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 2
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "粉豆",
@@ -863,7 +1211,7 @@
         "粉红圣杯",
         "黑豆标记"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -877,7 +1225,23 @@
       "aliases": [
         "皮卡啾",
         "Pink Bean"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火120级",
+        "超级药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 2
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "粉豆",
@@ -908,7 +1272,7 @@
         "黑啾套装",
         "皮卡啾沙发"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 1526000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -917,12 +1281,29 @@
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
       "caveats": [
-        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
+        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。",
+        "V284改为每日王，移除神秘气息奖励。黑豆标记、金花草腰带、粉红圣杯掉率降低。"
       ],
       "aliases": [
         "皮卡啾",
         "Pink Bean"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火130级",
+        "超级药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 9
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "西格诺斯",
@@ -949,7 +1330,7 @@
         "女皇系列肩膀",
         "西格诺斯娃娃置物架"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 1742000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -958,8 +1339,25 @@
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
       "caveats": [
-        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。"
-      ]
+        "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。",
+        "V284改为每日王，移除神秘气息奖励。普通西格诺斯也移除魂之碎片。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火140级",
+        "超级药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 11
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "守护天使绿水灵",
@@ -983,7 +1381,7 @@
       "representativeDrops": [
         "守护者天使戒指"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 25800000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -993,11 +1391,32 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "绿玉的BOSS戒指箱子"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 3
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "守护天使绿水灵",
@@ -1022,7 +1441,7 @@
         "守护者天使戒指",
         "守护天使绿水灵喷泉"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 88550000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1032,11 +1451,41 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "黑玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：70。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 9,
+          "hexa": 70
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "凡雷恩",
@@ -1058,7 +1507,7 @@
       "period": "全模式 每日1次",
       "timeLimitMinutes": null,
       "representativeDrops": [],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -1069,7 +1518,24 @@
       "caveats": [],
       "aliases": [
         "容易"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火120级",
+        "超级药水",
+        "头目名誉勋章",
+        "狮子王的皇家奖牌",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 2
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "凡雷恩",
@@ -1091,7 +1557,7 @@
       "period": "全模式 每日1次",
       "timeLimitMinutes": null,
       "representativeDrops": [],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -1099,7 +1565,24 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": []
+      "caveats": [],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火120级",
+        "超级药水",
+        "头目名誉勋章",
+        "狮子王的皇家奖牌",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 3
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "凡雷恩",
@@ -1132,7 +1615,7 @@
         "伊菲亚的项链",
         "冻结的狮子雕像"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -1140,7 +1623,23 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": []
+      "caveats": [],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火130级",
+        "超级药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 3
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "阿卡伊农",
@@ -1164,7 +1663,7 @@
       "representativeDrops": [
         "梅克奈特坠饰"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -1175,7 +1674,23 @@
       "caveats": [],
       "aliases": [
         "容易"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火130级",
+        "特殊药水",
+        "头目名誉勋章",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 2
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "阿卡伊农",
@@ -1200,7 +1715,7 @@
         "支配者坠饰",
         "梅克奈特坠饰"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -1208,7 +1723,24 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": []
+      "caveats": [],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火130级",
+        "超级药水",
+        "头目名誉勋章",
+        "太初的水滴石",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 3
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "梅格耐斯",
@@ -1238,7 +1770,7 @@
         "超新星系列披风",
         "赫力席母精锐系列腰带"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -1249,7 +1781,24 @@
       "caveats": [],
       "aliases": [
         "容易"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火110级",
+        "特殊药水",
+        "头目名誉勋章",
+        "影子商团金币",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "梅格耐斯",
@@ -1279,7 +1828,7 @@
         "超新星系列披风",
         "赫力席母精锐系列腰带"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -1287,7 +1836,24 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": []
+      "caveats": [],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火110级",
+        "超级药水",
+        "头目名誉勋章",
+        "影子商团金币",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 3
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "梅格耐斯",
@@ -1320,7 +1886,7 @@
         "赫力席母精锐系列腰带",
         "梅格耐斯尖角椅子"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 7937000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1330,11 +1896,32 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "头目名誉勋章",
+        "梅格耐斯金币",
+        "影子商团金币",
+        "祈祷精髓(枫币减免)",
+        "祈祷精髓(固定潜能)"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 14,
+          "addcubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "史乌",
@@ -1372,7 +1959,7 @@
       "representativeDrops": [
         "特殊能量硬币(S级)"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 16324000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1383,12 +1970,33 @@
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
-        "https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/"
+        "https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
         "2024台服快照早于史乌重制；历史基准改采用KMS正式服1.2.390，仍需核对后续台服调整。",
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "绿玉的BOSS戒指箱子"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 3
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "史乌",
@@ -1432,7 +2040,7 @@
         "特殊能量硬币(S级)",
         "杀人鲸兔子娃娃抱枕"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 64330000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1443,12 +2051,37 @@
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
-        "https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/"
+        "https://orangemushroom.net/2024/04/18/kms-ver-1-2-390-maplestory-21st-anniversary-victoria-cup/",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
         "2024台服快照早于史乌重制；历史基准改采用KMS正式服1.2.390，仍需核对后续台服调整。",
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "红玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：50。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 8,
+          "hexa": 50
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "戴米安",
@@ -1480,7 +2113,7 @@
         "毁灭力量盾牌",
         "扭曲烙印的灵魂石"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 17306000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1490,11 +2123,32 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "绿玉的BOSS戒指箱子"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 3
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "戴米安",
@@ -1531,7 +2185,7 @@
         "扭曲烙印的灵魂石",
         "戴米安的剑"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 59990000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1541,11 +2195,36 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "红玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：50。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 7,
+          "hexa": 50
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "威尔",
@@ -1581,7 +2260,7 @@
       "period": "全模式 每周1次",
       "timeLimitMinutes": 20,
       "representativeDrops": [],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 34440000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1591,15 +2270,36 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
         "第一阶段计两个空间合计；机制锁血、测试和回复会改变实际输出要求。",
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
       ],
       "aliases": [
         "容易"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "绿玉的BOSS戒指箱子"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 4
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "威尔",
@@ -1638,7 +2338,7 @@
         "暮光印记",
         "克伯威水滴石"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 44520000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1648,12 +2348,33 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
         "第一阶段计两个空间合计；机制锁血、测试和回复会改变实际输出要求。",
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "绿玉的BOSS戒指箱子"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 5
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "威尔",
@@ -1697,7 +2418,7 @@
         "克伯威水滴石",
         "威尔的蜘蛛网状吊椅"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 89180000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1707,12 +2428,38 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
         "第一阶段计两个空间合计；机制锁血、测试和回复会改变实际输出要求。",
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "红玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：50。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 9,
+          "hexa": 50
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "露希妲",
@@ -1741,7 +2488,7 @@
       "period": "全模式 每周1次",
       "timeLimitMinutes": 20,
       "representativeDrops": [],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 32280000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1751,14 +2498,35 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
       ],
       "aliases": [
         "容易"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "绿玉的BOSS戒指箱子"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 4
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "露希妲",
@@ -1790,7 +2558,7 @@
         "暮光印记",
         "蝴蝶翅膀水滴石"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 38580000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1800,11 +2568,32 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "绿玉的BOSS戒指箱子"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 4
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "露希妲",
@@ -1848,7 +2637,7 @@
         "蝴蝶翅膀水滴石",
         "露希妲床铺"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 71680000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1858,11 +2647,37 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "红玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：50。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 9,
+          "hexa": 50
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "戴斯克",
@@ -1887,7 +2702,7 @@
         "星耀耳环",
         "心愿的火焰"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 47700000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1897,11 +2712,32 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "绿玉的BOSS戒指箱子"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 6
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "戴斯克",
@@ -1930,7 +2766,7 @@
         "神秘冥界幽灵防具箱",
         "戴斯克黑暗懒骨头"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 77840000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1940,11 +2776,41 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "黑玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：100。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 10,
+          "hexa": 100
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "真希拉",
@@ -1970,7 +2836,7 @@
         "神秘冥界幽灵武器箱",
         "神秘冥界幽灵防具箱"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 87080000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -1980,11 +2846,37 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "红玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：70。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 9,
+          "hexa": 70
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "真希拉",
@@ -2013,7 +2905,7 @@
         "神秘冥界幽灵防具箱",
         "灵魂燃烧的蜡烛"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 101640000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -2023,11 +2915,41 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "黑玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：100。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 10,
+          "hexa": 100
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "顿凯尔",
@@ -2052,7 +2974,7 @@
         "星耀耳环",
         "心愿的火焰"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 50820000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -2062,11 +2984,32 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "绿玉的BOSS戒指箱子"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 6
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "顿凯尔",
@@ -2095,7 +3038,7 @@
         "神秘冥界幽灵防具箱",
         "顿凯尔的头盔装饰"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 93388000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -2105,11 +3048,41 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "黑玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：120。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 10,
+          "hexa": 120
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "黑魔法师",
@@ -2158,7 +3131,7 @@
         "神秘冥界幽灵防具箱",
         "黑魔法师的镜子"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 600000000,
       "crystalEffectiveFrom": "2027-01-01",
       "s4": {
@@ -2168,11 +3141,41 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "白玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：300。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 30,
+          "hexa": 300
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "黑魔法师",
@@ -2221,21 +3224,51 @@
         "神秘冥界幽灵防具箱",
         "黑魔法师的镜子"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 2400000000,
       "crystalEffectiveFrom": "2027-01-01",
       "s4": null,
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
       ],
       "aliases": [
         "极限",
         "Extreme"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "白玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：600。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": "?",
+          "hexa": 600
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "受选的赛莲",
@@ -2266,7 +3299,7 @@
       "representativeDrops": [
         "破晓坠饰"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 127330000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -2276,11 +3309,41 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "旧台服JSON二阶155.5兆与其他常见157.5兆记录冲突，当前HP留空待复核。"
-      ]
+        "旧台服JSON二阶155.5兆与其他常见157.5兆记录冲突，当前HP留空待复核。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "黑玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：150。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 10,
+          "hexa": 150
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "受选的赛莲",
@@ -2314,7 +3377,7 @@
         "米特拉的核心宝石",
         "圣剑壁挂装饰"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 249872000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -2324,11 +3387,41 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "白玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：220。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 11,
+          "hexa": 220
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "受选的赛莲",
@@ -2363,21 +3456,51 @@
         "重力模组",
         "圣剑壁挂装饰"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 818346000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
       ],
       "aliases": [
         "极限",
         "Extreme"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "白玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：560。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": "?",
+          "hexa": 560
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "监视者卡洛斯",
@@ -2408,7 +3531,7 @@
       "representativeDrops": [
         "遗留的卡洛斯意志碎片"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 225055000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -2418,14 +3541,44 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
       ],
       "aliases": [
         "容易"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "白玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：200。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 11,
+          "hexa": 200
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "监视者卡洛斯",
@@ -2458,7 +3611,7 @@
         "尼基机器人",
         "卡洛斯吊扇"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 284280000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -2468,11 +3621,41 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "白玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：250。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 11,
+          "hexa": 250
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "监视者卡洛斯",
@@ -2505,17 +3688,47 @@
         "尼基机器人",
         "卡洛斯吊扇"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 550732000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "白玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：400。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": "?",
+          "hexa": 400
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "监视者卡洛斯",
@@ -2549,21 +3762,51 @@
         "毁灭的凭证",
         "卡洛斯吊扇"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 1583488000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
       ],
       "aliases": [
         "极限",
         "Extreme"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "白玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：700。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": "?",
+          "hexa": 700
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "咖凌",
@@ -2636,7 +3879,7 @@
       "representativeDrops": [
         "交织的凶兽之环碎片"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 258300000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -2646,14 +3889,44 @@
       },
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。"
+        "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
       ],
       "aliases": [
         "容易"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "白玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：300。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 11,
+          "hexa": 300
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "咖凌",
@@ -2727,17 +4000,47 @@
         "交织的凶兽之环",
         "咖凌机器人"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 405104000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。"
-      ]
+        "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "白玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：300。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": 11,
+          "hexa": 300
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "咖凌",
@@ -2811,17 +4114,47 @@
         "交织的凶兽之环x2",
         "咖凌机器人"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 807632000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。"
-      ]
+        "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "白玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：500。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": "?",
+          "hexa": 500
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "咖凌",
@@ -2896,21 +4229,52 @@
         "咖凌机器人",
         "忠贞的头盔"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 2020620000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
       "sources": [
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655"
       ],
       "caveats": [
-        "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。"
+        "包含三只凶兽和多个阶段；部分血条存在转阶段/共享机制，单纯加总仅为来源条目总和。",
+        "历史台服表将忠贞的头盔列在本难度；其海外说明描述顿凯尔力量及指挥官力量耳环强化，当前台服掉落归属需再核实。",
+        "2024旧表列可疑的附加方块；官方后续已改为记忆青铜附加方块，当前数量待核实，不能沿用旧数量。"
       ],
       "aliases": [
         "极限",
         "Extreme"
-      ]
+      ],
+      "additionalDrops": [
+        "咒文的痕迹",
+        "轮回星火150级",
+        "超级药水",
+        "太初的水滴石",
+        "名誉奖励（原表简称，种类待核实）",
+        "小型经验累积秘药",
+        "追加经验值50%券",
+        "闪闪发亮的蓝色星星药水",
+        "闪闪发亮的红色星星药水",
+        "优质武器卷轴",
+        "优质饰品卷轴",
+        "优质宠物装备卷轴",
+        "饰品卷轴",
+        "惊讶的混沌卷轴",
+        "匠人的气息",
+        "白玉的BOSS戒指箱子",
+        "艾尔达气息"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。 艾尔达气息旧表数量：800。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "addcubeNum": "?",
+          "hexa": 800
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "森兰丸",
@@ -2935,7 +4299,7 @@
         "凝聚力量的结晶石",
         "水中信纸眼饰"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -2943,7 +4307,20 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": []
+      "caveats": [],
+      "additionalDrops": [
+        "轮回星火110级",
+        "特殊药水",
+        "头目名誉勋章"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "森兰丸",
@@ -2974,7 +4351,7 @@
         "战国系列腰带",
         "战国系列肩膀"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -2982,7 +4359,20 @@
         "https://github.com/Adam294577/testmapleBossInfo/blob/bossInfoDev/2024boss資訊/api/bossDifficulty.json",
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389"
       ],
-      "caveats": []
+      "caveats": [],
+      "additionalDrops": [
+        "轮回星火130级",
+        "超级药水",
+        "头目名誉勋章"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 3
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "浓姬",
@@ -3009,7 +4399,7 @@
         "妖蝶姬之座椅",
         "浓姬伤害字型"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": 11100000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -3019,8 +4409,23 @@
       ],
       "caveats": [
         "血量口径为来源列出的本体/主阶段，可能不含手臂、石像或前置召唤物；不可当全战斗总HP。",
-        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。"
-      ]
+        "现版HP为历史基准×官方近似保留率的研究估算，非现版客户端精确解档；不应以精确数字展示。",
+        "原表写140级或150级星火，具体等级分配未核实。"
+      ],
+      "additionalDrops": [
+        "超级药水",
+        "头目名誉勋章",
+        "轮回星火140级",
+        "轮回星火150级"
+      ],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。",
+      "historicalRewardCounts": {
+        "sourceYear": 2024,
+        "values": {
+          "cubeNum": 1
+        },
+        "scope": "原玩家表历史数量。方块已改版，不作为现行数量或直接替换比例。"
+      }
     },
     {
       "boss": "培罗德",
@@ -3062,7 +4467,7 @@
         "初级培罗德耳环",
         "培罗德初级硬币(10~20个)"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -3095,7 +4500,9 @@
           "kind": "historical-TMS-client",
           "scope": "旧台服同ID名称「培罗德的头」（简体转写），只核名称与图像。"
         }
-      ]
+      ],
+      "additionalDrops": [],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。"
     },
     {
       "boss": "培罗德",
@@ -3141,7 +4548,7 @@
         "初级培罗德耳环",
         "培罗德初级硬币(10~20个)"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -3174,7 +4581,9 @@
           "kind": "historical-TMS-client",
           "scope": "旧台服同ID名称「培罗德的头」（简体转写），只核名称与图像。"
         }
-      ]
+      ],
+      "additionalDrops": [],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。"
     },
     {
       "boss": "培罗德",
@@ -3218,7 +4627,7 @@
         "初级培罗德耳环",
         "培罗德硬币(15~20个)"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -3251,7 +4660,9 @@
           "kind": "historical-TMS-client",
           "scope": "旧台服同ID名称「培罗德的头」（简体转写），只核名称与图像。"
         }
-      ]
+      ],
+      "additionalDrops": [],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。"
     },
     {
       "boss": "培罗德",
@@ -3300,7 +4711,7 @@
         "培罗德长木椅",
         "培罗德堕落钥匙"
       ],
-      "dropScope": "代表掉落，不包含全部消耗品/灵魂/箱子；个人/队伍归属未核验，不保证必掉。",
+      "dropScope": "装备、专属材料及家具来源见下；补充奖励已另列。完整现行掉落率、个人／队伍归属未公开，不能保证必掉。",
       "crystalMeso": null,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -3333,7 +4744,9 @@
           "kind": "historical-TMS-client",
           "scope": "旧台服同ID名称「培罗德的头」（简体转写），只核名称与图像。"
         }
-      ]
+      ],
+      "additionalDrops": [],
+      "additionalDropScope": "2024 台服玩家表补充：消耗品／材料／箱子；已排除官方明确取消的强力、永远、暗黑星火。其余逐难度现行掉落仍待复核，不保证必掉。"
     },
     {
       "boss": "史乌",
@@ -3609,7 +5022,7 @@
       "period": "每周1次",
       "timeLimitMinutes": 20,
       "representativeDrops": [
-        "古代力量碎片（译名待核验）"
+        "世代传承的远古决心碎片"
       ],
       "dropScope": "海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。",
       "crystalMeso": 240065000,
@@ -3661,7 +5074,7 @@
       "period": "每周1次",
       "timeLimitMinutes": 20,
       "representativeDrops": [
-        "古代力量碎片（译名待核验）"
+        "世代传承的远古决心（完整材料；译名待核实）"
       ],
       "dropScope": "海外更新文章代表掉落，台服现行个人/共享归属需游戏内复核。",
       "crystalMeso": 305000000,
@@ -3784,9 +5197,7 @@
       "hpStatus": "official-entry-hp-pending",
       "phaseReference": [],
       "period": "当前重置条件待核实",
-      "representativeDrops": [
-        "当前难度奖励待核实"
-      ],
+      "representativeDrops": [],
       "crystalMeso": 150000000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": {
@@ -3798,11 +5209,23 @@
       },
       "sources": [
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+        "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1033748",
+        "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037844",
+        "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038113"
       ],
       "caveats": [
-        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
-      ]
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。",
+        "玛丽西亚灵魂宝珠已于V281移除掉落；不列入当前奖励。"
+      ],
+      "publishedRewards": [
+        "神圣月亮精华",
+        "月之泪",
+        "闪耀的龙鳞片",
+        "追加经验值50%券"
+      ],
+      "publishedRewardScope": "首发公告战利品与2026维护公告记录；50%经验券的逐难度归属未注明，其余现行分配待核实。",
+      "dropScope": "首发公告战利品与2026维护公告记录；50%经验券的逐难度归属未注明，其余现行分配待核实。"
     },
     {
       "boss": "贝萝娜",
@@ -3812,10 +5235,7 @@
       "hpStatus": "official-entry-hp-pending",
       "phaseReference": [],
       "period": "已预告：2026-12-31起",
-      "representativeDrops": [
-        "被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）",
-        "饥饿的血色冤魂（具体难度分配待核实）"
-      ],
+      "representativeDrops": [],
       "crystalMeso": 268500000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -3831,7 +5251,13 @@
         "容易"
       ],
       "availability": "announced",
-      "availabilityStatus": "官方预告2026-12-31起开放；核验日尚未开放。"
+      "availabilityStatus": "官方预告2026-12-31起开放；核验日尚未开放。",
+      "dropScope": "官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。",
+      "publishedRewards": [
+        "被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）",
+        "饥饿的血色冤魂（具体难度分配待核实）"
+      ],
+      "publishedRewardScope": "官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。"
     },
     {
       "boss": "灿烂的凶星",
@@ -3841,9 +5267,7 @@
       "hpStatus": "official-entry-hp-pending",
       "phaseReference": [],
       "period": "当前重置条件待核实",
-      "representativeDrops": [
-        "当前难度奖励待核实"
-      ],
+      "representativeDrops": [],
       "crystalMeso": 397959000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -3863,10 +5287,7 @@
       "hpStatus": "official-entry-hp-pending",
       "phaseReference": [],
       "period": "已预告：2026-12-31起",
-      "representativeDrops": [
-        "被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）",
-        "饥饿的血色冤魂（具体难度分配待核实）"
-      ],
+      "representativeDrops": [],
       "crystalMeso": 500000000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -3879,7 +5300,13 @@
         "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
       ],
       "availability": "announced",
-      "availabilityStatus": "官方预告2026-12-31起开放；核验日尚未开放。"
+      "availabilityStatus": "官方预告2026-12-31起开放；核验日尚未开放。",
+      "dropScope": "官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。",
+      "publishedRewards": [
+        "被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）",
+        "饥饿的血色冤魂（具体难度分配待核实）"
+      ],
+      "publishedRewardScope": "官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。"
     },
     {
       "boss": "尤比太",
@@ -3889,9 +5316,7 @@
       "hpStatus": "official-entry-hp-pending",
       "phaseReference": [],
       "period": "当前重置条件待核实",
-      "representativeDrops": [
-        "当前难度奖励待核实"
-      ],
+      "representativeDrops": [],
       "crystalMeso": 789600000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -3911,9 +5336,7 @@
       "hpStatus": "official-entry-hp-pending",
       "phaseReference": [],
       "period": "当前重置条件待核实",
-      "representativeDrops": [
-        "当前难度奖励待核实"
-      ],
+      "representativeDrops": [],
       "crystalMeso": 981012000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -3933,10 +5356,7 @@
       "hpStatus": "official-entry-hp-pending",
       "phaseReference": [],
       "period": "已预告：2026-12-31起",
-      "representativeDrops": [
-        "被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）",
-        "饥饿的血色冤魂（具体难度分配待核实）"
-      ],
+      "representativeDrops": [],
       "crystalMeso": 1055000000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -3949,7 +5369,13 @@
         "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
       ],
       "availability": "announced",
-      "availabilityStatus": "官方预告2026-12-31起开放；核验日尚未开放。"
+      "availabilityStatus": "官方预告2026-12-31起开放；核验日尚未开放。",
+      "dropScope": "官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。",
+      "publishedRewards": [
+        "被诅咒的冤魂的残骸（10个换永恒鞋/手套/披风）",
+        "饥饿的血色冤魂（具体难度分配待核实）"
+      ],
+      "publishedRewardScope": "官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。"
     },
     {
       "boss": "尤比太",
@@ -3959,9 +5385,7 @@
       "hpStatus": "official-entry-hp-pending",
       "phaseReference": [],
       "period": "当前重置条件待核实",
-      "representativeDrops": [
-        "当前难度奖励待核实"
-      ],
+      "representativeDrops": [],
       "crystalMeso": 1941520000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
@@ -3981,23 +5405,35 @@
       "hpStatus": "official-entry-hp-pending",
       "phaseReference": [],
       "period": "当前重置条件待核实",
-      "representativeDrops": [
-        "当前难度奖励待核实"
-      ],
+      "representativeDrops": [],
       "crystalMeso": 2175000000,
       "crystalEffectiveFrom": "2026-12-03",
       "s4": null,
       "sources": [
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
-        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
+        "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+        "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1033748",
+        "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037844",
+        "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1038113"
       ],
       "caveats": [
-        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。",
+        "玛丽西亚灵魂宝珠已于V281移除掉落；不列入当前奖励。"
       ],
       "aliases": [
         "极限",
         "Extreme"
-      ]
+      ],
+      "publishedRewards": [
+        "神圣月亮精华",
+        "月之泪",
+        "闪耀的龙鳞片",
+        "追加经验值50%券",
+        "月亮的意志",
+        "恶意永恒防具箱"
+      ],
+      "publishedRewardScope": "首发公告战利品与2026维护公告记录；50%经验券的逐难度归属未注明，其余现行分配待核实。",
+      "dropScope": "首发公告战利品与2026维护公告记录；50%经验券的逐难度归属未注明，其余现行分配待核实。"
     },
     {
       "boss": "凯伊",
@@ -4007,9 +5443,7 @@
       "hpStatus": "official-entry-hp-pending",
       "phaseReference": [],
       "period": "当前重置条件待核实",
-      "representativeDrops": [
-        "当前难度奖励待核实"
-      ],
+      "representativeDrops": [],
       "crystalMeso": null,
       "crystalEffectiveFrom": null,
       "s4": {
@@ -4035,9 +5469,7 @@
       "hpStatus": "official-entry-hp-pending",
       "phaseReference": [],
       "period": "当前重置条件待核实",
-      "representativeDrops": [
-        "当前难度奖励待核实"
-      ],
+      "representativeDrops": [],
       "crystalMeso": null,
       "crystalEffectiveFrom": null,
       "s4": {
@@ -4052,8 +5484,22 @@
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
       ],
       "caveats": [
-        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
-      ]
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。",
+        "仅挑战者服务器、仅单人；普通Lv270以上，困难Lv280以上。任务奖励与首领战利品分开计算，前十名及重复击破奖励见官方活动。"
+      ],
+      "publishedRewards": [
+        "改变命运的碎片",
+        "梅琳的永恒防具箱",
+        "梅琳的漆黑饰品箱",
+        "梅琳的高级灵魂艾尔达碎片箱子",
+        "命运的引导：终焉终结特效交换券"
+      ],
+      "publishedRewardScope": "官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。",
+      "dropScope": "官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。",
+      "entryLevel": "270",
+      "partySize": "仅单人",
+      "serverScope": "挑战者服务器",
+      "availabilityStatus": "挑战者赛季首领，2026-12-02～2027-04-06。"
     },
     {
       "boss": "梅琳",
@@ -4063,9 +5509,7 @@
       "hpStatus": "official-entry-hp-pending",
       "phaseReference": [],
       "period": "当前重置条件待核实",
-      "representativeDrops": [
-        "当前难度奖励待核实"
-      ],
+      "representativeDrops": [],
       "crystalMeso": null,
       "crystalEffectiveFrom": null,
       "s4": {
@@ -4080,8 +5524,22 @@
         "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382"
       ],
       "caveats": [
-        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。"
-      ]
+        "官方表列有此难度；未取得可核验现版HP和完整掉落，保留空缺。",
+        "仅挑战者服务器、仅单人；普通Lv270以上，困难Lv280以上。任务奖励与首领战利品分开计算，前十名及重复击破奖励见官方活动。"
+      ],
+      "publishedRewards": [
+        "改变命运的碎片",
+        "梅琳的永恒防具箱",
+        "梅琳的漆黑饰品箱",
+        "梅琳的高级灵魂艾尔达碎片箱子",
+        "命运的引导：终焉终结特效交换券"
+      ],
+      "publishedRewardScope": "官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。",
+      "dropScope": "官方已公开的首领战利品；公告未逐难度分配，不能视为本难度全部掉落。",
+      "entryLevel": "280",
+      "partySize": "仅单人",
+      "serverScope": "挑战者服务器",
+      "availabilityStatus": "挑战者赛季首领，2026-12-02～2027-04-06。"
     }
   ],
   "officialCrystals": [

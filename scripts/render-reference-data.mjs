@@ -85,13 +85,22 @@ let doc=`# BOSS 图鉴
 
 - **V284 大量 BOSS 降血并改为20分钟限时。** 下列“约”是历史基准乘官方近似降幅；没有当前客户端精确值的条目显示待核实，旧值只作参考。
 - “进度分”取 S4 官方单人任务点数，作为由低到高的阶段参考。同分不分绝对先后，职业、机制、装备、AUT和组队会改变实际难度。没有S4分数的每日／新王单独列出。
-- 奖励是代表性装备／兑换材料，**并非完整掉落清单或必掉承诺**；个人／队伍共享、箱子／直掉、碎片兑换与概率尚未逐件核实。旧掉落来源为2024台服资料，新王另标海外版本。带「系列」的标签是装备组概括。
+- 奖励已补入原资料的消耗品、名誉、药水、卷轴和箱子分类。**尚无完整现行逐难度官方清单**；2024记录与海外资料保留标记，个人／共享、直掉／兑换及概率不得混同。带「系列」的图标是来源使用的代表部件。
+- 图标可悬停查看、点击固定详情，显示说明、基础属性与限制；[道具图鉴](items.md)可按名称查找。追加经验值50%券是经验加成，不是 BUFF 持续时间加成。
 - 简单西格诺斯已删除；困难希拉、混沌粉豆、普通西格诺斯调整为每日王。结晶新价自2026-12-03起，黑魔法师延至2027-01-01。
-- **培罗德列为历史、现行状态未核实**，从默认现行查询中排除；旧台服客户端写「培羅德」，另保留培洛德／裴洛德／贝洛德／Gollux检索别名。未找到直接移除公告，不能宣称已核实停开日期。**贝萝娜为12/31预告**，与培罗德为不同首领。
+- **培罗德列为历史、现行状态未核实**，从默认现行查询中排除；旧台服客户端写「培羅德」，另保留培洛德／裴洛德／贝洛德／Gollux检索别名。未找到直接移除公告，不能宣称已核实停开日期。**贝萝娜有12/31相关击破活动预告**，与培罗德为不同首领。
 
 ## 查询
 
 <div data-ms-tool="bosses"></div>
+
+## 新版方块奖励
+
+<div data-ms-items="记忆白银方块|记忆黄金方块|记忆青铜附加方块"></div>
+
+[台服官方改版](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=17655)确认新增银色、黄金及铜附加方块，并将BOSS可疑附加方块奖励改为记忆青铜附加方块。使用记忆强化道具后，装备锁定交易30天；详细限制点图标查看。
+
+[2026年台服玩家掉落实录](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037604)列出记忆白银／黄金／青铜附加方块，图片采用该文真实库存裁图。逐难度种类和数量尚未核全，**不能把2024年的可疑方块数量直接替换为新方块数量**。另有[低阶王不再掉可疑主潜方块的玩家记录](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037414)，本页不把旧主潜方块列为现行奖励。
 
 ## 数值与奖励文字表
 
@@ -107,6 +116,10 @@ for(const b of rows){
   const label=`${b.boss} · ${b.difficulty}`;
   const hp=b.availability==='historical-unverified'?`历史 HP **${unit(b.historicalHp)}**；现行可挑战状态与HP均待核实`:b.currentHpEstimate?`现版研究估算约 **${unit(b.currentHpEstimate)}**（历史基准 ${unit(b.historicalHp)}；官方降幅 ${b.currentHpReductionPercent}%）`:`现版 **待核实**${b.historicalHp?`；历史参考 ${unit(b.historicalHp)}`:""}`;
   doc+=`### ${label}\n\n${b.s4?`**进度分 ${b.s4.points}** · `:""}${b.period||"重置待核实"}${b.timeLimitMinutes?` · 限时 ${b.timeLimitMinutes} 分钟`:""}。${hp}。\n\n主要奖励${b.availability==='historical-unverified'?'（历史资料）':''}：${b.representativeDrops?.join("、")||"待核实"}。\n\n`;
+  if(b.publishedRewards?.length)doc+=`公告战利品（难度分配见说明）：${b.publishedRewards.join("、")}。\n\n${b.publishedRewardScope}\n\n`;
+  if(b.additionalDrops?.length)doc+=`补充奖励（2024记录，现行待核实）：${b.additionalDrops.join("、")}。\n\n`;
+  if(b.dropScope&&b.dropScope!==b.publishedRewardScope)doc+=`${b.dropScope}\n\n`;
+  if(b.historicalRewardCounts?.values.hexa)doc+=`艾尔达气息：2024旧表记录 ${b.historicalRewardCounts.values.hexa}，现行数量待核实。\n\n`;
   if(b.availabilityStatus)doc+=`状态：${b.availabilityStatus}\n\n`;
   if(b.traditionalName)doc+=`台服历史名称（繁体检索）：${b.traditionalName}。\n\n`;
   if(b.aliases?.length)doc+=`旧资料／检索别名：${b.aliases.join("、")}。\n\n`;

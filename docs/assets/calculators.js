@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  const version="20261206-paddle2";
+  const version="20261206-items1";
   if (window.__msCalculators===version) return;
   if (window.__msCalculators) { location.reload(); return; }
   window.__msCalculators = version;
@@ -56,9 +56,9 @@
     const panel=element("section",undefined,"ms-side-panel");panel.hidden=true;panel.setAttribute("role","dialog");panel.setAttribute("aria-label",title);
     const header=element("div",undefined,"ms-panel-header");header.append(element("strong",title));panel.append(header);
     const body=element("div",undefined,"ms-panel-body"),footer=element("div",undefined,"ms-panel-footer");panel.append(body,footer);parent.append(panel);let trigger;
-    const close=()=>{panel.hidden=true;trigger?.focus();};button(header,"关闭 ×",close);
+    const close=()=>{closeItem();panel.hidden=true;trigger?.focus();};button(header,"关闭 ×",close);
     panel.addEventListener("keydown",e=>{if(e.key==="Escape"){e.stopPropagation();close();}});
-    const open=event=>{trigger=event?.currentTarget||document.activeElement;document.querySelectorAll(".ms-side-panel").forEach(p=>p.hidden=true);panel.hidden=false;panel.querySelector("button")?.focus();};
+    const open=event=>{closeItem();trigger=event?.currentTarget||document.activeElement;document.querySelectorAll(".ms-side-panel").forEach(p=>p.hidden=true);panel.hidden=false;panel.querySelector("button")?.focus();};
     build(body,close,footer);return {open,close,body,panel};
   }
   function pasteBox(parent, mode, label, destination, selectors, onChange, parseOverride) {
@@ -246,17 +246,55 @@
   function imageCredit(parent,record) {
     if(!record?.image)return;
     const p=element("p",undefined,"ms-hint");if(record.imageNote)p.append(record.imageNote+" ");
-    const a=element("a",`图片：${record.region} ${record.version} 客户端资料`);a.href=record.source;a.target="_blank";a.rel="noopener";p.append(a);parent.append(p);
+    const a=element("a",`图片来源：${record.region} ${record.version}`);a.href=record.source;a.target="_blank";a.rel="noopener";p.append(a);parent.append(p);
+  }
+  let activeItem=null,itemPinned=false,itemCloseTimer,itemTip,suppressHoverUntilMove=false;
+  function closeItem(){clearTimeout(itemCloseTimer);if(activeItem)activeItem.setAttribute("aria-expanded","false");activeItem=null;itemPinned=false;if(itemTip)itemTip.hidden=true;}
+  function dismissItem(){suppressHoverUntilMove=true;closeItem();}
+  function placeItem(){
+    if(!activeItem?.isConnected||!activeItem.getClientRects().length){closeItem();return;}
+    const r=activeItem.getBoundingClientRect(),w=itemTip.offsetWidth,h=itemTip.offsetHeight;
+    itemTip.style.left=Math.max(8,Math.min(r.left,innerWidth-w-8))+"px";
+    const above=r.top-h-8;itemTip.style.top=Math.max(8,Math.min(above>=8?above:r.bottom+8,innerHeight-h-8))+"px";
+  }
+  function itemDetails(trigger,name,record,pinned=false){
+    clearTimeout(itemCloseTimer);
+    if(itemPinned&&!pinned)return;
+    if(!itemTip){
+      itemTip=element("div",undefined,"ms-item-tooltip");itemTip.id="ms-item-details";itemTip.hidden=true;document.body.append(itemTip);
+      itemTip.addEventListener("pointerenter",()=>clearTimeout(itemCloseTimer));
+      itemTip.addEventListener("pointerleave",()=>{if(!itemPinned)itemCloseTimer=setTimeout(closeItem,180);});
+      document.addEventListener("pointerdown",e=>{if(activeItem&&!activeItem.contains(e.target)&&!itemTip.contains(e.target))closeItem();});
+      document.addEventListener("keydown",e=>{if(e.key==="Escape"&&activeItem){e.preventDefault();e.stopImmediatePropagation();const b=activeItem;closeItem();b.focus({preventScroll:true});closeItem();}},true);
+      document.addEventListener("scroll",()=>{if(activeItem)placeItem();},true);window.addEventListener("resize",()=>{if(activeItem)placeItem();});
+      document.addEventListener("pointermove",()=>{suppressHoverUntilMove=false;},{passive:true});
+    }
+    if(activeItem&&activeItem!==trigger)activeItem.setAttribute("aria-expanded","false");
+    activeItem=trigger;itemPinned=pinned;trigger.setAttribute("aria-expanded","true");itemTip.replaceChildren();itemTip.setAttribute("role",pinned?"dialog":"tooltip");itemTip.setAttribute("aria-label",name);
+    const head=element("div",undefined,"ms-item-tip-heading"),img=sprite(record,"","ms-item-tip-image");if(img)head.append(img);head.append(element("strong",name));
+    if(pinned){const close=button(head,"×",dismissItem);close.setAttribute("aria-label","关闭道具详情");}itemTip.append(head);
+    if(record?.nativeName&&record.nativeName!==name)itemTip.append(element("small",record.nativeName,"ms-item-native"));
+    if(record?.itemType)itemTip.append(element("p",record.itemType,"ms-item-type"));
+    if(record?.requirements?.length)itemTip.append(element("p","需要："+record.requirements.join(" · ")));
+    itemTip.append(element("p",record?.description||"完整说明尚待核实。","ms-item-description"));
+    if(record?.stats?.length){const list=element("dl",undefined,"ms-item-stats");for(const stat of record.stats){list.append(element("dt",stat.label),element("dd",String(stat.value)));}itemTip.append(list);}
+    if(record?.restrictions?.length)itemTip.append(element("p",record.restrictions.join(" · "),"ms-item-restrictions"));
+    if(record?.detailNote||record?.imageNote)itemTip.append(element("p",[record.detailNote,record.imageNote].filter(Boolean).join(" "),"ms-item-evidence"));
+    if(record?.source){const a=element("a","查看道具来源 ↗");a.href=record.source;a.target="_blank";a.rel="noopener";itemTip.append(a);}
+    if(record?.members?.length){const a=element("a",`查看系列装备（${record.members.length}件） ›`,"ms-item-family-link");a.href=new URL("../combat/items/?series="+encodeURIComponent(name),assetBase).href;itemTip.append(a);}
+    if(record?.ruleSource){const a=element("a"," · 台服规则 ↗");a.href=record.ruleSource;a.target="_blank";a.rel="noopener";itemTip.append(a);}
+    itemTip.hidden=false;placeItem();
   }
   function rewardIcons(parent,names,visuals) {
-    const row=element("div",undefined,"ms-reward-icons");row.setAttribute("aria-label","奖励图标与名称");parent.append(row);
+    const row=element("div",undefined,"ms-reward-icons");row.setAttribute("aria-label","奖励图标与详情");parent.append(row);
     for(const name of names||[]){const record=visuals.items?.[name];
       if(!record?.image){row.append(element("span",name,"ms-item-text"));continue;}
-      const b=button(row,"",()=>{b.setAttribute("aria-expanded",String(b.getAttribute("aria-expanded")!=="true"));});b.className="ms-item-icon";b.setAttribute("aria-label",name);b.setAttribute("aria-expanded","false");
-      const img=sprite(record,"","ms-item-image"),tip=element("span",name,"ms-item-tooltip");b.append(img,tip);
-      const place=()=>{const rect=b.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(rect.left,innerWidth-230))+"px";tip.style.top=Math.max(8,rect.top-tip.offsetHeight-6)+"px";};b.addEventListener("mouseenter",place);b.addEventListener("focus",place);b.addEventListener("click",place);
+      const b=button(row,"",()=>{if(activeItem===b&&itemPinned)closeItem();else itemDetails(b,name,record,true);});b.className="ms-item-icon";b.setAttribute("aria-label",name);b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","ms-item-details");
+      const img=sprite(record,"","ms-item-image");b.append(img);
+      b.addEventListener("mouseenter",()=>{if(!suppressHoverUntilMove)itemDetails(b,name,record);});b.addEventListener("focus",()=>itemDetails(b,name,record));
+      b.addEventListener("mouseleave",()=>{if(!itemPinned)itemCloseTimer=setTimeout(closeItem,180);});
       img.addEventListener("error",()=>{b.replaceWith(element("span",name,"ms-item-text"));},{once:true});
-      b.addEventListener("blur",()=>b.setAttribute("aria-expanded","false"));b.addEventListener("keydown",e=>{if(e.key==="Escape")b.setAttribute("aria-expanded","false");});
+      b.addEventListener("blur",()=>{if(!itemPinned)itemCloseTimer=setTimeout(closeItem,180);});
     }
   }
   function nameStatus(m){return m.nameStatus==="provisional-zh"?"中文暂译，台服标准名待核实":/community/i.test(m.nameStatus||"")?"台服玩家资料名称对照":"旧台服客户端名称对照";}
@@ -300,18 +338,22 @@
     const status=element("p","载入中…","ms-hint"),area=element("div",undefined,"ms-boss-grid");root.append(status,area);
     const detail=sidePanel(root,"BOSS 详细资料",()=>{});
     try{const [data,visuals]=await Promise.all([loadData("bosses"),loadVisuals()]);
-      const render=()=>{area.replaceChildren();const q=filter.value.trim().toLowerCase(),rows=data.rows.filter(x=>(groupFilter.value==="all"||(groupFilter.value===""?C.bossGroup(x)<3:String(C.bossGroup(x))===groupFilter.value))&&JSON.stringify(x).toLowerCase().includes(q));rows.sort(sort.value==="hp"?(a,b)=>(a.currentHpEstimate||a.historicalHp||Infinity)-(b.currentHpEstimate||b.historicalHp||Infinity):C.bossOrder);status.textContent=`${rows.length} / ${data.rows.length} 个难度。默认排除未开放预告及历史／开放状态待核实条目。排序仅作进度参考；图片身份不代表现行掉落规则。`;
-        for(const b of rows){const card=element("section",undefined,"ms-card ms-boss-card"),art=visuals.bosses?.[b.boss]||Object.values(visuals.bosses||{}).find(x=>x.aliases?.includes(b.boss)),header=element("div",undefined,"ms-boss-heading"),img=sprite(art,b.boss);if(img)header.append(img);header.append(element("h4",`${b.boss} · ${b.difficulty}`));card.append(header);const historical=C.bossGroup(b)===4;card.append(element("p",historical?"历史资料 · 现行开放状态待核实":C.bossGroup(b)===3?"官方预告 · 尚未开放":b.currentHpEstimate?`现版约 ${hpUnit(b.currentHpEstimate)}（估算）`:`现版待核实${b.historicalHp?` · 历史 ${hpUnit(b.historicalHp)}`:""}`));card.append(element("small",`${b.s4?`S4 ${b.s4.points}分 · `:""}${historical?"历史重置：":""}${b.period||""}`));if(art?.imageNote)card.append(element("small",art.imageNote,"ms-hint"));rewardIcons(card,b.representativeDrops,visuals);
-          const open=button(card,"血量阶段 / 奖励详情 ›",()=>{detail.body.replaceChildren();detail.body.append(element("h3",`${b.boss} · ${b.difficulty}`));const full=sprite(art,b.boss,"ms-sprite ms-sprite-detail");if(full)detail.body.append(full);imageCredit(detail.body,art);if(historical)detail.body.append(element("p","当前是否开放尚未核实。以下血量、重置和奖励仅保留为历史资料。","ms-tag"));detail.body.append(element("p",`现版：${!historical&&b.currentHpEstimate?`约${hpUnit(b.currentHpEstimate)}（按官方降幅估算）`:"待核实"}；历史：${b.historicalHp?hpUnit(b.historicalHp):"待核实"}`));detail.body.append(element("p",`重置：${b.period||"待核实"}${b.timeLimitMinutes?` · 限时${b.timeLimitMinutes}分钟`:""}`));detail.body.append(element("h4",historical?"历史代表奖励":"代表奖励"));rewardIcons(detail.body,b.representativeDrops,visuals);detail.body.append(element("p","图标可悬浮、聚焦或点按查看名称。资料库图片不证明台服现行掉落，具体条件见下方来源。","ms-hint"));if(b.crystalMeso)detail.body.append(element("p",`结晶：${format(b.crystalMeso)}枫币 · 生效${b.crystalEffectiveFrom}；个人实收另看队伍规则`));for(const p of b.phaseReference||[])detail.body.append(element("p",`${p.name||"阶段"} · 历史HP ${p.hpText||format(p.hp)}${p.defense?` · 防御${p.defense}`:""}`));for(const n of b.caveats||[])detail.body.append(element("p",n,"ms-hint"));(b.sources||[]).forEach((url,i)=>{const a=element("a",`来源${i+1} `);a.href=url;a.target="_blank";a.rel="noopener";detail.body.append(a);});detail.open();});open.className="ms-boss-details";area.append(card);
+      const render=()=>{closeItem();area.replaceChildren();const q=filter.value.trim().toLowerCase(),rows=data.rows.filter(x=>(groupFilter.value==="all"||(groupFilter.value===""?C.bossGroup(x)<3:String(C.bossGroup(x))===groupFilter.value))&&JSON.stringify(x).toLowerCase().includes(q));rows.sort(sort.value==="hp"?(a,b)=>(a.currentHpEstimate||a.historicalHp||Infinity)-(b.currentHpEstimate||b.historicalHp||Infinity):C.bossOrder);status.textContent=`${rows.length} / ${data.rows.length} 个难度。默认排除未开放预告及历史／开放状态待核实条目。排序仅作进度参考；图片身份不代表现行掉落规则。`;
+        for(const b of rows){const card=element("section",undefined,"ms-card ms-boss-card"),art=visuals.bosses?.[b.boss]||Object.values(visuals.bosses||{}).find(x=>x.aliases?.includes(b.boss)),header=element("div",undefined,"ms-boss-heading"),img=sprite(art,b.boss);if(img)header.append(img);header.append(element("h4",`${b.boss} · ${b.difficulty}`));card.append(header);const historical=C.bossGroup(b)===4;card.append(element("p",historical?"历史资料 · 现行开放状态待核实":C.bossGroup(b)===3?"官方预告 · 尚未开放":b.currentHpEstimate?`现版约 ${hpUnit(b.currentHpEstimate)}（估算）`:`现版待核实${b.historicalHp?` · 历史 ${hpUnit(b.historicalHp)}`:""}`));card.append(element("small",`${b.s4?`S4 ${b.s4.points}分 · `:""}${historical?"历史重置：":""}${b.period||""}`));if(art?.imageNote)card.append(element("small",art.imageNote,"ms-hint"));rewardIcons(card,b.representativeDrops,visuals);if(b.publishedRewards?.length){card.append(element("small","公告战利品 · 难度分配见说明","ms-hint"));rewardIcons(card,b.publishedRewards,visuals);}if(b.additionalDrops?.length){card.append(element("small","消耗品等补充 · 2024记录，现行待核实","ms-hint"));rewardIcons(card,b.additionalDrops,visuals);}
+          const open=button(card,"血量阶段 / 奖励详情 ›",()=>{detail.body.replaceChildren();detail.body.append(element("h3",`${b.boss} · ${b.difficulty}`));const full=sprite(art,b.boss,"ms-sprite ms-sprite-detail");if(full)detail.body.append(full);imageCredit(detail.body,art);if(historical)detail.body.append(element("p","当前是否开放尚未核实。以下血量、重置和奖励仅保留为历史资料。","ms-tag"));detail.body.append(element("p",`现版：${!historical&&b.currentHpEstimate?`约${hpUnit(b.currentHpEstimate)}（按官方降幅估算）`:"待核实"}；历史：${b.historicalHp?hpUnit(b.historicalHp):"待核实"}`));detail.body.append(element("p",`重置：${b.period||"待核实"}${b.timeLimitMinutes?` · 限时${b.timeLimitMinutes}分钟`:""}`));if(b.entryLevel||b.partySize)detail.body.append(element("p",[b.serverScope,b.entryLevel?`入场等级 ${b.entryLevel}`:"",b.partySize].filter(Boolean).join(" · ")));detail.body.append(element("h4",historical?"历史代表奖励":"代表奖励"));rewardIcons(detail.body,b.representativeDrops,visuals);if(b.publishedRewards?.length){detail.body.append(element("h4","公告公开战利品"),element("p",b.publishedRewardScope,"ms-hint"));rewardIcons(detail.body,b.publishedRewards,visuals);}if(b.additionalDrops?.length){detail.body.append(element("h4","消耗品与其他奖励"),element("p",b.additionalDropScope,"ms-hint"));rewardIcons(detail.body,b.additionalDrops,visuals);}if(b.dropScope!==b.publishedRewardScope)detail.body.append(element("p",b.dropScope||"图标可悬停或点按查看道具说明。","ms-hint"));if(b.crystalMeso)detail.body.append(element("p",`结晶：${format(b.crystalMeso)}枫币 · 生效${b.crystalEffectiveFrom}；个人实收另看队伍规则`));for(const p of b.phaseReference||[])detail.body.append(element("p",`${p.name||"阶段"} · 历史HP ${p.hpText||format(p.hp)}${p.defense?` · 防御${p.defense}`:""}`));for(const n of b.caveats||[])detail.body.append(element("p",n,"ms-hint"));(b.sources||[]).forEach((url,i)=>{const a=element("a",`来源${i+1} `);a.href=url;a.target="_blank";a.rel="noopener";detail.body.append(a);});detail.open();});open.className="ms-boss-details";area.append(card);
         }};filter.addEventListener("input",render);groupFilter.addEventListener("change",render);sort.addEventListener("change",render);render();
     }catch(e){status.textContent=e.message;}
+  }
+  async function mountItems(root){
+    const search=field(root,"query","道具名称／说明／属性","",null,"search"),status=element("p","载入中…","ms-hint"),area=element("div");root.append(status,area);
+    try{const visuals=await loadVisuals(),entries=Object.entries(visuals.items||{}),series=new URLSearchParams(location.search).get("series"),members=visuals.items[series]?.members;if(members){root.prepend(element("p",`${series} · ${members.length}件；旧台服客户端成员，现行逐件掉落待核实。`,"ms-tag"));const all=element("a","查看全部道具 ›");all.href=new URL("../combat/items/",assetBase).href;root.append(all);}const render=()=>{closeItem();area.replaceChildren();const q=search.value.trim().toLowerCase(),selected=entries.filter(([name,r])=>(!members||members.includes(name))&&[name,r.nativeName,r.description,...(r.stats||[]).map(s=>s.label)].join(" ").toLowerCase().includes(q));status.textContent=`${selected.length} / ${entries.length} 个道具条目；悬停查看，点击固定详情。`;rewardIcons(area,selected.map(([name])=>name),visuals);};search.addEventListener("input",render);render();}catch(e){status.textContent=e.message;}
   }
   function quickLinks(){
     if(document.querySelector(".ms-quick-links"))return;const article=document.querySelector(".md-content__inner");if(!article)return;
     const nav=element("nav",undefined,"ms-quick-links");nav.setAttribute("aria-label","常用工具");
     for(const [label,url]of[["伤害换装","gear/damage-calculator/"],["经验枫币","grinding/exp-meso/"],["怪物表","grinding/monsters-260-plus/"],["BOSS","combat/bosses/"],["S4配装","events/challenger-s4-equipment/"]]){const a=element("a",label);a.href=new URL("../"+url,assetBase).href;nav.append(a);}article.prepend(nav);
   }
-  function mount(){quickLinks();document.body.classList.toggle("ms-tool-page",!!document.querySelector("[data-ms-tool]"));for(const root of document.querySelectorAll("[data-ms-tool]")){if(root.dataset.mounted)continue;root.dataset.mounted="true";root.classList.add("ms-tool");const type=root.dataset.msTool;if(type==="damage")mountDamage(root);else if(type==="farm")mountFarm(root);else if(type==="bosses")mountBosses(root);else if(type==="monsters")Promise.all([loadData("levels"),loadVisuals()]).then(([data,visuals])=>monsterPicker(root,data,null,visuals)).catch(e=>root.append(element("p",e.message)));}for(const root of document.querySelectorAll("[data-ms-items]:not([data-mounted])")){root.dataset.mounted="true";root.classList.add("ms-item-gallery");const names=root.dataset.msItems.split("|").map(s=>s.trim()).filter(Boolean);loadVisuals().then(visuals=>{rewardIcons(root,names,visuals);root.append(element("small","物品图标：旧台服客户端资料；悬浮或点按查看名称。","ms-hint"));});}}
+  function mount(){closeItem();quickLinks();document.body.classList.toggle("ms-tool-page",!!document.querySelector("[data-ms-tool]"));for(const root of document.querySelectorAll("[data-ms-tool]")){if(root.dataset.mounted)continue;root.dataset.mounted="true";root.classList.add("ms-tool");const type=root.dataset.msTool;if(type==="damage")mountDamage(root);else if(type==="farm")mountFarm(root);else if(type==="bosses")mountBosses(root);else if(type==="items")mountItems(root);else if(type==="monsters")Promise.all([loadData("levels"),loadVisuals()]).then(([data,visuals])=>monsterPicker(root,data,null,visuals)).catch(e=>root.append(element("p",e.message)));}for(const root of document.querySelectorAll("[data-ms-items]:not([data-mounted])")){root.dataset.mounted="true";root.classList.add("ms-item-gallery");const names=root.dataset.msItems.split("|").map(s=>s.trim()).filter(Boolean);loadVisuals().then(visuals=>{rewardIcons(root,names,visuals);root.append(element("small","悬停或点按图标查看说明、基础属性与来源。","ms-hint"));});}}
   if(typeof document$!=="undefined")document$.subscribe(mount);
   else if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount);else mount();
 })();

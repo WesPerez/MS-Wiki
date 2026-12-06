@@ -31,7 +31,7 @@ const server=http.createServer(async(req,res)=>{
     await bosses.locator('[data-field="group"]').selectOption('4');assert.equal(await bosses.locator('.ms-card').count(),4);
     assert.match(await bosses.textContent(),/历史资料 · 现行开放状态待核实/);
     await bosses.locator('[data-field="group"]').selectOption('all');assert.equal(await bosses.locator('.ms-card').count(),90);
-    const icon=bosses.locator('.ms-item-icon').first();await icon.click();assert.equal(await icon.getAttribute('aria-expanded'),'true');assert.ok(await icon.locator('.ms-item-tooltip').isVisible());await page.keyboard.press('Escape');
+    const icon=bosses.locator('.ms-item-icon').first();await icon.click();assert.equal(await icon.getAttribute('aria-expanded'),'true');assert.ok(await page.locator('#ms-item-details').isVisible());assert.ok((await page.locator('#ms-item-details .ms-item-description').textContent()).length>10);await page.keyboard.press('Escape');assert.equal(await page.locator('#ms-item-details').isVisible(),false);
     const damage=page.locator('[data-ms-tool="damage"]'),farm=page.locator('[data-ms-tool="farm"]');
     await damage.getByRole('tab',{name:'装备比较'}).click();
     const next=damage.locator('.ms-equipment .ms-card').nth(1);
