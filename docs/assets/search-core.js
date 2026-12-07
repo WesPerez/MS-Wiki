@@ -1,4 +1,4 @@
-/* Shared literal matching for menu titles, document text, and search tests. */
+/* Shared literal matching with explicit phrase aliases for menu and full-text search. */
 (function (root) {
   "use strict";
 
@@ -8,12 +8,18 @@
       .replace(/\s+/g, " ").trim();
   }
 
+  function foldAliases(value) {
+    // Equal-length phrase aliases preserve highlight offsets. Do not replace
+    // individual 工/公 characters: that would also change unrelated words.
+    return value.replace(/[公工][会會]/g, "公会");
+  }
+
   function terms(query) {
-    return [...new Set(clean(query).toLowerCase().split(" ").filter(Boolean))];
+    return [...new Set(foldAliases(clean(query).toLowerCase()).split(" ").filter(Boolean))];
   }
 
   function matches(text, query) {
-    const haystack = clean(text).toLowerCase();
+    const haystack = foldAliases(clean(text).toLowerCase());
     return terms(query).every(term => haystack.includes(term));
   }
 
@@ -38,6 +44,7 @@
       }
       offset += character.length;
     }
+    haystack = foldAliases(haystack);
     const found = [];
     for (const term of terms(query)) {
       let start = haystack.indexOf(term);

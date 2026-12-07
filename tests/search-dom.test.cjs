@@ -19,6 +19,7 @@ function page(article = "", url = "https://example.test/MS-Wiki/pets/luna-skills
           <li><a class="md-nav__link" href="/MS-Wiki/pets/generations/">P 宠图鉴</a></li>
         </ul></nav></li>
         <li><a class="md-nav__link" href="/MS-Wiki/cash-shop/mileage/">里程购物</a></li>
+        <li><a class="md-nav__link" href="/MS-Wiki/character/guild-castle/">公会城</a></li>
       </ul>
     </nav>
     <div data-ms-content-search data-ms-base="../.."><form>
@@ -35,7 +36,9 @@ function page(article = "", url = "https://example.test/MS-Wiki/pets/luna-skills
     w.lastFetch = String(url);
     return { ok: true, json: async () => ({ docs: [
       { location: "pets/luna-skills/", title: "P 宠登记", text: "" },
-      { location: "pets/luna-skills/#tiers", title: "技能", text: "<p>月光力量提升 <b>+30</b>，230 次</p>" }
+      { location: "pets/luna-skills/#tiers", title: "技能", text: "<p>月光力量提升 <b>+30</b>，230 次</p>" },
+      { location: "character/guild-castle/", title: "公会城", text: "" },
+      { location: "character/guild-castle/#rewards", title: "周任务在哪里领奖", text: "<p>公会城主卧室领取奖励</p>" }
     ] }) };
   };
   w.eval(load("search-core.js"));
@@ -109,5 +112,35 @@ test("section deep-link reveals matching tab and details, then re-runs on instan
   callbacks[0]();
   assert.equal(article.querySelector("mark[data-ms-hit]").textContent, "其他");
   assert.equal(article.querySelectorAll("input[type='radio']")[0].checked, true);
+  dom.window.close();
+});
+
+test("guild aliases work in menus, search results and destination section highlights", async () => {
+  const { dom, w } = page();
+  const menu = w.document.querySelector("[data-ms-menu-query]");
+  const input = w.document.querySelector("[data-ms-content-query]");
+  for (const spelling of ["工会", "公会", "工會", "公會"]) {
+    menu.value = spelling;
+    menu.dispatchEvent(new w.Event("input"));
+    assert.equal(w.document.querySelector("[data-ms-menu-status]").textContent, "找到 1 个菜单");
+    assert.equal(w.document.querySelector('a[href="/MS-Wiki/character/guild-castle/"]').parentElement.hasAttribute("data-ms-filtered"), false);
+    input.value = spelling + " 领奖";
+    input.dispatchEvent(new w.Event("input"));
+    await tick();
+    const link = w.document.querySelector("#wiki-content-results a");
+    const target = new URL(link.href);
+    assert.equal(target.pathname, "/MS-Wiki/character/guild-castle/");
+    assert.equal(target.hash, "#rewards");
+    assert.equal(target.searchParams.get("msq"), spelling + " 领奖");
+    assert.equal(link.querySelector("mark").textContent, "公会");
+    assert.equal(link.querySelector("p mark").textContent, "公会");
+    const destination = page('<h1>公会城</h1><h2 id="rewards">周任务在哪里领奖</h2><details><summary>位置</summary><p>公会城主卧室</p></details>', target.href);
+    const article = destination.w.document.querySelector("article");
+    assert.equal(article.querySelector("h1 mark").textContent, "公会");
+    assert.equal(article.querySelector("h2 mark").textContent, "领奖");
+    assert.equal(article.querySelector("h2 mark").dataset.scrolled, "true");
+    assert.equal(article.querySelector("p mark").textContent, "公会");
+    destination.dom.window.close();
+  }
   dom.window.close();
 });

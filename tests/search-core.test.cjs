@@ -30,3 +30,25 @@ test("snippets show the match even late in a long paragraph", () => {
   assert.match(snippet, /300 秒/);
   assert.ok(snippet.length < 150);
 });
+
+test("guild spelling aliases match full phrases and preserve literal unrelated words", () => {
+  const docs = [
+    { location: "events/challenger-s4/", pageTitle: "S4", title: "资源", text: "加入公会后准备装备" },
+    { location: "character/guild-castle/", pageTitle: "公会城", title: "公会城", text: "每周任务奖励" }
+  ];
+  for (const spelling of ["工会", "公会", "工會", "公會"]) {
+    assert.equal(core.search(docs, spelling)[0].location, docs[1].location);
+    assert.equal(core.search(docs, spelling + "城 奖励")[0].location, docs[1].location);
+    for (const text of ["工会城", "公会城", "工會城", "公會城"]) {
+      assert.ok(core.matches(text, spelling));
+      assert.deepEqual(core.ranges(text, spelling), [[0, 2]]);
+    }
+  }
+  assert.equal(core.matches("公园", "工园"), false);
+  assert.equal(core.matches("加工", "加公"), false);
+  assert.equal(core.matches("公会", "工"), false);
+  assert.deepEqual(core.ranges("😀公\u200b會城＋３０", "工会城 +30"), [[2, 9]]);
+  const snippet = core.snippet("前".repeat(250) + "公會城领奖" + "后".repeat(250), "工会");
+  assert.match(snippet, /公會城领奖/);
+  assert.ok(snippet.length < 150);
+});
