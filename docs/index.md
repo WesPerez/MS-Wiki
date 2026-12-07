@@ -12,7 +12,7 @@
 
 | 分类 | 查什么 |
 |---|---|
-| **角色养成** | [内潜配置](character/inner-ability.md) · [角色卡](character/legion.md) · [Link 效果](character/links.md) · [3 级 Link](character/link-level3.md) |
+| **角色养成** | [公会城](character/guild-castle.md) · [内潜配置](character/inner-ability.md) · [角色卡](character/legion.md) · [联盟神器](character/legion-artifact.md) · [联盟冠军](character/legion-champion.md) · [Link 效果](character/links.md) · [3 级 Link](character/link-level3.md) |
 | **装备强化** | [伤害与换装计算](gear/damage-calculator.md) · [图腾属性与获取](gear/totems.md) · [电浆之心](gear/plasma-heart.md) · [星火选择](gear/flames-overview.md) · [星火数值](gear/flames-tables.md) |
 | **宠物系统** | [登记与共享](pets/luna-skills.md) · [P 宠图鉴](pets/generations.md) · [续命与剪刀](pets/lifewater-scissors.md) |
 | **练级刷图** | [经验与枫币](grinding/exp-meso.md) · [260+ 怪物](grinding/monsters-260-plus.md) · [285+ 地图](grinding/maps-285-plus.md) · [五宠实测](pets/grinding-videos.md) · [空打重置](character/afk-attack-reset.md) |
@@ -23,6 +23,9 @@
 
 ## 常用问题
 
+- **切小号打龙、拿币点BUFF是什么？** [联盟冠军](character/legion-champion.md)的龙之岛；每月可领额度重置，零转「冠军的庇护」每次买30分钟效果。永久共享属性则来自冠军BOSS徽章。
+- **联盟神器先点什么？** 已能秒怪时先经验／掉落／枫币；两颗Lv.5可使三项都到Lv.10。水晶、AP、每周任务及开拓者点法见[联盟神器](character/legion-artifact.md)。
+- **公会城周任务在哪领奖？** 打满5000只后重进公会城，到主卧室王座上方的紫色能量矿石领当周奖励；[位置图与排查](character/guild-castle.md)。
 - **公会城先研究什么、每周能拿多少？** V284个人研究账号共享，方块优先路线约33周；满研究恢复方块每周3～8个，完整奖励、任务与周期见[公会城](character/guild-castle.md)。
 - **永恒上下装换灭龙差多少？** 同22星X卷案例中永恒约领先0.89%～5.33%，取决于基础无视；套装、星力、卷潜火逐项拆分见[永恒与灭龙](gear/eternal-vs-dragon.md)。
 - **当前哪里拿攻魔、宠装和修复卷？** S4商店、枫币商店与当期苹果分别列明；黄金铁锤已删除，见[卷轴与修复](gear/scrolls.md)。

@@ -20,13 +20,14 @@ const rendered = new Set([2832337]); // The home lunch has a dedicated explanati
 for (const [title, groups] of sections) {
   const selected = rows.filter(r => groups.includes(r.group));
   if (!selected.length) continue;
-  content += `\n### ${title}\n\n<div data-ms-items="${selected.map(r=>r.name).join('|')}"></div>\n\n`;
+  content += `\n### ${title}\n\n`;
   content += '| 道具／效果时长 | 效果 | 获取与证据 | 叠加或冲突 |\n|---|---|---|---|\n';
   for (const r of selected) {
     if (!items[r.name]?.image) throw new Error(`Missing exact icon: ${r.name}`);
     if (rendered.has(r.id)) throw new Error(`Duplicate record: ${r.id}`);
     rendered.add(r.id);
-    content += `| **${esc(r.name)}**<br>${esc(r.duration)} | ${esc(r.effect)} | ${esc(r.acquisition)}<br>[${labels[r.evidence] || esc(r.evidence)}](${r.source})；${esc(r.availability)} | ${esc(r.restriction)}${r.ruleSource ? ` [依据](${r.ruleSource})` : ''} |\n`;
+    const iconName = r.name.replaceAll('&','&amp;').replaceAll('"','&quot;');
+    content += `| <span data-ms-item="${iconName}"></span> **${esc(r.name)}**<br>${esc(r.duration)} | ${esc(r.effect)} | ${esc(r.acquisition)}<br>[${labels[r.evidence] || esc(r.evidence)}](${r.source})；${esc(r.availability)} | ${esc(r.restriction)}${r.ruleSource ? ` [依据](${r.ruleSource})` : ''} |\n`;
   }
 }
 if (rendered.size !== rows.length) throw new Error('Unrendered consumable group');

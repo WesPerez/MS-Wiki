@@ -75,6 +75,8 @@ jobs:
               "character/afk-attack-reset/index.html",
               "character/link-level3/index.html",
               "character/legion/index.html",
+              "character/legion-artifact/index.html",
+              "character/legion-champion/index.html",
               "character/links/index.html",
               "combat/items/index.html",
               "combat/consumables/index.html",

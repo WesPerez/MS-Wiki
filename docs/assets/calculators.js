@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  const version="20261206-totems1";
+  const version="20261207-inline-items";
   if (window.__msCalculators===version) return;
   if (window.__msCalculators) { location.reload(); return; }
   window.__msCalculators = version;
@@ -284,8 +284,8 @@
     if(record?.ruleSource){const a=element("a"," · 台服规则 ↗");a.href=record.ruleSource;a.target="_blank";a.rel="noopener";itemTip.append(a);}
     itemTip.hidden=false;placeItem();
   }
-  function rewardIcons(parent,names,visuals) {
-    const row=element("div",undefined,"ms-reward-icons");row.setAttribute("aria-label","奖励图标与详情");parent.append(row);
+  function rewardIcons(parent,names,visuals,inline=false) {
+    const row=element(inline?"span":"div",undefined,"ms-reward-icons");row.setAttribute("aria-label","道具图标与详情");parent.append(row);
     for(const name of names||[]){const record=visuals.items?.[name];
       if(!record?.image){row.append(element("span",name,"ms-item-text"));continue;}
       const b=button(row,"",()=>{if(activeItem===b&&itemPinned)closeItem();else itemDetails(b,name,record,true);});b.className="ms-item-icon";b.setAttribute("aria-label",name);b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","ms-item-details");
@@ -381,7 +381,7 @@
     const nav=element("nav",undefined,"ms-quick-links");nav.setAttribute("aria-label","常用工具");
     for(const [label,url]of[["伤害换装","gear/damage-calculator/"],["经验枫币","grinding/exp-meso/"],["怪物表","grinding/monsters-260-plus/"],["BOSS","combat/bosses/"],["S4配装","events/challenger-s4-equipment/"]]){const a=element("a",label);a.href=new URL("../"+url,assetBase).href;nav.append(a);}article.prepend(nav);
   }
-  function mount(){closeItem();quickLinks();document.body.classList.toggle("ms-tool-page",!!document.querySelector("[data-ms-tool]"));for(const root of document.querySelectorAll("[data-ms-tool]")){if(root.dataset.mounted)continue;root.dataset.mounted="true";root.classList.add("ms-tool");const type=root.dataset.msTool;if(type==="damage")mountDamage(root);else if(type==="farm")mountFarm(root);else if(type==="bosses")mountBosses(root);else if(type==="items")mountItems(root);else if(type==="monsters")Promise.all([loadData("levels"),loadVisuals()]).then(([data,visuals])=>monsterPicker(root,data,null,visuals)).catch(e=>root.append(element("p",e.message)));}for(const root of document.querySelectorAll("[data-ms-items]:not([data-mounted])")){root.dataset.mounted="true";root.classList.add("ms-item-gallery");const names=root.dataset.msItems.split("|").map(s=>s.trim()).filter(Boolean);loadVisuals().then(visuals=>{rewardIcons(root,names,visuals);root.append(element("small","悬停或点按图标查看说明、基础属性与来源。","ms-hint"));});}}
+  function mount(){closeItem();for(const root of document.querySelectorAll("[data-ms-item]:not([data-mounted])")){root.dataset.mounted="true";root.classList.add("ms-item-inline");loadVisuals().then(visuals=>rewardIcons(root,[root.dataset.msItem],visuals,true));}quickLinks();document.body.classList.toggle("ms-tool-page",!!document.querySelector("[data-ms-tool]"));for(const root of document.querySelectorAll("[data-ms-tool]")){if(root.dataset.mounted)continue;root.dataset.mounted="true";root.classList.add("ms-tool");const type=root.dataset.msTool;if(type==="damage")mountDamage(root);else if(type==="farm")mountFarm(root);else if(type==="bosses")mountBosses(root);else if(type==="items")mountItems(root);else if(type==="monsters")Promise.all([loadData("levels"),loadVisuals()]).then(([data,visuals])=>monsterPicker(root,data,null,visuals)).catch(e=>root.append(element("p",e.message)));}for(const root of document.querySelectorAll("[data-ms-items]:not([data-mounted])")){root.dataset.mounted="true";root.classList.add("ms-item-gallery");const names=root.dataset.msItems.split("|").map(s=>s.trim()).filter(Boolean);loadVisuals().then(visuals=>{rewardIcons(root,names,visuals);root.append(element("small","悬停或点按图标查看说明、基础属性与来源。","ms-hint"));});}}
   if(typeof document$!=="undefined")document$.subscribe(mount);
   else if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount);else mount();
 })();

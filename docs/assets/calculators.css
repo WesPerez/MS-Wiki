@@ -80,3 +80,9 @@
 .ms-item-tooltip[role="tooltip"]{pointer-events:none}
 .ms-item-tooltip[role="dialog"]{pointer-events:auto}
 .ms-item-family-link{display:block;margin-top:10px;font-weight:600}
+
+/* A consumable's icon stays beside its own name and row of effects. */
+.ms-item-inline{display:inline-flex;vertical-align:middle;margin-right:.3rem}
+.ms-item-inline .ms-reward-icons{display:inline-flex;width:auto}
+.ms-item-inline .ms-item-icon{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;margin:0;padding:3px;width:2rem;height:2rem;border:1px solid #d8d1c7;border-radius:5px;background:#fff;color:#302d29;cursor:pointer;font:inherit}
+.ms-item-inline .ms-item-icon:hover{background:#fff0cf}

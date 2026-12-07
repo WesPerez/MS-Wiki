@@ -4,14 +4,16 @@ const root=new URL('../',import.meta.url);
 const read=async p=>JSON.parse(await readFile(new URL(p,root),'utf8'));
 const bosses=await read('docs/assets/data/bosses.json'),levels=await read('docs/assets/data/levels.json'),visuals=await read('docs/assets/data/visuals.json');
 const pages={
- 'character/guild-castle.md':['公会城任务／研究／奖励','12/7核对官方新旧覆盖关系、满研究奖励及玩家路线；33周／136周为规划，首次逐NPC及计时器尚缺实机'],
+ 'character/guild-castle.md':['公会城任务／研究／奖励','12/7核对当周结算与主卧能量矿石领奖，附官方位置图；33周／136周为规划，首次逐NPC及计时器尚缺实机'],
+ 'character/legion-artifact.md':['联盟神器点法与任务','12/7官方16项逐级能力、AP／水晶／周任务及职业点法；旧BOSS任务按V284剔除，续期现价和完整升级周期未认证'],
+ 'character/legion-champion.md':['联盟冠军／龙之岛／庇护','12/7核对V278第4格和每角100秒、V284冠军限时与第5格及官方满级庇护图；低档费用海外，战力产币、余额跨月和精确公式仍缺证据'],
  'gear/eternal-vs-dragon.md':['永恒上下装与灭龙','12/7拆分套装、星力、卷潜火与无视，12组2026工作簿案例独立复算；旧客户端基础字段不冒充V284完整提取'],
  'gear/scrolls.md':['攻魔／宠装卷轴与修复','12/7核对S4当前商店图、苹果期限、黄金锤删除与各修复用途；历史卷家族与现行获取分开'],
  'index.md':['版本与入口','更新核查基准；不声称所有旧字段均为现版'],
  'character/links.md':['35组／52职业传授','改正菈菈、剑豪、阴阳师、墨玄、琳恩及条件效果；海盗／战士／皇家部分等级缺传授原文'],
  'character/legion.md':['52职业角色卡','V284制度按官方；数值用2026社区及实际API字段交叉核对，未完整认证全部等级'],
  'character/link-level3.md':['三级升级与管理','官方证据道具与V284入口已对照；全服已用名单功能未确认'],
- 'character/inner-ability.md':['内潜与目标+1','撤销喷泉的错误实测引用；2025雅努斯记录明确标日期'],
+ 'character/inner-ability.md':['内潜区间／重设／目标+1','12/7补常见四阶区间、传播者与自动停止规则；官方上限与海外下界分开，目标+1实测缺口保留'],
  'character/afk-attack-reset.md':['空打限制','区分2025开拓者留言与2026拳霸报告，不扩展为全职业结论'],
  'gear/flames-overview.md':['星火规则与获取','官方条数／概率及2026停止掉落对照；一般装备不保证四条'],
  'gear/flames-tables.md':['武器星火','修正T1／T2公式结果；公式复算不冒充游戏实测'],
@@ -27,7 +29,7 @@ const pages={
  'grinding/maps-285-plus.md':['选图与摆球','海外怪数、坐标和编辑建议明确限定；V284现行逐图配置未取得'],
  'combat/bosses.md':['90个难度','2026社区逐格记录与官方改动核对；不再显示旧基准乘近似降幅为现版HP'],
  'combat/items.md':['图标与说明','名称／说明／属性／图片来源分别记录；新简称按原图识别，旧属性不批量升级版本'],
- 'combat/consumables.md':['攻魔／经验消耗品及冲突','12/7补核134项：经济与战斗秘药分组、VIP追加经验排除、公会药停用、便当数值与每日限制；旧食品配对、完整灵药台服属性及部分现行获取仍有缺口'],
+ 'combat/consumables.md':['攻魔／经验消耗品及冲突','12/7核对134项并将图标逐行对应名称；经济／战斗秘药、追加排除、便当限制已补，部分配对和现行取得仍有缺口'],
  'cash-shop/mileage.md':['里程商品','区分标价、支付资格与货架日期；年底完整货架尚缺'],
  'cash-shop/death-and-wheel.md':['死亡／纺车','规则实施年份、2026玩家操作与第三方文案分开；纺车特殊功能仍缺证据'],
  'events/challenger-s4.md':['挑战服任务与交易','等级／BOSS积分、连接内潜规则与本期官方对照；交易边界未实测'],
@@ -45,7 +47,7 @@ await writeFile(new URL('docs/assets/data/audit-coverage.json',root),JSON.string
 const current=bosses.rows.filter(b=>b.currentCommunitySource).length,hp=bosses.rows.filter(b=>b.currentCommunityHp).length,rewards=bosses.rows.reduce((n,b)=>n+(b.currentCommunityRewards||[]).length,0);
 let page=`# 资料核查记录
 
-**核查基准：台服PC V284.2，2026-12-06；消耗品、电浆与S4补核于12-07。** 已按下列范围重新审查来源、版本和冲突，并修正得到证据支持的结论。**这不表示每个字段都已取得现行台服原始资料。** 剩余缺口在原页和[待核实清单](pending-verification.md)同步列出。
+**核查基准：台服PC V284.2，2026-12-06；公会城、内潜、神器、冠军、消耗品、电浆与S4补核于12-07。** 已按下列范围重新审查来源、版本和冲突，并修正得到证据支持的结论。**这不表示每个字段都已取得现行台服原始资料。** 剩余缺口在原页和[待核实清单](pending-verification.md)同步列出。
 
 ## 数据覆盖
 
