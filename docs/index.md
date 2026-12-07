@@ -13,7 +13,7 @@
 | 分类 | 查什么 |
 |---|---|
 | **角色养成** | [公会城](character/guild-castle.md) · [内潜配置](character/inner-ability.md) · [角色卡](character/legion.md) · [联盟神器](character/legion-artifact.md) · [联盟冠军](character/legion-champion.md) · [Link 效果](character/links.md) · [3 级 Link](character/link-level3.md) |
-| **装备强化** | [伤害与换装计算](gear/damage-calculator.md) · [图腾属性与获取](gear/totems.md) · [电浆之心](gear/plasma-heart.md) · [星火选择](gear/flames-overview.md) · [星火数值](gear/flames-tables.md) |
+| **装备强化** | [伤害与换装计算](gear/damage-calculator.md) · [图腾属性与获取](gear/totems.md) · [电浆之心](gear/plasma-heart.md) · [神秘气息](gear/mystic-breath.md) · [星火选择](gear/flames-overview.md) · [星火数值](gear/flames-tables.md) |
 | **宠物系统** | [登记与共享](pets/luna-skills.md) · [P 宠图鉴](pets/generations.md) · [续命与剪刀](pets/lifewater-scissors.md) |
 | **练级刷图** | [经验与枫币](grinding/exp-meso.md) · [260+ 怪物](grinding/monsters-260-plus.md) · [285+ 地图](grinding/maps-285-plus.md) · [五宠实测](pets/grinding-videos.md) · [空打重置](character/afk-attack-reset.md) |
 | **商城消费** | [里程购物](cash-shop/mileage.md) |
@@ -22,6 +22,8 @@
 | **资料维护** | [检索与来源指引](reference/research-guide.md) · [待核实](reference/pending-verification.md) |
 
 ## 常用问题
+
+- **神秘气息一周多少、怎么锁潜？** 260级完成任务后，每角色狩猎＋最高单人王合计上限2,000，周四连余额清零；罕见普通洗50、传说100，恢复锁一条500＋1方块。完整[BOSS档位、操作图与每周预算](gear/mystic-breath.md)。
 
 - **切小号打龙、拿币点BUFF是什么？** [联盟冠军](character/legion-champion.md)的龙之岛；每月可领额度重置，零转「冠军的庇护」每次买30分钟效果。永久共享属性则来自冠军BOSS徽章。
 - **联盟神器先点什么？** 已能秒怪时先经验／掉落／枫币；两颗Lv.5可使三项都到Lv.10。水晶、AP、每周任务及开拓者点法见[联盟神器](character/legion-artifact.md)。

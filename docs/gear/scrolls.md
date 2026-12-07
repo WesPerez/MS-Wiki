@@ -127,7 +127,7 @@
 
 安全盾牌保**卷数**，卷轴保护卡保**所用卷轴**，恢复卡处理**这次强化结果**；保护用途不同。装保还涉及装备破坏条件，不应看名字就假定能防任何星力爆装。普通商城这些保护品、宠物保护品的年底完整货架及价格尚未取得，不能用10～11月已经结束的[魔法马车](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8383)冒充现在在售。
 
-更多关联：[永恒与灭龙成品差距](eternal-vs-dragon.md) · [电浆之心强化继承](plasma-heart.md) · [P宠系统](../pets/luna-skills.md) · [图腾专用卷](totems.md)。
+更多关联：[神秘气息与锁定主潜能](mystic-breath.md) · [永恒与灭龙成品差距](eternal-vs-dragon.md) · [电浆之心强化继承](plasma-heart.md) · [P宠系统](../pets/luna-skills.md) · [图腾专用卷](totems.md)。
 
 ## 来源范围与缺口
 

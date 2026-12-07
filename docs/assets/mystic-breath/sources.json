@@ -1,0 +1,31 @@
+{
+  "article": "https://mp.weixin.qq.com/s/aS28WPcY652_f255n38x3Q",
+  "title": "神秘方块：神秘的气息",
+  "author": "暖基",
+  "published": "2026-12-07",
+  "retrieved": "2026-12-07",
+  "images": [
+    {
+      "file": "entry.png",
+      "source": "https://mmbiz.qpic.cn/sz_mmbiz_png/3WWKpdGyMNwMib6vWGGcUx7nsy1jPVmQQNCWxXmCSicxQD9ShuFn8eEfOQ4aWMyoArl05efFEeGRciboD70guiaCfb752F9IJXwNtmx2Vl0ic0ns/0?wx_fmt=png&from=appmsg",
+      "article_image_index": 1,
+      "sha256": "864cf1d1aa4e22a2d3893e407dec5f5e4cb28a95f3a52105c50f951f70c904a0",
+      "size": [
+        1877,
+        2160
+      ],
+      "scope": "作者图文操作示意；罕见50与每周40仅限未升阶的普通重设；不作为完整现行概率或装备限制证据"
+    },
+    {
+      "file": "lock-and-cost.png",
+      "source": "https://mmbiz.qpic.cn/sz_mmbiz_png/3WWKpdGyMNzK2A9tkQmrmKOOIyhk2gZN2DFUBLuD7eaINY2ukopIuHyF4yU514cLoou0ElGREVHBlOFdsZaicdQmcFx17LHlEaDTBzZic0HgA/0?wx_fmt=png&from=appmsg",
+      "article_image_index": 2,
+      "sha256": "31b2fb1d36503f2c9b576b9352882e1373f42c0f08ef96717cce1d11aabdd22f",
+      "size": [
+        1973,
+        2160
+      ],
+      "scope": "作者图文操作示意；罕见50与每周40仅限未升阶的普通重设；不作为完整现行概率或装备限制证据"
+    }
+  ]
+}

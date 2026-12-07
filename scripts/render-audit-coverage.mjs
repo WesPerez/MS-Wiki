@@ -8,6 +8,7 @@ const pages={
  'character/legion-artifact.md':['联盟神器点法与任务','12/7官方16项逐级能力、AP／水晶／周任务及职业点法；旧BOSS任务按V284剔除，续期现价和完整升级周期未认证'],
  'character/legion-champion.md':['联盟冠军／龙之岛／庇护','12/7核对V278第4格和每角100秒、V284冠军限时与第5格及官方满级庇护图；低档费用海外，战力产币、余额跨月和精确公式仍缺证据'],
  'gear/eternal-vs-dragon.md':['永恒上下装与灭龙','12/7拆分套装、星力、卷潜火与无视，12组2026工作簿案例独立复算；旧客户端基础字段不冒充V284完整提取'],
+ 'gear/mystic-breath.md':['神秘气息与锁定主潜能','12/7官方分阶成本、狩猎／最高单人王与余额清零；V284移除旧档，核对用户12/7图文与恢复500；新王档、精确概率、纯气息锁定总扣费仍缺证据'],
  'gear/scrolls.md':['攻魔／宠装卷轴与修复','12/7核对S4当前商店图、苹果期限、黄金锤删除与各修复用途；历史卷家族与现行获取分开'],
  'index.md':['版本与入口','更新核查基准；不声称所有旧字段均为现版'],
  'character/links.md':['35组／52职业传授','改正菈菈、剑豪、阴阳师、墨玄、琳恩及条件效果；海盗／战士／皇家部分等级缺传授原文'],
@@ -34,7 +35,7 @@ const pages={
  'cash-shop/death-and-wheel.md':['死亡／纺车','规则实施年份、2026玩家操作与第三方文案分开；纺车特殊功能仍缺证据'],
  'events/challenger-s4.md':['挑战服任务与交易','等级／BOSS积分、连接内潜规则与本期官方对照；交易边界未实测'],
  'events/leveling-280.md':['S4创角至280流程','12/7补核：四篇本期官方活动、免费／付费奖励及重置日逐项对照；秘药燃烧兼容、农场细则与部分实机步骤未确认'],
- 'events/challenger-s4-equipment.md':['配装／每周预算','撤销额外10箱；12/7按台服证据补正心脏继承；神秘气息旧配图仍有限定'],
+ 'events/challenger-s4-equipment.md':['配装／每周预算','撤销额外10箱；12/7按台服证据补正心脏继承与神秘气息，50成本限定为罕见，完整规则转入独立页'],
  'reference/research-guide.md':['来源方法','记录当前入口和混服字段风险；已解决冲突同步移除'],
  'reference/pending-verification.md':['剩余缺口','移除已解决项，集中保留未取得证据的字段']
 };
@@ -47,7 +48,7 @@ await writeFile(new URL('docs/assets/data/audit-coverage.json',root),JSON.string
 const current=bosses.rows.filter(b=>b.currentCommunitySource).length,hp=bosses.rows.filter(b=>b.currentCommunityHp).length,rewards=bosses.rows.reduce((n,b)=>n+(b.currentCommunityRewards||[]).length,0);
 let page=`# 资料核查记录
 
-**核查基准：台服PC V284.2，2026-12-06；公会城、内潜、神器、冠军、消耗品、电浆与S4补核于12-07。** 已按下列范围重新审查来源、版本和冲突，并修正得到证据支持的结论。**这不表示每个字段都已取得现行台服原始资料。** 剩余缺口在原页和[待核实清单](pending-verification.md)同步列出。
+**核查基准：台服PC V284.2，2026-12-06；公会城、内潜、神器、冠军、消耗品、电浆、神秘气息与S4补核于12-07。** 已按下列范围重新审查来源、版本和冲突，并修正得到证据支持的结论。**这不表示每个字段都已取得现行台服原始资料。** 剩余缺口在原页和[待核实清单](pending-verification.md)同步列出。
 
 ## 数据覆盖
 
