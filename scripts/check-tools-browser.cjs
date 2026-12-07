@@ -12,7 +12,7 @@ const mime={'.mjs':'text/javascript','.js':'text/javascript','.css':'text/css','
 const server=http.createServer(async(req,res)=>{
   try{
     if(req.url==='/fixture'){
-      res.setHeader('Content-Type','text/html; charset=utf-8');res.end('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="/assets/calculators.css"><div data-ms-tool="damage"></div><div data-ms-tool="farm"></div><div data-ms-tool="bosses"></div><script src="/assets/calculator-core.js"></script><script src="/assets/screenshot-ocr.js"></script><script src="/assets/calculators.js"></script>');return;
+      res.setHeader('Content-Type','text/html; charset=utf-8');res.end('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="/assets/calculators.css"><div data-ms-tool="damage"></div><div data-ms-tool="farm"></div><div data-ms-tool="bosses"></div><script src="/assets/calculator-core.js"></script><script src="/assets/screenshot-ocr.js"></script><script src="/assets/screenshot-library.js"></script><script src="/assets/calculators.js"></script>');return;
     }
     const file=path.resolve(root,'.'+decodeURI(req.url.split('?')[0]));if(!file.startsWith(root+path.sep))throw new Error('path');
     res.setHeader('Content-Type',mime[path.extname(file)]||'application/octet-stream');res.end(await fs.readFile(file));
@@ -26,10 +26,10 @@ const server=http.createServer(async(req,res)=>{
     await page.goto(`http://127.0.0.1:${port}/fixture`);
     const bosses=page.locator('[data-ms-tool="bosses"]');
     await bosses.locator('.ms-card').first().waitFor();
-    assert.equal(await bosses.locator('.ms-card').count(),83);
-    assert.equal(await bosses.locator('.ms-card').filter({hasText:'培洛德'}).count(),0);
-    await bosses.locator('[data-field="group"]').selectOption('4');assert.equal(await bosses.locator('.ms-card').count(),4);
-    assert.match(await bosses.textContent(),/历史资料 · 现行开放状态待核实/);
+    assert.equal(await bosses.locator('.ms-card').count(),82);
+    assert.equal(await bosses.locator('.ms-card').filter({hasText:'培罗德'}).count(),0);
+    await bosses.locator('[data-field="group"]').selectOption('4');assert.equal(await bosses.locator('.ms-card').count(),5);
+    assert.match(await bosses.textContent(),/历史／旧赛季资料/);
     await bosses.locator('[data-field="group"]').selectOption('all');assert.equal(await bosses.locator('.ms-card').count(),90);
     const icon=bosses.locator('.ms-item-icon').first();await icon.click();assert.equal(await icon.getAttribute('aria-expanded'),'true');assert.ok(await page.locator('#ms-item-details').isVisible());assert.ok((await page.locator('#ms-item-details .ms-item-description').textContent()).length>10);await page.keyboard.press('Escape');assert.equal(await page.locator('#ms-item-details').isVisible(),false);
     const damage=page.locator('[data-ms-tool="damage"]'),farm=page.locator('[data-ms-tool="farm"]');
@@ -44,7 +44,7 @@ const server=http.createServer(async(req,res)=>{
     await next.getByRole('button',{name:'粘贴截图 ›'}).click();await gear.locator('textarea').fill('DEX : +100');await gear.getByRole('button',{name:'从文字提取并填入'}).click();
     assert.equal(await gear.locator('[data-field="boss"]').inputValue(),'0');
     await gear.locator('textarea').fill('攻擊力 +41\nSET\n2套裝效果\n攻擊力 +20');await gear.getByRole('button',{name:'从文字提取并填入'}).click();
-    assert.match(await gear.locator('.ms-paste [role="status"]').textContent(),/套装面板/);assert.equal(await gear.locator('[data-field="main"]').inputValue(),'');
+    assert.match(await gear.locator('.ms-paste > .ms-hint[role="status"]').textContent(),/套装面板/);assert.equal(await gear.locator('[data-field="main"]').inputValue(),'');
     await gear.getByRole('button',{name:'确认替换这件装备'}).click();assert.ok(await gear.isVisible());assert.equal(await next.locator('[data-field="boss"]').inputValue(),'30');await gear.getByRole('button',{name:'关闭 ×'}).click();
     await farm.getByRole('button',{name:'选择怪物 ›'}).click();const picker=page.getByRole('dialog',{name:'选择练级怪物'});
     await picker.locator('[data-field="query"]').fill('8645123');assert.equal(await picker.locator('.ms-monster-row').count(),1);
@@ -108,16 +108,16 @@ const server=http.createServer(async(req,res)=>{
       else{const canvas=document.createElement('canvas');canvas.width=900;canvas.height=330;const c=canvas.getContext('2d');c.fillStyle='#15263b';c.fillRect(0,0,900,330);c.fillStyle='#fff';c.font='bold 34px Microsoft JhengHei';['[套用中的數值]','基本數值 : 4731','% 數值 : 185%','% 未套用數值 : 27940'].forEach((t,i)=>c.fillText(t,25,55+i*70));blob=await new Promise(r=>canvas.toBlob(r));}
       const dt=new DataTransfer();dt.items.add(new File([blob],'stat.png',{type:blob.type}));document.querySelector('[aria-label="主属性悬浮明细"] .ms-paste').dispatchEvent(new ClipboardEvent('paste',{clipboardData:dt,bubbles:true,cancelable:true}));
     },{data:photo?.toString('base64')});
-    await page.waitForFunction(()=>/已提取|识别失败|未找到/.test(document.querySelector('[aria-label="主属性悬浮明细"] .ms-paste [role="status"]').textContent),null,{timeout:120000});
+    await page.waitForFunction(()=>/已提取|识别失败|未找到/.test(document.querySelector('[aria-label="主属性悬浮明细"] .ms-paste > .ms-hint[role="status"]').textContent),null,{timeout:120000});
     if(photo){
       const img=detail.locator('.ms-paste img');await img.scrollIntoViewIfNeeded();const rect=await img.boundingBox();
       // Actual drag selection, original photo 1280x1700; only the applied block.
       await page.mouse.move(rect.x+rect.width*316/1280,rect.y+rect.height*715/1700);await page.mouse.down();
       await page.mouse.move(rect.x+rect.width*966/1280,rect.y+rect.height*917/1700,{steps:10});await page.mouse.up();
       await detail.getByRole('button',{name:'识别框选区域'}).click();
-      await page.waitForFunction(()=>/已提取|识别失败|未找到/.test(document.querySelector('[aria-label="主属性悬浮明细"] .ms-paste [role="status"]').textContent),null,{timeout:120000});
+      await page.waitForFunction(()=>/已提取|识别失败|未找到/.test(document.querySelector('[aria-label="主属性悬浮明细"] .ms-paste > .ms-hint[role="status"]').textContent),null,{timeout:120000});
     }
-    console.log('OCR:',await detail.locator('.ms-paste [role="status"]').textContent());console.log('OCR raw:',await detail.locator('textarea').inputValue());
+    console.log('OCR:',await detail.locator('.ms-paste > .ms-hint[role="status"]').textContent());console.log('OCR raw:',await detail.locator('textarea').inputValue());
     await detail.getByRole('button',{name:'从文字提取并填入'}).click();
     assert.equal(await detail.locator('[data-field="base"]').inputValue(),'4731');assert.equal(await detail.locator('[data-field="pct"]').inputValue(),'185');assert.equal(await detail.locator('[data-field="fixed"]').inputValue(),'27940');
     await detail.getByRole('button',{name:'核对并填回明细'}).click();

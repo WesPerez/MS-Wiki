@@ -63,6 +63,7 @@ mkdocs serve
 ## 计算工具与资料更新
 
 - 计算核心为 `docs/assets/calculator-core.js`，界面用游戏能力值／装备提示的字段。`node --test tests/calculator-core.test.cjs` 验证公式边界与替换可逆性。
-- OCR 使用本地托管 Tesseract.js 5.1.1＋繁中／简中／英文模型，浏览器内处理粘贴图片，不发送图片到识别服务。固定资源、URL、SHA256及许可证在 `docs/assets/vendor/ocr/`，刷新用 `node scripts/vendor-ocr.mjs`。
+- OCR 使用本地托管 PaddleOCR 浏览器SDK及PP-OCRv5模型，浏览器内处理图片，不发送到识别服务；资源及校验记录在 `docs/assets/vendor/paddle/`。
+- `docs/assets/screenshot-library.js` 使用IndexedDB保存原图、缩略图及元数据，支持去重、预览、重命名和删除。每浏览器配置独立，无账号或云同步；限制100张／200 MB，不自动淘汰旧图片。UI版本与OCR兼容版本分开管理，避免修改无关界面后阻断识图。
 - 版本数据在 `docs/assets/data/`；`node scripts/render-reference-data.mjs` 机械生成可搜索怪物／BOSS正文。数值缺口及海外范围须与[待核实清单](docs/reference/pending-verification.md)同步，不能因有数字就称为台服现行官方值。
 - [检索指引](docs/reference/research-guide.md)记录官方公告、TMS Open API、版本化客户端与社区源码入口；每次更新仍核对区服和日期。

@@ -71,7 +71,7 @@
     {
       "path": "gear/damage-calculator.md",
       "topic": "公式与截图流程",
-      "result": "复查说明；沿用已完成的13图、17导入、两组换装验收，不重复声称新OCR实测"
+      "result": "12/7新增本地截图库，复验持久化、复用、隔离和删除；修正UI与OCR版本误耦合，真实截图框选／填回与已存图OCR通过；原13图范围保留"
     },
     {
       "path": "gear/totems.md",

@@ -86,3 +86,25 @@
 .ms-item-inline .ms-reward-icons{display:inline-flex;width:auto}
 .ms-item-inline .ms-item-icon{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;margin:0;padding:3px;width:2rem;height:2rem;border:1px solid #d8d1c7;border-radius:5px;background:#fff;color:#302d29;cursor:pointer;font:inherit}
 .ms-item-inline .ms-item-icon:hover{background:#fff0cf}
+
+/* Local screenshot library; native modal isolates focus from import drawers. */
+.ms-library{box-sizing:border-box;width:min(58rem,calc(100vw - 24px));max-width:calc(100vw - 24px);height:min(42rem,calc(100dvh - 32px));max-height:calc(100dvh - 32px);padding:0;border:1px solid #c9b596;border-radius:10px;background:#fffdfa;color:#302d29;box-shadow:0 12px 48px #39271455;margin:auto;font:inherit}
+.ms-library[open]{display:flex;flex-direction:column}
+.ms-library::backdrop{background:#30271c66}
+.ms-library-heading{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.6rem .8rem;border-bottom:1px solid #ded3c1;flex-shrink:0}
+.ms-library-body{overflow:auto;min-height:0;padding:.75rem;overscroll-behavior:contain}
+.ms-library-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.65rem}
+.ms-library-card{border:1px solid #ded3c1;border-radius:7px;padding:.55rem;min-width:0;background:#faf7f1;display:flex;flex-direction:column;gap:.35rem}
+.ms-library-select{display:flex;align-items:center;gap:.4rem;overflow-wrap:anywhere}
+.ms-library input[type=checkbox]{width:1rem;height:1rem;flex:none;margin:0}
+.ms-library-card small{display:block;overflow-wrap:anywhere}
+.ms-tool .ms-library-thumb{display:block;background:white;border:1px solid #ded3c1;width:100%;height:150px;padding:.25rem}
+.ms-library-thumb img{width:100%;height:100%;object-fit:contain}
+.ms-library-card .ms-toolbar{margin-top:auto}
+.ms-library-body>.ms-toolbar input[type=search]{flex:1;min-width:140px}
+.ms-library-body>.ms-toolbar label{display:flex;align-items:center;gap:.3rem;max-width:100%;white-space:nowrap}
+.ms-library-body>.ms-toolbar select{min-width:0;max-width:13rem}
+.ms-library-viewer{margin-top:1rem;border-top:1px solid #ded3c1;padding-top:.75rem;scroll-margin-top:.5rem}
+.ms-library-viewer img{display:block;max-width:100%;height:auto;margin:auto}
+.ms-library-save-status{font-size:.68rem;color:#66533c;line-height:1.5}
+@media(max-width:500px){.ms-library-grid{grid-template-columns:1fr}.ms-library-heading{padding:.5rem}.ms-library-body{padding:.5rem}.ms-library-body>.ms-toolbar{align-items:stretch}.ms-library-body>.ms-toolbar input[type=search]{width:100%;flex-basis:100%}}

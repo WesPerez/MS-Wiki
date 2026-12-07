@@ -1,12 +1,15 @@
 (function () {
   "use strict";
-  const version="20261207-inline-items";
+  const version="20261207-screenshot-library1";
+  const importVersion="20261206-import3";
   if (window.__msCalculators===version) return;
   if (window.__msCalculators) { location.reload(); return; }
   window.__msCalculators = version;
   const script = document.currentScript;
   const assetBase = new URL(".", script.src);
   const C = window.MSCalc;
+  const resources=new Map();
+  function onRemove(root,cleanup){if(!resources.has(root))resources.set(root,[]);resources.get(root).push(cleanup);}
   const num = value => Number(value || 0);
   const format = n => Number(n).toLocaleString("zh-CN", {maximumFractionDigits: 2});
   const gain = n => n === null ? "基准伤害为 0，无法比较" : `${n >= 0 ? "+" : ""}${n.toFixed(3)}%`;
@@ -59,22 +62,27 @@
     const close=()=>{closeItem();panel.hidden=true;trigger?.focus();};button(header,"关闭 ×",close);
     panel.addEventListener("keydown",e=>{if(e.key==="Escape"){e.stopPropagation();close();}});
     const open=event=>{closeItem();trigger=event?.currentTarget||document.activeElement;document.querySelectorAll(".ms-side-panel").forEach(p=>p.hidden=true);panel.hidden=false;panel.querySelector("button")?.focus();};
-    build(body,close,footer);return {open,close,body,panel};
+    panel.msOpen=open;build(body,close,footer);return {open,close,body,panel};
   }
   function pasteBox(parent, mode, label, destination, selectors, onChange, parseOverride, defaults={}) {
     destination.classList.add("ms-import-draft");destination.setAttribute("aria-label",`${label}待确认草稿`);
     const draftTitle=element("strong","待确认草稿","ms-draft-title"),draftStatus=element("p","识别或提取后，结果会显示在这里；核对后点击底部确认按钮。","ms-draft-status");draftStatus.setAttribute("role","status");destination.prepend(draftTitle,draftStatus);
     const revealDraft=key=>{const input=key&&destination.querySelector(`[data-field="${key}"]`);destination.scrollIntoView({block:"start"});if(input){input.focus({preventScroll:true});input.scrollIntoView({block:"center"});}};
     const box = element("div", undefined, "ms-paste");box.tabIndex=0;box.setAttribute("aria-label", label);
-    box.append(element("strong", label),element("span", "点击这里，按 Ctrl+V 粘贴游戏原始截图。先裁剪到一个面板／提示框，避免微信压缩小图；也可粘贴文字。"));
+    const root=parent.closest('[data-ms-tool="damage"]'),library=root?.msScreenshotLibrary;
+    box.append(element("strong", label),element("span", "可上传、Ctrl+V粘贴，或选用已保存的截图。先裁剪到一个面板／提示框；也可粘贴文字。"));
+    const imageActions=element("div",undefined,"ms-toolbar"),fileInput=element("input");fileInput.type="file";fileInput.accept="image/png,image/jpeg,image/webp";fileInput.hidden=true;fileInput.setAttribute("aria-label",`上传${label}`);imageActions.append(fileInput);box.append(imageActions);
+    button(imageActions,"上传图片",()=>fileInput.click());
+    if(library)button(imageActions,"从图片库选择",()=>library.open(label));
+    const savedStatus=element("span","上传或粘贴后自动保存在此浏览器。","ms-library-save-status");savedStatus.setAttribute("role","status");box.append(savedStatus);
     const preview = document.createElement("img");preview.alt = `${label}预览`;preview.hidden=true;box.append(preview);
     const status = element("span", "等待粘贴", "ms-hint");status.setAttribute("role","status");box.append(status);
     const progress = document.createElement("progress");progress.max=1;progress.value=0;progress.hidden=true;box.append(progress);
     const raw = document.createElement("textarea");raw.placeholder="识别原文或手动粘贴面板/装备文字";raw.setAttribute("aria-label",`${label}原文`);box.append(raw);
-    let objectUrl, token = 0, pending = null, cropStart=null, cropRect=null, ready=false;
+    let objectUrl, token = 0, ingestion=0, pending = null, cropStart=null, cropRect=null, ready=false;
     const stopPending=()=>{token++;progress.hidden=true;retry.disabled=!pending;};
-    raw.addEventListener("input",()=>{stopPending();ready=false;status.textContent="原文已修改，请点击“从文字提取并填入”更新草稿";});
-    destination.addEventListener("input",()=>{stopPending();ready=true;draftStatus.textContent="草稿已手动修改，核对后点击底部确认按钮填回计算器。";});
+    raw.addEventListener("input",()=>{ingestion++;stopPending();ready=false;status.textContent="原文已修改，请点击“从文字提取并填入”更新草稿";});
+    destination.addEventListener("input",()=>{ingestion++;stopPending();ready=true;draftStatus.textContent="草稿已手动修改，核对后点击底部确认按钮填回计算器。";});
     const cropWrap=element("div",undefined,"ms-crop-wrap"),overlay=element("div",undefined,"ms-crop-selection");preview.replaceWith(cropWrap);cropWrap.append(preview,overlay);overlay.hidden=true;
     preview.style.touchAction="none";preview.draggable=false;
     const cropButton=button(box,"识别框选区域",async()=>{if(!pending||!cropRect)return;ready=false;const attempt=++token,region={...cropRect},original=pending;status.textContent="正在裁剪框选区域…";try{const bitmap=await createImageBitmap(original),canvas=document.createElement("canvas");canvas.width=Math.max(1,Math.round(region.w*bitmap.width));canvas.height=Math.max(1,Math.round(region.h*bitmap.height));canvas.getContext("2d").drawImage(bitmap,region.x*bitmap.width,region.y*bitmap.height,canvas.width,canvas.height,0,0,canvas.width,canvas.height);bitmap.close();const blob=await new Promise(r=>canvas.toBlob(r));if(attempt===token&&blob)recognize(blob,false);}catch(e){if(attempt===token)status.textContent=`裁剪失败：${e.message}`;}});cropButton.disabled=true;
@@ -84,7 +92,7 @@
     preview.addEventListener("pointerup",()=>{cropStart=null;cropButton.disabled=!cropRect||cropRect.w<.01||cropRect.h<.01;});
     box.append(element("small","可在预览图上拖动框选面板／套用中的数值，再点“识别框选区域”。"));
     function apply({automatic=false,warnings=[]}={}) {
-      if(!automatic)stopPending();ready=false;
+      if(!automatic){ingestion++;stopPending();}ready=false;
       for(const input of destination.querySelectorAll("[data-field]"))if(mode!=="breakdown"||input.dataset.field!=="total")input.value="";
       const s = selectors();
       const parsed = parseOverride ? parseOverride(raw.value) : C.parseText(raw.value,mode,s.mainStat,s.subStat,s.attackType);
@@ -100,13 +108,13 @@
     }
     button(box,"从文字提取并填入",()=>apply());
     const retry=button(box,"重新识别截图",()=>{if(pending) recognize(pending);});retry.disabled=true;
-    button(box,"清除截图与原文",()=>{ready=false;token++;pending=null;cropRect=null;overlay.hidden=true;cropButton.disabled=true;raw.value="";preview.hidden=true;preview.removeAttribute("src");if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=null;progress.hidden=true;retry.disabled=true;status.textContent="已清除；已填入数值仍可手动修改";});
+    button(box,"清除截图与原文",()=>{ready=false;token++;ingestion++;pending=null;cropRect=null;overlay.hidden=true;cropButton.disabled=true;raw.value="";preview.hidden=true;preview.removeAttribute("src");if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=null;progress.hidden=true;retry.disabled=true;savedStatus.textContent="图片库中的原图保留；需要删除请打开“我的截图”。";status.textContent="已清除当前截图；已填入数值仍可手动修改";});
     async function recognize(blob, original=true) {
       ready=false;const attempt=++token; if(original)pending=blob;retry.disabled=true;progress.hidden=false;
       raw.value="";
       for(const input of destination.querySelectorAll("[data-field]"))if(mode!=="breakdown"||input.dataset.field!=="total")input.value="";
       try {
-        if (window.MSScreenshotOCR?.version!==version || C.version!==version) throw new Error("识图组件版本不一致，请刷新页面加载新版后重试");
+        if (window.MSScreenshotOCR?.version!==importVersion || C.version!==importVersion) throw new Error("识图组件版本不一致，请刷新页面加载新版后重试");
         status.textContent="正在识别截图，首次加载识别模型可能需要较长时间…";
         const result=await window.MSScreenshotOCR.recognize(blob,{mode,onProgress: state=>{
           if(attempt!==token)return; progress.value=state.progress||0;status.textContent=`${state.status||"识别中"} ${Math.round((state.progress||0)*100)}%`;
@@ -118,17 +126,32 @@
       } catch(error) {if(attempt===token)status.textContent=`识别失败：${error.message}。可重试或粘贴文字、手动填写。`;}
       finally {if(attempt===token){progress.hidden=true;retry.disabled=false;}}
     }
+    async function loadImage(blob,record) {
+      const incoming=++ingestion;stopPending();ready=false;
+      try{
+        if(!blob)throw Error("没有读取到图片，请重新选择");
+        const bitmap=await window.MSScreenshotLibrary.validate(blob);bitmap.close();
+        if(incoming!==ingestion)return;
+        cropRect=null;overlay.hidden=true;cropButton.disabled=true;if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=URL.createObjectURL(blob);preview.src=objectUrl;preview.hidden=false;
+        if(record)savedStatus.textContent=`已选用：${record.name}；重新识别后请核对草稿。`;
+        else if(library){savedStatus.textContent="正在保存截图…";library.save(blob,{name:blob.name&&blob.name!=="image.png"?blob.name:`${label} ${new Date().toLocaleString("zh-CN")}`,kind:mode,label}).then(result=>{if(incoming===ingestion)savedStatus.textContent=result.duplicate?"图片已在库中，未重复保存。":"已自动保存到此浏览器的图片库。";}).catch(error=>{if(incoming===ingestion)savedStatus.textContent=`未保存：${window.MSScreenshotLibrary.message(error)}`;});}
+        recognize(blob);
+      }catch(error){if(incoming===ingestion)status.textContent=`图片未载入：${error.message}`;}
+    }
+    fileInput.addEventListener("change",()=>{const blob=fileInput.files[0];fileInput.value="";if(blob)loadImage(blob);});
+    if(library)library.register(label,label,(blob,record)=>{parent.closest(".ms-side-panel")?.msOpen();loadImage(blob,record);});
+    onRemove(root,()=>{token++;ingestion++;if(objectUrl)URL.revokeObjectURL(objectUrl);});
     box.addEventListener("paste",event=>{
       const item=[...(event.clipboardData?.items||[])].find(i=>i.type.startsWith("image/"));
-      if(item){event.preventDefault();const blob=item.getAsFile();if(blob.size>15*1024*1024){status.textContent="图片超过 15 MB，请先裁剪面板或装备区域";return;}
-        cropRect=null;overlay.hidden=true;cropButton.disabled=true;if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=URL.createObjectURL(blob);preview.src=objectUrl;preview.hidden=false;recognize(blob);
+      if(item){event.preventDefault();loadImage(item.getAsFile());
       } else if(event.target!==raw){const text=event.clipboardData?.getData("text/plain");if(text){event.preventDefault();stopPending();ready=false;raw.value=text;status.textContent="已粘贴文字，检查后点击提取";}}
     });
     parent.append(box);
-    return {canConfirm:()=>ready,showDraft:revealDraft,allowManual:()=>{stopPending();ready=true;},invalidate:()=>{stopPending();ready=false;for(const input of destination.querySelectorAll("[data-field]"))input.value="";setValues(destination,defaults);draftStatus.textContent="角色或属性类型已更改，请重新识别或填写本项草稿。";}};
+    return {canConfirm:()=>ready,showDraft:revealDraft,allowManual:()=>{stopPending();ready=true;},invalidate:()=>{ingestion++;stopPending();ready=false;for(const input of destination.querySelectorAll("[data-field]"))input.value="";setValues(destination,defaults);draftStatus.textContent="角色或属性类型已更改，请重新识别或填写本项草稿。";}};
   }
   const equipmentFields = [["main","平主属性"],["sub","平副属性"],["all","平全属性"],["attack","平攻／魔攻"],["mainPct","主属性 %"],["subPct","副属性 %"],["allPct","全属性 %"],["attackPct","攻击力 %"],["damage","伤害 %"],["boss","BOSS 伤 %"],["normal","一般怪物伤 %"],["critRate","爆率 %"],["critDamage","爆伤 %"],["fixedMain","不吃%主属"],["fixedSub","不吃%副属"],["fixedAttack","不吃%攻击"]];
   function mountDamage(root) {
+    const library=window.MSScreenshotLibrary?.create(root);root.msScreenshotLibrary=library;if(library)onRemove(root,()=>library.dispose());
     root.append(element("h2","角色能力值 · 换装比较"));
     const toolbar=element("div",undefined,"ms-toolbar");root.append(toolbar);
     const workspace=element("div",undefined,"ms-workspace"), editor=element("div",undefined,"ms-editor"), rail=element("aside",undefined,"ms-results-rail");workspace.append(editor,rail);root.append(workspace);
@@ -216,7 +239,8 @@
       button(footer,"确认填回角色",()=>{if(!importer.canConfirm()){importStatus.textContent="请先提取本次截图／文字，或手动核对并修改草稿后确认";importer.showDraft();return;}startOwn();const values=Object.fromEntries([...draft.querySelectorAll("input")].filter(i=>i.value.trim()).map(i=>[i.dataset.field,Number(i.value)]));setValues(profile,values);status.textContent="已导入角色合计 · 下一步补齐主属性、副属性和攻击力明细";calculate();close();tabButtons[0].click();guide.scrollIntoView({block:"nearest"});});
     });
     button(toolbar,"粘贴角色面板 ›",panel.open);button(toolbar,"填写自己的角色",()=>{startOwn();calculate();});
-    button(toolbar,"保存角色",()=>{try{localStorage.setItem("mswiki-character-v2",JSON.stringify({profile:read(profile),split:read(split),selectors:read(top),target:read(target),demo,missing:[...profile.querySelectorAll('input'),...split.querySelectorAll('input')].filter(i=>!i.value.trim()).map(i=>i.dataset.field)}));status.textContent="已保存数值到此浏览器；截图不保存";}catch(e){status.textContent="浏览器阻止保存";}});
+    if(library)button(toolbar,"我的截图",()=>library.open());
+    button(toolbar,"保存角色",()=>{try{localStorage.setItem("mswiki-character-v2",JSON.stringify({profile:read(profile),split:read(split),selectors:read(top),target:read(target),demo,missing:[...profile.querySelectorAll('input'),...split.querySelectorAll('input')].filter(i=>!i.value.trim()).map(i=>i.dataset.field)}));status.textContent="已保存角色数值到此浏览器；截图由“我的截图”单独管理";}catch(e){status.textContent="浏览器阻止保存";}});
     button(toolbar,"读取角色",()=>{try{const saved=JSON.parse(localStorage.getItem("mswiki-character-v2"));if(!saved){status.textContent="没有新版角色存档，请先填写并保存";return;}for(const importer of contextImporters)importer.invalidate();demo=!!saved.demo;setValues(profile,saved.profile);setValues(split,saved.split);setValues(top,saved.selectors);setValues(target,saved.target);for(const k of saved.missing||[]){setValues(profile,{[k]:""});setValues(split,{[k]:""});}status.textContent=demo?"已读取演示模板":"已读取自己的角色";calculate();}catch(e){status.textContent="存档无法读取，请重新填写";}});
     const allChildren=[...editor.children],gearAt=allChildren.indexOf(equipment),targetAt=allChildren.indexOf(target)-1;
     const tabs=element("div",undefined,"ms-tabs");tabs.setAttribute("role","tablist");editor.prepend(tabs);
@@ -381,7 +405,7 @@
     const nav=element("nav",undefined,"ms-quick-links");nav.setAttribute("aria-label","常用工具");
     for(const [label,url]of[["伤害换装","gear/damage-calculator/"],["经验枫币","grinding/exp-meso/"],["怪物表","grinding/monsters-260-plus/"],["BOSS","combat/bosses/"],["S4配装","events/challenger-s4-equipment/"]]){const a=element("a",label);a.href=new URL("../"+url,assetBase).href;nav.append(a);}article.prepend(nav);
   }
-  function mount(){closeItem();for(const root of document.querySelectorAll("[data-ms-item]:not([data-mounted])")){root.dataset.mounted="true";root.classList.add("ms-item-inline");loadVisuals().then(visuals=>rewardIcons(root,[root.dataset.msItem],visuals,true));}quickLinks();document.body.classList.toggle("ms-tool-page",!!document.querySelector("[data-ms-tool]"));for(const root of document.querySelectorAll("[data-ms-tool]")){if(root.dataset.mounted)continue;root.dataset.mounted="true";root.classList.add("ms-tool");const type=root.dataset.msTool;if(type==="damage")mountDamage(root);else if(type==="farm")mountFarm(root);else if(type==="bosses")mountBosses(root);else if(type==="items")mountItems(root);else if(type==="monsters")Promise.all([loadData("levels"),loadVisuals()]).then(([data,visuals])=>monsterPicker(root,data,null,visuals)).catch(e=>root.append(element("p",e.message)));}for(const root of document.querySelectorAll("[data-ms-items]:not([data-mounted])")){root.dataset.mounted="true";root.classList.add("ms-item-gallery");const names=root.dataset.msItems.split("|").map(s=>s.trim()).filter(Boolean);loadVisuals().then(visuals=>{rewardIcons(root,names,visuals);root.append(element("small","悬停或点按图标查看说明、基础属性与来源。","ms-hint"));});}}
+  function mount(){for(const [root,cleanups]of resources)if(!root.isConnected){cleanups.forEach(cleanup=>cleanup());resources.delete(root);}closeItem();for(const root of document.querySelectorAll("[data-ms-item]:not([data-mounted])")){root.dataset.mounted="true";root.classList.add("ms-item-inline");loadVisuals().then(visuals=>rewardIcons(root,[root.dataset.msItem],visuals,true));}quickLinks();document.body.classList.toggle("ms-tool-page",!!document.querySelector("[data-ms-tool]"));for(const root of document.querySelectorAll("[data-ms-tool]")){if(root.dataset.mounted)continue;root.dataset.mounted="true";root.classList.add("ms-tool");const type=root.dataset.msTool;if(type==="damage")mountDamage(root);else if(type==="farm")mountFarm(root);else if(type==="bosses")mountBosses(root);else if(type==="items")mountItems(root);else if(type==="monsters")Promise.all([loadData("levels"),loadVisuals()]).then(([data,visuals])=>monsterPicker(root,data,null,visuals)).catch(e=>root.append(element("p",e.message)));}for(const root of document.querySelectorAll("[data-ms-items]:not([data-mounted])")){root.dataset.mounted="true";root.classList.add("ms-item-gallery");const names=root.dataset.msItems.split("|").map(s=>s.trim()).filter(Boolean);loadVisuals().then(visuals=>{rewardIcons(root,names,visuals);root.append(element("small","悬停或点按图标查看说明、基础属性与来源。","ms-hint"));});}}
   if(typeof document$!=="undefined")document$.subscribe(mount);
   else if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount);else mount();
 })();
