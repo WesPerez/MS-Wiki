@@ -77,7 +77,7 @@ test("global search uses root index, creates section URL and supports keyboard/r
   input.value = "+30";
   input.dispatchEvent(new w.Event("input"));
   await tick();
-  assert.equal(w.lastFetch, "https://example.test/MS-Wiki/search/search_index.json");
+  assert.equal(w.lastFetch, "https://example.test/MS-Wiki/search/fulltext-index.json");
   const link = w.document.querySelector("#wiki-content-results a");
   const target = new URL(link.href);
   assert.equal(target.hash, "#tiers");
@@ -141,6 +141,39 @@ test("guild aliases work in menus, search results and destination section highli
     assert.equal(article.querySelector("h2 mark").dataset.scrolled, "true");
     assert.equal(article.querySelector("p mark").textContent, "公会");
     destination.dom.window.close();
+  }
+  dom.window.close();
+});
+
+test("arbitrary full-text queries span formatted nodes and reveal the matching tab", () => {
+  const html = '<h1>测试</h1><h2 id="section">说明</h2><div class="tabbed-set">'
+    + '<input type="radio" id="tab1" name="t" checked><input type="radio" id="tab2" name="t">'
+    + '<div class="tabbed-labels"><label for="tab1">第一项</label><label for="tab2">未登记<strong>关键</strong>词</label></div>'
+    + '<div class="tabbed-content"><div class="tabbed-block">第一页</div><div class="tabbed-block"><details><summary>折叠</summary>'
+    + '<p>甲<b>乙</b><a href="#">丙</a>丁</p></details></div></div></div>';
+  const { dom, w, callbacks } = page(html, 'https://example.test/MS-Wiki/test/?msq=甲乙丙丁#section');
+  const article = w.document.querySelector('article');
+  assert.equal([...article.querySelectorAll('p mark')].map(m=>m.textContent).join(''), '甲乙丙丁');
+  assert.equal(article.querySelector('details').open, true);
+  assert.equal(w.document.getElementById('tab2').checked, true);
+  w.history.pushState({}, '', '?msq=未登记关键词#section');
+  w.document.getElementById('tab1').checked = true;
+  callbacks[0]();
+  assert.equal([...article.querySelectorAll('label mark')].map(m=>m.textContent).join(''), '未登记关键词');
+  assert.equal(w.document.getElementById('tab2').checked, true);
+  dom.window.close();
+});
+
+test("plain full-text index preserves arbitrary symbols and formatted title text", async () => {
+  const { dom, w } = page();
+  w.fetch = async () => ({ok:true,json:async()=>({format:'article-text-v1',docs:[
+    {location:'new-page/#any',pageTitle:'新内容',title:'任意标题 <元素>',text:'从未设置的正文词汇 x < 3 && y > 1'}
+  ]})});
+  const input = w.document.querySelector('[data-ms-content-query]');
+  for (const query of ['从未设置的正文词汇','<元素>','x < 3 && y > 1']) {
+    input.value=query;input.dispatchEvent(new w.Event('input'));await tick();
+    const result=w.document.querySelector('#wiki-content-results a');
+    assert.ok(result,query);assert.match(result.textContent,/x < 3 && y > 1/);
   }
   dom.window.close();
 });

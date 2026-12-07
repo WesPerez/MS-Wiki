@@ -32,11 +32,13 @@ let page=`# 道具图鉴
 `;
 for(const [name,r] of Object.entries(items)){
   page+=`### ${escape(name)}\n\n`;
+  if(r.nativeName&&r.nativeName!==name)page+=`原文名称：${escape(r.nativeName)}。\n\n`;
+  if(r.itemType)page+=`类别：${escape(r.itemType)}。\n\n`;
   page+=`${escape(r.description)}\n\n`;
   if(r.requirements?.length)page+=`需求：${r.requirements.map(escape).join('；')}。\n\n`;
   if(r.stats?.length)page+=`基础／使用效果：${r.stats.map(s=>`${escape(s.label)} ${escape(s.value)}`).join('；')}。\n\n`;
   if(r.restrictions?.length)page+=`限制：${r.restrictions.map(escape).join('；')}。\n\n`;
-  page+=`${escape(r.detailNote||r.imageNote||'来源尚待补充。')}\n\n`;
+  page+=`${[...new Set([r.detailNote,r.imageNote].filter(Boolean))].map(escape).join(' ')||'来源尚待补充。'}\n\n`;
   if(r.members?.length)page+=`系列成员：${r.members.map(escape).join("、")}。\n\n`;
   if(r.source)page+=`[道具来源](${r.source})${r.ruleSource?` · [台服规则](${r.ruleSource})`:''}\n\n`;
 }

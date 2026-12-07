@@ -113,7 +113,7 @@
 
     function loadIndex() {
       if (!indexPromise) {
-        indexPromise = fetch(new URL("search/search_index.json", base))
+        indexPromise = fetch(new URL("search/fulltext-index.json", base))
           .then(response => {
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             return response.json();
@@ -124,9 +124,10 @@
             const parser = new DOMParser();
             return index.docs.map(doc => ({
               ...doc,
-              pageTitle: pageTitles.get(doc.location.split("#")[0]) || doc.title,
+              pageTitle: doc.pageTitle || pageTitles.get(doc.location.split("#")[0]) || doc.title,
               title: core.clean(doc.title),
-              text: core.clean(parser.parseFromString(doc.text, "text/html").body.textContent)
+              text: core.clean(index.format === "article-text-v1" ? doc.text
+                : parser.parseFromString(doc.text, "text/html").body.textContent)
             }));
           })
           .catch(error => { indexPromise = undefined; throw error; });
@@ -261,23 +262,39 @@
       acceptNode: node => node.parentElement.closest("script, style, .headerlink, mark")
         ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
     });
-    const nodes = [];
-    while (walker.nextNode()) nodes.push(walker.currentNode);
-    for (const node of nodes) {
-      const ranges = core.ranges(node.textContent, query);
-      if (!ranges.length) continue;
-      const fragment = document.createDocumentFragment();
-      let offset = 0;
-      for (const [start, end] of ranges) {
-        fragment.append(document.createTextNode(node.textContent.slice(offset, start)));
-        const mark = document.createElement("mark");
-        mark.dataset.msHit = "";
-        mark.textContent = node.textContent.slice(start, end);
-        fragment.append(mark);
-        offset = end;
+    // Match the text of each block as a whole, so bold/link/span boundaries do
+    // not break a phrase. Map the result back onto the original text nodes.
+    const groups = [];
+    const blocks = "p,li,td,th,h1,h2,h3,h4,h5,h6,summary,label,pre,dt,dd,div,section,article";
+    while (walker.nextNode()) {
+      const node = walker.currentNode, owner = node.parentElement.closest(blocks);
+      let group = groups[groups.length - 1];
+      if (!group || group.owner !== owner) {
+        group = { owner, text: "", nodes: [] };
+        groups.push(group);
       }
-      fragment.append(document.createTextNode(node.textContent.slice(offset)));
-      node.replaceWith(fragment);
+      group.nodes.push({ node, start: group.text.length });
+      group.text += node.textContent;
+    }
+    for (const group of groups) {
+      const hits = core.ranges(group.text, query);
+      for (const { node, start: nodeStart } of group.nodes) {
+        const ranges = hits.map(([start, end]) => [Math.max(0, start - nodeStart), Math.min(node.length, end - nodeStart)])
+          .filter(([start, end]) => end > start);
+        if (!ranges.length) continue;
+        const fragment = document.createDocumentFragment();
+        let offset = 0;
+        for (const [start, end] of ranges) {
+          fragment.append(document.createTextNode(node.textContent.slice(offset, start)));
+          const mark = document.createElement("mark");
+          mark.dataset.msHit = "";
+          mark.textContent = node.textContent.slice(start, end);
+          fragment.append(mark);
+          offset = end;
+        }
+        fragment.append(document.createTextNode(node.textContent.slice(offset)));
+        node.replaceWith(fragment);
+      }
     }
     // Search entries point to sections. Prefer a hit in that section over
     // an earlier occurrence of the same word elsewhere on the page.
@@ -298,6 +315,13 @@
     const target = hit || heading;
     if (target) {
       revealMatch(target);
+      // A hit in a tab label should reveal that tab's content too.
+      const label = target.closest(".tabbed-labels label[for]");
+      const tab = label && document.getElementById(label.htmlFor);
+      if (tab && !tab.checked) {
+        tab.checked = true;
+        tab.dispatchEvent(new Event("change", { bubbles: true }));
+      }
       requestAnimationFrame(() => requestAnimationFrame(() => {
         if (target.isConnected) target.scrollIntoView({ block: "center" });
       }));

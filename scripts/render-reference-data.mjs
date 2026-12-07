@@ -118,6 +118,7 @@ for(const b of rows){
  else doc+=`${historical?'历史条目':announced?'尚未开放':'当前HP尚未裁定'}；详见来源口径。\n\n`;
  for(const note of b.currentCommunityCaveats||[])doc+=`${note}\n\n`;
  if(b.availabilityStatus)doc+=`${b.availabilityStatus}\n\n`;
+ if(b.entryLevel||b.partySize)doc+=`${[b.serverScope,b.entryLevel?`入场等级 ${b.entryLevel}`:'',b.partySize].filter(Boolean).join(' · ')}。\n\n`;
  if(b.aliases?.length)doc+=`检索别名：${b.aliases.join('、')}。\n\n`;
  if(b.officialCurrentRewards?.length)doc+=`官方明确本难度奖励：${b.officialCurrentRewards.map(r=>`[${r.name}](${r.source})`).join('、')}（数量／概率未公开）。\n\n`;
  if(!historical&&!announced&&b.currentCommunityRewards?.length)doc+=`2026 社区奖励记录：${b.currentCommunityRewards.map(r=>`${r.name}${r.quantity?` ×${r.quantity}`:''}`).join('、')}。\n\n`;

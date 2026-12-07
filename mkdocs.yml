@@ -40,7 +40,7 @@ extra_css:
 
 extra_javascript:
   - assets/search-core.js?v=20261208-guild-alias1
-  - assets/wiki-search.js
+  - assets/wiki-search.js?v=20261208-fulltext1
   - assets/calculator-core.js?v=20261206-import3
   - assets/screenshot-ocr.js?v=20261206-import3
   - assets/screenshot-library.js?v=20261207-screenshot-library1

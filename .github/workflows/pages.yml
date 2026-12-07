@@ -44,12 +44,18 @@ jobs:
       - name: Strict MkDocs build (single build reused for Pages)
         run: mkdocs build --strict
 
+      - name: Index and verify every rendered article
+        run: |
+          python -m unittest discover -s tests -p 'test_fulltext_index.py'
+          python scripts/build-fulltext-index.py site
+
       - name: Verify local screenshot persistence and reuse in a real browser
         run: |
           npm install --prefix "$RUNNER_TEMP/wiki-library-tests" --no-save --no-package-lock --ignore-scripts --no-audit --no-fund playwright@1.65.2
           "$RUNNER_TEMP/wiki-library-tests/node_modules/.bin/playwright" install --with-deps chromium
           sudo apt-get install -y fonts-noto-cjk
           MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium MS_WIKI_REAL_OCR=1 node scripts/check-screenshot-library.cjs
+          MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-fulltext-browser.cjs
 
       - name: Verify generated site outputs and SVG validity
         run: |
@@ -64,6 +70,7 @@ jobs:
               "index.html",
               "sitemap.xml",
               "search/search_index.json",
+              "search/fulltext-index.json",
               "pets/luna-skills/index.html",
               "pets/generations/index.html",
               "pets/grinding-videos/index.html",
