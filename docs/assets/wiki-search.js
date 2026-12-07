@@ -302,16 +302,18 @@
     try { heading = document.getElementById(decodeURIComponent(window.location.hash.slice(1))); }
     catch (_) { /* Invalid user-supplied fragment: fall back to the first hit. */ }
     const marks = [...article.querySelectorAll("mark[data-ms-hit]")];
-    let hit;
+    let candidates = marks;
     if (heading) {
       const nextHeading = [...article.querySelectorAll("h1, h2, h3, h4, h5, h6")]
         .find(node => node !== heading && node.tagName <= heading.tagName
           && (heading.compareDocumentPosition(node) & Node.DOCUMENT_POSITION_FOLLOWING));
-      hit = marks.find(mark => (heading.contains(mark)
+      candidates = marks.filter(mark => (heading.contains(mark)
         || (heading.compareDocumentPosition(mark) & Node.DOCUMENT_POSITION_FOLLOWING))
         && (!nextHeading || (mark.compareDocumentPosition(nextHeading) & Node.DOCUMENT_POSITION_FOLLOWING)));
     }
-    hit = hit || (heading ? null : marks[0]);
+    // Prefer a block matching the whole query. Otherwise a tab labelled
+    // "295 · AUT 740" would steal a "295 · AUT 770" hit via its first word.
+    const hit = candidates.find(mark => core.matches(mark.closest(blocks).textContent, query)) || candidates[0];
     const target = hit || heading;
     if (target) {
       revealMatch(target);

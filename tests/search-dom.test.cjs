@@ -177,3 +177,12 @@ test("plain full-text index preserves arbitrary symbols and formatted title text
   }
   dom.window.close();
 });
+
+test("tab navigation prefers all query terms over an earlier partial match", () => {
+  const { dom, w }=page('<h1>地图</h1><div class="tabbed-set"><input type="radio" name="t" id="first" checked><input type="radio" name="t" id="second">'
+    + '<div class="tabbed-labels"><label for="first">295 · AUT 740</label><label for="second">295 · AUT 770</label></div></div>',
+    'https://example.test/MS-Wiki/maps/?msq=295%20%C2%B7%20AUT%20770');
+  assert.equal(w.document.getElementById('second').checked,true);
+  assert.equal(w.document.querySelector('label[for="second"] mark').dataset.scrolled,'true');
+  dom.window.close();
+});
