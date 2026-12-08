@@ -4,6 +4,7 @@
   ["node", "scripts/render-reference-data.mjs"],
   ["node", "scripts/render-consumables.mjs"],
   ["node", "scripts/render-item-catalog.mjs"],
+  ["node", "scripts/render-puzzles.mjs"],
   ["python", "scripts/render-entity-catalog.py"],
   ["node", "scripts/render-audit-coverage.mjs"],
   ["python", "scripts/annotate-article-visuals.py"],

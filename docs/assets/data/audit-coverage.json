@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-09",
   "target": "TMS V284.2",
   "scope": "来源及冲突审计；不是全部字段已取得现行原始证据",
   "pages": [
@@ -187,6 +187,11 @@
       "path": "reference/pending-verification.md",
       "topic": "剩余缺口",
       "result": "移除已解决项，集中保留未取得证据的字段"
+    },
+    {
+      "path": "character/puzzles.md",
+      "topic": "拼图种类／属性／概率／价格",
+      "result": "12/9核官方12609、8380、8382、71979、82436及2026实机、卖场；补81精确ID图与5来源图；逐片表标旧来源，真皮卡啾冲突和V284完整实机、当前成交价仍缺"
     }
   ],
   "bosses": [
@@ -22284,6 +22289,1973 @@
           "region": "TWMS",
           "version": 256,
           "scope": "exact-identity-image"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(攻击力)1",
+      "id": 1680699,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680699&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680699.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(攻击力)2",
+      "id": 1680700,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680700&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680700.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(攻击力)3",
+      "id": 1680701,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680701&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680701.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(攻击力)4",
+      "id": 1680702,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680702&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680702.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(攻击力)5",
+      "id": 1680703,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680703&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680703.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(攻击力)6",
+      "id": 1680704,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680704&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680704.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(攻击力)7",
+      "id": 1680705,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680705&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680705.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(攻击力)8",
+      "id": 1680706,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680706&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680706.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(攻击力)9",
+      "id": 1680707,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680707&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680707.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(攻击力)10",
+      "id": 1680708,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680708&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680708.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(攻击力)11",
+      "id": 1680709,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680709&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680709.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(攻击力)12",
+      "id": 1680710,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680710&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680710.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(攻击力)1",
+      "id": 1680711,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680711&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680711.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(攻击力)2",
+      "id": 1680712,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680712&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680712.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(攻击力)3",
+      "id": 1680713,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680713&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680713.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(攻击力)4",
+      "id": 1680714,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680714&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680714.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(攻击力)5",
+      "id": 1680715,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680715&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680715.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(攻击力)6",
+      "id": 1680716,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680716&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680716.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(攻击力)7",
+      "id": 1680717,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680717&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680717.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(攻击力)8",
+      "id": 1680718,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680718&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680718.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(攻击力)9",
+      "id": 1680719,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680719&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680719.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(攻击力)10",
+      "id": 1680720,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680720&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680720.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(攻击力)11",
+      "id": 1680721,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680721&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680721.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(攻击力)12",
+      "id": 1680722,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680722&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680722.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图(魔力)1",
+      "id": 1680723,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680723&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680723.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真觉醒杀人鲸拼图(魔力)1",
+      "id": 1680735,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680735&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680735.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "杀人鲸拼图(攻击力)1",
+      "id": 1680651,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680651&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680651.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "觉醒杀人鲸拼图(攻击力)1",
+      "id": 1680663,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680663&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680663.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+          "scope": "2025-TMS-community-comparison; not-full-V284-live-validation"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "杀人鲸拼图(魔力)1",
+      "id": 1680675,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680675&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680675.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "觉醒杀人鲸拼图(魔力)1",
+      "id": 1680687,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680687&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680687.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "皮卡啾拼图(攻击力)1",
+      "id": 1680503,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+          "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680503.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "觉醒皮卡啾拼图(攻击力)1",
+      "id": 1680515,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+          "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680515.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "皮卡啾拼图(魔力)1",
+      "id": 1680527,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+          "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680527.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "觉醒皮卡啾拼图(魔力)1",
+      "id": 1680539,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+          "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680539.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真‧皮卡啾拼图(攻击力)1",
+      "id": 1680551,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+          "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680551.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "觉醒真‧皮卡啾拼图(攻击力)1",
+      "id": 1680563,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+          "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680563.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真‧皮卡啾拼图(魔力)1",
+      "id": 1680575,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+          "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680575.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "觉醒真‧皮卡啾拼图(魔力)1",
+      "id": 1680587,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+          "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680587.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "闪雷悍将拼图1",
+      "id": 1680203,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680203&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680203.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "觉醒闪雷悍将拼图1",
+      "id": 1680215,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680215&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680215.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "奥兹拼图1",
+      "id": 1680227,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680227&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680227.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "觉醒奥兹拼图1",
+      "id": 1680239,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680239&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680239.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "伊丽娜拼图1",
+      "id": 1680251,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680251&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680251.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "觉醒伊丽娜拼图1",
+      "id": 1680263,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680263&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680263.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "伊卡勒特拼图1",
+      "id": 1680275,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680275&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680275.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "觉醒伊卡勒特拼图1",
+      "id": 1680287,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680287&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680287.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "西格诺斯拼图1",
+      "id": 1680299,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680299&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680299.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "觉醒西格诺斯拼图1",
+      "id": 1680311,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680311&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680311.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "那因哈特拼图1",
+      "id": 1680323,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680323&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680323.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "觉醒那因哈特拼图1",
+      "id": 1680335,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680335&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680335.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "新星物攻拼图1",
+      "id": 1680347,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680347&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680347.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "新星魔攻拼图1",
+      "id": 1680371,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680371&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680371.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "上级新星物攻拼图1",
+      "id": 1680395,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680395&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680395.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "上级新星魔攻拼图1",
+      "id": 1680419,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680419&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680419.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真．新星物攻拼图1",
+      "id": 1680443,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680443&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680443.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真．新星魔攻拼图1",
+      "id": 1680467,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680467&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680467.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "力量的拼图1",
+      "id": 1680107,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680107&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680107.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "智慧的拼图1",
+      "id": 1680119,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680119&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680119.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "敏捷的拼图1",
+      "id": 1680131,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680131&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680131.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "幸运的拼图1",
+      "id": 1680143,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680143&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680143.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "命运的前奏曲-拼图A",
+      "id": 1680000,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680000&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680000.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "电击-拼图A",
+      "id": 1680012,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680012&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680012.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "柔软菇菇宝贝-拼图A",
+      "id": 1680024,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680024&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680024.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "吉可穆德之夏拼图1",
+      "id": 1680603,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680603&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680603.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "那因哈特之夏拼图1",
+      "id": 1680615,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680615&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680615.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "皇家骑士团之夏拼图1",
+      "id": 1680627,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680627&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680627.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "水枪大作战！拼图1",
+      "id": 1680639,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680639&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680639.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图随机箱(攻击力)",
+      "id": 2639290,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2639290&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/2639290.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图随机箱(魔力)",
+      "id": 2639291,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2639291&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/2639291.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "杀人鲸拼图碎片",
+      "id": 2639292,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2639292&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/2639292.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "真杀人鲸拼图碎片",
+      "id": 2639293,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=2639293&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/2639293.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "3X4拼图盒兑换券",
+      "id": 5689004,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=5689004&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/5689004.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "拼图盒子2X2",
+      "id": 3090001,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=3090001&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/3090001.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "拼图盒3X2",
+      "id": 3090005,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=3090005&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/3090005.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "拼图盒4X3",
+      "id": 3090002,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=3090002&region=TMS&v=284",
+          "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/3090002.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "2014福福福-拼图A",
+      "id": 1680028,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680028&region=TMS&v=284",
+          "scope": "TMS-column-exact-ID-name-only"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680028.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "9周年-拼图A",
+      "id": 1680059,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680059&region=TMS&v=284",
+          "scope": "TMS-column-exact-ID-name-only"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680059.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "9周年精钢-拼图A",
+      "id": 1680071,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680071&region=TMS&v=284",
+          "scope": "TMS-column-exact-ID-name-only"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680071.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "喜悦-拼图A",
+      "id": 1680083,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680083&region=TMS&v=284",
+          "scope": "TMS-column-exact-ID-name-only"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680083.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "喜悦-特殊拼图A",
+      "id": 1680089,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680089&region=TMS&v=284",
+          "scope": "TMS-column-exact-ID-name-only"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680089.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
+        }
+      },
+      "fullyCurrent": false
+    },
+    {
+      "name": "2013万圣节－拼图A",
+      "id": 1680095,
+      "descriptionKind": "editorial-summary-from-linked-article",
+      "detailStatus": null,
+      "fieldSources": {
+        "name": {
+          "url": "https://mxd.dvg.cn/item_info.php?id=1680095&region=TMS&v=284",
+          "scope": "TMS-column-exact-ID-name-only"
+        },
+        "description": {
+          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+        },
+        "image": {
+          "url": "https://mxd.dvg.cn/dbsource/icon/item/1680095.png",
+          "region": "TMS",
+          "version": 284,
+          "scope": "exact-ID-shared-database-sprite"
         }
       },
       "fullyCurrent": false

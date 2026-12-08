@@ -30,7 +30,7 @@ flowchart TD
 |---|---|---|
 | 菜单与层级、常用工具入口 | `mkdocs.yml` 的 `nav` / `extra.quick_links` | Material 页面模板、构建产物检查 |
 | 普通文章 | `docs/<分类>/<主题>.md` | 页面、正文目录、全文搜索 |
-| BOSS、怪物、经验、消耗品、配装案例、显示别名 | `content/datasets/*.json` | 同名 `docs/assets/data/*.json`，公共路径不变 |
+| BOSS、怪物、经验、消耗品、拼图、配装案例、显示别名 | `content/datasets/*.json` | 同名 `docs/assets/data/*.json`，公共路径不变 |
 | 图片、身份、图像来源、实体说明 | `content/visuals/<类型>/*.json` | `docs/assets/data/visuals.json`、图标详情、文字图鉴 |
 | 134 项消耗品的效果、持续时间、获取和冲突 | `content/datasets/consumables.json` | 表格和实体详情同时生成；视觉源仅保留图片及 `sourceRef` |
 | 逐页图像范围与缺口 | `content/visual-usage.json` | 配图审查页与机器清单 |
@@ -40,7 +40,7 @@ flowchart TD
 | 业务交互 | `frontend/*.js` | `docs/assets/frontend/<内容哈希>/*.js` |
 | 样式、配色 | `frontend/styles/` | `docs/assets/calculators.css` |
 
-`combat/items.md`、`combat/bosses.md`、`grinding/monsters-260-plus.md`、`reference/entities.md`、两张审查页由生成器整体拥有，不直接编辑生成结果。`combat/consumables.md` 的 `consumables` 区块、`grinding/exp-meso.md` 的 `exp-reference` / `meso-reference` 区块由生成器拥有，其余正文可写。区块标记缺失、重复或倒置会报错。
+`combat/items.md`、`combat/bosses.md`、`grinding/monsters-260-plus.md`、`reference/entities.md`、两张审查页由生成器整体拥有，不直接编辑生成结果。`combat/consumables.md` 的 `consumables` 区块、`grinding/exp-meso.md` 的 `exp-reference` / `meso-reference` 区块由生成器拥有，其余正文可写。`character/puzzles.md` 的五个 `puzzle-*` 表格区块由 `content/datasets/puzzles.json` 生成，规则正文手写。区块标记缺失、重复或倒置会报错。
 
 名称、图片和规则的证据仍按字段分别记录。多来源不等于多份可编辑事实；同一事实先确定所有者，其余页面引用。`sourceRef` 编译时检查 ID 和名称一致，不按近似名称猜测。
 
@@ -75,7 +75,7 @@ flowchart TD
 
 ## 分类与 URL
 
-38 个菜单页面均有唯一主入口。`mkdocs.yml` 是菜单层级的唯一来源，构建检查从中生成页面清单，拒绝遗漏文章、重复入口及不存在的快捷入口。历史路径与菜单分类可以不同，例如 `pets/grinding-videos.md` 属于练级刷图、`cash-shop/death-and-wheel.md` 属于战斗生存；不为目录整齐而破坏旧链接。
+39 个菜单页面均有唯一主入口。`mkdocs.yml` 是菜单层级的唯一来源，构建检查从中生成页面清单，拒绝遗漏文章、重复入口及不存在的快捷入口。历史路径与菜单分类可以不同，例如 `pets/grinding-videos.md` 属于练级刷图、`cash-shop/death-and-wheel.md` 属于战斗生存；不为目录整齐而破坏旧链接。
 
 ## 开发与发布
 

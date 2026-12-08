@@ -12,7 +12,7 @@
 
 | 分类 | 查什么 |
 |---|---|
-| **角色养成** | [公会城](character/guild-castle.md) · [专业技术](character/professions.md) · [内潜配置](character/inner-ability.md) · [角色卡](character/legion.md) · [联盟神器](character/legion-artifact.md) · [联盟冠军](character/legion-champion.md) · [Link 效果](character/links.md) · [3 级 Link](character/link-level3.md) |
+| **角色养成** | [公会城](character/guild-castle.md) · [专业技术](character/professions.md) · [拼图](character/puzzles.md) · [内潜配置](character/inner-ability.md) · [角色卡](character/legion.md) · [联盟神器](character/legion-artifact.md) · [联盟冠军](character/legion-champion.md) · [Link 效果](character/links.md) · [3 级 Link](character/link-level3.md) |
 | **装备强化** | [伤害与换装计算](gear/damage-calculator.md) · [图腾属性与获取](gear/totems.md) · [电浆之心](gear/plasma-heart.md) · [神秘气息](gear/mystic-breath.md) · [星火选择](gear/flames-overview.md) · [星火数值](gear/flames-tables.md) |
 | **宠物系统** | [登记与共享](pets/luna-skills.md) · [P 宠图鉴](pets/generations.md) · [续命与剪刀](pets/lifewater-scissors.md) |
 | **练级刷图** | [经验与枫币](grinding/exp-meso.md) · [260+ 怪物](grinding/monsters-260-plus.md) · [285+ 地图](grinding/maps-285-plus.md) · [五宠实测](pets/grinding-videos.md) · [空打重置](character/afk-attack-reset.md) |
@@ -22,6 +22,8 @@
 | **资料维护** | [检索与来源指引](reference/research-guide.md) · [待核实](reference/pending-verification.md) |
 
 ## 常用问题
+
+- **拼图怎么加攻、要花多少？** 真杀人鲸按已查逐片表普通完整套71攻、全真觉醒100攻；紫箱公开挂牌样本约NT$47.9～53。装盒、混搭、分解兑换、历史种类和成本分布见[拼图](character/puzzles.md)，旧档期与现价分开标注。
 
 - **名匠的5%爆伤怎么拿？** 装备制作升到名匠后，在零转使用<span data-ms-skill="高级武器锻炼"></span>高级武器锻炼，每次2个<span data-ms-item="魔法砺石"></span>魔法砺石、持续40分钟；现在三种制作可同时学。完整[升级、配方、采集与赚钱流程](character/professions.md)。
 

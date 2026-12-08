@@ -43,6 +43,7 @@ def compile_catalog():
     result = json.loads((SOURCE / "metadata.json").read_text(encoding="utf-8"))
     consumables = json.loads((ROOT / "content/datasets/consumables.json").read_text(encoding="utf-8"))
     rows = {r["id"]: r for r in consumables["rows"]}
+    puzzles = json.loads((ROOT / "content/datasets/puzzles.json").read_text(encoding="utf-8"))
     if len(rows) != len(consumables["rows"]):
         raise ValueError("Duplicate consumable ID")
     for group in GROUPS:
@@ -50,7 +51,26 @@ def compile_catalog():
         for file in sorted((SOURCE / group).glob("*.json")):
             records = json.loads(file.read_text(encoding="utf-8"))
             for key, record in records.items():
-                if record.get("sourceRef"):
+                if record.get("sourceRef", {}).get("dataset") == "puzzles":
+                    reference = record["sourceRef"]
+                    series, slot = reference["series"], reference["slot"]
+                    starts = {"normalAttack": 1680651, "awakeAttack": 1680663,
+                              "trueAttack": 1680699, "trueAwakeAttack": 1680711}
+                    if group != "items" or series not in starts or not 1 <= slot <= 12 or record["id"] != starts[series] + slot - 1:
+                        raise ValueError(f"Puzzle identity mismatch: {key}")
+                    if "stats" in record:
+                        raise ValueError(f"Duplicated derived puzzle stats: {key}")
+                    true_series = series in ("trueAttack", "trueAwakeAttack")
+                    total = sum(puzzles["orca"]["trueSet"].values()) if true_series else puzzles["orca"]["setTotal"]
+                    record = {**record, "stats": [
+                        {"label": "单片攻击力（台服社区逐片表）", "value": puzzles["orca"][series][slot - 1]},
+                        {"label": "同系12编号套装额外攻击力", "value": total},
+                    ]}
+                    record["fieldSources"] = {**record["fieldSources"], "stats": {
+                        "url": puzzles["sources"]["slotComparison"],
+                        "scope": "2025-TMS-community-comparison; not-full-V284-live-validation",
+                    }}
+                elif record.get("sourceRef"):
                     reference = record["sourceRef"]
                     if reference.get("dataset") != "consumables" or reference.get("id") not in rows:
                         raise ValueError(f"Unknown source reference: {group}/{key}")

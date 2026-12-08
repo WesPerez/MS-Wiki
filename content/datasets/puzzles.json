@@ -1,0 +1,266 @@
+{
+  "checkedAt": "2026-12-09",
+  "region": "TMS",
+  "version": "284.2",
+  "sources": {
+    "orcaProbability": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=12609",
+    "pinkProbability": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+    "friendProbability": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8382",
+    "slotComparison": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+    "orcaOfficialRules": "https://maplestory.beanfun.com/bulletin?bid=71979"
+  },
+  "orca": {
+    "normalAttack": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "awakeAttack": [
+      2,
+      0,
+      2,
+      0,
+      1,
+      0,
+      3,
+      0,
+      2,
+      0,
+      2,
+      0
+    ],
+    "trueAttack": [
+      3,
+      2,
+      3,
+      2,
+      3,
+      2,
+      3,
+      2,
+      3,
+      2,
+      3,
+      3
+    ],
+    "trueAwakeAttack": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "setTotal": 25,
+    "trueSet": {
+      "9": 10,
+      "12": 30
+    },
+    "probabilities": {
+      "normal": [
+        4,
+        4,
+        2,
+        6,
+        5,
+        6,
+        2,
+        6,
+        5,
+        6,
+        2,
+        6
+      ],
+      "awake": [
+        2,
+        6,
+        2,
+        4,
+        2,
+        6,
+        4,
+        4,
+        4,
+        6,
+        4,
+        2
+      ],
+      "true": [
+        10,
+        12,
+        1,
+        8,
+        10,
+        12,
+        1.5,
+        10,
+        6,
+        7,
+        1,
+        10
+      ],
+      "trueAwake": [
+        0.5,
+        1.5,
+        0.5,
+        1,
+        0.5,
+        1.5,
+        1,
+        1,
+        1,
+        1.5,
+        1,
+        0.5
+      ]
+    },
+    "fragmentProbabilities": {
+      "normal": [
+        40,
+        35,
+        10,
+        10,
+        5
+      ],
+      "awake": [
+        30,
+        35,
+        20,
+        10,
+        5
+      ]
+    },
+    "exchangeCost": {
+      "normal": 6,
+      "true": 4
+    }
+  },
+  "friend": {
+    "probabilities": {
+      "normal": [
+        6,
+        7,
+        5,
+        8,
+        6,
+        7,
+        5,
+        8,
+        6,
+        7,
+        5,
+        7
+      ],
+      "awake": [
+        1,
+        3,
+        1,
+        2,
+        1,
+        3,
+        2,
+        2,
+        2,
+        3,
+        2,
+        1
+      ]
+    },
+    "fragmentProbabilities": [
+      10,
+      15,
+      30,
+      35,
+      10
+    ]
+  },
+  "pink": {
+    "normalFragmentProbabilities": [
+      45,
+      30,
+      10,
+      10,
+      5
+    ],
+    "awakeFragmentProbabilities": [
+      30,
+      35,
+      20,
+      10,
+      5
+    ]
+  },
+  "market": [
+    {
+      "id": "2417509211",
+      "server": "爱丽西亚",
+      "item": "真随机箱（攻击力）",
+      "quantity": 10,
+      "twd": 479,
+      "listedAt": "2026-03-23"
+    },
+    {
+      "id": "2417509233",
+      "server": "爱丽西亚",
+      "item": "真随机箱（魔力）",
+      "quantity": 10,
+      "twd": 479,
+      "listedAt": "2026-03-23"
+    },
+    {
+      "id": "2419415422",
+      "server": "挑战者",
+      "item": "真随机箱（攻／魔任选）",
+      "quantity": 10,
+      "twd": 489,
+      "listedAt": "2026-08-05"
+    },
+    {
+      "id": "2419719909",
+      "server": "爱丽西亚",
+      "item": "真随机箱（攻击力）",
+      "quantity": 10,
+      "twd": 499,
+      "listedAt": "2026-08-28"
+    },
+    {
+      "id": "2419719899",
+      "server": "爱丽西亚",
+      "item": "真随机箱（魔力）",
+      "quantity": 10,
+      "twd": 499,
+      "listedAt": "2026-08-28"
+    },
+    {
+      "id": "2411303518",
+      "server": "艾丽亚",
+      "item": "真随机箱（攻／魔任选）",
+      "quantity": 2,
+      "twd": 106,
+      "listedAt": "2025-03-21"
+    },
+    {
+      "id": "2411303667",
+      "server": "爱丽西亚",
+      "item": "真随机箱（攻／魔任选）",
+      "quantity": 2,
+      "twd": 106,
+      "listedAt": "2025-03-21"
+    }
+  ]
+}

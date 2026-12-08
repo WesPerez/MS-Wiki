@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-09",
   "scope": "全部导航叶子页面的配图与引用审查；不代表所有游戏规则、取得、数值和缺口均已实机认证。",
   "pages": [
     {
       "page": "index.md",
       "menu": "首页",
-      "lines": 47,
+      "lines": 49,
       "references": 10,
       "uniqueEntities": 9,
       "staticImages": 0,
@@ -35,6 +35,19 @@
       "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
     },
     {
+      "page": "character/puzzles.md",
+      "menu": "角色养成 / 拼图",
+      "lines": 330,
+      "references": 86,
+      "uniqueEntities": 81,
+      "staticImages": 4,
+      "remaining": [
+        "周年／精钢其它编号存在混名，未据此推断全部年代；历史家族已补精确A号图，不代表当前可取得。",
+        "当前V284完整操作界面和旧真皮卡啾属性冲突仍需实机；现有装盒图及官方旧图已明确年代。"
+      ],
+      "scope": "全部正文、逐片表、概率、历史家族与成本；81个精确ID图标、5张来源图；抽象数值不配伪图"
+    },
+    {
       "page": "character/inner-ability.md",
       "menu": "角色养成 / 内潜配置",
       "lines": 102,
@@ -49,7 +62,7 @@
     {
       "page": "character/legion.md",
       "menu": "角色养成 / 角色卡",
-      "lines": 79,
+      "lines": 81,
       "references": 74,
       "uniqueEntities": 52,
       "staticImages": 0,
@@ -316,9 +329,9 @@
     {
       "page": "combat/items.md",
       "menu": "战斗生存 / 道具图鉴",
-      "lines": 18349,
-      "references": 974,
-      "uniqueEntities": 974,
+      "lines": 19697,
+      "references": 1055,
+      "uniqueEntities": 1055,
       "staticImages": 0,
       "remaining": [],
       "scope": "生成的搜索镜像，每条记录标题下展示对应图标，描述引用不重复注图"
@@ -405,7 +418,7 @@
     {
       "page": "reference/current-audit.md",
       "menu": "资料维护 / 核查记录",
-      "lines": 67,
+      "lines": 68,
       "references": 4,
       "uniqueEntities": 4,
       "staticImages": 0,
@@ -415,7 +428,7 @@
     {
       "page": "reference/pending-verification.md",
       "menu": "待核实",
-      "lines": 55,
+      "lines": 57,
       "references": 17,
       "uniqueEntities": 17,
       "staticImages": 0,
@@ -424,7 +437,7 @@
     }
   ],
   "entityCounts": {
-    "items": 974,
+    "items": 1055,
     "bosses": 38,
     "monsters": 71,
     "skills": 65,
@@ -432,5 +445,5 @@
     "jobs": 52,
     "systems": 0
   },
-  "references": 4458
+  "references": 4625
 }

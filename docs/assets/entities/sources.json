@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-09",
   "sources": [
     {
       "file": "systems/community/guild-complete-research.jpg",
@@ -165,6 +165,71 @@
       "source": "user-supplied-values-transcribed-as-labeled-SVG",
       "scope": "明细字段转写示意；非游戏UI截图，原始账号画面仅本地验收",
       "sha256": "e0ffd029b12f63fd1c4fe29272e43cf6cdf0b92b1bf0e925dc8f471960b98de4"
+    },
+    {
+      "file": "systems/puzzles/sale-202608.jpg",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1785753208599.jpg",
+      "article": "https://maplestory.beanfun.com/bulletin?bid=82286",
+      "scope": "官方2026年8月档期海报；只证明当期贩售",
+      "sha256": "ec33c81689682f343ba1d7967ebf9d67ee4aed4d152e364b39edeb8c2464ae42",
+      "size": [
+        900,
+        900
+      ]
+    },
+    {
+      "file": "systems/puzzles/true-orca-equipped-202603.jpg",
+      "source": "https://truth.bahamut.com.tw/s01/202603/forum/7650/7ab426d13ed29837acf60da4563209b5.JPG",
+      "article": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032287",
+      "scope": "2026-03-20玩家全真觉醒实机；第2片5攻、9SET10攻与12SET30攻",
+      "sha256": "e7869c133d3bb536ba61665d27a88be7e5cca88b4135d830704c1429934df1e3",
+      "size": [
+        648,
+        334
+      ]
+    },
+    {
+      "file": "systems/puzzles/oz-set-official-2019.jpg",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1553009842212.jpg",
+      "article": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+      "scope": "2019官方旧图，仅套组与原名证据；裁取套组属性",
+      "sha256": "0a2053ce7b2a5241cc57f3500385670087f736818c95035ac1e0844cae7aba15",
+      "size": [
+        409,
+        549
+      ],
+      "crop": [
+        332,
+        0,
+        741,
+        549
+      ],
+      "originalSize": [
+        741,
+        549
+      ]
+    },
+    {
+      "file": "systems/puzzles/cygnus-set-official-2019.jpg",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1553009956291.JPG",
+      "article": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+      "scope": "2019官方旧图，西格诺斯套组",
+      "sha256": "741c3c31f429e1c4bbd01d2344470967cf8256cf08da229a3c3acb1464874d6b",
+      "size": [
+        264,
+        341
+      ]
+    },
+    {
+      "file": "systems/puzzles/family-comparison-202503.jpg",
+      "source": "https://truth.bahamut.com.tw/s01/202503/forum/7650/a9a4a9ff152d0c8a3cb2a0aa9d4fc09f.JPG",
+      "article": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032280",
+      "scope": "2025-03-19作者更新版逐片对照；历史社区证据，不冒称12月官方全表",
+      "sha256": "26404c2b67ff32bcdec417a4ad7b073127ea07b74c1289e00894ad77dacb2b9f",
+      "size": [
+        1477,
+        1365
+      ]
     }
   ]
 }

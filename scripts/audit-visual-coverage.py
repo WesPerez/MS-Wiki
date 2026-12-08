@@ -76,7 +76,7 @@ def audit():
         file = DOCS / "assets/entities" / source["file"]
         if hashlib.sha256(file.read_bytes()).hexdigest() != source["sha256"]:
             raise ValueError("Excerpt hash mismatch: " + source["file"])
-    result = {"checkedAt": "2026-12-08", "scope": "全部导航叶子页面的配图与引用审查；不代表所有游戏规则、取得、数值和缺口均已实机认证。", "pages": rows,
+    result = {"checkedAt": max(page["reviewedAt"] for page in usage.values()), "scope": "全部导航叶子页面的配图与引用审查；不代表所有游戏规则、取得、数值和缺口均已实机认证。", "pages": rows,
               "entityCounts": {g: len(catalog.get(g, {})) for g in GROUPS.values()}, "references": references}
     output = ["# 全站配图审查\n", result["scope"] + "\n", f"已逐页登记 **{len(rows)} 页**、**{sum(r['lines'] for r in rows)} 行**，当前有 **{references} 处实体引用**。重复出现的同一事物复用同一份图片、说明与分字段来源；数量是覆盖清点，不是准确率。\n", "| 菜单与页面 | 文字行数 | 实体引用／不同实体 | 其他插图 |\n|---|---:|---:|---:|"]
     for r in rows:

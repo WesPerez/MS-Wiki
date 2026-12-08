@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-09",
   "sourceNotes": [
     "TWMS256 is an old Taiwan client snapshot, not proof of current V284 drop rules.",
     "GMS270 sprite for new bosses confirms visual identity only; current Taiwan names need official Taiwan evidence.",
@@ -8,6 +8,7 @@
     "Item descriptions identify historical client, overseas translation, official summary or editorial scope. Family illustrations do not describe one specific equipment variant.",
     "2026-12-07 consumables review is field-scoped. Same-ID overseas icons do not validate Taiwan effects; historical foods and untested pairings remain explicitly qualified.",
     "2026-12-07 scroll, guild and armor guides: exact TWMS256 icons and historical tooltips kept distinct from current official acquisition/rule evidence.",
-    "2026-12-08 professions: exact TWMS256 item-ID icons and names; current uses and TMS284 recipes are scoped separately. No similar-name icon substitutions."
+    "2026-12-08 professions: exact TWMS256 item-ID icons and names; current uses and TMS284 recipes are scoped separately. No similar-name icon substitutions.",
+    "2026-12-09 puzzles: 81 exact-ID icons; official probabilities and sale periods separated from historical community slot values and dated marketplace asking prices."
   ]
 }

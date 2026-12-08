@@ -4,7 +4,7 @@ const root=new URL('../',import.meta.url);
 const read=async p=>JSON.parse(await readFile(new URL(p,root),'utf8'));
 const bosses=await read('docs/assets/data/bosses.json'),levels=await read('docs/assets/data/levels.json'),visuals=await read('docs/assets/data/visuals.json');
 const pages=await read('content/page-reviews.json');
-const inventory={checkedAt:'2026-12-08',target:'TMS V284.2',scope:'来源及冲突审计；不是全部字段已取得现行原始证据',pages:Object.entries(pages).map(([path,[topic,result]])=>({path,topic,result})),
+const inventory={checkedAt:'2026-12-09',target:'TMS V284.2',scope:'来源及冲突审计；不是全部字段已取得现行原始证据',pages:Object.entries(pages).map(([path,[topic,result]])=>({path,topic,result})),
  bosses:bosses.rows.map(b=>({boss:b.boss,difficulty:b.difficulty,availability:b.availability||'listed-current',hpStatus:b.hpEvidence?.status||'unresolved',source:b.currentCommunitySource||null,rewards:(b.currentCommunityRewards||[]).length,unresolvedRewards:(b.currentCommunityRewardGaps||[]).length})),
  monsters:levels.monsters.map(m=>({id:m.id,nameStatus:m.nameStatus,currentFields:m.currentEvidence||null,maps:'current-configuration-unverified',mesos:'overseas-formula'})),
  experience:levels.experience.map(r=>({level:r.level,status:levels.currentAudit.expConflicts.includes(r.level)?'conflicting-tail-digits':'matches-2026-republished-table',originalTmsConstants:false})),
@@ -13,7 +13,7 @@ await writeFile(new URL('docs/assets/data/audit-coverage.json',root),JSON.string
 const current=bosses.rows.filter(b=>b.currentCommunitySource).length,hp=bosses.rows.filter(b=>b.currentCommunityHp).length,rewards=bosses.rows.reduce((n,b)=>n+(b.currentCommunityRewards||[]).length,0);
 let page=`# 资料核查记录
 
-**核查基准：台服PC V284.2，2026-12-06；公会城、内潜、神器、冠军、消耗品、电浆、神秘气息与S4补核于12-07；专业技术补核于12-08。** 已按下列范围重新审查来源、版本和冲突，并修正得到证据支持的结论。**这不表示每个字段都已取得现行台服原始资料。** 剩余缺口在原页和[待核实清单](pending-verification.md)同步列出。
+**核查基准：台服PC V284.2，2026-12-06；公会城、内潜、神器、冠军、消耗品、电浆、神秘气息与S4补核于12-07；专业技术补核于12-08；拼图补核于12-09。** 已按下列范围重新审查来源、版本和冲突，并修正得到证据支持的结论。**这不表示每个字段都已取得现行台服原始资料。** 剩余缺口在原页和[待核实清单](pending-verification.md)同步列出。
 
 ## 数据覆盖
 

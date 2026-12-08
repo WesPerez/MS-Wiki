@@ -1,0 +1,3103 @@
+{
+  "真杀人鲸拼图(攻击力)1": {
+    "id": 1680699,
+    "name": "真杀人鲸拼图(攻击力)1",
+    "nativeName": "真殺人鯨拼圖(攻擊力)1",
+    "description": "真杀人鲸系列的第1号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680699.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680699.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680699&region=TMS&v=284",
+    "sha256": "fc89705add5e2cb38704e87294abd9e71e3030acce8785ca0dc1c003806edf45",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680699&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680699.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAttack",
+      "slot": 1
+    }
+  },
+  "真杀人鲸拼图(攻击力)2": {
+    "id": 1680700,
+    "name": "真杀人鲸拼图(攻击力)2",
+    "nativeName": "真殺人鯨拼圖(攻擊力)2",
+    "description": "真杀人鲸系列的第2号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680700.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680700.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680700&region=TMS&v=284",
+    "sha256": "7dde1af1ef3559f60f29b77e5282bff4e2fbd5874fc15bad4c202db602756746",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680700&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680700.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAttack",
+      "slot": 2
+    }
+  },
+  "真杀人鲸拼图(攻击力)3": {
+    "id": 1680701,
+    "name": "真杀人鲸拼图(攻击力)3",
+    "nativeName": "真殺人鯨拼圖(攻擊力)3",
+    "description": "真杀人鲸系列的第3号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680701.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680701.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680701&region=TMS&v=284",
+    "sha256": "9e96501373146c7384b6c3652f81c89aae50bb838eda13b73d5b21339532b19c",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680701&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680701.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAttack",
+      "slot": 3
+    }
+  },
+  "真杀人鲸拼图(攻击力)4": {
+    "id": 1680702,
+    "name": "真杀人鲸拼图(攻击力)4",
+    "nativeName": "真殺人鯨拼圖(攻擊力)4",
+    "description": "真杀人鲸系列的第4号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680702.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680702.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680702&region=TMS&v=284",
+    "sha256": "39b07921dd11152669848b3bd80809e754ef07142861359b35d213030ae82e4d",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680702&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680702.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAttack",
+      "slot": 4
+    }
+  },
+  "真杀人鲸拼图(攻击力)5": {
+    "id": 1680703,
+    "name": "真杀人鲸拼图(攻击力)5",
+    "nativeName": "真殺人鯨拼圖(攻擊力)5",
+    "description": "真杀人鲸系列的第5号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680703.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680703.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680703&region=TMS&v=284",
+    "sha256": "6659aca3ceb3e93b5b92064b75d9e0cfe6cd07e371c22d7d652f60b310d76003",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680703&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680703.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAttack",
+      "slot": 5
+    }
+  },
+  "真杀人鲸拼图(攻击力)6": {
+    "id": 1680704,
+    "name": "真杀人鲸拼图(攻击力)6",
+    "nativeName": "真殺人鯨拼圖(攻擊力)6",
+    "description": "真杀人鲸系列的第6号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680704.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680704.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680704&region=TMS&v=284",
+    "sha256": "ee1511907b99d2f2a05353e05c3c3f2aeef45f16b1b356be9c61aff02f8bedb4",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680704&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680704.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAttack",
+      "slot": 6
+    }
+  },
+  "真杀人鲸拼图(攻击力)7": {
+    "id": 1680705,
+    "name": "真杀人鲸拼图(攻击力)7",
+    "nativeName": "真殺人鯨拼圖(攻擊力)7",
+    "description": "真杀人鲸系列的第7号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680705.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680705.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680705&region=TMS&v=284",
+    "sha256": "9cdbdc0be729d132f5c2c7ad2694dc0ef2fb150750d0e9111a470bf5feb4da90",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680705&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680705.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAttack",
+      "slot": 7
+    }
+  },
+  "真杀人鲸拼图(攻击力)8": {
+    "id": 1680706,
+    "name": "真杀人鲸拼图(攻击力)8",
+    "nativeName": "真殺人鯨拼圖(攻擊力)8",
+    "description": "真杀人鲸系列的第8号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680706.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680706.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680706&region=TMS&v=284",
+    "sha256": "73eb02ffa632365220c144f97b0a14fca297e293fe39f8d0eb02924b4353e7ac",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680706&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680706.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAttack",
+      "slot": 8
+    }
+  },
+  "真杀人鲸拼图(攻击力)9": {
+    "id": 1680707,
+    "name": "真杀人鲸拼图(攻击力)9",
+    "nativeName": "真殺人鯨拼圖(攻擊力)9",
+    "description": "真杀人鲸系列的第9号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680707.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680707.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680707&region=TMS&v=284",
+    "sha256": "73eb02ffa632365220c144f97b0a14fca297e293fe39f8d0eb02924b4353e7ac",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680707&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680707.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAttack",
+      "slot": 9
+    }
+  },
+  "真杀人鲸拼图(攻击力)10": {
+    "id": 1680708,
+    "name": "真杀人鲸拼图(攻击力)10",
+    "nativeName": "真殺人鯨拼圖(攻擊力)10",
+    "description": "真杀人鲸系列的第10号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680708.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680708.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680708&region=TMS&v=284",
+    "sha256": "de121c6bd8fef2bc718ad4aaf71664356ddbd89e32da7e54105bebde72b7b18e",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680708&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680708.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAttack",
+      "slot": 10
+    }
+  },
+  "真杀人鲸拼图(攻击力)11": {
+    "id": 1680709,
+    "name": "真杀人鲸拼图(攻击力)11",
+    "nativeName": "真殺人鯨拼圖(攻擊力)11",
+    "description": "真杀人鲸系列的第11号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680709.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680709.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680709&region=TMS&v=284",
+    "sha256": "92c328271cb9b5f6ca036faf0954e381607e32dc19a87a67db44f0278b9c0b6c",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680709&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680709.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAttack",
+      "slot": 11
+    }
+  },
+  "真杀人鲸拼图(攻击力)12": {
+    "id": 1680710,
+    "name": "真杀人鲸拼图(攻击力)12",
+    "nativeName": "真殺人鯨拼圖(攻擊力)12",
+    "description": "真杀人鲸系列的第12号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680710.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680710.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680710&region=TMS&v=284",
+    "sha256": "50c006a5c5c8a21cf07595e6aa6fccd9fa20c031572d1794f81ae83008c0972a",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680710&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680710.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAttack",
+      "slot": 12
+    }
+  },
+  "真觉醒杀人鲸拼图(攻击力)1": {
+    "id": 1680711,
+    "name": "真觉醒杀人鲸拼图(攻击力)1",
+    "nativeName": "真覺醒殺人鯨拼圖(攻擊力)1",
+    "description": "真杀人鲸系列的第1号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680711.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680711.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680711&region=TMS&v=284",
+    "sha256": "fc89705add5e2cb38704e87294abd9e71e3030acce8785ca0dc1c003806edf45",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680711&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680711.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAwakeAttack",
+      "slot": 1
+    }
+  },
+  "真觉醒杀人鲸拼图(攻击力)2": {
+    "id": 1680712,
+    "name": "真觉醒杀人鲸拼图(攻击力)2",
+    "nativeName": "真覺醒殺人鯨拼圖(攻擊力)2",
+    "description": "真杀人鲸系列的第2号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680712.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680712.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680712&region=TMS&v=284",
+    "sha256": "7dde1af1ef3559f60f29b77e5282bff4e2fbd5874fc15bad4c202db602756746",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680712&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680712.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAwakeAttack",
+      "slot": 2
+    }
+  },
+  "真觉醒杀人鲸拼图(攻击力)3": {
+    "id": 1680713,
+    "name": "真觉醒杀人鲸拼图(攻击力)3",
+    "nativeName": "真覺醒殺人鯨拼圖(攻擊力)3",
+    "description": "真杀人鲸系列的第3号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680713.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680713.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680713&region=TMS&v=284",
+    "sha256": "9e96501373146c7384b6c3652f81c89aae50bb838eda13b73d5b21339532b19c",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680713&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680713.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAwakeAttack",
+      "slot": 3
+    }
+  },
+  "真觉醒杀人鲸拼图(攻击力)4": {
+    "id": 1680714,
+    "name": "真觉醒杀人鲸拼图(攻击力)4",
+    "nativeName": "真覺醒殺人鯨拼圖(攻擊力)4",
+    "description": "真杀人鲸系列的第4号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680714.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680714.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680714&region=TMS&v=284",
+    "sha256": "004fa83c1a99ff1c4805e6e38d094f291aead9393b141054f4245051f81a7d82",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680714&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680714.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAwakeAttack",
+      "slot": 4
+    }
+  },
+  "真觉醒杀人鲸拼图(攻击力)5": {
+    "id": 1680715,
+    "name": "真觉醒杀人鲸拼图(攻击力)5",
+    "nativeName": "真覺醒殺人鯨拼圖(攻擊力)5",
+    "description": "真杀人鲸系列的第5号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680715.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680715.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680715&region=TMS&v=284",
+    "sha256": "6659aca3ceb3e93b5b92064b75d9e0cfe6cd07e371c22d7d652f60b310d76003",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680715&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680715.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAwakeAttack",
+      "slot": 5
+    }
+  },
+  "真觉醒杀人鲸拼图(攻击力)6": {
+    "id": 1680716,
+    "name": "真觉醒杀人鲸拼图(攻击力)6",
+    "nativeName": "真覺醒殺人鯨拼圖(攻擊力)6",
+    "description": "真杀人鲸系列的第6号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680716.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680716.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680716&region=TMS&v=284",
+    "sha256": "2d68ada291beb6e49064644ffeae3031725248785e9b9e148dc066e41ebea98a",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680716&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680716.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAwakeAttack",
+      "slot": 6
+    }
+  },
+  "真觉醒杀人鲸拼图(攻击力)7": {
+    "id": 1680717,
+    "name": "真觉醒杀人鲸拼图(攻击力)7",
+    "nativeName": "真覺醒殺人鯨拼圖(攻擊力)7",
+    "description": "真杀人鲸系列的第7号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680717.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680717.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680717&region=TMS&v=284",
+    "sha256": "9cdbdc0be729d132f5c2c7ad2694dc0ef2fb150750d0e9111a470bf5feb4da90",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680717&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680717.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAwakeAttack",
+      "slot": 7
+    }
+  },
+  "真觉醒杀人鲸拼图(攻击力)8": {
+    "id": 1680718,
+    "name": "真觉醒杀人鲸拼图(攻击力)8",
+    "nativeName": "真覺醒殺人鯨拼圖(攻擊力)8",
+    "description": "真杀人鲸系列的第8号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680718.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680718.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680718&region=TMS&v=284",
+    "sha256": "509636a83f2b3ab7b06d9a76df2e3586f677fba06374ce18be1ccb53929cbb04",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680718&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680718.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAwakeAttack",
+      "slot": 8
+    }
+  },
+  "真觉醒杀人鲸拼图(攻击力)9": {
+    "id": 1680719,
+    "name": "真觉醒杀人鲸拼图(攻击力)9",
+    "nativeName": "真覺醒殺人鯨拼圖(攻擊力)9",
+    "description": "真杀人鲸系列的第9号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680719.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680719.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680719&region=TMS&v=284",
+    "sha256": "73eb02ffa632365220c144f97b0a14fca297e293fe39f8d0eb02924b4353e7ac",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680719&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680719.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAwakeAttack",
+      "slot": 9
+    }
+  },
+  "真觉醒杀人鲸拼图(攻击力)10": {
+    "id": 1680720,
+    "name": "真觉醒杀人鲸拼图(攻击力)10",
+    "nativeName": "真覺醒殺人鯨拼圖(攻擊力)10",
+    "description": "真杀人鲸系列的第10号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680720.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680720.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680720&region=TMS&v=284",
+    "sha256": "3160b2419fad5ebc3cd621422088a2c3caebc2d86ab7cd8ba2d0dca38ed41128",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680720&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680720.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAwakeAttack",
+      "slot": 10
+    }
+  },
+  "真觉醒杀人鲸拼图(攻击力)11": {
+    "id": 1680721,
+    "name": "真觉醒杀人鲸拼图(攻击力)11",
+    "nativeName": "真覺醒殺人鯨拼圖(攻擊力)11",
+    "description": "真杀人鲸系列的第11号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680721.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680721.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680721&region=TMS&v=284",
+    "sha256": "864516bc5410a9ebe08b512cbc8737340de73116361504e3133118e34a858ccd",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680721&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680721.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAwakeAttack",
+      "slot": 11
+    }
+  },
+  "真觉醒杀人鲸拼图(攻击力)12": {
+    "id": 1680722,
+    "name": "真觉醒杀人鲸拼图(攻击力)12",
+    "nativeName": "真覺醒殺人鯨拼圖(攻擊力)12",
+    "description": "真杀人鲸系列的第12号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680722.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680722.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680722&region=TMS&v=284",
+    "sha256": "50c006a5c5c8a21cf07595e6aa6fccd9fa20c031572d1794f81ae83008c0972a",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680722&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680722.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "trueAwakeAttack",
+      "slot": 12
+    }
+  },
+  "真杀人鲸拼图(魔力)1": {
+    "id": 1680723,
+    "name": "真杀人鲸拼图(魔力)1",
+    "nativeName": "真殺人鯨拼圖(魔力)1",
+    "description": "真杀人鲸系列的第1号普通拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680723.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680723.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680723&region=TMS&v=284",
+    "sha256": "b722c154648cf5e9cf6cb39bc9de4e5a3fc0e41ee78d741f603e853b499ab792",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680723&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680723.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "真觉醒杀人鲸拼图(魔力)1": {
+    "id": 1680735,
+    "name": "真觉醒杀人鲸拼图(魔力)1",
+    "nativeName": "真覺醒殺人鯨拼圖(魔力)1",
+    "description": "真杀人鲸系列的第1号觉醒拼图。同属性的真／真觉醒可按编号混搭计套装；逐片数值、整套总值和获取成本见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680735.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680735.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680735&region=TMS&v=284",
+    "sha256": "fc89705add5e2cb38704e87294abd9e71e3030acce8785ca0dc1c003806edf45",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680735&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680735.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "杀人鲸拼图(攻击力)1": {
+    "id": 1680651,
+    "name": "杀人鲸拼图(攻击力)1",
+    "nativeName": "殺人鯨拼圖(攻擊力)1",
+    "description": "该系列的第1号实物图；只用于辨认这一片，不能把1号属性套给其他编号。名称采用台服官方概率表；整套数值和可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680651.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680651.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680651&region=TMS&v=284",
+    "sha256": "74b6cfbfc825b51787aea9ba9b856e65200b18b5290a5c8037edb249259747ed",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680651&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680651.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "normalAttack",
+      "slot": 1
+    }
+  },
+  "觉醒杀人鲸拼图(攻击力)1": {
+    "id": 1680663,
+    "name": "觉醒杀人鲸拼图(攻击力)1",
+    "nativeName": "覺醒殺人鯨拼圖(攻擊力)1",
+    "description": "该系列的第1号实物图；只用于辨认这一片，不能把1号属性套给其他编号。名称采用台服官方概率表；整套数值和可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680663.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680663.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680663&region=TMS&v=284",
+    "sha256": "8f4258bdb446640661093f3ef61936f510013b903c556bd7a77ca874ec9fd21c",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680663&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680663.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    },
+    "sourceRef": {
+      "dataset": "puzzles",
+      "series": "awakeAttack",
+      "slot": 1
+    }
+  },
+  "杀人鲸拼图(魔力)1": {
+    "id": 1680675,
+    "name": "杀人鲸拼图(魔力)1",
+    "nativeName": "殺人鯨拼圖(魔力)1",
+    "description": "该系列的第1号实物图；只用于辨认这一片，不能把1号属性套给其他编号。名称采用台服官方概率表；整套数值和可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680675.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680675.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680675&region=TMS&v=284",
+    "sha256": "74b6cfbfc825b51787aea9ba9b856e65200b18b5290a5c8037edb249259747ed",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680675&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680675.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "觉醒杀人鲸拼图(魔力)1": {
+    "id": 1680687,
+    "name": "觉醒杀人鲸拼图(魔力)1",
+    "nativeName": "覺醒殺人鯨拼圖(魔力)1",
+    "description": "该系列的第1号实物图；只用于辨认这一片，不能把1号属性套给其他编号。名称采用台服官方概率表；整套数值和可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680687.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680687.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680687&region=TMS&v=284",
+    "sha256": "8f4258bdb446640661093f3ef61936f510013b903c556bd7a77ca874ec9fd21c",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680687&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680687.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "皮卡啾拼图(攻击力)1": {
+    "id": 1680503,
+    "name": "皮卡啾拼图(攻击力)1",
+    "nativeName": "皮卡啾拼圖(攻擊力)1",
+    "description": "该系列的第1号实物图；只用于辨认这一片，不能把1号属性套给其他编号。名称采用台服官方概率表；整套数值和可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680503.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680503.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680503&region=TMS&v=284",
+    "sha256": "5aee206e60d2384ed3bac78d51b1120e2d71fe9d70d5a8911ec3ad6f75682040",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+        "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680503.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "觉醒皮卡啾拼图(攻击力)1": {
+    "id": 1680515,
+    "name": "觉醒皮卡啾拼图(攻击力)1",
+    "nativeName": "覺醒皮卡啾拼圖(攻擊力)1",
+    "description": "该系列的第1号实物图；只用于辨认这一片，不能把1号属性套给其他编号。名称采用台服官方概率表；整套数值和可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680515.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680515.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680515&region=TMS&v=284",
+    "sha256": "5aee206e60d2384ed3bac78d51b1120e2d71fe9d70d5a8911ec3ad6f75682040",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+        "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680515.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "皮卡啾拼图(魔力)1": {
+    "id": 1680527,
+    "name": "皮卡啾拼图(魔力)1",
+    "nativeName": "皮卡啾拼圖(魔力)1",
+    "description": "该系列的第1号实物图；只用于辨认这一片，不能把1号属性套给其他编号。名称采用台服官方概率表；整套数值和可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680527.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680527.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680527&region=TMS&v=284",
+    "sha256": "5aee206e60d2384ed3bac78d51b1120e2d71fe9d70d5a8911ec3ad6f75682040",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+        "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680527.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "觉醒皮卡啾拼图(魔力)1": {
+    "id": 1680539,
+    "name": "觉醒皮卡啾拼图(魔力)1",
+    "nativeName": "覺醒皮卡啾拼圖(魔力)1",
+    "description": "该系列的第1号实物图；只用于辨认这一片，不能把1号属性套给其他编号。名称采用台服官方概率表；整套数值和可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680539.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680539.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680539&region=TMS&v=284",
+    "sha256": "5b741473dbf6a8b5f9234c5d5712a7770c38199b6eec84fc012db7630afed5d4",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+        "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680539.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "真‧皮卡啾拼图(攻击力)1": {
+    "id": 1680551,
+    "name": "真‧皮卡啾拼图(攻击力)1",
+    "nativeName": "真‧皮卡啾拼圖(攻擊力)1",
+    "description": "该系列的第1号实物图；只用于辨认这一片，不能把1号属性套给其他编号。名称采用台服官方概率表；整套数值和可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680551.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680551.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680551&region=TMS&v=284",
+    "sha256": "fd201cdd828f2c27c96f5fa98eac5cd29d2ea327197895b1df723a1aa7c41f60",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+        "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680551.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "觉醒真‧皮卡啾拼图(攻击力)1": {
+    "id": 1680563,
+    "name": "觉醒真‧皮卡啾拼图(攻击力)1",
+    "nativeName": "覺醒真‧皮卡啾拼圖(攻擊力)1",
+    "description": "该系列的第1号实物图；只用于辨认这一片，不能把1号属性套给其他编号。名称采用台服官方概率表；整套数值和可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680563.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680563.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680563&region=TMS&v=284",
+    "sha256": "fd201cdd828f2c27c96f5fa98eac5cd29d2ea327197895b1df723a1aa7c41f60",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+        "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680563.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "真‧皮卡啾拼图(魔力)1": {
+    "id": 1680575,
+    "name": "真‧皮卡啾拼图(魔力)1",
+    "nativeName": "真‧皮卡啾拼圖(魔力)1",
+    "description": "该系列的第1号实物图；只用于辨认这一片，不能把1号属性套给其他编号。名称采用台服官方概率表；整套数值和可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680575.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680575.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680575&region=TMS&v=284",
+    "sha256": "fd201cdd828f2c27c96f5fa98eac5cd29d2ea327197895b1df723a1aa7c41f60",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+        "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680575.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "觉醒真‧皮卡啾拼图(魔力)1": {
+    "id": 1680587,
+    "name": "觉醒真‧皮卡啾拼图(魔力)1",
+    "nativeName": "覺醒真‧皮卡啾拼圖(魔力)1",
+    "description": "该系列的第1号实物图；只用于辨认这一片，不能把1号属性套给其他编号。名称采用台服官方概率表；整套数值和可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680587.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680587.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680587&region=TMS&v=284",
+    "sha256": "fd201cdd828f2c27c96f5fa98eac5cd29d2ea327197895b1df723a1aa7c41f60",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=8380",
+        "scope": "official-TMS-probability-table-name; database-may-display-Pink-Bean-as-fendou"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680587.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "闪雷悍将拼图1": {
+    "id": 1680203,
+    "name": "闪雷悍将拼图1",
+    "nativeName": "閃雷悍將拼圖1",
+    "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
+    "image": "entities/items/puzzles/TMS284/1680203.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680203.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680203&region=TMS&v=284",
+    "sha256": "c281204be397292d4dc9e201c966f55824f8f891f0dee945655a97e77b133c82",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680203&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680203.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "觉醒闪雷悍将拼图1": {
+    "id": 1680215,
+    "name": "觉醒闪雷悍将拼图1",
+    "nativeName": "覺醒閃雷悍將拼圖1",
+    "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
+    "image": "entities/items/puzzles/TMS284/1680215.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680215.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680215&region=TMS&v=284",
+    "sha256": "c281204be397292d4dc9e201c966f55824f8f891f0dee945655a97e77b133c82",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680215&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680215.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "奥兹拼图1": {
+    "id": 1680227,
+    "name": "奥兹拼图1",
+    "nativeName": "奧茲拼圖1",
+    "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
+    "image": "entities/items/puzzles/TMS284/1680227.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680227.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680227&region=TMS&v=284",
+    "sha256": "b6ef36aed728641d7bdf1645c0d311012fd5701dbac2e75059da7359025fd922",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680227&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680227.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "觉醒奥兹拼图1": {
+    "id": 1680239,
+    "name": "觉醒奥兹拼图1",
+    "nativeName": "覺醒奧茲拼圖1",
+    "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
+    "image": "entities/items/puzzles/TMS284/1680239.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680239.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680239&region=TMS&v=284",
+    "sha256": "b6ef36aed728641d7bdf1645c0d311012fd5701dbac2e75059da7359025fd922",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680239&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680239.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "伊丽娜拼图1": {
+    "id": 1680251,
+    "name": "伊丽娜拼图1",
+    "nativeName": "伊麗娜拼圖1",
+    "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
+    "image": "entities/items/puzzles/TMS284/1680251.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680251.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680251&region=TMS&v=284",
+    "sha256": "8c9cfd758e654314f568a0e8fad86c175d853a2cd1cbc6d1350422b9ff1d2880",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680251&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680251.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "觉醒伊丽娜拼图1": {
+    "id": 1680263,
+    "name": "觉醒伊丽娜拼图1",
+    "nativeName": "覺醒伊麗娜拼圖1",
+    "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
+    "image": "entities/items/puzzles/TMS284/1680263.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680263.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680263&region=TMS&v=284",
+    "sha256": "8c9cfd758e654314f568a0e8fad86c175d853a2cd1cbc6d1350422b9ff1d2880",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680263&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680263.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "伊卡勒特拼图1": {
+    "id": 1680275,
+    "name": "伊卡勒特拼图1",
+    "nativeName": "伊卡勒特拼圖1",
+    "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
+    "image": "entities/items/puzzles/TMS284/1680275.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680275.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680275&region=TMS&v=284",
+    "sha256": "90c7fdf47578baaaad23efb6e1f4a824163b6cb321afec2a278a5d00eb6dd95a",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680275&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680275.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "觉醒伊卡勒特拼图1": {
+    "id": 1680287,
+    "name": "觉醒伊卡勒特拼图1",
+    "nativeName": "覺醒伊卡勒特拼圖1",
+    "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
+    "image": "entities/items/puzzles/TMS284/1680287.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680287.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680287&region=TMS&v=284",
+    "sha256": "90c7fdf47578baaaad23efb6e1f4a824163b6cb321afec2a278a5d00eb6dd95a",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680287&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680287.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "西格诺斯拼图1": {
+    "id": 1680299,
+    "name": "西格诺斯拼图1",
+    "nativeName": "西格諾斯拼圖1",
+    "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
+    "image": "entities/items/puzzles/TMS284/1680299.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680299.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680299&region=TMS&v=284",
+    "sha256": "a20110ba6f495675ffa20ea5fca633d37a78b956ce6e9d7805bcbca5958f24cb",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680299&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680299.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "觉醒西格诺斯拼图1": {
+    "id": 1680311,
+    "name": "觉醒西格诺斯拼图1",
+    "nativeName": "覺醒西格諾斯拼圖1",
+    "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
+    "image": "entities/items/puzzles/TMS284/1680311.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680311.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680311&region=TMS&v=284",
+    "sha256": "a20110ba6f495675ffa20ea5fca633d37a78b956ce6e9d7805bcbca5958f24cb",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680311&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680311.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "那因哈特拼图1": {
+    "id": 1680323,
+    "name": "那因哈特拼图1",
+    "nativeName": "那因哈特拼圖1",
+    "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
+    "image": "entities/items/puzzles/TMS284/1680323.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680323.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680323&region=TMS&v=284",
+    "sha256": "025f0129d99df3afad3738f107fffde1d175101f386296ff3cb2f768b3b80106",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680323&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680323.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "觉醒那因哈特拼图1": {
+    "id": 1680335,
+    "name": "觉醒那因哈特拼图1",
+    "nativeName": "覺醒那因哈特拼圖1",
+    "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
+    "image": "entities/items/puzzles/TMS284/1680335.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680335.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680335&region=TMS&v=284",
+    "sha256": "025f0129d99df3afad3738f107fffde1d175101f386296ff3cb2f768b3b80106",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680335&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680335.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "新星物攻拼图1": {
+    "id": 1680347,
+    "name": "新星物攻拼图1",
+    "nativeName": "新星物攻拼圖1",
+    "description": "历史新星系列第1号普通拼图。资料库仍有同ID记录，并不代表当前商城出售；旧套装与觉醒版本不能套用杀人鲸数值。",
+    "image": "entities/items/puzzles/TMS284/1680347.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680347.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680347&region=TMS&v=284",
+    "sha256": "658dc170e92c8b0cbd0c5b4cbf38bbc591552766ffe9e26e7e4abc57b1d9b0f7",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680347&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680347.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "新星魔攻拼图1": {
+    "id": 1680371,
+    "name": "新星魔攻拼图1",
+    "nativeName": "新星魔攻拼圖1",
+    "description": "历史新星系列第1号普通拼图。资料库仍有同ID记录，并不代表当前商城出售；旧套装与觉醒版本不能套用杀人鲸数值。",
+    "image": "entities/items/puzzles/TMS284/1680371.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680371.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680371&region=TMS&v=284",
+    "sha256": "254bd4efeac39e689f32d4e273daa61007ae3e53d6d2f9af960ae5caab2fe42b",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680371&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680371.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "上级新星物攻拼图1": {
+    "id": 1680395,
+    "name": "上级新星物攻拼图1",
+    "nativeName": "上級新星物攻拼圖1",
+    "description": "历史新星系列第1号普通拼图。资料库仍有同ID记录，并不代表当前商城出售；旧套装与觉醒版本不能套用杀人鲸数值。",
+    "image": "entities/items/puzzles/TMS284/1680395.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680395.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680395&region=TMS&v=284",
+    "sha256": "212fdf4e01f7902407d159af109463d3bd06a7fc42c810362b5c5b263f6de93e",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680395&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680395.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "上级新星魔攻拼图1": {
+    "id": 1680419,
+    "name": "上级新星魔攻拼图1",
+    "nativeName": "上級新星魔攻拼圖1",
+    "description": "历史新星系列第1号普通拼图。资料库仍有同ID记录，并不代表当前商城出售；旧套装与觉醒版本不能套用杀人鲸数值。",
+    "image": "entities/items/puzzles/TMS284/1680419.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680419.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680419&region=TMS&v=284",
+    "sha256": "27a2a1243ab284128c4148ac682a31b2202b2d6de7954876935db738a776483c",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680419&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680419.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "真．新星物攻拼图1": {
+    "id": 1680443,
+    "name": "真．新星物攻拼图1",
+    "nativeName": "真．新星物攻拼圖1",
+    "description": "历史新星系列第1号普通拼图。资料库仍有同ID记录，并不代表当前商城出售；旧套装与觉醒版本不能套用杀人鲸数值。",
+    "image": "entities/items/puzzles/TMS284/1680443.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680443.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680443&region=TMS&v=284",
+    "sha256": "5ec565353d6b797b8ecfcb956cf2d38b73ffd6ef5bff665678b13c23d6cf5673",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680443&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680443.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "真．新星魔攻拼图1": {
+    "id": 1680467,
+    "name": "真．新星魔攻拼图1",
+    "nativeName": "真．新星魔攻拼圖1",
+    "description": "历史新星系列第1号普通拼图。资料库仍有同ID记录，并不代表当前商城出售；旧套装与觉醒版本不能套用杀人鲸数值。",
+    "image": "entities/items/puzzles/TMS284/1680467.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680467.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680467&region=TMS&v=284",
+    "sha256": "67b01b59ed589677131a1fe14ce953a35e924b00553151e469c9766c893fb170",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680467&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680467.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "力量的拼图1": {
+    "id": 1680107,
+    "name": "力量的拼图1",
+    "nativeName": "力量的拼圖 1",
+    "description": "早期基础属性系列第1号普通拼图；目录有普通及觉醒各12片，现行获取和完整属性未确认。",
+    "image": "entities/items/puzzles/TMS284/1680107.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680107.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680107&region=TMS&v=284",
+    "sha256": "bcfea4578e1a0075aa609b9dddcbb8df06fcdf60f89ab8a28a73ff6e47eeb954",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680107&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680107.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "智慧的拼图1": {
+    "id": 1680119,
+    "name": "智慧的拼图1",
+    "nativeName": "智慧的拼圖 1",
+    "description": "早期基础属性系列第1号普通拼图；目录有普通及觉醒各12片，现行获取和完整属性未确认。",
+    "image": "entities/items/puzzles/TMS284/1680119.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680119.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680119&region=TMS&v=284",
+    "sha256": "d5e006beb9e67b03bb58cf21b45a8a86d74865c8b378f03d26fd88753dbcc2d8",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680119&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680119.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "敏捷的拼图1": {
+    "id": 1680131,
+    "name": "敏捷的拼图1",
+    "nativeName": "敏捷的拼圖 1",
+    "description": "早期基础属性系列第1号普通拼图；目录有普通及觉醒各12片，现行获取和完整属性未确认。",
+    "image": "entities/items/puzzles/TMS284/1680131.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680131.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680131&region=TMS&v=284",
+    "sha256": "9e0fddd473999861bdfc36e668a2f0f0aae496a6d843446d2e13f22e05c0ecb4",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680131&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680131.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "幸运的拼图1": {
+    "id": 1680143,
+    "name": "幸运的拼图1",
+    "nativeName": "幸運的拼圖 1",
+    "description": "早期基础属性系列第1号普通拼图；目录有普通及觉醒各12片，现行获取和完整属性未确认。",
+    "image": "entities/items/puzzles/TMS284/1680143.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680143.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680143&region=TMS&v=284",
+    "sha256": "dea4c028c7732eb5f312bf6d0a3eb835e4278f23c1c60742cf5bb6ba6cc5378f",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680143&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680143.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "命运的前奏曲-拼图A": {
+    "id": 1680000,
+    "name": "命运的前奏曲-拼图A",
+    "nativeName": "命運的前奏曲-拼圖A",
+    "description": "历史系列的A号拼图，图片按精确ID保存。并非现行任务奖励承诺；历史活动与可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680000.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680000.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680000&region=TMS&v=284",
+    "sha256": "fc63c06c290bcad80f159b1031f5a1b2269bbee4dfcb2beac3ddc92e31c8bd3e",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680000&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680000.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "电击-拼图A": {
+    "id": 1680012,
+    "name": "电击-拼图A",
+    "nativeName": "電擊-拼圖A",
+    "description": "历史系列的A号拼图，图片按精确ID保存。并非现行任务奖励承诺；历史活动与可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680012.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680012.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680012&region=TMS&v=284",
+    "sha256": "9d582f8ea9d1bccbfc72f9f29865bd81bd540b4c9fef47eacea09c3d87fea613",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680012&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680012.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "柔软菇菇宝贝-拼图A": {
+    "id": 1680024,
+    "name": "柔软菇菇宝贝-拼图A",
+    "nativeName": "柔軟菇菇寶貝-拼圖A",
+    "description": "历史系列的A号拼图，图片按精确ID保存。并非现行任务奖励承诺；历史活动与可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680024.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680024.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680024&region=TMS&v=284",
+    "sha256": "2bea232133db699577ec40a26eb96a2b5f9ed77c57ab9a1ca4951ad2ba994931",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680024&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680024.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "吉可穆德之夏拼图1": {
+    "id": 1680603,
+    "name": "吉可穆德之夏拼图1",
+    "nativeName": "吉可穆德之夏 拼圖1",
+    "description": "历史系列的第1号拼图，图片按精确ID保存。并非现行任务奖励承诺；历史活动与可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680603.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680603.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680603&region=TMS&v=284",
+    "sha256": "ec578da59c9fa52b94abce4c5e6110d916a4aefdfd0aa4292a5ccd2dcc5b96a2",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680603&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680603.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "那因哈特之夏拼图1": {
+    "id": 1680615,
+    "name": "那因哈特之夏拼图1",
+    "nativeName": "那因哈特之夏 拼圖1",
+    "description": "历史系列的第1号拼图，图片按精确ID保存。并非现行任务奖励承诺；历史活动与可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680615.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680615.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680615&region=TMS&v=284",
+    "sha256": "23b9a49d1ab7f9001d8d89aa5115fe514a948c8d0d2c511c4c55d66062b034e2",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680615&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680615.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "皇家骑士团之夏拼图1": {
+    "id": 1680627,
+    "name": "皇家骑士团之夏拼图1",
+    "nativeName": "皇家騎士團之夏 拼圖1",
+    "description": "历史系列的第1号拼图，图片按精确ID保存。并非现行任务奖励承诺；历史活动与可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680627.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680627.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680627&region=TMS&v=284",
+    "sha256": "766f4a47035dd53752d5156fb257978a5c0197d2bafebe61f913eac887f0f475",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680627&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680627.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "水枪大作战！拼图1": {
+    "id": 1680639,
+    "name": "水枪大作战！拼图1",
+    "nativeName": "水槍大作戰！拼圖1",
+    "description": "历史系列的第1号拼图，图片按精确ID保存。并非现行任务奖励承诺；历史活动与可取得状态见拼图专题。",
+    "image": "entities/items/puzzles/TMS284/1680639.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680639.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680639&region=TMS&v=284",
+    "sha256": "52f99de295136101749776edf69c8aaab4d19d262ca3d0da68f9587b23849ea1",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680639&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680639.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "真杀人鲸拼图随机箱(攻击力)": {
+    "id": 2639290,
+    "name": "真杀人鲸拼图随机箱(攻击力)",
+    "nativeName": "真殺人鯨拼圖隨機箱(攻擊力)",
+    "description": "紫箱。打开随机取得真杀人鲸或真觉醒杀人鲸攻击力拼图；相同属性同套组共享，不能选择编号。2026市场有可交易箱报价。",
+    "image": "entities/items/puzzles/TMS284/2639290.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2639290.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2639290&region=TMS&v=284",
+    "sha256": "51ea5c44a5f22432c0003a0e8c418f57f9d50739ce9eb1baf818978d8b655df1",
+    "width": 28,
+    "height": 33,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2639290&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2639290.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "真杀人鲸拼图随机箱(魔力)": {
+    "id": 2639291,
+    "name": "真杀人鲸拼图随机箱(魔力)",
+    "nativeName": "真殺人鯨拼圖隨機箱(魔力)",
+    "description": "紫箱。打开随机取得真杀人鲸或真觉醒杀人鲸魔力拼图；法系应核对魔力版本，不与攻击力系列混计套装。",
+    "image": "entities/items/puzzles/TMS284/2639291.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2639291.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2639291&region=TMS&v=284",
+    "sha256": "51ea5c44a5f22432c0003a0e8c418f57f9d50739ce9eb1baf818978d8b655df1",
+    "width": 28,
+    "height": 33,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2639291&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2639291.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "杀人鲸拼图碎片": {
+    "id": 2639292,
+    "name": "杀人鲸拼图碎片",
+    "nativeName": "殺人鯨拼圖碎片",
+    "description": "分解普通／觉醒杀人鲸所得的非真碎片。第三方TMS284原文：无法交易，双击，至少6个兑换真随机箱；与真碎片分开累计。",
+    "image": "entities/items/puzzles/TMS284/2639292.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2639292.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2639292&region=TMS&v=284",
+    "sha256": "4206cbdfc902999524a3df8eeb39f844b40eec59344b3210c767032434ae3dd3",
+    "width": 31,
+    "height": 25,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2639292&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2639292.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "真杀人鲸拼图碎片": {
+    "id": 2639293,
+    "name": "真杀人鲸拼图碎片",
+    "nativeName": "真殺人鯨拼圖碎片",
+    "description": "分解真／真觉醒杀人鲸所得。第三方TMS284原文：无法交易，至少4个再兑换真随机箱；分解数量为随机1至5个。",
+    "image": "entities/items/puzzles/TMS284/2639293.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2639293.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2639293&region=TMS&v=284",
+    "sha256": "b8eddc0fde76255747c87bfa02c5e7b2b79d0df3cfcf0cbf58d42cca438b3cb6",
+    "width": 32,
+    "height": 31,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2639293&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2639293.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "3X4拼图盒兑换券": {
+    "id": 5689004,
+    "name": "3X4拼图盒兑换券",
+    "nativeName": "3X4 拼圖盒兌換券",
+    "description": "兑换永久3×4拼图容器，共12格。它不是随机拼图片箱；有合适的永久盒时，不需要按抽数重复购买。资料库文字显示不可移至保管箱。",
+    "image": "entities/items/puzzles/TMS284/5689004.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5689004.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5689004&region=TMS&v=284",
+    "sha256": "202e7f5e3ea1d0153b14d17e81b321957423e5a03c3dd34d1f964ee793db42a7",
+    "width": 27,
+    "height": 31,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5689004&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5689004.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "拼图盒子2X2": {
+    "id": 3090001,
+    "name": "拼图盒子2X2",
+    "nativeName": "拼圖盒子 2X2",
+    "description": "旧式2×2容器，4格；不能用来装满编号1至12的3×4系列。",
+    "image": "entities/items/puzzles/TMS284/3090001.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/3090001.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=3090001&region=TMS&v=284",
+    "sha256": "202e7f5e3ea1d0153b14d17e81b321957423e5a03c3dd34d1f964ee793db42a7",
+    "width": 27,
+    "height": 31,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=3090001&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/3090001.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "拼图盒3X2": {
+    "id": 3090005,
+    "name": "拼图盒3X2",
+    "nativeName": "拼圖盒3X2",
+    "description": "旧式3×2容器，6格；不同格数不能视作同一个商品。",
+    "image": "entities/items/puzzles/TMS284/3090005.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/3090005.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=3090005&region=TMS&v=284",
+    "sha256": "202e7f5e3ea1d0153b14d17e81b321957423e5a03c3dd34d1f964ee793db42a7",
+    "width": 27,
+    "height": 31,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=3090005&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/3090005.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "拼图盒4X3": {
+    "id": 3090002,
+    "name": "拼图盒4X3",
+    "nativeName": "拼圖盒4X3",
+    "description": "旧式4×3容器，12格；与商城3X4兑换券是不同ID，购买前按物品说明核对。",
+    "image": "entities/items/puzzles/TMS284/3090002.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/3090002.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=3090002&region=TMS&v=284",
+    "sha256": "202e7f5e3ea1d0153b14d17e81b321957423e5a03c3dd34d1f964ee793db42a7",
+    "width": 27,
+    "height": 31,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=3090002&region=TMS&v=284",
+        "scope": "TMS284-directory-identity; official-name-in-article-where-available"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/3090002.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "2014福福福-拼图A": {
+    "id": 1680028,
+    "name": "2014福福福-拼图A",
+    "nativeName": "2014福福福-拼圖A",
+    "description": "历史活动系列A号拼图的精确ID图；目录仍存在，不代表当前仍可参加旧活动取得。名称按该ID台服栏目，周年其它编号存在混名，不推广成完整年份表。",
+    "image": "entities/items/puzzles/TMS284/1680028.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680028.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680028&region=TMS&v=284",
+    "sha256": "0c26dc48032accd92487951ae647209e2039709ac6858a3d9cc4b0a708b28739",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680028&region=TMS&v=284",
+        "scope": "TMS-column-exact-ID-name-only"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680028.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "9周年-拼图A": {
+    "id": 1680059,
+    "name": "9周年-拼图A",
+    "nativeName": "9週年-拼圖A",
+    "description": "历史活动系列A号拼图的精确ID图；目录仍存在，不代表当前仍可参加旧活动取得。名称按该ID台服栏目，周年其它编号存在混名，不推广成完整年份表。",
+    "image": "entities/items/puzzles/TMS284/1680059.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680059.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680059&region=TMS&v=284",
+    "sha256": "857580632cedecc9ad7f6cbee57da8a28c63d27298b196da5fdc18a445a322ad",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680059&region=TMS&v=284",
+        "scope": "TMS-column-exact-ID-name-only"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680059.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "9周年精钢-拼图A": {
+    "id": 1680071,
+    "name": "9周年精钢-拼图A",
+    "nativeName": "9週年精鋼-拼圖A",
+    "description": "历史活动系列A号拼图的精确ID图；目录仍存在，不代表当前仍可参加旧活动取得。名称按该ID台服栏目，周年其它编号存在混名，不推广成完整年份表。",
+    "image": "entities/items/puzzles/TMS284/1680071.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680071.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680071&region=TMS&v=284",
+    "sha256": "64f36d01ad55028dad717088eac57fccba0363039ced96639d0a8f983d0be175",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680071&region=TMS&v=284",
+        "scope": "TMS-column-exact-ID-name-only"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680071.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "喜悦-拼图A": {
+    "id": 1680083,
+    "name": "喜悦-拼图A",
+    "nativeName": "喜悅-拼圖A",
+    "description": "历史活动系列A号拼图的精确ID图；目录仍存在，不代表当前仍可参加旧活动取得。名称按该ID台服栏目，周年其它编号存在混名，不推广成完整年份表。",
+    "image": "entities/items/puzzles/TMS284/1680083.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680083.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680083&region=TMS&v=284",
+    "sha256": "16cf4d8d10abb78a1499ba323539d2574572153fb008ac8b1ba23cb8a546c9cc",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680083&region=TMS&v=284",
+        "scope": "TMS-column-exact-ID-name-only"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680083.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "喜悦-特殊拼图A": {
+    "id": 1680089,
+    "name": "喜悦-特殊拼图A",
+    "nativeName": "喜悅-特殊拼圖A",
+    "description": "历史活动系列A号拼图的精确ID图；目录仍存在，不代表当前仍可参加旧活动取得。名称按该ID台服栏目，周年其它编号存在混名，不推广成完整年份表。",
+    "image": "entities/items/puzzles/TMS284/1680089.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680089.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680089&region=TMS&v=284",
+    "sha256": "16cf4d8d10abb78a1499ba323539d2574572153fb008ac8b1ba23cb8a546c9cc",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680089&region=TMS&v=284",
+        "scope": "TMS-column-exact-ID-name-only"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680089.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  },
+  "2013万圣节－拼图A": {
+    "id": 1680095,
+    "name": "2013万圣节－拼图A",
+    "nativeName": "2013萬聖節－拼圖A",
+    "description": "历史活动系列A号拼图的精确ID图；目录仍存在，不代表当前仍可参加旧活动取得。名称按该ID台服栏目，周年其它编号存在混名，不推广成完整年份表。",
+    "image": "entities/items/puzzles/TMS284/1680095.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680095.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1680095&region=TMS&v=284",
+    "sha256": "94047f8e1acee71370116ed4da8fb528156f5f1380a5d12d1e69e6e86f048f45",
+    "width": 32,
+    "height": 32,
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "itemType": "拼图／容器与材料",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "精确ID图像用于辨认；普通与觉醒可能共用相近外观。第三方跨服共用图不能证明当前获取、交易或属性。台服名称优先官方概率表；历史系列按目录辨认。",
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1680095&region=TMS&v=284",
+        "scope": "TMS-column-exact-ID-name-only"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
+        "scope": "editorial-summary-with-field-specific-evidence-in-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1680095.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-ID-shared-database-sprite"
+      }
+    }
+  }
+}

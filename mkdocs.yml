@@ -44,7 +44,7 @@ extra_javascript:
   - assets/calculator-core.js?v=20261206-import3
   - assets/screenshot-ocr.js?v=20261206-import3
   - assets/screenshot-library.js?v=20261207-screenshot-library2
-  - assets/calculators.js?v=d1453da88e083a76
+  - assets/calculators.js?v=58e448c0f80e25d5
 
 extra:
   quick_links:
@@ -83,6 +83,7 @@ nav:
   - 角色养成:
       - 公会城: character/guild-castle.md
       - 专业技术: character/professions.md
+      - 拼图: character/puzzles.md
       - 内潜配置: character/inner-ability.md
       - 角色卡: character/legion.md
       - 联盟神器: character/legion-artifact.md
