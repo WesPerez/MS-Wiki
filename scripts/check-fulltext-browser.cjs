@@ -7,7 +7,11 @@ const site=path.resolve(__dirname,'../site');
  let server,browser;
  try{
   let base=process.env.MS_WIKI_BASE_URL;
-  if(!base){server=http.createServer(async(req,res)=>{try{let filename=decodeURIComponent(new URL(req.url,'http://local').pathname);if(filename.endsWith('/'))filename+='index.html';const target=path.resolve(site,'.'+filename);if(!target.startsWith(site+path.sep))throw Error('path');res.setHeader('Content-Type',({'.html':'text/html;charset=utf-8','.js':'text/javascript','.json':'application/json','.css':'text/css','.svg':'image/svg+xml'})[path.extname(target)]||'application/octet-stream');res.end(await fs.readFile(target));}catch{res.statusCode=404;res.end();}});await new Promise(r=>server.listen(0,'127.0.0.1',r));base=`http://127.0.0.1:${server.address().port}/`;}
+  if(!base){server=http.createServer(async(req,res)=>{try{let filename=decodeURIComponent(new URL(req.url,'http://local').pathname);if(filename.endsWith('/'))filename+='index.html';const target=path.resolve(site,'.'+filename);if(!target.startsWith(site+path.sep))throw Error('path');res.setHeader('Content-Type',({'.html':'text/html;charset=utf-8','.xml':'application/xml','.js':'text/javascript','.json':'application/json','.css':'text/css','.svg':'image/svg+xml'})[path.extname(target)]||'application/octet-stream');let body=await fs.readFile(target);
+  // The published sitemap contains the production subpath and no local port.
+  // Rebase only the fixture response so Material recognizes its internal URLs.
+  if(filename==='/sitemap.xml')body=Buffer.from(body.toString().replaceAll('https://wesperez.github.io/MS-Wiki/',`http://${req.headers.host}/`));
+  res.end(body);}catch{res.statusCode=404;res.end();}});await new Promise(r=>server.listen(0,'127.0.0.1',r));base=`http://127.0.0.1:${server.address().port}/`;}
   browser=await chromium.launch({channel:process.env.MS_WIKI_BROWSER_CHANNEL||'chromium',headless:true});
   const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
   const response=await page.request.get(base+'search/fulltext-index.json');assert.equal(response.status(),200);const index=await response.json();assert.equal(index.format,'article-text-v1');
