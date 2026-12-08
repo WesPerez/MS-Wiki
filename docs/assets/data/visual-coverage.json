@@ -27,9 +27,9 @@
     {
       "page": "character/professions.md",
       "menu": "角色养成 / 专业技术",
-      "lines": 451,
-      "references": 174,
-      "uniqueEntities": 74,
+      "lines": 492,
+      "references": 194,
+      "uniqueEntities": 82,
       "staticImages": 10,
       "remaining": [],
       "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
@@ -428,7 +428,7 @@
     {
       "page": "reference/pending-verification.md",
       "menu": "待核实",
-      "lines": 58,
+      "lines": 59,
       "references": 17,
       "uniqueEntities": 17,
       "staticImages": 0,
@@ -445,5 +445,5 @@
     "jobs": 52,
     "systems": 0
   },
-  "references": 4644
+  "references": 4664
 }

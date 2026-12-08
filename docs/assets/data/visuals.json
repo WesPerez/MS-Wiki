@@ -1737,7 +1737,7 @@
       "nativeName": "小型高濃縮經驗累積祕藥",
       "source": "https://mxd.dvg.cn/item_info.php?id=2003612&region=TMS&v=284",
       "itemType": "消耗品／增益 · 当前系统／活动",
-      "description": "经验获得量 +20%。持续：30分钟。取得：炼金制作／拍卖；小型高浓缩另有BOSS奖励。",
+      "description": "经验获得量 +20%。持续：30分钟。取得：BOSS奖励／炼金制作／拍卖；TMS284成品及配方写名匠Lv.12、每批4瓶、疲劳5，旧社区图Lv.10差异待实机核对。",
       "stats": [
         {
           "label": "效果",
@@ -1753,7 +1753,7 @@
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "TMS284第三方道具文字已核；不等于游戏内逐项实测。获取与配对另按所列依据。",
+      "detailNote": "2026-12-09复核TMS284成品名匠文字与Lv.12配方；当前制作UI与旧社区图差异尚未实机裁定。使用不要求自己名匠，经济组名额另计。",
       "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14773"
     },
     "生命的BOSS戒指箱子": {
@@ -2940,7 +2940,7 @@
       "nativeName": "祕藥-BOSS殺手的祕藥",
       "source": "https://mxd.dvg.cn/item_info.php?id=2003592&region=TMS&v=284",
       "itemType": "消耗品／增益 · 当前系统／活动",
-      "description": "BOSS伤害 +10%。持续：40分钟。取得：炼金制作／拍卖。",
+      "description": "BOSS伤害 +10%。持续：40分钟。取得：炼金匠人Lv.11起制作／拍卖；TMS284配方每批2瓶、疲劳5。",
       "stats": [
         {
           "label": "效果",
@@ -2956,7 +2956,7 @@
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "2026-12-09复核TMS284第三方道具文字；经济／战斗跨组另有官方14773，武器锻炼限制见技能80002363。未作游戏内逐项配对测试。",
+      "detailNote": "2026-12-09复核TMS284第三方成品说明与制作栏；制作资格不等于使用门槛，未作游戏内逐项制作／配对测试。",
       "ruleSource": "https://mxd.dvg.cn/item_info.php?id=2003592&region=TMS&v=284"
     },
     "高级BOSS杀手的秘药": {
@@ -3009,7 +3009,7 @@
       "nativeName": "高級BOSS殺手的秘藥",
       "source": "https://mxd.dvg.cn/item_info.php?id=2003596&region=TMS&v=284",
       "itemType": "消耗品／增益 · 当前系统／活动",
-      "description": "BOSS伤害 +20%。持续：40分钟。取得：炼金制作／拍卖。",
+      "description": "BOSS伤害 +20%。持续：40分钟。取得：炼金名匠Lv.12制作／拍卖；TMS284配方每批2瓶、疲劳10，详细材料见专业技术页。",
       "stats": [
         {
           "label": "效果",
@@ -3025,7 +3025,7 @@
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "2026-12-09复核TMS284第三方道具文字；经济／战斗跨组另有官方14773，武器锻炼限制见技能80002363。未作游戏内逐项配对测试。",
+      "detailNote": "2026-12-09复核TMS284第三方成品说明与制作栏；名匠是制作条件，买成品不会自动少效果。高级药精确配对仍缺实测。",
       "ruleSource": "https://mxd.dvg.cn/item_info.php?id=2003596&region=TMS&v=284"
     },
     "大英雄的秘药": {
@@ -3078,7 +3078,7 @@
       "nativeName": "大英雄的秘藥",
       "source": "https://mxd.dvg.cn/item_info.php?id=2003593&region=TMS&v=284",
       "itemType": "消耗品／增益 · 当前系统／活动",
-      "description": "伤害 +5%。持续：40分钟。取得：炼金制作／拍卖。",
+      "description": "伤害 +5%。持续：40分钟。取得：炼金匠人Lv.11起制作／拍卖；TMS284配方每批2瓶、疲劳5。",
       "stats": [
         {
           "label": "效果",
@@ -3094,7 +3094,7 @@
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "TMS284第三方道具文字已核；不等于游戏内逐项实测。获取与配对另按所列依据。",
+      "detailNote": "2026-12-09复核TMS284第三方成品说明与制作栏；制作资格不等于使用门槛，未作游戏内逐项制作／配对测试。",
       "ruleSource": "https://mxd.dvg.cn/item_info.php?id=2003593&region=TMS&v=284"
     },
     "高级大英雄的秘药": {
@@ -3147,7 +3147,7 @@
       "nativeName": "高級大英雄的秘藥",
       "source": "https://mxd.dvg.cn/item_info.php?id=2003597&region=TMS&v=284",
       "itemType": "消耗品／增益 · 当前系统／活动",
-      "description": "伤害 +10%。持续：40分钟。取得：炼金制作／拍卖。",
+      "description": "伤害 +10%。持续：40分钟。取得：炼金名匠Lv.12制作／拍卖；TMS284配方每批2瓶、疲劳10，详细材料见专业技术页。",
       "stats": [
         {
           "label": "效果",
@@ -3163,7 +3163,7 @@
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "TMS284第三方道具文字已核；不等于游戏内逐项实测。获取与配对另按所列依据。",
+      "detailNote": "2026-12-09复核TMS284第三方成品说明与制作栏；名匠是制作条件，买成品不会自动少效果。高级药精确配对仍缺实测。",
       "ruleSource": "https://mxd.dvg.cn/item_info.php?id=2003597&region=TMS&v=284"
     },
     "贯通的秘药": {
@@ -3216,7 +3216,7 @@
       "nativeName": "貫通的秘藥",
       "source": "https://mxd.dvg.cn/item_info.php?id=2003594&region=TMS&v=284",
       "itemType": "消耗品／增益 · 当前系统／活动",
-      "description": "无视防御率 +10%。持续：40分钟。取得：炼金制作／拍卖。",
+      "description": "无视防御率 +10%。持续：40分钟。取得：炼金匠人Lv.11起制作／拍卖；TMS284配方每批2瓶、疲劳5。",
       "stats": [
         {
           "label": "效果",
@@ -3232,7 +3232,7 @@
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "2026-12-09复核TMS284第三方道具文字；经济／战斗跨组另有官方14773，武器锻炼限制见技能80002363。未作游戏内逐项配对测试。",
+      "detailNote": "2026-12-09复核TMS284第三方成品说明与制作栏；制作资格不等于使用门槛，未作游戏内逐项制作／配对测试。",
       "ruleSource": "https://mxd.dvg.cn/item_info.php?id=2003594&region=TMS&v=284"
     },
     "高级贯通的秘药": {
@@ -3285,7 +3285,7 @@
       "nativeName": "高級貫通的秘藥",
       "source": "https://mxd.dvg.cn/item_info.php?id=2003598&region=TMS&v=284",
       "itemType": "消耗品／增益 · 当前系统／活动",
-      "description": "无视防御率 +20%。持续：40分钟。取得：炼金制作／拍卖。",
+      "description": "无视防御率 +20%。持续：40分钟。取得：炼金名匠Lv.12制作／拍卖；TMS284配方每批2瓶、疲劳10，详细材料见专业技术页。",
       "stats": [
         {
           "label": "效果",
@@ -3301,7 +3301,7 @@
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "2026-12-09复核TMS284第三方道具文字；经济／战斗跨组另有官方14773，武器锻炼限制见技能80002363。未作游戏内逐项配对测试。",
+      "detailNote": "2026-12-09复核TMS284第三方成品说明与制作栏；名匠是制作条件，买成品不会自动少效果。高级药精确配对仍缺实测。",
       "ruleSource": "https://mxd.dvg.cn/item_info.php?id=2003598&region=TMS&v=284"
     },
     "大祝福的秘药": {
@@ -3354,7 +3354,7 @@
       "nativeName": "大祝福的秘藥",
       "source": "https://mxd.dvg.cn/item_info.php?id=2003595&region=TMS&v=284",
       "itemType": "消耗品／增益 · 当前系统／活动",
-      "description": "全属性 +5%。持续：40分钟。取得：炼金制作／拍卖。",
+      "description": "全属性 +5%。持续：40分钟。取得：炼金匠人Lv.11起制作／拍卖；TMS284配方每批2瓶、疲劳5。",
       "stats": [
         {
           "label": "效果",
@@ -3370,7 +3370,7 @@
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "TMS284第三方道具文字已核；不等于游戏内逐项实测。获取与配对另按所列依据。",
+      "detailNote": "2026-12-09复核TMS284第三方成品说明与制作栏；制作资格不等于使用门槛，未作游戏内逐项制作／配对测试。",
       "ruleSource": "https://mxd.dvg.cn/item_info.php?id=2003595&region=TMS&v=284"
     },
     "高级大祝福的秘药": {
@@ -3423,7 +3423,7 @@
       "nativeName": "高級大祝福的秘藥",
       "source": "https://mxd.dvg.cn/item_info.php?id=2003599&region=TMS&v=284",
       "itemType": "消耗品／增益 · 当前系统／活动",
-      "description": "全属性 +10%。持续：40分钟。取得：炼金制作／拍卖。",
+      "description": "全属性 +10%。持续：40分钟。取得：炼金名匠Lv.12制作／拍卖；TMS284配方每批2瓶、疲劳10，详细材料见专业技术页。",
       "stats": [
         {
           "label": "效果",
@@ -3439,7 +3439,7 @@
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "TMS284第三方道具文字已核；不等于游戏内逐项实测。获取与配对另按所列依据。",
+      "detailNote": "2026-12-09复核TMS284第三方成品说明与制作栏；名匠是制作条件，买成品不会自动少效果。高级药精确配对仍缺实测。",
       "ruleSource": "https://mxd.dvg.cn/item_info.php?id=2003599&region=TMS&v=284"
     },
     "终极攻击药水": {
@@ -4044,7 +4044,7 @@
       "nativeName": "經驗累積的祕藥",
       "source": "https://mxd.dvg.cn/item_info.php?id=2003550&region=TMS&v=284",
       "itemType": "消耗品／增益 · 当前系统／活动",
-      "description": "经验获得量 +10%。持续：2小时。取得：炼金制作／拍卖；小型高浓缩另有BOSS奖励。",
+      "description": "经验获得量 +10%。持续：2小时。取得：炼金Lv.10制作／拍卖；TMS284配方每批3瓶、疲劳5。",
       "stats": [
         {
           "label": "效果",
@@ -4113,7 +4113,7 @@
       "nativeName": "獲得財物的祕藥",
       "source": "https://mxd.dvg.cn/item_info.php?id=2003551&region=TMS&v=284",
       "itemType": "消耗品／增益 · 当前系统／活动",
-      "description": "枫币获得量／道具掉落率各 +20%。持续：2小时。取得：炼金制作／拍卖。",
+      "description": "枫币获得量／道具掉落率各 +20%。持续：2小时。取得：炼金Lv.10制作／拍卖；TMS284配方每批3瓶、疲劳5。",
       "stats": [
         {
           "label": "效果",

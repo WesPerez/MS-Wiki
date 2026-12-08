@@ -1385,6 +1385,46 @@
         "kind": "boss",
         "key": "培罗德",
         "text": "培罗德"
+      },
+      {
+        "kind": "item",
+        "key": "BOSS杀手的秘药",
+        "text": "BOSS杀手的秘药"
+      },
+      {
+        "kind": "item",
+        "key": "贯通的秘药",
+        "text": "贯通的秘药"
+      },
+      {
+        "kind": "item",
+        "key": "大英雄的秘药",
+        "text": "大英雄的秘药"
+      },
+      {
+        "kind": "item",
+        "key": "大祝福的秘药",
+        "text": "大祝福的秘药"
+      },
+      {
+        "kind": "item",
+        "key": "高级BOSS杀手的秘药",
+        "text": "高级BOSS杀手的秘药"
+      },
+      {
+        "kind": "item",
+        "key": "高级贯通的秘药",
+        "text": "高级贯通的秘药"
+      },
+      {
+        "kind": "item",
+        "key": "高级大英雄的秘药",
+        "text": "高级大英雄的秘药"
+      },
+      {
+        "kind": "item",
+        "key": "高级大祝福的秘药",
+        "text": "高级大祝福的秘药"
       }
     ],
     "exclude": [
