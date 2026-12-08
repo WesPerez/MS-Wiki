@@ -1,0 +1,170 @@
+{
+  "checkedAt": "2026-12-08",
+  "sources": [
+    {
+      "file": "systems/community/guild-complete-research.jpg",
+      "source": "https://truth.bahamut.com.tw/s01/202611/forum/7650/756440aab3607f13214868f917ba5d2d.JPG",
+      "article": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1035400",
+      "scope": "2026玩家研究路线；不是官方现版UI",
+      "sha256": "16fe4d10d3767090b5f2fa053936b93324d350bcd138f4b63173b70902f6b83e",
+      "size": [
+        1920,
+        3004
+      ]
+    },
+    {
+      "file": "systems/community/guild-reward-research.jpg",
+      "source": "https://truth.bahamut.com.tw/s01/202611/forum/7650/2757143d89ea5f9cffbe699295ff4610.JPG",
+      "article": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1035400",
+      "scope": "2026玩家研究路线；不是官方现版UI",
+      "sha256": "d952be8ae54c6dc084c7cda9ebce729fbc8aac9b041f08333a777087b33f57ae",
+      "size": [
+        1920,
+        2999
+      ]
+    },
+    {
+      "file": "systems/official/champion-overview.png",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1753816252805.png",
+      "article": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14214",
+      "scope": "官方系统上线示意；旧栏位数和旧数值不作为V284规则",
+      "sha256": "389e52fa2ab45501f7847df7ca7b4ef1b1e5f6aa3c4de0fdcddade3a629afa59",
+      "size": [
+        1309,
+        922
+      ]
+    },
+    {
+      "file": "systems/official/dragon-island-selection.png",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1753816260665.png",
+      "article": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14214",
+      "scope": "官方系统上线示意；旧栏位数和旧数值不作为V284规则",
+      "sha256": "92986620bf177559aa2f589a0166d6699ed7eee23e09424702661b5645cd2775",
+      "size": [
+        766,
+        489
+      ]
+    },
+    {
+      "file": "systems/official/dragon-island-swap.png",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1753816264024.png",
+      "article": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14214",
+      "scope": "官方系统上线示意；旧栏位数和旧数值不作为V284规则",
+      "sha256": "d66bb3dfb15ffc52999e04cdd606fe02361e39749907fae4c4b8bb9d3d2e27c4",
+      "size": [
+        230,
+        255
+      ]
+    },
+    {
+      "file": "systems/official/dragon-island-battle.png",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1753816267321.png",
+      "article": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14214",
+      "scope": "官方系统上线示意；旧栏位数和旧数值不作为V284规则",
+      "sha256": "4c0015b8ada7a8bc659391d391a1836897d1dedc99221fd9c2c5e64c4a6807b6",
+      "size": [
+        743,
+        547
+      ]
+    },
+    {
+      "file": "systems/official/1722264739960.png",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1722264739960.png",
+      "article": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=10581",
+      "size": [
+        893,
+        648
+      ],
+      "sha256": "867011b895192e4af21f74920ec4fda4d7940ee051db843ee00bf50b65a88469",
+      "scope": "官方原始图；仅实际采用相关局部"
+    },
+    {
+      "file": "systems/official/1796060100425.png",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060100425.png",
+      "article": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20381",
+      "size": [
+        694,
+        415
+      ],
+      "sha256": "e929d1be79a6e3ea795f30d609ebed5f73754704e02e0844b7e75dfe228b794b",
+      "scope": "官方原始图；仅实际采用相关局部"
+    },
+    {
+      "file": "systems/official/1796060100476.png",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060100476.png",
+      "article": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20381",
+      "size": [
+        324,
+        419
+      ],
+      "sha256": "877e0defcfcadb09523983873e06e48ce4f43d42195f81fba9fe9c1f4a4459d5",
+      "scope": "官方原始图；仅实际采用相关局部"
+    },
+    {
+      "file": "systems/official/1796060100635.png",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060100635.png",
+      "article": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20381",
+      "size": [
+        2048,
+        1765
+      ],
+      "sha256": "2c6d771a0e768dd19dc6d4d6e68575d87281e9406431ac58f73dd35fed8d5c7b",
+      "scope": "官方原始图；仅实际采用相关局部"
+    },
+    {
+      "file": "systems/official/20261130054042.png",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/20261130054042.png",
+      "article": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20381",
+      "size": [
+        1920,
+        420
+      ],
+      "sha256": "4ad8f1e4666db3559f07a7ea9dd7b30dcd5c6d051d7542ab5a240c08a7c5bc0a",
+      "scope": "官方原始图；仅实际采用相关局部"
+    },
+    {
+      "file": "systems/official/artifact-crystals.png",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1722264739960.png",
+      "sourceFile": "systems/official/1722264739960.png",
+      "crop": [
+        0,
+        0,
+        533,
+        648
+      ],
+      "sha256": "e0a0efc71559a66cda64b7b6815f998fba8f4e685b1ae10ca2354bb97764868c",
+      "scope": "官方旧UI局部；保留编号，隐藏无关账号数值；不认证V284其他字段"
+    },
+    {
+      "file": "systems/official/artifact-points.png",
+      "source": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1722264739960.png",
+      "sourceFile": "systems/official/1722264739960.png",
+      "crop": [
+        535,
+        306,
+        893,
+        429
+      ],
+      "sha256": "c6bd2575c57a0b7b8acdb9700108190a8430ac6eddb1dfdf26ee71f876d15cf8",
+      "scope": "官方旧UI局部；保留编号，隐藏无关账号数值；不认证V284其他字段"
+    },
+    {
+      "file": "systems/user-samples/attack-applied.svg",
+      "source": "user-supplied-values-transcribed-as-labeled-SVG",
+      "scope": "明细字段转写示意；非游戏UI截图，原始账号画面仅本地验收",
+      "sha256": "ed784a0fc4411aa0de981ac8401028e9560372404399462111a027981c2ce396"
+    },
+    {
+      "file": "systems/user-samples/dex-applied.svg",
+      "source": "user-supplied-values-transcribed-as-labeled-SVG",
+      "scope": "明细字段转写示意；非游戏UI截图，原始账号画面仅本地验收",
+      "sha256": "4670d92c52310796749cc8c8614bb0e120e6bfbd60a7ea1990a40a5c895b169b"
+    },
+    {
+      "file": "systems/user-samples/str-applied.svg",
+      "source": "user-supplied-values-transcribed-as-labeled-SVG",
+      "scope": "明细字段转写示意；非游戏UI截图，原始账号画面仅本地验收",
+      "sha256": "e0ffd029b12f63fd1c4fe29272e43cf6cdf0b92b1bf0e925dc8f471960b98de4"
+    }
+  ]
+}

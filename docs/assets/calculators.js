@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  const version="20261208-profession-visuals1";
+  const version="20261208-site-visuals1";
   const importVersion="20261206-import3";
   if (window.__msCalculators===version) return;
   if (window.__msCalculators) { location.reload(); return; }
@@ -257,10 +257,13 @@
   }
   const dataCache=new Map();
   function loadData(name) {
-    if(!dataCache.has(name))dataCache.set(name,fetch(new URL(`data/${name}.json`,assetBase)).then(response=>{if(!response.ok)throw new Error(`数据载入失败 HTTP ${response.status}`);return response.json();}).catch(error=>{dataCache.delete(name);throw error;}));
+    if(!dataCache.has(name)){
+      const url=new URL(`data/${name}.json`,assetBase);url.searchParams.set("v",version);
+      dataCache.set(name,fetch(url).then(response=>{if(!response.ok)throw new Error(`数据载入失败 HTTP ${response.status}`);return response.json();}).catch(error=>{dataCache.delete(name);throw error;}));
+    }
     return dataCache.get(name);
   }
-  const loadVisuals=()=>loadData("visuals").catch(()=>({monsters:{},bosses:{},items:{}}));
+  const loadVisuals=()=>loadData("visuals");
   function sprite(record,name,className="ms-sprite") {
     if(!record?.image)return null;
     const img=element("img",undefined,className);img.src=new URL(record.image,assetBase).href;img.alt=name;img.loading="lazy";img.decoding="async";img.addEventListener("error",()=>img.remove(),{once:true});return img;
@@ -268,7 +271,8 @@
   function imageCredit(parent,record) {
     if(!record?.image)return;
     const p=element("p",undefined,"ms-hint");if(record.imageNote)p.append(record.imageNote+" ");
-    const a=element("a",`图片来源：${record.region} ${record.version}`);a.href=record.source;a.target="_blank";a.rel="noopener";p.append(a);parent.append(p);
+    const source=record.fieldSources?.image||{};
+    const a=element("a",`图片来源：${source.region||record.region} ${source.version||record.version}`);a.href=source.url||record.imageUrl||record.source;a.target="_blank";a.rel="noopener";p.append(a);parent.append(p);
   }
   let activeItem=null,itemPinned=false,itemCloseTimer,itemTip,suppressHoverUntilMove=false;
   function closeItem(){clearTimeout(itemCloseTimer);if(activeItem)activeItem.setAttribute("aria-expanded","false");activeItem=null;itemPinned=false;if(itemTip)itemTip.hidden=true;}
@@ -304,6 +308,9 @@
     if(record?.restrictions?.length)itemTip.append(element("p",record.restrictions.join(" · "),"ms-item-restrictions"));
     if(record?.detailNote||record?.imageNote)itemTip.append(element("p",[record.detailNote,record.imageNote].filter(Boolean).join(" "),"ms-item-evidence"));
     if(record?.source){const a=element("a","查看来源 ↗");a.href=record.source;a.target="_blank";a.rel="noopener";itemTip.append(a);}
+    const descriptionSource=record?.fieldSources?.description?.url;
+    if(descriptionSource&&descriptionSource!==record.source){const a=element("a"," · 说明来源 ↗");a.href=descriptionSource;a.target="_blank";a.rel="noopener";itemTip.append(a);}
+    if(record?.fieldSources?.image){const source=record.fieldSources.image;const a=element("a",` · 图片来源（${source.region||record.region} ${source.version||record.version}） ↗`);a.href=source.url;a.target="_blank";a.rel="noopener";itemTip.append(a);}
     if(record?.members?.length){const a=element("a",`查看系列装备（${record.members.length}件） ›`,"ms-item-family-link");a.href=new URL("../combat/items/?series="+encodeURIComponent(name),assetBase).href;a.target="_self";itemTip.append(a);}
     if(record?.ruleSource){const a=element("a"," · 台服规则 ↗");a.href=record.ruleSource;a.target="_blank";a.rel="noopener";itemTip.append(a);}
     itemTip.hidden=false;placeItem();
@@ -405,7 +412,47 @@
     const nav=element("nav",undefined,"ms-quick-links");nav.setAttribute("aria-label","常用工具");
     for(const [label,url]of[["伤害换装","gear/damage-calculator/"],["经验枫币","grinding/exp-meso/"],["怪物表","grinding/monsters-260-plus/"],["BOSS","combat/bosses/"],["S4配装","events/challenger-s4-equipment/"]]){const a=element("a",label);a.href=new URL("../"+url,assetBase).href;nav.append(a);}article.prepend(nav);
   }
-  function mount(){for(const [root,cleanups]of resources)if(!root.isConnected){cleanups.forEach(cleanup=>cleanup());resources.delete(root);}closeItem();for(const [attribute,group]of [["item","items"],["skill","skills"],["npc","npcs"]])for(const root of document.querySelectorAll(`[data-ms-${attribute}]:not([data-mounted])`)){root.dataset.mounted="true";root.classList.add("ms-item-inline");loadVisuals().then(visuals=>rewardIcons(root,[root.getAttribute(`data-ms-${attribute}`)],{items:visuals[group]},true));}quickLinks();document.body.classList.toggle("ms-tool-page",!!document.querySelector("[data-ms-tool]"));for(const root of document.querySelectorAll("[data-ms-tool]")){if(root.dataset.mounted)continue;root.dataset.mounted="true";root.classList.add("ms-tool");const type=root.dataset.msTool;if(type==="damage")mountDamage(root);else if(type==="farm")mountFarm(root);else if(type==="bosses")mountBosses(root);else if(type==="items")mountItems(root);else if(type==="monsters")Promise.all([loadData("levels"),loadVisuals()]).then(([data,visuals])=>monsterPicker(root,data,null,visuals)).catch(e=>root.append(element("p",e.message)));}for(const root of document.querySelectorAll("[data-ms-items]:not([data-mounted])")){root.dataset.mounted="true";root.classList.add("ms-item-gallery");const names=root.dataset.msItems.split("|").map(s=>s.trim()).filter(Boolean);loadVisuals().then(visuals=>{rewardIcons(root,names,visuals);root.append(element("small","悬停或点按图标查看说明、基础属性与来源。","ms-hint"));});}}
+  function mountInlineVisual(root,group,attribute){
+    if(root.dataset.mounted)return;
+    root.dataset.mounted="loading";root.classList.add("ms-item-inline");
+    loadVisuals().then(visuals=>{
+      if(!root.isConnected)return;
+      const key=root.getAttribute(`data-ms-${attribute}`),record=visuals[group]?.[key];
+      if(!record?.image)throw new Error("图片记录未找到");
+      root.replaceChildren();rewardIcons(root,[key],{items:{[key]:record}},true);root.dataset.mounted="true";
+    }).catch(()=>{
+      delete root.dataset.mounted;root.replaceChildren();
+      const retry=button(root,"图片未载入，重试",()=>mountInlineVisual(root,group,attribute));retry.className="ms-image-retry";
+    });
+  }
+  function mountGallery(root){
+    if(root.dataset.mounted)return;
+    root.dataset.mounted="loading";root.classList.add("ms-item-gallery");
+    const names=root.dataset.msItems.split("|").map(s=>s.trim()).filter(Boolean);
+    loadVisuals().then(visuals=>{
+      if(!root.isConnected)return;
+      root.replaceChildren();rewardIcons(root,names,visuals);
+      root.append(element("small","悬停或点按图标查看说明、基础属性与来源。","ms-hint"));root.dataset.mounted="true";
+    }).catch(()=>{delete root.dataset.mounted;root.replaceChildren(element("span",names.join("、")));button(root,"图片未载入，重试",()=>mountGallery(root));});
+  }
+  const visualGroups=[["item","items"],["skill","skills"],["npc","npcs"],["boss","bosses"],["monster","monsters"],["job","jobs"],["system","systems"]];
+  function mount(){
+    for(const [root,cleanups]of resources)if(!root.isConnected){cleanups.forEach(cleanup=>cleanup());resources.delete(root);}
+    closeItem();
+    for(const [attribute,group]of visualGroups)
+      for(const root of document.querySelectorAll(`[data-ms-${attribute}]:not([data-mounted])`))mountInlineVisual(root,group,attribute);
+    quickLinks();document.body.classList.toggle("ms-tool-page",!!document.querySelector("[data-ms-tool]"));
+    for(const root of document.querySelectorAll("[data-ms-tool]")){
+      if(root.dataset.mounted)continue;
+      root.dataset.mounted="true";root.classList.add("ms-tool");const type=root.dataset.msTool;
+      if(type==="damage")mountDamage(root);
+      else if(type==="farm")mountFarm(root);
+      else if(type==="bosses")mountBosses(root);
+      else if(type==="items")mountItems(root);
+      else if(type==="monsters")Promise.all([loadData("levels"),loadVisuals()]).then(([data,visuals])=>monsterPicker(root,data,null,visuals)).catch(e=>root.append(element("p",e.message)));
+    }
+    for(const root of document.querySelectorAll("[data-ms-items]:not([data-mounted])"))mountGallery(root);
+  }
   if(typeof document$!=="undefined")document$.subscribe(mount);
   else if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount);else mount();
 })();

@@ -38,9 +38,11 @@ const pages={
  'events/leveling-280.md':['S4创角至280流程','12/7补核：四篇本期官方活动、免费／付费奖励及重置日逐项对照；秘药燃烧兼容、农场细则与部分实机步骤未确认'],
  'events/challenger-s4-equipment.md':['配装／每周预算','撤销额外10箱；12/7按台服证据补正心脏继承与神秘气息，50成本限定为罕见，完整规则转入独立页'],
  'reference/research-guide.md':['来源方法','记录当前入口和混服字段风险；已解决冲突同步移除'],
+ 'reference/entities.md':['统一技能／人物／职业资料','12/8新增实体源分类管理及全站搜索镜像；图片、描述和当前规则按字段区分来源'],
+ 'reference/visual-audit.md':['全部菜单配图审查','12/8逐页登记所有导航叶子、行内实体、图片与未补精确图像；不代表全部游戏事实已实机认证'],
  'reference/pending-verification.md':['剩余缺口','移除已解决项，集中保留未取得证据的字段']
 };
-const inventory={checkedAt:'2026-12-06',target:'TMS V284.2',scope:'来源及冲突审计；不是全部字段已取得现行原始证据',pages:Object.entries(pages).map(([path,[topic,result]])=>({path,topic,result})),
+const inventory={checkedAt:'2026-12-08',target:'TMS V284.2',scope:'来源及冲突审计；不是全部字段已取得现行原始证据',pages:Object.entries(pages).map(([path,[topic,result]])=>({path,topic,result})),
  bosses:bosses.rows.map(b=>({boss:b.boss,difficulty:b.difficulty,availability:b.availability||'listed-current',hpStatus:b.hpEvidence?.status||'unresolved',source:b.currentCommunitySource||null,rewards:(b.currentCommunityRewards||[]).length,unresolvedRewards:(b.currentCommunityRewardGaps||[]).length})),
  monsters:levels.monsters.map(m=>({id:m.id,nameStatus:m.nameStatus,currentFields:m.currentEvidence||null,maps:'current-configuration-unverified',mesos:'overseas-formula'})),
  experience:levels.experience.map(r=>({level:r.level,status:levels.currentAudit.expConflicts.includes(r.level)?'conflicting-tail-digits':'matches-2026-republished-table',originalTmsConstants:false})),

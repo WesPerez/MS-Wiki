@@ -87,9 +87,9 @@ test('reviewed game images match manifest hashes and current labels',()=>{
   for(const b of bosses.rows){assert.ok(visuals.bosses[b.boss]||Object.values(visuals.bosses).some(x=>x.aliases?.includes(b.boss)),`Missing boss mapping ${b.boss}`);for(const name of [...(b.representativeDrops||[]),...(b.additionalDrops||[]),...(b.publishedRewards||[]),...(b.currentCommunityRewards||[]).map(r=>r.name),...(b.officialCurrentRewards||[]).map(r=>r.name)]){assert.ok(visuals.items[name]?.image,`Missing item image ${name}`);assert.ok(visuals.items[name]?.description,`Missing item description ${name}`);}}
   for(const [name,r] of Object.entries(visuals.items)){for(const member of r.members||[]){assert.ok(visuals.items[member]?.image,`Missing ${name} member ${member}`);assert.ok(visuals.items[member]?.description,`Missing member description ${member}`);}}
   const seen=new Set();
-  for(const record of [...Object.values(visuals.monsters),...Object.values(visuals.bosses),...Object.values(visuals.items)]){
+  for(const record of ["monsters","bosses","items","skills","npcs","jobs","systems"].flatMap(group=>Object.values(visuals[group]||{}))){
     if(!record.image||seen.has(record.image))continue;seen.add(record.image);
-    assert.match(record.image,/^game\/[\w-]+\.png$/);
+    assert.match(record.image,/^(?:game\/[\w-]+|professions\/[\w-]+|entities\/[\w/-]+)\.png$/);
     const bytes=fs.readFileSync(path.join(assets,record.image));
     assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),record.sha256,record.image);
   }

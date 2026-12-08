@@ -33,6 +33,9 @@ jobs:
 
       - name: Verify damage formulas and versioned data
         run: |
+          python scripts/build-visual-catalog.py --check
+          python scripts/audit-visual-coverage.py --check
+          python scripts/check-generated-content.py
           node --test tests/calculator-core.test.cjs tests/screenshot-ocr.test.cjs
           node scripts/check-eternal-dragon.cjs
 
@@ -46,7 +49,7 @@ jobs:
 
       - name: Index and verify every rendered article
         run: |
-          python -m unittest discover -s tests -p 'test_fulltext_index.py'
+          python -m unittest discover -s tests -p 'test_*.py'
           python scripts/build-fulltext-index.py site
 
       - name: Verify local screenshot persistence and reuse in a real browser
@@ -57,6 +60,7 @@ jobs:
           MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium MS_WIKI_REAL_OCR=1 node scripts/check-screenshot-library.cjs
           MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-fulltext-browser.cjs
           MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-profession-visuals.cjs
+          MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium MS_WIKI_SITE=site node scripts/check-all-visuals-browser.cjs
 
       - name: Verify generated site outputs and SVG validity
         run: |

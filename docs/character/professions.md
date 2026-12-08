@@ -88,7 +88,7 @@
 | ![草药采集对象示意](../assets/professions/Herbalism_-_Purple_Herb.png){ width=40 loading=lazy } **采药** | 药草、花／种子与精油 | <span data-ms-item="杜松的种子精油"></span>杜松种子精油、<span data-ms-item="杜松花精油"></span>杜松花精油等，供炼金；紫色药草有黄昏材料 | 练级药消耗大、愿意手动采集 |
 | ![装备制作插画](../assets/professions/Profession_-_Blacksmith.png){ width=54 loading=lazy } **装备制作** | 武器、防具、发射体及部分特殊装备 | 箭矢升等、旧 120 装备、<span data-ms-item="魔法砺石"></span>魔法砺石、特定盾牌／龙装／机械装备；名匠 5% 爆伤 | 本尊伤害优先 |
 | ![饰品制作插画](../assets/professions/Profession_-_Jeweler.png){ width=54 loading=lazy } **饰品制作** | 戒指、耳环、肩饰等 | 低级戒指升等、120 耳环／饰品、<span data-ms-item="魔力石（饰品强化）"></span>魔力石、符合配方的梅斯特饰品；饰品强化技能 | 制作需求、成就或有具体订单 |
-| ![炼金术插画](../assets/professions/Profession_-_Alchemist.png){ width=54 loading=lazy } **炼金术** | 药水、药丸、秘药和部分背包；分解／合成 | 经验／财物秘药、英雄秘药、7000 魔力药水／药丸升级路线、部分材料回收 | 需要大量消耗品，或想管理第二种秘药能力 |
+| ![炼金术插画](../assets/professions/Profession_-_Alchemist.png){ width=54 loading=lazy } **炼金术** | 药水、药丸、秘药和部分背包；分解／合成 | 经验／财物秘药、英雄秘药、<span data-ms-item="魔力恢复药水7000"></span>7000 <span data-ms-item="魔力药水"></span>魔力药水／药丸升级路线、部分材料回收 | 需要大量消耗品，或想管理第二种秘药能力 |
 
 **制作和使用是两件事。** 买一瓶可交易秘药不必先自己名匠；能否同时吃第二瓶看炼金等级及药物限制。相反，买砺石只能取得耗材，不能替角色解锁名匠技能。
 
@@ -181,9 +181,9 @@
 <span data-ms-item="魔力恢复药水7000"></span>魔力恢复药水7000 → <span data-ms-item="魔力恢复药丸7000"></span>魔力恢复药丸7000；<span data-ms-item="魔力恢复药丸7000制作法"></span>对应药丸制作法，买配方与买成品不是同一件事。
 
 1. 1→10 先做 UI 可制作的低成本恢复药水／药丸，随等级换成仍有熟练收益的配方。
-2. 10→匠人→名匠，今年玩家仍沿用**魔力恢复药水 7000 → 魔力恢复药丸 7000**路线。先做药水，再把药水加工成药丸，可再拿一轮熟练，减少新增拍卖原料支出。
-3. 杜松**花**精油是该升级路线的重要材料；经验／财物秘药常用杜松**种子**精油，不能因名字像就买错。官方只把**部分**种子配方改成花，不是全部改了。
-4. 配方商人可得与内建配方分别查看：今年制作书表列魔力恢复药水 7000 为内建、药丸 7000 为炼金配方商人；若 UI 缺少药丸配方，再找镇内配方商人或按制作书表核对。
+2. 10→匠人→名匠，今年玩家仍沿用**<span data-ms-item="魔力恢复药水7000"></span>魔力恢复药水 7000 → <span data-ms-item="魔力恢复药丸7000"></span>魔力恢复药丸 7000**路线。先做药水，再把药水加工成药丸，可再拿一轮熟练，减少新增拍卖原料支出。
+3. <span data-ms-item="杜松花精油"></span>杜松**花**精油是该升级路线的重要材料；经验／财物秘药常用杜松**种子**精油，不能因名字像就买错。官方只把**部分**种子配方改成花，不是全部改了。
+4. 配方商人可得与内建配方分别查看：今年制作书表列<span data-ms-item="魔力恢复药水7000"></span>魔力恢复药水 7000 为内建、药丸 7000 为炼金配方商人；若 UI 缺少药丸配方，再找镇内配方商人或按制作书表核对。
 5. 名匠后按目标产品生产，不要把大量升级用恢复药当成必然卖得掉的赚钱品。
 
 2024 实录采用 444 份<span data-ms-item="杜松花精油"></span>杜松花精油、294 次制作、1,470 疲劳完成 10→名匠，是那名玩家的具体路线。**它不是 V284 标准购物单**：手艺双倍、配方产量与成功率都会影响实际需求。这里保留路线和计算方式，避免照买后囤一仓用不到的材料。
@@ -202,7 +202,7 @@
 
 | 物品 | 说明 | 当前边界 |
 |---|---|---|
-| <span data-ms-item="小屋咖啡厅美式咖啡"></span>小屋咖啡厅美式咖啡 | 旧台服同 ID 说明：恢复采集／采矿疲劳 **5** | 不等于普通瓶装咖啡；当前取得与使用次数未核齐 |
+| <span data-ms-item="小屋咖啡厅美式咖啡"></span>小屋咖啡厅美式咖啡 | 旧台服同 ID 说明：恢复采集／采矿疲劳 **5** | 不等于普通<span data-ms-item="瓶装咖啡"></span>瓶装咖啡；当前取得与使用次数未核齐 |
 | <span data-ms-item="无限的疲劳恢复剂（70）"></span>无限的疲劳恢复剂（70） | 本 ID 旧说明：恢复疲劳 **70** | 同名活动版须另看 ID 与效果；不默认现在商店长期供应 |
 | <span data-ms-item="专业技术卷轴"></span>专业技术卷轴 | 旧台服说明：一项 **9 级以下**技术升 1 级 | 可以留意实际持有品，但不能用它把 10 级直接跳匠人／名匠；当前取得来源待核 |
 
@@ -231,14 +231,14 @@
 
 | 成品 | 制作技术／等级、疲劳 | 一批产出 | 一批材料 |
 |---|---|---:|---|
-| <span data-ms-item="经验累积的秘药"></span>[经验累积的秘药](https://mxd.dvg.cn/item_info.php?id=2003550&region=TMS&v=284) | 炼金 Lv.10；5 | **3 瓶** | <span data-ms-item="最高级药水空瓶"></span>最高级药水空瓶 1、杜松的**种子**精油 10、<span data-ms-item="最高级物品结晶"></span>最高级物品结晶 5、<span data-ms-item="贤者之石"></span>贤者之石 2 |
-| <span data-ms-item="获得财物的秘药"></span>[获得财物的秘药](https://mxd.dvg.cn/item_info.php?id=2003551&region=TMS&v=284) | 炼金 Lv.10；5 | **3 瓶** | <span data-ms-item="最高级药水空瓶"></span>最高级药水空瓶 1、杜松的**种子**精油 10、<span data-ms-item="最高级物品结晶"></span>最高级物品结晶 3、<span data-ms-item="贤者之石"></span>贤者之石 1 |
-| <span data-ms-item="传说中的英雄秘药"></span>[传说中的英雄秘药](https://mxd.dvg.cn/item_info.php?id=2003526&region=TMS&v=284) | 炼金 Lv.10；5 | **3 瓶** | <span data-ms-item="最高级药水空瓶"></span>最高级药水空瓶 1、杜松**花**精油 10、<span data-ms-item="最高级物品结晶"></span>最高级物品结晶 5、<span data-ms-item="贤者之石"></span>贤者之石 2 |
+| <span data-ms-item="经验累积的秘药"></span>[经验累积的秘药](https://mxd.dvg.cn/item_info.php?id=2003550&region=TMS&v=284) | 炼金 Lv.10；5 | **3 瓶** | <span data-ms-item="最高级药水空瓶"></span>最高级药水空瓶 1、<span data-ms-item="杜松的种子精油"></span>杜松的**种子**精油 10、<span data-ms-item="最高级物品结晶"></span>最高级物品结晶 5、<span data-ms-item="贤者之石"></span>贤者之石 2 |
+| <span data-ms-item="获得财物的秘药"></span>[获得财物的秘药](https://mxd.dvg.cn/item_info.php?id=2003551&region=TMS&v=284) | 炼金 Lv.10；5 | **3 瓶** | <span data-ms-item="最高级药水空瓶"></span>最高级药水空瓶 1、<span data-ms-item="杜松的种子精油"></span>杜松的**种子**精油 10、<span data-ms-item="最高级物品结晶"></span>最高级物品结晶 3、<span data-ms-item="贤者之石"></span>贤者之石 1 |
+| <span data-ms-item="传说中的英雄秘药"></span>[传说中的英雄秘药](https://mxd.dvg.cn/item_info.php?id=2003526&region=TMS&v=284) | 炼金 Lv.10；5 | **3 瓶** | <span data-ms-item="最高级药水空瓶"></span>最高级药水空瓶 1、<span data-ms-item="杜松花精油"></span>杜松**花**精油 10、<span data-ms-item="最高级物品结晶"></span>最高级物品结晶 5、<span data-ms-item="贤者之石"></span>贤者之石 2 |
 | <span data-ms-item="小型高浓缩经验累积秘药"></span>[小型高浓缩经验累积秘药](https://mxd.dvg.cn/item_info.php?id=2003612&region=TMS&v=284) | 炼金 Lv.12（名匠）；5，旧图等级有冲突 | **4 瓶** | <span data-ms-item="小型经验累积秘药"></span>小型经验累积秘药 4、<span data-ms-item="鲜明黄昏的精华"></span>鲜明黄昏的精华 2、<span data-ms-item="牛膝草花精油"></span>牛膝草花精油 10、**<span data-ms-item="魔力结晶"></span>魔力结晶 1,000** |
 | <span data-ms-item="恶魔贤者盾"></span>[恶魔贤者盾](https://mxd.dvg.cn/item_info.php?id=1092089&region=TMS&v=284) | 装备 Lv.10；5 | 1 件 | <span data-ms-item="锂"></span>锂 3、<span data-ms-item="中级研磨剂"></span>中级研磨剂 5、<span data-ms-item="最高级物品结晶"></span>最高级物品结晶 2；还要核<span data-ms-item="恶魔贤者盾制作法"></span>[对应制作法](https://mxd.dvg.cn/item_info.php?id=2510262&region=TMS&v=284) |
 | <span data-ms-item="梅斯特戒指"></span>[梅斯特戒指](https://mxd.dvg.cn/item_info.php?id=1113055&region=TMS&v=284) | 饰品 Lv.12（名匠）；**100** | 1 件 | <span data-ms-item="扭曲的时间精髓"></span>扭曲的时间精髓 800、<span data-ms-item="超高级研磨剂"></span>超高级研磨剂 50、<span data-ms-item="魔力结晶"></span>魔力结晶 100、<span data-ms-item="贤者之石"></span>贤者之石 35、<span data-ms-item="太初之精髓（精确ID图标）"></span>太初之精髓 1、<span data-ms-item="上级咒文精随"></span>上级咒文精随 150 |
 
-**<span data-ms-item="魔力结晶"></span>魔力结晶与<span data-ms-item="最高级物品结晶"></span>最高级物品结晶是不同材料**，不能用已有的<span data-ms-item="最高级物品结晶"></span>最高级结晶代替高浓缩秘药所需的 1,000 魔力结晶。一次做 3 瓶／4 瓶也不能误算成材料只对应 1 瓶；同时确认成品能否交易，资料里的“不可出售”可能只指 NPC 出售，不能直接等同不可拍卖。
+**<span data-ms-item="魔力结晶"></span>魔力结晶与<span data-ms-item="最高级物品结晶"></span>最高级物品结晶是不同材料**，不能用已有的最高级结晶代替高浓缩秘药所需的 1,000 魔力结晶。一次做 3 瓶／4 瓶也不能误算成材料只对应 1 瓶；同时确认成品能否交易，资料里的“不可出售”可能只指 NPC 出售，不能直接等同不可拍卖。
 
 举例：Lv.10、疲劳 5、每批 3 瓶的配方，单纯按 500 疲劳预算为最多 100 批／300 瓶；这要求当前配方可用、原料齐全且当天不做其他耗疲劳操作。**<span data-ms-item="梅斯特戒指"></span>梅斯特戒指每批 100 疲劳**，不能套同一张“100 次”表。
 
@@ -262,7 +262,7 @@
 
 按顺序检查：**技术等级／阶级 → 是否需要制作法 → 制作法是否已学、还有效 → 材料与工具 → 疲劳 → 其他限制**。制作法、成品和交换券是不同物品；购买“制作法”不会直接给成品。
 
-[台服制作书出处整理](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032621)链接到[持续维护的工作表](https://docs.google.com/spreadsheets/d/15kJo2Q7TmxbBMGEem5jz-2Z2H-KAIOTzQdYO-4GYu3Q/edit?gid=970016997#gid=970016997)，本次读取表头为 **2026-10-31**。可用于内建、配方商人和怪物来源线索；表里仍有培罗德商店等已经过时的行，**不是整张表都经过 V284 复核**。对照 [BOSS 当前状态](../combat/bosses.md)后，再确认具体来源。
+[台服制作书出处整理](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1032621)链接到[持续维护的工作表](https://docs.google.com/spreadsheets/d/15kJo2Q7TmxbBMGEem5jz-2Z2H-KAIOTzQdYO-4GYu3Q/edit?gid=970016997#gid=970016997)，本次读取表头为 **2026-10-31**。可用于内建、配方商人和怪物来源线索；表里仍有<span data-ms-boss="培罗德"></span>培罗德商店等已经过时的行，**不是整张表都经过 V284 复核**。对照 [BOSS 当前状态](../combat/bosses.md)后，再确认具体来源。
 
 **方块、轮回星火不要照搬旧“名匠赚钱”文章。** 本次没有取得全部现行可制作名单、对应消耗材料和 V284 制作 UI；活动仍发某方块，不等于专业技术仍能制作同名商品。相关内容只列为待核，未认证为当前固定赚钱线。
 
@@ -323,17 +323,17 @@
 
 #### 武器锻炼
 
-武器鍛鍊；专业技术技能。装备制作匠人技能。消耗1个魔法砺石，40分钟爆击伤害+3%；冷却0秒。不受加持持续时间增加影响，解除或更换主武器／副武器时效果消失。
+武器鍛鍊；专业技术技能。装备制作匠人技能。消耗1个<span data-ms-item="魔法砺石"></span>魔法砺石，40分钟爆击伤害+3%；冷却0秒。不受加持持续时间增加影响，解除或更换主武器／副武器时效果消失。
 
-使用两种非枫币／经验／掉落增益药水时无法施放；武器锻炼与饰品强化系列之间互斥。
+使用两种非枫币／经验／掉落增益药水时无法施放；<span data-ms-skill="武器锻炼"></span>武器锻炼与饰品强化系列之间互斥。
 
 [对应资料](https://mxd.dvg.cn/skill_info.php?id=80002362&region=TMS&v=284)。TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
 #### 高级武器锻炼
 
-高級武器鍛鍊；专业技术技能。装备制作名匠技能。消耗2个魔法砺石，40分钟爆击伤害+5%；冷却0秒。不受加持持续时间增加影响，解除或更换主武器／副武器时效果消失。
+高級武器鍛鍊；专业技术技能。装备制作名匠技能。消耗2个<span data-ms-item="魔法砺石"></span>魔法砺石，40分钟爆击伤害+5%；冷却0秒。不受加持持续时间增加影响，解除或更换主武器／副武器时效果消失。
 
-使用两种非枫币／经验／掉落增益药水时无法施放；武器锻炼与饰品强化系列之间互斥。
+使用两种非枫币／经验／掉落增益药水时无法施放；<span data-ms-skill="武器锻炼"></span>武器锻炼与饰品强化系列之间互斥。
 
 [对应资料](https://mxd.dvg.cn/skill_info.php?id=80002363&region=TMS&v=284)。TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
@@ -341,7 +341,7 @@
 
 裝飾品強化；专业技术技能。饰品制作匠人技能。消耗1个魔力石，20分钟内防御致命异常状态1次；冷却3600秒。不表示可挡所有BOSS机制或死亡。
 
-使用两种非枫币／经验／掉落增益药水时无法施放；武器锻炼与饰品强化系列之间互斥。
+使用两种非枫币／经验／掉落增益药水时无法施放；<span data-ms-skill="武器锻炼"></span>武器锻炼与饰品强化系列之间互斥。
 
 [对应资料](https://mxd.dvg.cn/skill_info.php?id=80002364&region=TMS&v=284)。TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
@@ -349,7 +349,7 @@
 
 上級裝飾品強化；专业技术技能。饰品制作名匠技能。消耗2个魔力石，30分钟内防御致命异常状态1次；冷却3000秒。不表示可挡所有BOSS机制或死亡。
 
-使用两种非枫币／经验／掉落增益药水时无法施放；武器锻炼与饰品强化系列之间互斥。
+使用两种非枫币／经验／掉落增益药水时无法施放；<span data-ms-skill="武器锻炼"></span>武器锻炼与饰品强化系列之间互斥。
 
 [对应资料](https://mxd.dvg.cn/skill_info.php?id=80002365&region=TMS&v=284)。TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
@@ -361,13 +361,13 @@
 
 #### 斯塔切
 
-斯塔切；梅斯特镇导师。草药采集导师。当前Lv100教学任务包含采集鼠尾草、精炼鼠尾草精油；具体按钮按游戏任务提示。
+<span data-ms-npc="斯塔切"></span>斯塔切；梅斯特镇导师。草药采集导师。当前Lv100教学任务包含采集<span data-ms-item="鼠尾草"></span>鼠尾草、精炼<span data-ms-item="鼠尾草精油"></span>鼠尾草精油；具体按钮按游戏任务提示。
 
 [对应资料](https://mxd.dvg.cn/npc_info.php?id=9031001&region=TMS&v=284)。TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
 #### 诺本
 
-諾本；梅斯特镇导师。矿物采集导师。当前Lv100教学任务包含采集褪色银母矿、精炼褪色的银；具体按钮按游戏任务提示。
+諾本；梅斯特镇导师。矿物采集导师。当前Lv100教学任务包含采集褪色银母矿、精炼<span data-ms-item="褪色的银"></span>褪色的银；具体按钮按游戏任务提示。
 
 [对应资料](https://mxd.dvg.cn/npc_info.php?id=9031002&region=TMS&v=284)。TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
@@ -385,7 +385,7 @@
 
 #### 卡力安
 
-卡力安；梅斯特镇导师。炼金术导师；炼金学习与晋升时对话查找。
+<span data-ms-npc="卡力安"></span>卡力安；梅斯特镇导师。炼金术导师；炼金学习与晋升时对话查找。
 
 [对应资料](https://mxd.dvg.cn/npc_info.php?id=9031005&region=TMS&v=284)。TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
@@ -400,14 +400,14 @@
 | 同配方要等 5／15 分钟 | 制作等待时间已删除 |
 | 5% 爆伤有 50 分钟冷却、要等 10 分钟空窗 | 官方已删除<span data-ms-skill="武器锻炼"></span>武器锻炼冷却 |
 | 练功图换频道挖神秘矿／草 | 野外生成已删除，转看技术村农场 |
-| “培罗德商店制作法”“活动免费疲劳药”都还在 | 分别核首领关闭与活动结束，不能按旧表采购 |
+| “<span data-ms-boss="培罗德"></span>培罗德商店制作法”“活动免费疲劳药”都还在 | 分别核首领关闭与活动结束，不能按旧表采购 |
 | 2018／2023 的名匠利润排行适用于现在 | 原料、配方、活动供给和交易市场都已变动，重新核算 |
 
 尚缺当前逐级熟练表、全配方数值、所有技能／药品逐对实测、疲劳恢复品当前货架及完整可制作方块／星火名单；已同步[待核实清单](../reference/pending-verification.md)。普通／<span data-ms-skill="高级武器锻炼"></span>高级武器锻炼、饰品强化的数值和限制已补取得 TMS284 解析，不再整体列为“只有海外资料”。
 
 ???+ info "来源与版本范围"
     - [官方 10172：专门技术改编](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=10172)，2024 已实施的机制起点：全学、疲劳 500、无制作等待、熟练不衰减、采集与分解。旧公告用于追踪仍在实施的规则，不把它标成 2026 新公告。
-    - [官方 10784：冷却及野外采集调整](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=10784)：删除武器锻炼冷却、野外不再生成采集点、农场材料变化。
+    - [官方 10784：冷却及野外采集调整](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=10784)：删除<span data-ms-skill="武器锻炼"></span>武器锻炼冷却、野外不再生成采集点、农场材料变化。
     - [官方 13019：系统改善](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=13019)：学习与农场 Lv.100、神之子第四章。
     - [2026 官方 19035：技能改善](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=19035)：四种专业技能重登保留；[19036：系统改善](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=19036)：紫粉配方、高等级分解与手艺双熟练提示；[14773](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14773)：秘药跨组、BUFF 连招及培养皿删除。
     - [2026-09 台服夜使攻略](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1023760)：装备名匠、2 砺石、40 分钟 5% 的台服文字；不是官方原始技能面板。

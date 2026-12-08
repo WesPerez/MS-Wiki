@@ -1,0 +1,1303 @@
+{
+  "残暴炎魔": {
+    "name": "残暴炎魔",
+    "status": "verified-image",
+    "id": 8800000,
+    "nativeName": "殘暴炎魔",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8800000",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8800000/render/stand/0",
+    "width": 385,
+    "height": 387,
+    "image": "game/mob-TWMS-256-8800000.png",
+    "sha256": "b674083df6585cfff327c4c3be4baadca1c4bda72f4408fd0ff9d93a79494bbd",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8800000",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8800000/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "希拉": {
+    "name": "希拉",
+    "status": "verified-image",
+    "id": 8870000,
+    "nativeName": "希拉",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8870000",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8870000/render/stand/0",
+    "width": 161,
+    "height": 112,
+    "image": "game/mob-TWMS-256-8870000.png",
+    "sha256": "3d3bb54f5896a500a630fcdfd84416711480823f6455992da2d9f6ba815f04ac",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8870000",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8870000/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "卡翁": {
+    "name": "卡翁",
+    "status": "verified-image",
+    "id": 8880200,
+    "nativeName": "卡翁",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8880200",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8880200/render/stand/0",
+    "width": 599,
+    "height": 336,
+    "image": "game/mob-TWMS-256-8880200.png",
+    "sha256": "2951ef23d0e1b1132202f519dea0b65cec28480b4b3c553c9bcd8e6941f43d1b",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880200",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880200/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "拉图斯": {
+    "name": "拉图斯",
+    "status": "verified-image",
+    "id": 8500001,
+    "nativeName": "拉圖斯的時鐘",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8500001",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8500001/render/stand/0",
+    "width": 234,
+    "height": 275,
+    "image": "game/mob-TWMS-256-8500001.png",
+    "sha256": "9cb35da526c984d9f8190d6f4907327e3076d158bf078ee92d6337b5f2f1a0d8",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8500001",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8500001/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "比艾乐": {
+    "name": "比艾乐",
+    "status": "verified-image",
+    "id": 8900100,
+    "nativeName": "比艾樂",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8900100",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8900100/render/stand/0",
+    "width": 193,
+    "height": 236,
+    "image": "game/mob-TWMS-256-8900100.png",
+    "sha256": "34689ddf90164b0356dbbc45c59314f62a5c4a5ed84eb3bb41e3df66194691c0",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8900100",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8900100/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "血腥皇后": {
+    "name": "血腥皇后",
+    "status": "verified-image",
+    "id": 8920100,
+    "nativeName": "血腥皇后",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8920100",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8920100/render/stand/0",
+    "width": 297,
+    "height": 496,
+    "image": "game/mob-TWMS-256-8920100.png",
+    "sha256": "06809541e747cb9715c0db8af35c8f5efe570e0bcd4176c7d50e1a2d5b31cdfc",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8920100",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8920100/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "斑斑": {
+    "name": "斑斑",
+    "status": "verified-image",
+    "id": 8910100,
+    "nativeName": "斑斑",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8910100",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8910100/render/stand/0",
+    "width": 126,
+    "height": 161,
+    "image": "game/mob-TWMS-256-8910100.png",
+    "sha256": "de4cd116d9ac63b5346786c8e5fbe46503a75d12c01f43a5a3dd9b0a67a51e06",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8910100",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8910100/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "贝伦": {
+    "name": "贝伦",
+    "status": "verified-image",
+    "id": 8930100,
+    "nativeName": "貝倫",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8930100",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8930100/render/stand/0",
+    "width": 608,
+    "height": 708,
+    "image": "game/mob-TWMS-256-8930100.png",
+    "sha256": "12487dcba745e9ce8b5db1fb917281c8a1fde24aae132cc0460fd945e51e3fdb",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8930100",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8930100/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "闇黑龙王": {
+    "name": "闇黑龙王",
+    "status": "verified-image",
+    "id": 8810000,
+    "nativeName": "闇黑龍王的左側頭顱",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8810000",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8810000/render/stand/0",
+    "width": 468,
+    "height": 450,
+    "imageRole": "left-head-part",
+    "imageNote": "此图为左侧头颅，客户端本体由多个部位组成。",
+    "image": "game/mob-TWMS-256-8810000.png",
+    "sha256": "c26930f2f92b2618d6add4f662e7ff01ed4ef6cb9bc3fbb4d2ae996900cf79ec",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8810000",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8810000/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "此图为左侧头颅，客户端本体由多个部位组成。"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "粉豆": {
+    "name": "粉豆",
+    "status": "verified-image",
+    "id": 8820000,
+    "nativeName": "皮卡啾",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8820000",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8820000/render/stand/0",
+    "width": 89,
+    "height": 85,
+    "image": "game/mob-TWMS-256-8820000.png",
+    "aliases": [
+      "皮卡啾",
+      "Pink Bean"
+    ],
+    "sha256": "eef86a4156a80b894ca40dcc53d877c67d228deac905fae9e199f60fa377f517",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8820000",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8820000/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "西格诺斯": {
+    "name": "西格诺斯",
+    "status": "verified-image",
+    "id": 8850011,
+    "nativeName": "西格諾斯",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8850011",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8850011/render/stand/0",
+    "width": 139,
+    "height": 190,
+    "image": "game/mob-TWMS-256-8850011.png",
+    "sha256": "6f39e73b6d3f5b8f6dc79176bcd42cc13fb6137805799f6489dda6dd38a3411a",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8850011",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8850011/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "守护天使绿水灵": {
+    "name": "守护天使绿水灵",
+    "status": "verified-image",
+    "id": 8880700,
+    "nativeName": "守護天使綠水靈",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8880700",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8880700/render/stand/0",
+    "width": 476,
+    "height": 364,
+    "image": "game/mob-TWMS-256-8880700.png",
+    "sha256": "b3e8797c40c1da58562a82aa3e9a7fda3861b79e7e9131d3b44966542f1e0334",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880700",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880700/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "凡雷恩": {
+    "name": "凡雷恩",
+    "status": "verified-image",
+    "id": 8840000,
+    "nativeName": "凡雷恩",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8840000",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8840000/render/stand/0",
+    "width": 556,
+    "height": 508,
+    "image": "game/mob-TWMS-256-8840000.png",
+    "sha256": "bf2b875eaa99c7050bfeb26c1a0f0f7b3816f50ba7223c06f47341990f95c4f3",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8840000",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8840000/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "阿卡伊农": {
+    "name": "阿卡伊农",
+    "status": "verified-image",
+    "id": 8860000,
+    "nativeName": "阿卡伊農",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8860000",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8860000/render/stand/0",
+    "width": 199,
+    "height": 265,
+    "image": "game/mob-TWMS-256-8860000.png",
+    "sha256": "46fa4d27bc3b9cded5153d79a7caf05d97f128e421a25006e3b11dbcb2197a39",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8860000",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8860000/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "梅格耐斯": {
+    "name": "梅格耐斯",
+    "status": "verified-image",
+    "id": 8880000,
+    "nativeName": "梅格耐斯",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8880000",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8880000/render/stand/0",
+    "width": 332,
+    "height": 192,
+    "image": "game/mob-TWMS-256-8880000.png",
+    "sha256": "2dbff0020ea7848991354c2be7135ca7caf9ea3951bdc34f07e248bec8f178ce",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880000",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880000/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "史乌": {
+    "name": "史乌",
+    "status": "verified-image",
+    "id": 8950002,
+    "nativeName": "史烏",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8950002",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8950002/render/stand/0",
+    "width": 215,
+    "height": 233,
+    "imageNote": "旧台服客户端史乌形态；不代表改版后造型。",
+    "image": "game/mob-TWMS-256-8950002.png",
+    "sha256": "67a4b1a98286c9b4d4ba34cd6bd7a1c62d31269122a10be78859fc016bcc9b51",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8950002",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8950002/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "旧台服客户端史乌形态；不代表改版后造型。"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "戴米安": {
+    "name": "戴米安",
+    "status": "verified-image",
+    "id": 8880100,
+    "nativeName": "戴米安",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8880100",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8880100/render/stand/0",
+    "width": 102,
+    "height": 141,
+    "image": "game/mob-TWMS-256-8880100.png",
+    "sha256": "e3ac9a3f65d603f1d3792b5c1fbb3402e5f78a859b9376977c5b885799460a72",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880100",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880100/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "威尔": {
+    "name": "威尔",
+    "status": "verified-image",
+    "id": 8880301,
+    "nativeName": "威爾",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8880301",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8880301/render/stand/0",
+    "width": 203,
+    "height": 364,
+    "image": "game/mob-TWMS-256-8880301.png",
+    "sha256": "67bbeb3fa5efa7dcf0059ec278c0d22f0f4d0ecbc8666b954e8c5bd1805cbfa7",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880301",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880301/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "露希妲": {
+    "name": "露希妲",
+    "status": "verified-image",
+    "id": 8880150,
+    "nativeName": "露希妲",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8880150",
+    "action": "fly",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8880150/render/fly/0",
+    "width": 356,
+    "height": 380,
+    "image": "game/mob-TWMS-256-8880150.png",
+    "sha256": "2bd73ba434348782283ef390d6a77e43ad9792b1f6c67b5197ff2437d571e6f3",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880150",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880150/render/fly/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "戴斯克": {
+    "name": "戴斯克",
+    "status": "verified-image",
+    "id": 8644612,
+    "nativeName": "戴斯克之核",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8644612",
+    "action": "attack1",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8644612/render/attack1/0",
+    "width": 460,
+    "height": 468,
+    "imageRole": "core-part",
+    "imageNote": "此图为戴斯克之核，非完整战斗背景。",
+    "image": "game/mob-TWMS-256-8644612.png",
+    "sha256": "051e79e1bb14576931cfe24edc2989448ce9a03c02aab7c65dfc413414e2d768",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8644612",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8644612/render/attack1/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "此图为戴斯克之核，非完整战斗背景。"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "真希拉": {
+    "name": "真希拉",
+    "status": "verified-image",
+    "id": 8880405,
+    "nativeName": "真‧希拉",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8880405",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8880405/render/stand/0",
+    "width": 236,
+    "height": 292,
+    "image": "game/mob-TWMS-256-8880405.png",
+    "aliases": [
+      "真‧希拉",
+      "真·希拉"
+    ],
+    "sha256": "559bad0070669c5b30c39c95a0b53dc0f58953d2441aaafaddb9eb889b87e988",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880405",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880405/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "顿凯尔": {
+    "name": "顿凯尔",
+    "status": "verified-image",
+    "id": 8645009,
+    "nativeName": "親衛隊長頓凱爾",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645009",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645009/render/stand/0",
+    "width": 488,
+    "height": 372,
+    "image": "game/mob-TWMS-256-8645009.png",
+    "sha256": "4f4be1b0244d415aa3849c8e7ba65301836ee619aa07406333243cf207ab020b",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645009",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645009/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "黑魔法师": {
+    "name": "黑魔法师",
+    "status": "verified-image",
+    "id": 8880502,
+    "nativeName": "黑魔法師",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8880502",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8880502/render/stand/0",
+    "width": 456,
+    "height": 644,
+    "image": "game/mob-TWMS-256-8880502.png",
+    "sha256": "94f65f74e6cafab37850d52c957195d9ecc1f450e33ea7b7a8bfe4f00c9b07b0",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880502",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880502/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "受选的赛莲": {
+    "name": "受选的赛莲",
+    "status": "verified-image",
+    "id": 8880600,
+    "nativeName": "受選的賽蓮",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8880600",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8880600/render/stand/0",
+    "width": 496,
+    "height": 504,
+    "image": "game/mob-TWMS-256-8880600.png",
+    "sha256": "befbf4f35196c05ffb7e30e4e2e4832233ff050894081b67a43542dc22699596",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880600",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880600/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "监视者卡洛斯": {
+    "name": "监视者卡洛斯",
+    "status": "verified-image",
+    "id": 8880800,
+    "nativeName": "監視者卡洛斯",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8880800",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8880800/render/stand/0",
+    "width": 586,
+    "height": 367,
+    "image": "game/mob-TWMS-256-8880800.png",
+    "sha256": "7be5b5ff28f36f0d59abc00fcb2acb5df9db64946dfe38c93ca75cd1532f21e1",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880800",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880800/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "咖凌": {
+    "name": "咖凌",
+    "status": "verified-image",
+    "id": 8880837,
+    "nativeName": "咖凌",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8880837",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8880837/render/stand/0",
+    "width": 601,
+    "height": 386,
+    "image": "game/mob-TWMS-256-8880837.png",
+    "sha256": "d13c9a8df5fcf95c372d560c5f4a00f669959e9b2699a68fd70ead93918570d0",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880837",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8880837/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "森兰丸": {
+    "name": "森兰丸",
+    "status": "verified-image",
+    "id": 9421583,
+    "nativeName": "森蘭丸",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/9421583",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/9421583/render/stand/0",
+    "width": 251,
+    "height": 323,
+    "image": "game/mob-TWMS-256-9421583.png",
+    "sha256": "49ce15229f2b60702c613f54279496946a29502254d81d0496d1cc8dd0d54818",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/9421583",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/9421583/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "浓姬": {
+    "name": "浓姬",
+    "status": "verified-image",
+    "id": 9450022,
+    "nativeName": "濃姬",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/9450022",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/9450022/render/stand/0",
+    "width": 196,
+    "height": 198,
+    "image": "game/mob-TWMS-256-9450022.png",
+    "sha256": "3a71f84cea66028381768be91bedf4a584d3728035e78990fa1e575318333b10",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/9450022",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/9450022/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "培罗德": {
+    "name": "培罗德",
+    "status": "verified-image",
+    "id": 9390600,
+    "nativeName": "培羅德的頭",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/9390600",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/9390600/render/stand/0",
+    "width": 816,
+    "height": 848,
+    "image": "game/mob-TWMS-256-9390600.png",
+    "aliases": [
+      "培洛德",
+      "裴洛德",
+      "Gollux"
+    ],
+    "sha256": "0025174d91c481fac3091f1260f3f43acc6a16883f86ea983740fa728ac96941",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/9390600",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/9390600/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "林波": {
+    "name": "林波",
+    "status": "verified-image",
+    "id": 8881320,
+    "nativeName": "Limbo Enlightened by Dark Truth",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8881320",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8881320/render/stand/0",
+    "width": 452,
+    "height": 460,
+    "image": "game/mob-GMS-270-8881320.png",
+    "sha256": "bb002c4c629165323659f8108a85dd7a6712fff28d3128b53fd988fdf3b7f82a",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8881320",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8881320/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "巴德利斯": {
+    "name": "巴德利斯",
+    "status": "verified-image",
+    "id": 8881601,
+    "nativeName": "Baldrix",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8881601",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8881601/render/stand/0",
+    "width": 664,
+    "height": 552,
+    "image": "game/mob-GMS-270-8881601.png",
+    "sha256": "0c09936d61c87c8ad89b8da44de6d380bcafa221d0a46923f232e773d605d3e9",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8881601",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8881601/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "最初的敌对者": {
+    "name": "最初的敌对者",
+    "status": "verified-image",
+    "id": 8881710,
+    "nativeName": "First Adversary",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8881710",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8881710/render/stand/0",
+    "width": 564,
+    "height": 624,
+    "image": "game/mob-GMS-270-8881710.png",
+    "sha256": "3ed9b5413c96578a138bcbc6841a31aeef4fa2641fe3aac039ec91f6182ec9ae",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8881710",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8881710/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "玛丽西亚": {
+    "name": "玛丽西亚",
+    "region": "TMS",
+    "version": 284,
+    "source": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1033748",
+    "imageUrl": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1753816202334.png",
+    "image": "game/boss-official-1753816202334.png",
+    "sha256": "dd745617fe7808d0d8f9bf17a10a63b66b7b37eb7bc1f315bd92081fbf0f9217",
+    "width": 360,
+    "height": 430,
+    "status": "verified-image",
+    "imageNote": "台服官方 CDN 入场图裁剪；名称和图文配对经巴哈公告转载核对。",
+    "fieldSources": {
+      "name": {
+        "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1033748",
+        "scope": "source-record"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1753816202334.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "台服官方 CDN 入场图裁剪；名称和图文配对经巴哈公告转载核对。"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "贝萝娜": {
+    "name": "贝萝娜",
+    "region": "TMS",
+    "version": 284,
+    "source": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20385",
+    "imageUrl": "https://tw.hicdn.beanfun.com/beanfun/event/MapleStory/E20261121C/images/event3/main_char.png",
+    "image": "game/boss-official-belrona.png",
+    "sha256": "dbd9a7d9c7a268baf3199c1c6948648081f04f270299f7250256da3c5bdbeac5",
+    "width": 650,
+    "height": 579,
+    "status": "verified-image",
+    "imageNote": "台服活动官网透明立绘，裁去透明留白并缩放。",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20385",
+        "scope": "source-record"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://tw.hicdn.beanfun.com/beanfun/event/MapleStory/E20261121C/images/event3/main_char.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "台服活动官网透明立绘，裁去透明留白并缩放。"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "灿烂的凶星": {
+    "name": "灿烂的凶星",
+    "status": "verified-image",
+    "id": 8881900,
+    "nativeName": "Malefic Star",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8881900",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8881900/render/stand/0",
+    "width": 344,
+    "height": 404,
+    "image": "game/mob-GMS-270-8881900.png",
+    "sha256": "cf7e02165276379cf9cc2b9fcd4def73d7c3e2b5b30f12f8a76c3e8f572ec52e",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8881900",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8881900/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "尤比太": {
+    "name": "尤比太",
+    "status": "verified-image",
+    "id": 8882001,
+    "nativeName": "Jupiter",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8882001",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8882001/render/stand/0",
+    "width": 244,
+    "height": 192,
+    "image": "game/mob-GMS-270-8882001.png",
+    "sha256": "d816eded7d837b2dfdc3394c189311ed5419f5812e81a01120769a267710cd9b",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8882001",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8882001/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "凯伊": {
+    "name": "凯伊",
+    "status": "verified-image",
+    "id": 8881860,
+    "nativeName": "Kai",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8881860",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8881860/render/stand/0",
+    "width": 276,
+    "height": 196,
+    "image": "game/mob-GMS-270-8881860.png",
+    "sha256": "5fbf48faa8d8b36a017ddcd62e9a2462c938845d7690f12b3e4dd27092e20a3b",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8881860",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8881860/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "梅琳": {
+    "name": "梅琳",
+    "region": "TMS",
+    "version": 284,
+    "source": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+    "imageUrl": "https://tw.hicdn.beanfun.com/beanfun/event/MapleStory/E20261121C/images/event2/main_char.png",
+    "image": "game/boss-official-melin.png",
+    "sha256": "4c4dcc71eb6d1743a991b2b317a6005f5b1b1e97b5962a13e6d35bcdda376783",
+    "width": 626,
+    "height": 650,
+    "status": "verified-image",
+    "imageNote": "台服活动官网透明立绘，裁去透明留白并缩放。",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382",
+        "scope": "source-record"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/combat/bosses/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://tw.hicdn.beanfun.com/beanfun/event/MapleStory/E20261121C/images/event2/main_char.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "台服活动官网透明立绘，裁去透明留白并缩放。"
+      }
+    },
+    "description": "首领外观对照；当前开放状态、难度、血量与奖励请查看BOSS图鉴，不能由旧客户端外观判断现行掉落。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  }
+}

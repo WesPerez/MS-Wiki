@@ -1,0 +1,436 @@
+{
+  "checkedAt": "2026-12-08",
+  "scope": "全部导航叶子页面的配图与引用审查；不代表所有游戏规则、取得、数值和缺口均已实机认证。",
+  "pages": [
+    {
+      "page": "index.md",
+      "menu": "首页",
+      "lines": 47,
+      "references": 10,
+      "uniqueEntities": 9,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "character/guild-castle.md",
+      "menu": "角色养成 / 公会城",
+      "lines": 128,
+      "references": 16,
+      "uniqueEntities": 7,
+      "staticImages": 2,
+      "remaining": [
+        "当前逐NPC前期剧情与房间设施按钮局部；已有主卧与研究图不能替代"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "character/professions.md",
+      "menu": "角色养成 / 专业技术",
+      "lines": 418,
+      "references": 171,
+      "uniqueEntities": 74,
+      "staticImages": 10,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "character/inner-ability.md",
+      "menu": "角色养成 / 内潜配置",
+      "lines": 102,
+      "references": 19,
+      "uniqueEntities": 13,
+      "staticImages": 0,
+      "remaining": [
+        "内潜自动设定当前UI操作局部"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "character/legion.md",
+      "menu": "角色养成 / 角色卡",
+      "lines": 79,
+      "references": 74,
+      "uniqueEntities": 52,
+      "staticImages": 0,
+      "remaining": [
+        "V284联盟数值新UI；旧拼图图不适用"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "character/legion-artifact.md",
+      "menu": "角色养成 / 联盟神器",
+      "lines": 118,
+      "references": 5,
+      "uniqueEntities": 5,
+      "staticImages": 2,
+      "remaining": [
+        "TMS284解析16种能力的icon字段为空；已用官方UI局部对应水晶／AP／点数，未伪造独立能力图标"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "character/legion-champion.md",
+      "menu": "角色养成 / 联盟冠军",
+      "lines": 145,
+      "references": 20,
+      "uniqueEntities": 13,
+      "staticImages": 5,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "character/links.md",
+      "menu": "角色养成 / Link 效果",
+      "lines": 108,
+      "references": 58,
+      "uniqueEntities": 36,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "character/link-level3.md",
+      "menu": "角色养成 / 3 级 Link",
+      "lines": 57,
+      "references": 7,
+      "uniqueEntities": 3,
+      "staticImages": 0,
+      "remaining": [
+        "V284连结技能管理与提取确认的当前台服UI"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "gear/damage-calculator.md",
+      "menu": "装备强化 / 伤害与换装",
+      "lines": 108,
+      "references": 0,
+      "uniqueEntities": 0,
+      "staticImages": 3,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "gear/eternal-vs-dragon.md",
+      "menu": "装备强化 / 永恒与灭龙",
+      "lines": 123,
+      "references": 5,
+      "uniqueEntities": 3,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "gear/mystic-breath.md",
+      "menu": "装备强化 / 神秘气息",
+      "lines": 221,
+      "references": 76,
+      "uniqueEntities": 27,
+      "staticImages": 2,
+      "remaining": [
+        "浓姬副武／波赛顿双刀具体职业与版本"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "gear/scrolls.md",
+      "menu": "装备强化 / 卷轴与修复",
+      "lines": 140,
+      "references": 123,
+      "uniqueEntities": 110,
+      "staticImages": 1,
+      "remaining": [
+        "幸运日及特别附潜卷具体版本；同名多版不可自动选",
+        "当前商城与卷轴商店精确价格UI"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "gear/totems.md",
+      "menu": "装备强化 / 图腾",
+      "lines": 139,
+      "references": 43,
+      "uniqueEntities": 22,
+      "staticImages": 1,
+      "remaining": [
+        "尤莉亚NPC：同名不同外观，图腾兑换身份尚待确认"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "gear/plasma-heart.md",
+      "menu": "装备强化 / 电浆之心",
+      "lines": 93,
+      "references": 29,
+      "uniqueEntities": 9,
+      "staticImages": 3,
+      "remaining": [
+        "电浆之心的痕迹：不能用本体图冒充痕迹"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "gear/flames-overview.md",
+      "menu": "装备强化 / 星火选择",
+      "lines": 91,
+      "references": 15,
+      "uniqueEntities": 11,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "gear/flames-tables.md",
+      "menu": "装备强化 / 星火数值",
+      "lines": 118,
+      "references": 10,
+      "uniqueEntities": 7,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "pets/luna-skills.md",
+      "menu": "宠物系统 / 登记与共享",
+      "lines": 62,
+      "references": 11,
+      "uniqueEntities": 4,
+      "staticImages": 1,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "pets/generations.md",
+      "menu": "宠物系统 / P 宠图鉴",
+      "lines": 84,
+      "references": 62,
+      "uniqueEntities": 44,
+      "staticImages": 0,
+      "remaining": [
+        "韩服第8代仅外服预览，未混入台服宠物图鉴"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "pets/lifewater-scissors.md",
+      "menu": "宠物系统 / 续命与剪刀",
+      "lines": 50,
+      "references": 17,
+      "uniqueEntities": 7,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "grinding/exp-meso.md",
+      "menu": "练级刷图 / 经验与枫币",
+      "lines": 172,
+      "references": 3,
+      "uniqueEntities": 3,
+      "staticImages": 0,
+      "remaining": [
+        "当前战斗分析面板操作局部示例"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "grinding/monsters-260-plus.md",
+      "menu": "练级刷图 / 260+ 怪物",
+      "lines": 244,
+      "references": 142,
+      "uniqueEntities": 71,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "grinding/maps-285-plus.md",
+      "menu": "练级刷图 / 285+ 地图",
+      "lines": 56,
+      "references": 2,
+      "uniqueEntities": 2,
+      "staticImages": 1,
+      "remaining": [
+        "当前台服地图实机全景与摆球站位图；现图为标明性质的示意"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "pets/grinding-videos.md",
+      "menu": "练级刷图 / 五宠实测",
+      "lines": 33,
+      "references": 7,
+      "uniqueEntities": 3,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "character/afk-attack-reset.md",
+      "menu": "练级刷图 / 空打重置",
+      "lines": 38,
+      "references": 13,
+      "uniqueEntities": 7,
+      "staticImages": 0,
+      "remaining": [
+        "破尘箭普通版：已确认关联图像返回404，六转图已补，不能替代普通图",
+        "动作重置实拍：旧实测只作已有证据，不以技能图代替动作证明"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "cash-shop/mileage.md",
+      "menu": "商城消费 / 里程购物",
+      "lines": 81,
+      "references": 43,
+      "uniqueEntities": 28,
+      "staticImages": 0,
+      "remaining": [
+        "皇家发型／整形／混染交换券：当前商城SN对应版本",
+        "新版萌兽卡包、季度披风、永久坠饰券与旧永恒瞬移碎片准确版本"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "combat/bosses.md",
+      "menu": "战斗生存 / BOSS 图鉴",
+      "lines": 2677,
+      "references": 2063,
+      "uniqueEntities": 282,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "combat/consumables.md",
+      "menu": "战斗生存 / 药水与增益",
+      "lines": 285,
+      "references": 199,
+      "uniqueEntities": 144,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "combat/items.md",
+      "menu": "战斗生存 / 道具图鉴",
+      "lines": 18347,
+      "references": 974,
+      "uniqueEntities": 974,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "生成的搜索镜像，每条记录标题下展示对应图标，描述引用不重复注图"
+    },
+    {
+      "page": "cash-shop/death-and-wheel.md",
+      "menu": "战斗生存 / 死亡与复活",
+      "lines": 35,
+      "references": 9,
+      "uniqueEntities": 7,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "events/challenger-s4.md",
+      "menu": "限时活动 / S4 挑战服",
+      "lines": 89,
+      "references": 19,
+      "uniqueEntities": 16,
+      "staticImages": 1,
+      "remaining": [
+        "本期挑战连接萃取道具准确图标"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "events/leveling-280.md",
+      "menu": "限时活动 / S4 升到 280",
+      "lines": 196,
+      "references": 23,
+      "uniqueEntities": 17,
+      "staticImages": 3,
+      "remaining": [
+        "本期秘密箱、特殊名誉勋章准确奖励版本",
+        "各地区秘法／真实符文本体、地区成长秘药及称号券",
+        "艾特里翁神器／训练与活动机关的完整UI"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "events/challenger-s4-equipment.md",
+      "menu": "限时活动 / S4 装备规划",
+      "lines": 170,
+      "references": 36,
+      "uniqueEntities": 27,
+      "staticImages": 11,
+      "remaining": [
+        "阿斯特拉／银河／黑色副武、米特拉能源、魔导书及宝玉的具体职业版本",
+        "挑战者幸运箱：同名多期，需本期兑换提示裁定"
+      ],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "reference/research-guide.md",
+      "menu": "资料维护 / 检索与来源",
+      "lines": 70,
+      "references": 3,
+      "uniqueEntities": 3,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "reference/entities.md",
+      "menu": "资料维护 / 技能与人物",
+      "lines": 2457,
+      "references": 130,
+      "uniqueEntities": 130,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "生成的搜索镜像，每条记录标题下展示对应图标，描述引用不重复注图"
+    },
+    {
+      "page": "reference/visual-audit.md",
+      "menu": "资料维护 / 配图审查",
+      "lines": 0,
+      "references": 0,
+      "uniqueEntities": 0,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "自动汇总所有导航叶子页审查范围、实体引用和剩余缺口"
+    },
+    {
+      "page": "reference/current-audit.md",
+      "menu": "资料维护 / 核查记录",
+      "lines": 67,
+      "references": 4,
+      "uniqueEntities": 4,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    },
+    {
+      "page": "reference/pending-verification.md",
+      "menu": "待核实",
+      "lines": 55,
+      "references": 17,
+      "uniqueEntities": 17,
+      "staticImages": 0,
+      "remaining": [],
+      "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图"
+    }
+  ],
+  "entityCounts": {
+    "items": 974,
+    "bosses": 38,
+    "monsters": 71,
+    "skills": 65,
+    "npcs": 12,
+    "jobs": 52,
+    "systems": 0
+  },
+  "references": 4458
+}

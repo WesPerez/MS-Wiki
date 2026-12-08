@@ -1,0 +1,80 @@
+"""Compile typed visual sources into the existing browser data contract.
+
+Edit content/visuals, never the generated docs/assets/data/visuals.json.
+--check verifies sources, exact image hashes and generated-file consistency.
+"""
+import argparse
+import hashlib
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / "content/visuals"
+TARGET = ROOT / "docs/assets/data/visuals.json"
+ASSETS = ROOT / "docs/assets"
+GROUPS = ("items", "bosses", "monsters", "skills", "npcs", "jobs", "systems")
+
+
+def normalized_sources(record):
+    """Preserve field evidence while making image provenance unambiguous."""
+    sources = dict(record.get("fieldSources", {}))
+    for field, value in list(sources.items()):
+        if isinstance(value, str):
+            sources[field] = {"url": value}
+    for field in ("name", "description"):
+        sources.setdefault(field, {"url": record["source"], "scope": record.get("descriptionKind", record.get("scope", "source-record"))})
+    image_source = dict(sources.get("image", {}))
+    image_source.setdefault("url", record.get("imageUrl", record["source"]))
+    match = re.search(r"/api/([^/]+)/(\d+)/", image_source["url"])
+    if match:
+        image_source.update(region=match[1], version=int(match[2]))
+    else:
+        image_source.setdefault("region", record.get("region", "见来源"))
+        image_source.setdefault("version", record.get("version", "见来源"))
+    image_source.setdefault("scope", record.get("imageNote", record.get("scope", "exact-identity-image")))
+    sources["image"] = image_source
+    if record.get("ruleSource"):
+        sources.setdefault("currentRule", {"url": record["ruleSource"], "scope": "current-rule-reference"})
+    return sources
+
+
+def compile_catalog():
+    result = json.loads((SOURCE / "metadata.json").read_text(encoding="utf-8"))
+    for group in GROUPS:
+        result[group] = {}
+        for file in sorted((SOURCE / group).glob("*.json")):
+            records = json.loads(file.read_text(encoding="utf-8"))
+            for key, record in records.items():
+                if key in result[group]:
+                    raise ValueError(f"Duplicate {group} identity: {key} ({file})")
+                if not record.get("name") or not record.get("source"):
+                    raise ValueError(f"Missing name/source: {group}/{key}")
+                if record.get("fieldSources") != normalized_sources(record):
+                    raise ValueError(f"Unnormalized field sources: {group}/{key}")
+                if record.get("image"):
+                    image = (ASSETS / record["image"]).resolve()
+                    if not image.is_relative_to(ASSETS.resolve()):
+                        raise ValueError(f"Image escapes assets: {group}/{key}")
+                    digest = hashlib.sha256(image.read_bytes()).hexdigest()
+                    if digest != record.get("sha256"):
+                        raise ValueError(f"Image hash differs: {group}/{key}")
+                result[group][key] = record
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    catalog = compile_catalog()
+    if args.check:
+        if catalog != json.loads(TARGET.read_text(encoding="utf-8")):
+            raise ValueError("Generated visuals.json is stale; run scripts/build-visual-catalog.py")
+    else:
+        TARGET.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("Visual catalog verified: " + ", ".join(f"{g}={len(catalog[g])}" for g in GROUPS))
+
+
+if __name__ == "__main__":
+    main()

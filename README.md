@@ -36,6 +36,8 @@
 | 路径 | 用途 |
 |---|---|
 | `docs/` | Markdown 正文、SVG 配图；分类由 `mkdocs.yml` 统一定义 |
+| `content/visuals/` | 按类型和专题管理的图片、描述、身份与分字段来源；统一编译为前端数据 |
+| `content/visual-usage.json` | 全部菜单页面的实体引用、同名排除和待补配图清单 |
 | `mkdocs.yml` | 左侧目录、主题、搜索与 Markdown 设置 |
 | `overrides/` | 基于 Material 主题定制的菜单和全站搜索模板 |
 | `docs/assets/*search*` | 菜单过滤、全文匹配、高亮与搜索样式 |
@@ -61,6 +63,8 @@ mkdocs serve
 本服务器遵循上层 AGENTS.md：仅做轻量静态与 HTTP 检查，依赖安装和站点构建放在 GitHub-hosted CI。
 
 ## 计算工具与资料更新
+
+配图维护流程见 [实体资料说明](content/visuals/README.md)：编辑分类源 → `python scripts/build-visual-catalog.py` → 运行相关正文生成器 → `python scripts/render-entity-catalog.py` → `python scripts/annotate-article-visuals.py` → `python scripts/audit-visual-coverage.py`。CI 用 `--check` 检查源与生成数据、引用、校验值及菜单覆盖；既有图片路径保留，新图按类型／版本目录存放。
 
 - 计算核心为 `docs/assets/calculator-core.js`，界面用游戏能力值／装备提示的字段。`node --test tests/calculator-core.test.cjs` 验证公式边界与替换可逆性。
 - OCR 使用本地托管 PaddleOCR 浏览器SDK及PP-OCRv5模型，浏览器内处理图片，不发送到识别服务；资源及校验记录在 `docs/assets/vendor/paddle/`。

@@ -37,14 +37,14 @@ let monsters=`# 260+ 怪物
 `;
 for(const region of [...new Set(levels.monsters.map(m=>m.region))]){
   monsters+=`### ${region}\n\n| 等级／怪物 | HP | 基础经验 | 基础每袋枫币：范围／均值 |\n|---|---:|---:|---:|\n`;
-  for(const m of levels.monsters.filter(m=>m.region===region))monsters+=`| Lv.${m.level} [${m.name}](${m.currentEvidence?.source||`https://maplestory.io/api/GMS/270/mob/${m.id}`})${nameLabel(m)} | ${fmt(m.hp)} | ${fmt(m.exp)} | ${fmt(m.baseMesoMin)}～${fmt(m.baseMesoMax)}／${fmt(m.baseMesoAverage)} |\n`;
+  for(const m of levels.monsters.filter(m=>m.region===region))monsters+=`| Lv.${m.level} <span data-ms-monster="${m.id}"></span>[${m.name}](${m.currentEvidence?.source||`https://maplestory.io/api/GMS/270/mob/${m.id}`})${nameLabel(m)} | ${fmt(m.hp)} | ${fmt(m.exp)} | ${fmt(m.baseMesoMin)}～${fmt(m.baseMesoMax)}／${fmt(m.baseMesoAverage)} |\n`;
   monsters+="\n";
   monsters+=`???+ note "${region}地图、检索名与名称依据"\n`;
   for(const m of levels.monsters.filter(m=>m.region===region)){
     const native=m.traditionalName&&m.traditionalName!==m.name?`；繁体：${m.traditionalName}`:'';
     const aliases=m.aliases?.length?`；旧称：${m.aliases.join('、')}`:'';
     const source=m.nameSource?`；[名称依据](${m.nameSource})${m.nameSourceCell?`（${m.nameSourceCell}）`:''}`:'';
-    monsters+=`    - ${m.name}（${m.english}，ID ${m.id}${native}${aliases}）${source}：${m.mapNames.map(map=>`[${map.name}${map.nameStatus==='provisional-zh'?'〔暂译〕':''}](https://maplestory.io/api/GMS/270/map/${map.id})`).join('、')}。\n`;
+    monsters+=`    - <span data-ms-monster="${m.id}"></span>${m.name}（${m.english}，ID ${m.id}${native}${aliases}）${source}：${m.mapNames.map(map=>`[${map.name}${map.nameStatus==='provisional-zh'?'〔暂译〕':''}](https://maplestory.io/api/GMS/270/map/${map.id})`).join('、')}。\n`;
     if(m.nameEvidence?.caveat)monsters+=`      来源警告：${m.nameEvidence.caveat}\n`;
   }
   monsters+="\n";
@@ -113,7 +113,7 @@ for(const b of rows){
  const group=C.bossGroup(b);
  if(group!==previousGroup){doc+=`## ${["每日起步","S4 单人进度","其他高阶王","已预告","历史与旧赛季"][group]}\n\n`;previousGroup=group;}
  const historical=group===4,announced=group===3,current=b.currentCommunitySource;
- doc+=`### ${b.boss} · ${b.difficulty}\n\n${b.s4?`**S4 ${b.s4.points} 分** · `:""}${b.period||"重置待核实"}${b.timeLimitMinutes?` · 限时 ${b.timeLimitMinutes} 分钟`:""}。\n\n`;
+ doc+=`### ${b.boss} · ${b.difficulty}\n\n<span data-ms-boss="${b.boss}"></span>\n\n${b.s4?`**S4 ${b.s4.points} 分** · `:""}${b.period||"重置待核实"}${b.timeLimitMinutes?` · 限时 ${b.timeLimitMinutes} 分钟`:""}。\n\n`;
  if(b.currentCommunityHp&&!historical&&!announced)doc+=`2026 台服社区 HP 参考：**约 ${unit(b.currentCommunityHp)}**。${b.hpEvidence.scope}\n\n`;
  else doc+=`${historical?'历史条目':announced?'尚未开放':'当前HP尚未裁定'}；详见来源口径。\n\n`;
  for(const note of b.currentCommunityCaveats||[])doc+=`${note}\n\n`;

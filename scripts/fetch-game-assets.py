@@ -1,7 +1,7 @@
 """Download the reviewed image manifest and validate every local PNG.
 
-Usage: python scripts/fetch-game-assets.py --mapping path/to/reviewed-mapping.json
-Later refresh: python scripts/fetch-game-assets.py
+Usage: python scripts/build-visual-catalog.py
+Restore/validate assets: python scripts/fetch-game-assets.py
 Requires Pillow for full PNG decoding; does not install dependencies.
 """
 import argparse
@@ -52,31 +52,6 @@ def image_payload(record):
         return workbook.read(member)
 
 
-def reviewed_manifest(mapping):
-    result = {"checkedAt": mapping["checkedAt"], "sourceNotes": mapping["sourceNotes"],
-              "monsters": {}, "bosses": {}, "items": {}}
-    for group, records in (("monsters", mapping["monsters"]),
-                           ("bosses", mapping["bosses"]),
-                           ("items", mapping["drops"] + mapping["equipment"])):
-        for record in records:
-            entry = {key: value for key, value in record.items()
-                     if key not in ("category", "bytes", "nonemptyBounds")}
-            if entry.get("status") == "verified-image":
-                kind = "item" if group == "items" else "mob"
-                entry["image"] = f"game/{kind}-{entry['region']}-{entry['version']}-{entry['id']}.png"
-            key = str(entry["id"]) if group == "monsters" else entry["name"]
-            result[group][key] = entry
-    # Explicit search/display aliases only; these do not change an item's identity.
-    for canonical, aliases in {
-        "培罗德": ["培洛德", "裴洛德", "Gollux"],
-        "真希拉": ["真‧希拉", "真·希拉"],
-        "粉豆": ["皮卡啾", "Pink Bean"],
-    }.items():
-        if canonical in result["bosses"]:
-            result["bosses"][canonical]["aliases"] = aliases
-    return result
-
-
 def validate(payload, record):
     with Image.open(io.BytesIO(payload)) as picture:
         picture.load()
@@ -117,15 +92,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--mapping", type=Path)
     args = parser.parse_args()
-    manifest = reviewed_manifest(json.loads(args.mapping.read_text(encoding="utf-8-sig"))) if args.mapping else json.loads(MANIFEST.read_text(encoding="utf-8"))
-    records = [entry for group in ("monsters", "bosses", "items")
-               for entry in manifest[group].values() if entry.get("image")]
+    manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    if args.mapping:
+        parser.error("Import reviewed mappings into content/visuals first, then compile; direct replacement would discard other entity types.")
+    records = [entry for group in ("monsters", "bosses", "items", "skills", "npcs", "jobs", "systems")
+               for entry in manifest.get(group, {}).values() if entry.get("image")]
     unique = {entry["image"]: entry for entry in records}
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         metadata = dict(pool.map(fetch, unique.values()))
     for entry in records:
         entry.update(metadata[entry["image"]])
-    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # Source catalogs own metadata. Refresh only validates/restores exact assets;
+    # it must never silently rewrite the compiled data or erase other types.
     print(f"Validated {len(unique)} local PNG files for {len(records)} reviewed mappings.")
 
 

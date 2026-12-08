@@ -65,6 +65,6 @@ open.api.nexon.com/maplestorytw/v1/character/item-equipment?ocid=...
 
 每怪金币独立记录 `6L/9L/7.5L` 袋额范围与均值，基础60%下每怪期望为`4.5L`，全部标海外公式估算。`mesosReference.byLevel`保留260–299逐级金额；数据与可搜索文字表用 `node scripts/render-reference-data.mjs` 同步，均值保留小数，不能把每袋均值当每只保证获得。
 
-BOSS另核「是否现行可挑战」，不能从历史HP、还在流通的装备或缺席单份更新公告推定。培罗德保留TWMS256同ID写法「培羅德」及别名，四难度单列历史、现行状态未核实；不虚构停开日期。希拉奖励按旧台服同ID改回「附魔」系列，不能套GMS的Necromancer中文直译。角色／BOSS改名时不批量改同字道具，例如BOSS现名「粉豆」不表示旧物品「混沌皮卡啾帽」也要改。
+BOSS另核「是否现行可挑战」，不能从历史HP、还在流通的装备或缺席单份更新公告推定。<span data-ms-boss="培罗德"></span>培罗德保留TWMS256同ID写法「培羅德」及别名，四难度单列历史；停开日期已由[官方V278](https://maplestory.beanfun.com/bulletin?bid=78775)确认是2026-04-08。希拉奖励按旧台服同ID改回「附魔」系列，不能套GMS的Necromancer中文直译。角色／BOSS改名时不批量改同字道具，例如BOSS现名「<span data-ms-boss="粉豆"></span>粉豆」不表示旧物品「<span data-ms-item="混沌皮卡啾帽"></span>混沌皮卡啾帽」也要改。
 
 识图验证分别覆盖准确转写、实际OCR、界面确认回填。台服「套用中的数值」是汇总块；下方来源不重复相加。装备括号是分项，潜能和附潜另加；套装侧栏需要排除。照片平均置信度不能充当字段准确率。用户截图只做本地验收，不将账号画面作为公开站点资产提交。

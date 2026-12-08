@@ -138,13 +138,14 @@ def verify_detail_mirrors(site, docs):
         for value in filter(None, values):
             if clean(str(value)) not in clean(name + " " + text):
                 raise ValueError(f"Unindexed item detail: {name}: {value}")
-    profession_text = clean(" ".join(d["title"] + " " + d["text"] for d in docs if d["location"].startswith("character/professions/")))
-    for group in ("skills", "npcs"):
+    entity_text = clean(" ".join(d["title"] + " " + d["text"] for d in docs if d["location"].startswith("reference/entities/")))
+    for group in ("skills", "npcs", "jobs", "systems"):
         for name, record in visuals.get(group, {}).items():
-            values = [name, record.get("nativeName"), record.get("itemType"), record.get("description"), record.get("detailNote")]
-            values += record.get("restrictions", [])
+            values = [name, record.get("nativeName"), record.get("itemType"), record.get("description"), record.get("detailNote"), record.get("imageNote")]
+            values += record.get("restrictions", []) + record.get("requirements", [])
+            values += [f'{s["label"]} {s["value"]}' for s in record.get("stats", [])]
             for value in filter(None, values):
-                if clean(str(value)) not in profession_text:
+                if clean(str(value)) not in entity_text:
                     raise ValueError(f"Unindexed {group} detail: {name}: {value}")
     bosses = json.loads(boss_path.read_text(encoding="utf-8"))["rows"]
     boss_docs = {d["title"]: d["text"] for d in docs if d["location"].startswith("combat/bosses/")}

@@ -32,6 +32,7 @@ let page=`# 道具图鉴
 `;
 for(const [name,r] of Object.entries(items)){
   page+=`### ${escape(name)}\n\n`;
+  if(r.image)page+=`<span data-ms-item="${String(name).replaceAll('&','&amp;').replaceAll('"','&quot;')}"></span>\n\n`;
   if(r.nativeName&&r.nativeName!==name)page+=`原文名称：${escape(r.nativeName)}。\n\n`;
   if(r.itemType)page+=`类别：${escape(r.itemType)}。\n\n`;
   page+=`${escape(r.description)}\n\n`;
@@ -41,6 +42,7 @@ for(const [name,r] of Object.entries(items)){
   page+=`${[...new Set([r.detailNote,r.imageNote].filter(Boolean))].map(escape).join(' ')||'来源尚待补充。'}\n\n`;
   if(r.members?.length)page+=`系列成员：${r.members.map(escape).join("、")}。\n\n`;
   if(r.source)page+=`[道具来源](${r.source})${r.ruleSource?` · [台服规则](${r.ruleSource})`:''}\n\n`;
+  if(r.fieldSources?.image?.url)page+=`[图片来源](${r.fieldSources.image.url})（${r.fieldSources.image.region||r.region} ${r.fieldSources.image.version||r.version}）\n\n`;
 }
 await writeFile(new URL('docs/combat/items.md',root),page.trimEnd()+'\n');
 console.log(`Rendered ${Object.keys(items).length} searchable item records`);

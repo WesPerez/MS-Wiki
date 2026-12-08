@@ -1,0 +1,224 @@
+{
+  "亚乌尔": {
+    "name": "亚乌尔",
+    "id": 1531004,
+    "source": "https://mxd.dvg.cn/npc_info.php?id=1531004&region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/npcsource/Npc.1531004.img.stand.0.png",
+    "description": "魔法师协会NPC，用于灿烂英雄的证据萃取；费用、门槛和操作限制见3级Link。",
+    "region": "TMS",
+    "version": 284,
+    "image": "entities/npcs/TMS284/1531004.png",
+    "sha256": "6a6e8d1235ebca60a1bb8d6e3a843e030ebe0862703b6d2b3d0550e6de7e8abf",
+    "nativeName": "亚乌尔",
+    "itemType": "NPC外观",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 119,
+    "height": 128,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=1531004&region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=1531004&region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/npcsource/Npc.1531004.img.stand.0.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "皇家骑士STR.汉姆斯洛特": {
+    "name": "皇家骑士STR.汉姆斯洛特",
+    "id": 3006971,
+    "source": "https://mxd.dvg.cn/npc_info.php?id=3006971&region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/npcsource/Npc.3006971.img.stand.0.png",
+    "description": "联盟冠军成长任务NPC，第三方解析别名为皇家骑士SIR.汉姆斯洛特；现文STR沿用台服官方14214。",
+    "region": "TMS",
+    "version": 284,
+    "image": "entities/npcs/TMS284/3006971.png",
+    "sha256": "2a3e6e901ac698385c505e9ee506b0b5c698fc3784e68dedd1e2ad0b752c7444",
+    "nativeName": "皇家骑士STR.汉姆斯洛特",
+    "itemType": "NPC外观",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 117,
+    "height": 127,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=3006971&region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=3006971&region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/npcsource/Npc.3006971.img.stand.0.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "小精灵（三宠任务）": {
+    "name": "小精灵（三宠任务）",
+    "id": 2040030,
+    "source": "https://mxd.dvg.cn/npc_info.php?id=2040030&region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/npcsource/Npc.2040030.img.stand.0.png",
+    "description": "小铃兰／黄昏／新野收集任务501169关联NPC，不是阿尔卡娜的小小精灵。",
+    "region": "TMS",
+    "version": 284,
+    "image": "entities/npcs/TMS284/2040030.png",
+    "sha256": "c29a16eed782535b8dd84e902e545db0e58bc348b2c2f2e40817037be675821b",
+    "nativeName": "小精灵（三宠任务）",
+    "itemType": "NPC外观",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 109,
+    "height": 104,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=2040030&region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=2040030&region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/npcsource/Npc.2040030.img.stand.0.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "布雷妮小姐": {
+    "name": "布雷妮小姐",
+    "id": 9062008,
+    "source": "https://mxd.dvg.cn/npc_info.php?id=9062008&region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9062008.img.stand.0.png",
+    "description": "挑战者转移区域／自由市场NPC外观；当前活动转移步骤按S4规则。",
+    "region": "TMS",
+    "version": 284,
+    "image": "entities/npcs/TMS284/9062008.png",
+    "sha256": "b9382346d3f1e19abfe3e8f5b2cd18f6c70a691c50fe62e06c4e1ce8e6383bf9",
+    "nativeName": "布雷妮小姐",
+    "itemType": "NPC外观",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 156,
+    "height": 91,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9062008&region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9062008&region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9062008.img.stand.0.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "休菲凯曼": {
+    "name": "休菲凯曼",
+    "id": 2042000,
+    "source": "https://mxd.dvg.cn/npc_info.php?id=2042000&region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/npcsource/Npc.2042000.img.stand.0.png",
+    "description": "怪物公园相关NPC一般外观；活动同名实例位置和功能按当期公告。",
+    "region": "TMS",
+    "version": 284,
+    "image": "entities/npcs/TMS284/2042000.png",
+    "sha256": "e342f9b1532b71cde1b4e49e2f90ec4d51db2c7d465cb4bf9e0dfd5e6b55bf4e",
+    "nativeName": "休菲凯曼",
+    "itemType": "NPC外观",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 87,
+    "height": 100,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=2042000&region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=2042000&region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/npcsource/Npc.2042000.img.stand.0.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "休菲凯拉": {
+    "name": "休菲凯拉",
+    "id": 9062006,
+    "source": "https://mxd.dvg.cn/npc_info.php?id=9062006&region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9062006.img.stand.0.png",
+    "description": "怪物公园相关NPC外观示意，部分地图实例共用此资源。",
+    "region": "TMS",
+    "version": 284,
+    "image": "entities/npcs/TMS284/9062006.png",
+    "sha256": "69265b62e2741fd135c77133ee1784ad50c614f2ebfa9238bb7c47c4cd344554",
+    "nativeName": "休菲凯拉",
+    "itemType": "NPC外观",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 43,
+    "height": 73,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9062006&region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9062006&region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9062006.img.stand.0.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  }
+}

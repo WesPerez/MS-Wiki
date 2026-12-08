@@ -1,0 +1,224 @@
+{
+  "哈姆梅尔": {
+    "id": 9031000,
+    "name": "哈姆梅尔",
+    "nativeName": "哈姆梅爾",
+    "image": "professions/npc-9031000.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9031000.img.stand.0.png",
+    "source": "https://mxd.dvg.cn/npc_info.php?id=9031000&region=TMS&v=284",
+    "region": "TMS",
+    "version": 284,
+    "width": 111,
+    "height": 86,
+    "sha256": "f31710c850facf1965e2bac29554f242617ee9659847262f775e49a9dfeb7386",
+    "status": "verified-image",
+    "itemType": "梅斯特镇导师",
+    "description": "梅斯特镇长老，专业技术入门引导。当前相关学习任务等级为100；页面保留的旧35级／2011任务不是现行接取条件。",
+    "descriptionKind": "translated-TMS284-parser",
+    "detailNote": "TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9031000&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9031000&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9031000.img.stand.0.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "斯塔切": {
+    "id": 9031001,
+    "name": "斯塔切",
+    "nativeName": "斯塔切",
+    "image": "professions/npc-9031001.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9031001.img.stand.0.png",
+    "source": "https://mxd.dvg.cn/npc_info.php?id=9031001&region=TMS&v=284",
+    "region": "TMS",
+    "version": 284,
+    "width": 65,
+    "height": 70,
+    "sha256": "b53f710aa403f985a7a5dc44ec1a92e155119e29f0fa2a204f13974573ea5dc3",
+    "status": "verified-image",
+    "itemType": "梅斯特镇导师",
+    "description": "草药采集导师。当前Lv100教学任务包含采集鼠尾草、精炼鼠尾草精油；具体按钮按游戏任务提示。",
+    "descriptionKind": "translated-TMS284-parser",
+    "detailNote": "TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9031001&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9031001&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9031001.img.stand.0.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "诺本": {
+    "id": 9031002,
+    "name": "诺本",
+    "nativeName": "諾本",
+    "image": "professions/npc-9031002.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9031002.img.stand.0.png",
+    "source": "https://mxd.dvg.cn/npc_info.php?id=9031002&region=TMS&v=284",
+    "region": "TMS",
+    "version": 284,
+    "width": 90,
+    "height": 78,
+    "sha256": "f6a7b51f87dbd3a7bc92f88a73439c9939eb78a752f1f23d5ace2023a264c051",
+    "status": "verified-image",
+    "itemType": "梅斯特镇导师",
+    "description": "矿物采集导师。当前Lv100教学任务包含采集褪色银母矿、精炼褪色的银；具体按钮按游戏任务提示。",
+    "descriptionKind": "translated-TMS284-parser",
+    "detailNote": "TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9031002&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9031002&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9031002.img.stand.0.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "爱尔森": {
+    "id": 9031003,
+    "name": "爱尔森",
+    "nativeName": "愛爾森",
+    "image": "professions/npc-9031003.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/npcsource/Npc.3006926.img.stand.0.png",
+    "source": "https://mxd.dvg.cn/npc_info.php?id=9031003&region=TMS&v=284",
+    "region": "TMS",
+    "version": 284,
+    "width": 77,
+    "height": 88,
+    "sha256": "2a7b010d92ebdf2993911d06a36ad298e27f146e26b1fd4f15a2bf5d74265f7d",
+    "status": "verified-image",
+    "itemType": "梅斯特镇导师",
+    "description": "装备制作导师；装备制作学习与晋升时对话查找。NPC当前图像在资料库链接到3006926资源，按原始关联记录。",
+    "descriptionKind": "translated-TMS284-parser",
+    "detailNote": "TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9031003&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9031003&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/npcsource/Npc.3006926.img.stand.0.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "梅尔茨": {
+    "id": 9031004,
+    "name": "梅尔茨",
+    "nativeName": "梅爾茨",
+    "image": "professions/npc-9031004.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9031004.img.stand.0.png",
+    "source": "https://mxd.dvg.cn/npc_info.php?id=9031004&region=TMS&v=284",
+    "region": "TMS",
+    "version": 284,
+    "width": 80,
+    "height": 104,
+    "sha256": "8848c9b803d05516b6469ee28088f7ab55e6616f03bcea6e100c405459e79170",
+    "status": "verified-image",
+    "itemType": "梅斯特镇导师",
+    "description": "饰品制作导师；饰品制作学习与晋升时对话查找。",
+    "descriptionKind": "translated-TMS284-parser",
+    "detailNote": "TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9031004&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9031004&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9031004.img.stand.0.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "卡力安": {
+    "id": 9031005,
+    "name": "卡力安",
+    "nativeName": "卡力安",
+    "image": "professions/npc-9031005.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9031005.img.stand.0.png",
+    "source": "https://mxd.dvg.cn/npc_info.php?id=9031005&region=TMS&v=284",
+    "region": "TMS",
+    "version": 284,
+    "width": 55,
+    "height": 75,
+    "sha256": "07ed3b25b91105f93a4def07b1df39f6ca4a39610ab631a93e8f942b05d7dc70",
+    "status": "verified-image",
+    "itemType": "梅斯特镇导师",
+    "description": "炼金术导师；炼金学习与晋升时对话查找。",
+    "descriptionKind": "translated-TMS284-parser",
+    "detailNote": "TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9031005&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/npc_info.php?id=9031005&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/npcsource/Npc.9031005.img.stand.0.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  }
+}

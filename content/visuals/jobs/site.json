@@ -1,0 +1,1990 @@
+{
+  "英雄": {
+    "name": "英雄",
+    "id": 110,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/110.png",
+    "description": "英雄的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/110.png",
+    "sha256": "f6d06dd5a4eef553eec56b23f4d5b1f6d28a7ca13c7c1e6250eb50be85680bcb",
+    "nativeName": "英雄",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/110.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "圣骑士": {
+    "name": "圣骑士",
+    "id": 120,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/120.png",
+    "description": "圣骑士的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/120.png",
+    "sha256": "0a4e7d95ccbbdbf9d6c5560703c708d42d8aa67cef38fd7a6020a83aea0fe0ab",
+    "nativeName": "圣骑士",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/120.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "黑骑士": {
+    "name": "黑骑士",
+    "id": 130,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/130.png",
+    "description": "黑骑士的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/130.png",
+    "sha256": "f7e8b65e0d3f2aea50ff9bc29c38a417a463648703abbe6b5793f0f46aa24c4d",
+    "nativeName": "黑骑士",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/130.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "大魔导士（火、毒）": {
+    "name": "大魔导士（火、毒）",
+    "id": 210,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/210.png",
+    "description": "大魔导士（火、毒）的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/210.png",
+    "sha256": "9b58d2a30869ff817405991cde221d171401fa5ca872bf62b27da99e73cbaa79",
+    "nativeName": "大魔导士（火、毒）",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/210.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "大魔导士（冰、雷）": {
+    "name": "大魔导士（冰、雷）",
+    "id": 220,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/220.png",
+    "description": "大魔导士（冰、雷）的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/220.png",
+    "sha256": "7aae79d7099a6af50e3590af641efc0e8cf9c4548a09934c6bc6257def2d8c84",
+    "nativeName": "大魔导士（冰、雷）",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/220.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "主教": {
+    "name": "主教",
+    "id": 230,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/230.png",
+    "description": "主教的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/230.png",
+    "sha256": "ac09eeaa71d3101897146f1d3c4751cb8bebc08df03e5b1b8983f84484643a3a",
+    "nativeName": "主教",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/230.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "箭神": {
+    "name": "箭神",
+    "id": 310,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/310.png",
+    "description": "箭神的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/310.png",
+    "sha256": "ea5ba8567587232accbc3cb5410ddd6d46289d27db0499de02c946b72e3e894a",
+    "nativeName": "箭神",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/310.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "神射手": {
+    "name": "神射手",
+    "id": 320,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/320.png",
+    "description": "神射手的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/320.png",
+    "sha256": "c828856bc174c79096a4e909c8a7b01da5c8c3e491d69b01ba907cf33eba8452",
+    "nativeName": "神射手",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/320.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "开拓者": {
+    "name": "开拓者",
+    "id": 330,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/330.png",
+    "description": "开拓者的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/330.png",
+    "sha256": "01d8a821f33985cde54d1709636ad1c6b42d1dc80406e6acc792e7701a902fb8",
+    "nativeName": "开拓者",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/330.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "夜使者": {
+    "name": "夜使者",
+    "id": 410,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/410.png",
+    "description": "夜使者的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/410.png",
+    "sha256": "050fa56399b6dcd58ed3ed31c705fa73acdcfc0860ccb5ce08aaa823ecfba6dd",
+    "nativeName": "夜使者",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/410.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "暗影神偷": {
+    "name": "暗影神偷",
+    "id": 420,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/420.png",
+    "description": "暗影神偷的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/420.png",
+    "sha256": "e371bc01d33def21152eb81ce7014e5c61339267911a50a79f1c235089f582d1",
+    "nativeName": "暗影神偷",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/420.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "影武者": {
+    "name": "影武者",
+    "id": 430,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/430.png",
+    "description": "影武者的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/430.png",
+    "sha256": "3236285cb99d44043bc697a9476ba383fb0fc0c265572e9db5fa75712bdf91f8",
+    "nativeName": "影武者",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/430.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "拳霸": {
+    "name": "拳霸",
+    "id": 510,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/510.png",
+    "description": "拳霸的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/510.png",
+    "sha256": "dc804e4160ec7d8cf2e8cdef59b6a839917747ed8330fc93e02eedc82f63d1d3",
+    "nativeName": "拳霸",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/510.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "枪神": {
+    "name": "枪神",
+    "id": 520,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/520.png",
+    "description": "枪神的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/520.png",
+    "sha256": "d900fb10183a297454403783a568826cc10ddf85f93922e9d6e09577c3977a7a",
+    "nativeName": "枪神",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/520.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "重砲指挥官": {
+    "name": "重砲指挥官",
+    "id": 530,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/530.png",
+    "description": "重砲指挥官的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/530.png",
+    "sha256": "b71edb4107108e9d63a07e9758269686822181a6e2e5faf000aa7f985592298c",
+    "nativeName": "重砲指挥官",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/530.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "圣魂剑士": {
+    "name": "圣魂剑士",
+    "id": 1100,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1100.png",
+    "description": "圣魂剑士的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/1100.png",
+    "sha256": "09908ad6ca4a36c0b0be56759ecf64ee458658f0586d48bd719a0180010ab40c",
+    "nativeName": "圣魂剑士",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1100.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "烈焰巫师": {
+    "name": "烈焰巫师",
+    "id": 1200,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1200.png",
+    "description": "烈焰巫师的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/1200.png",
+    "sha256": "d0ded1cfa66f9abf456fbff14dc1c772c686e7ad1198be5d993a5b7bec3224f4",
+    "nativeName": "烈焰巫师",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1200.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "破风使者": {
+    "name": "破风使者",
+    "id": 1300,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1300.png",
+    "description": "破风使者的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/1300.png",
+    "sha256": "bda3f611b1f17d26e89c64ca1a11d8eda53b0d7faa490689d3770ecc9d3be444",
+    "nativeName": "破风使者",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1300.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "暗夜行者": {
+    "name": "暗夜行者",
+    "id": 1400,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1400.png",
+    "description": "暗夜行者的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/1400.png",
+    "sha256": "522201446d7546a04d61e0c1535e1562b135604b103b0fd02a7ac4cd51f50015",
+    "nativeName": "暗夜行者",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1400.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "闪雷悍将": {
+    "name": "闪雷悍将",
+    "id": 1500,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1500.png",
+    "description": "闪雷悍将的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/1500.png",
+    "sha256": "8a3c2fa9888016059c657fabf531d2ebf8104f0628c1a1056deddcf26787f82c",
+    "nativeName": "闪雷悍将",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1500.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "米哈逸": {
+    "name": "米哈逸",
+    "id": 5100,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/5100.png",
+    "description": "米哈逸的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/5100.png",
+    "sha256": "f20be1901e482ee97f518b04033e63fc1db4bc77a86cab0cc240a1c495d9ae19",
+    "nativeName": "米哈逸",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/5100.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "狂狼勇士": {
+    "name": "狂狼勇士",
+    "id": 2100,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2100.png",
+    "description": "狂狼勇士的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/2100.png",
+    "sha256": "eba9f1ba7bfde04a2fe4fc0490e4c4444eb8098f48548edcd988256e134d39e1",
+    "nativeName": "狂狼勇士",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2100.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "龙魔导士": {
+    "name": "龙魔导士",
+    "id": 2200,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2200.png",
+    "description": "龙魔导士的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/2200.png",
+    "sha256": "931dda8d29e16ac4117456e71c1b448a88291c5647796d7130f6fd70c1b32c89",
+    "nativeName": "龙魔导士",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2200.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "精灵游侠": {
+    "name": "精灵游侠",
+    "id": 2300,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2300.png",
+    "description": "精灵游侠的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/2300.png",
+    "sha256": "81878f11e8707900ef2f501e45bea35beebc57a9a24df8545acdaeaa0a48f0ee",
+    "nativeName": "精灵游侠",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2300.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "幻影侠盗": {
+    "name": "幻影侠盗",
+    "id": 2400,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2400.png",
+    "description": "幻影侠盗的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/2400.png",
+    "sha256": "d47d7a54fc6f92b3361953817475ab7b55417f66384c2b55f4b4fd323481657f",
+    "nativeName": "幻影侠盗",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2400.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "隐月": {
+    "name": "隐月",
+    "id": 2500,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2500.png",
+    "description": "隐月的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/2500.png",
+    "sha256": "8306b1aadfad22fa9357da23608f5979be67948f5857a9c4dcb903e667fd5d6e",
+    "nativeName": "隐月",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2500.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "夜光": {
+    "name": "夜光",
+    "id": 2700,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2700.png",
+    "description": "夜光的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/2700.png",
+    "sha256": "ab46ccbc3c4a421a0c8cf66578ade826bfebd6cb9f5a4521ab7b903b892ba3a5",
+    "nativeName": "夜光",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2700.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "恶魔杀手": {
+    "name": "恶魔杀手",
+    "id": 3100,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3100.png",
+    "description": "恶魔杀手的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/3100.png",
+    "sha256": "c9a9597f4608057df523f193ed00c82d44fd361288ca1cf4b940a5901f95c831",
+    "nativeName": "恶魔杀手",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3100.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "恶魔复仇者": {
+    "name": "恶魔复仇者",
+    "id": 3101,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3101.png",
+    "description": "恶魔复仇者的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/3101.png",
+    "sha256": "ce49f5b9121ff3aeaad43081f7c5f4f7d7ef15fe2465e34c16560d011770464c",
+    "nativeName": "恶魔复仇者",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3101.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "炼狱巫师": {
+    "name": "炼狱巫师",
+    "id": 3200,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3200.png",
+    "description": "炼狱巫师的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/3200.png",
+    "sha256": "d2b941e2fc023c87770a8e6a049c395159e1eba542da8732d8e146a501035fec",
+    "nativeName": "炼狱巫师",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3200.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "狂豹猎人": {
+    "name": "狂豹猎人",
+    "id": 3300,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3300.png",
+    "description": "狂豹猎人的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/3300.png",
+    "sha256": "03ff678a50747ee0e91ae20b3fa0b9288c9e8b121f9e79754b7f2b588ff776e9",
+    "nativeName": "狂豹猎人",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3300.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "机甲战神": {
+    "name": "机甲战神",
+    "id": 3500,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3500.png",
+    "description": "机甲战神的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/3500.png",
+    "sha256": "5a4755d24389d49e08a030b255fc2e31fe1ce5f877603f19ce3a6a8a25a1a160",
+    "nativeName": "机甲战神",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3500.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "杰诺": {
+    "name": "杰诺",
+    "id": 3600,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3600.png",
+    "description": "杰诺的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/3600.png",
+    "sha256": "c311366bf6c05d71167cea1dfd1cec525dc444780ed43da9f772105fb1cb792f",
+    "nativeName": "杰诺",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3600.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "爆拳枪神": {
+    "name": "爆拳枪神",
+    "id": 3700,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3700.png",
+    "description": "爆拳枪神的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/3700.png",
+    "sha256": "89b807fc924ae956819359c56e6bf5c08e9aef6e0ce623d664bace2453340317",
+    "nativeName": "爆拳枪神",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3700.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "剑豪": {
+    "name": "剑豪",
+    "id": 4100,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/4100.png",
+    "description": "剑豪的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/4100.png",
+    "sha256": "a3dcaf038303e543d789a831e448ca3afbca618222db65a84365be1a2682a55f",
+    "nativeName": "剑豪",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/4100.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "阴阳师": {
+    "name": "阴阳师",
+    "id": 4200,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/4200.png",
+    "description": "阴阳师的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/4200.png",
+    "sha256": "f4936ad765c57c486f9f271a5b62806b018c04380778185f794e76c44faa03e2",
+    "nativeName": "阴阳师",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/4200.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "凯撒": {
+    "name": "凯撒",
+    "id": 6100,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6100.png",
+    "description": "凯撒的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/6100.png",
+    "sha256": "03ab03a390ad456cda583bfed383f00c7dc29666c7f10b34c82ce9f7a7629e25",
+    "nativeName": "凯撒",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6100.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "凯殷": {
+    "name": "凯殷",
+    "id": 6300,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6300.png",
+    "description": "凯殷的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/6300.png",
+    "sha256": "9e94601549dfba85143af68d9dddf011b53e28064c3e46d40825dd2292e49021",
+    "nativeName": "凯殷",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6300.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "卡蒂娜": {
+    "name": "卡蒂娜",
+    "id": 6400,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6400.png",
+    "description": "卡蒂娜的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/6400.png",
+    "sha256": "5460b5c712610740cf6624549f1c4445daa2d6d2839e985281f65f1e9defbce5",
+    "nativeName": "卡蒂娜",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6400.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "天使破坏者": {
+    "name": "天使破坏者",
+    "id": 6500,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6500.png",
+    "description": "天使破坏者的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/6500.png",
+    "sha256": "d7c8411250f08cffa4c462aa8ac094196094462017442645a2b7d2cb0f89dd69",
+    "nativeName": "天使破坏者",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6500.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "神之子": {
+    "name": "神之子",
+    "id": 10100,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/10100.png",
+    "description": "神之子的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/10100.png",
+    "sha256": "eab6387d1ea2d69bf69aa5ea1f9f6b51905f9b4f5160cd8cf4a912c37df0c1cc",
+    "nativeName": "神之子",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/10100.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "凯内西斯": {
+    "name": "凯内西斯",
+    "id": 14200,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/14200.png",
+    "description": "凯内西斯的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/14200.png",
+    "sha256": "74ade1df316c1e3c434378827a7667fbbf22959d00ac4f82388307fee5136a12",
+    "nativeName": "凯内西斯",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/14200.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "阿戴尔": {
+    "name": "阿戴尔",
+    "id": 15100,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15100.png",
+    "description": "阿戴尔的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/15100.png",
+    "sha256": "1fbde34fe0a45b1532f5a4a82b4f2c7f730c0fa6ec9c33e8c7ae35095ab2fd98",
+    "nativeName": "阿戴尔",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15100.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "伊利恩": {
+    "name": "伊利恩",
+    "id": 15200,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15200.png",
+    "description": "伊利恩的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/15200.png",
+    "sha256": "a0861ae7ed3ba229123960d8d93c6a3b84754eeef456f7b8dacb1b38a5cf06fc",
+    "nativeName": "伊利恩",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15200.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "卡莉": {
+    "name": "卡莉",
+    "id": 15400,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15400.png",
+    "description": "卡莉的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/15400.png",
+    "sha256": "1a73ade794ab89f8a42b6a60851748dd13117ef8e55f76d984bf2b7546c4da8a",
+    "nativeName": "卡莉",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15400.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "亚克": {
+    "name": "亚克",
+    "id": 15500,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15500.png",
+    "description": "亚克的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/15500.png",
+    "sha256": "b2356c5140873daa741d00ba4ec26a7dac1fb78a8e3c4dd72546755f2cb1ce71",
+    "nativeName": "亚克",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15500.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "莲": {
+    "name": "莲",
+    "id": 16100,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/16100.png",
+    "description": "莲的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/16100.png",
+    "sha256": "64a584929d9a3831ba71ad6ca605ff1529bff3611e14214b9025957aeca59d4b",
+    "nativeName": "莲",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/16100.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "菈菈": {
+    "name": "菈菈",
+    "id": 16200,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/16200.png",
+    "description": "菈菈的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/16200.png",
+    "sha256": "24a8de25b23ce2f6141b226347fac7e303742020d240ea2361aaa00400e800f3",
+    "nativeName": "菈菈",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/16200.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "虎影": {
+    "name": "虎影",
+    "id": 16400,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/16400.png",
+    "description": "虎影的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/16400.png",
+    "sha256": "14b7c322744b88661e0925e2e132fbed8cee6de7f113684219aadb57b01968ae",
+    "nativeName": "虎影",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/16400.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "琳恩": {
+    "name": "琳恩",
+    "id": 17200,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/17200.png",
+    "description": "琳恩的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/17200.png",
+    "sha256": "dea70087364c78ffdae24d35ef8b7c64a31a79ca3874cdce545dd3b444a55d2d",
+    "nativeName": "琳恩",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/17200.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "墨玄": {
+    "name": "墨玄",
+    "id": 17500,
+    "source": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+    "imageUrl": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/17500.png",
+    "description": "墨玄的职业选择立绘示意；不是Link技能或联盟攻击队员效果的图标，相关效果见角色卡专题。",
+    "region": "CMS",
+    "version": "illustration",
+    "image": "entities/jobs/CMS-illustration/17500.png",
+    "sha256": "79c0e4331ca8bca07b982ccf6857db5f20313f617f6ece3eae786bfa44960c77",
+    "nativeName": "墨玄",
+    "itemType": "职业外观示意",
+    "descriptionKind": "editorial-identity-summary",
+    "detailNote": "同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。",
+    "status": "verified-image",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "imageNote": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。",
+    "width": 152,
+    "height": 74,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/tools/link/?region=TMS&v=284",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/17500.png",
+        "region": "CMS",
+        "version": "illustration",
+        "scope": "来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。"
+      }
+    }
+  },
+  "蕾媞": {
+    "name": "蕾媞",
+    "id": "TMS-retti",
+    "nativeName": "蕾媞",
+    "image": "entities/jobs/TMS-official/retti-portrait.png",
+    "imageUrl": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060100635.png",
+    "source": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20381",
+    "sha256": "4e66f7f05a69f3384315da0b5775e163b971aee32be6c7d8c092b7120bbc649f",
+    "region": "TMS",
+    "version": "2026-12",
+    "width": 930,
+    "height": 930,
+    "status": "verified-image",
+    "itemType": "职业外观示意",
+    "description": "蕾媞职业官方立绘局部；角色卡、Link与职业技能为不同效果，分别查看对应专题。",
+    "descriptionKind": "editorial-identity-summary",
+    "imageNote": "从台服20381官方透明立绘裁取头部与上身，原图2048×1765；裁切框(580,100,1510,1030)，不改写图中文字。",
+    "crop": {
+      "sourceFile": "entities/systems/official/1796060100635.png",
+      "sourceSize": [
+        2048,
+        1765
+      ],
+      "box": [
+        580,
+        100,
+        1510,
+        1030
+      ]
+    },
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20381",
+        "scope": "editorial-identity-summary"
+      },
+      "description": {
+        "url": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20381",
+        "scope": "editorial-identity-summary"
+      },
+      "image": {
+        "url": "https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060100635.png",
+        "region": "TMS",
+        "version": "2026-12",
+        "scope": "从台服20381官方透明立绘裁取头部与上身，原图2048×1765；裁切框(580,100,1510,1030)，不改写图中文字。"
+      }
+    }
+  }
+}

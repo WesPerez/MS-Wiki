@@ -72,7 +72,7 @@
 
 ## 经验怎么算
 
-准备消耗品时先看[药水与增益](../combat/consumables.md)：经验倍券、公园金药、VIP经验BUFF、经验秘药与追加券分组使用，追加天气和追加券不能重复预算；完整数值、时长、取得方式及冲突见该页。
+准备消耗品时先看[药水与增益](../combat/consumables.md)：经验倍券、<span data-ms-item="终极经验药水"></span>公园金药、<span data-ms-item="VIP BUFF（经验值）"></span>VIP经验BUFF、<span data-ms-item="经验累积的秘药"></span>经验秘药与追加券分组使用，追加天气和追加券不能重复预算；完整数值、时长、取得方式及冲突见该页。
 
 ```text
 每小时经验 = 每小时实际击杀 × 单只基础经验 × 当前总经验倍率

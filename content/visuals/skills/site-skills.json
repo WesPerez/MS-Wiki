@@ -1,0 +1,2403 @@
+{
+  "判断": {
+    "name": "判断",
+    "nativeName": "判斷",
+    "id": "KFHCLHOAEI",
+    "image": "entities/skills/TMS284/KFHCLHOAEI.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOAEI",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "66593973f8a1537984ea56414a5352c0707ba97aa9a093860853895dc73cf650",
+    "description": "台服传授技能。实际读取样本等级 3：增加爆击伤害6%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOAEI",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 3,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "恶魔之怒": {
+    "name": "恶魔之怒",
+    "nativeName": "惡魔之怒",
+    "id": "KFHCLHOBMB",
+    "image": "entities/skills/TMS284/KFHCLHOBMB.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBMB",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "8d38c1e139919d248f657b98585215201b1a3497dc773bb3729c4f2f2f6a69d4",
+    "description": "台服传授技能。实际读取样本等级 3：攻击BOSS怪物时伤害增加 20%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBMB",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_2",
+      "level": 3,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "气魄": {
+    "name": "气魄",
+    "nativeName": "氣魄",
+    "id": "KFHCLGPIKE",
+    "image": "entities/skills/TMS284/KFHCLGPIKE.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLGPIKE",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "d19529fd2f1136ee4513b5e919a964f153b33dd3769598a35194d364bb5db170",
+    "description": "台服传授技能。实际读取样本等级 3：每当攻击BOSS怪物时伤害提升4%，攻击对象若为BOSS怪物，每当攻击成功时会额外增加3%，最大可重叠6次，重叠於2秒发动一次，持续时间5秒。",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLGPIKE",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_2",
+      "level": 3,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "紫扇传授": {
+    "name": "紫扇传授",
+    "nativeName": "紫扇傳授",
+    "id": "KFHCLHOBME",
+    "image": "entities/skills/TMS284/KFHCLHOBME.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBME",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "b8269e59ef507851c9b9fee7ed5fa8a93cafcedc107545f7f4ce01d5029526ee",
+    "description": "台服传授技能。实际读取样本等级 3：发动攻击技能40次时满足条件\n[紫扇传授]：12秒内伤害增加20%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBME",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_2",
+      "level": 3,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "集中狂攻": {
+    "name": "集中狂攻",
+    "nativeName": "集中狂攻",
+    "id": "KFHCLHODKB",
+    "image": "entities/skills/TMS284/KFHCLHODKB.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHODKB",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "e67c66f0a560ceab29b90b4ef5251d88b67f4784e5582be885b7636f82c07b18",
+    "description": "台服传授技能。实际读取样本等级 3：攻击比角色等级低的怪物时伤害增加9%，攻击状态异常的怪物时伤害增加9%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHODKB",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_2",
+      "level": 3,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "实战的知识": {
+    "name": "实战的知识",
+    "nativeName": "實戰的知識",
+    "id": "KFHCLHMGKC",
+    "image": "entities/skills/TMS284/KFHCLHMGKC.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGKC",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "d9601a625a7c55aefe5fb95ad1c3da4e939362ff93b801e9c85aa2e4ca693d15",
+    "description": "台服传授技能。实际读取样本等级 8：以29%机率掌握发动攻击的敌人的弱点。掌握的弱点将持续10秒，最多叠加至3层。\n每叠加1层，伤害增加4%、无视防御率增加4%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGKC",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_2",
+      "level": 8,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "灵魂契约": {
+    "name": "灵魂契约",
+    "nativeName": "靈魂契約",
+    "id": "KFHCLHPAJF",
+    "image": "entities/skills/TMS284/KFHCLHPAJF.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHPAJF",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "c55a6919865d2331182ef72aa49979f398cf39ae39d5c78a57a0fd00b76627b5",
+    "description": "台服传授技能。实际读取样本等级 3：10秒间伤害增加 60%\n冷却时间60秒",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHPAJF",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_2",
+      "level": 3,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "精灵集中": {
+    "name": "精灵集中",
+    "nativeName": "精靈集中",
+    "id": "KFHCLGOBMG",
+    "image": "entities/skills/TMS284/KFHCLGOBMG.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLGOBMG",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "7d80b58b5a2037185f5516f3c5423100ba0016b6a2adc54073bb530072f4cff0",
+    "description": "台服传授技能。实际读取样本等级 2：Boss怪攻击力增加7%\n爆击机率增加7%\n最大增加HP 4%\n最大增加MP 4%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLGOBMG",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_1",
+      "level": 2,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "小偷的狡诈": {
+    "name": "小偷的狡诈",
+    "nativeName": "小偷的狡詐",
+    "id": "KFHCLHMGLA",
+    "image": "entities/skills/TMS284/KFHCLHMGLA.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGLA",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340",
+    "sha256": "0e792f872f2f4db17b0bcb1fdab4a465bfb9d146056e6f5c7d1a27a11cb4def6",
+    "description": "台服传授技能。实际读取样本等级 6：若对敌人造成异常状态，在接下来10秒内增加18%伤害\n冷却时间20秒",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGLA",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_2",
+      "level": 6,
+      "responseTimestamp": "2026-12-06T19:20:10",
+      "ocid": "91b0c3ff2ca5622fd423fd66368d5340"
+    }
+  },
+  "苍刃传授": {
+    "name": "苍刃传授",
+    "nativeName": "蒼刃傳授",
+    "id": "KFHCLHOBMD",
+    "image": "entities/skills/TMS284/KFHCLHOBMD.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBMD",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "40a04b45277425fa684a8ffae352fc8e85468b12c3404a72658472548986e7e2",
+    "description": "台服传授技能。实际读取样本等级 3：爆击机率100%以上，爆击伤害50%以上时，爆击伤害增加7%。",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBMD",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 3,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "致命本能": {
+    "name": "致命本能",
+    "nativeName": "致命本能",
+    "id": "KFHCLHOBMC",
+    "image": "entities/skills/TMS284/KFHCLHOBMC.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBMC",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340",
+    "sha256": "928579b568bdd53d3a962f2f62ee341a39f0cbf673643c66e9a9e99da020be22",
+    "description": "台服传授技能。实际读取样本等级 2：爆击机率增加 15% ",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBMC",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 2,
+      "responseTimestamp": "2026-12-06T19:20:10",
+      "ocid": "91b0c3ff2ca5622fd423fd66368d5340"
+    }
+  },
+  "狂暴斗气": {
+    "name": "狂暴斗气",
+    "nativeName": "狂暴鬥氣",
+    "id": "KFHCLHOBJA",
+    "image": "entities/skills/TMS284/KFHCLHOBJA.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBJA",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "e7711ee1b966017642148025c28d57d543159d2b134039677ce4d981912c0ad9",
+    "description": "台服传授技能。实际读取样本等级 3：伤害增加15%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBJA",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 3,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "大自然夥伴": {
+    "name": "大自然夥伴",
+    "nativeName": "大自然夥伴",
+    "id": "KFHCLHNBJI",
+    "image": "entities/skills/TMS284/KFHCLHNBJI.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHNBJI",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "63dd8e33756cdb766132051e8d6994d8a95f02d987ae5029d9b559825106681d",
+    "description": "台服传授技能。实际读取样本等级 2：伤害5%增加\n击退一般怪物20只时，发动大自然的帮助。大自然的帮助发动时，30秒内攻击一般怪物时伤害增加11%\n冷却时间30秒",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHNBJI",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 2,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "自信心": {
+    "name": "自信心",
+    "nativeName": "自信心",
+    "id": "KFHCLHOHMJ",
+    "image": "entities/skills/TMS284/KFHCLHOHMJ.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOHMJ",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "55eb3a0e4d8862a0fa20e0ef690bfe463a4312ba9ca11d8731fc5191728e16cf",
+    "description": "台服传授技能。实际读取样本等级 2：无视防御率增加10%，攻击HP为100%的怪物时伤害增加14%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOHMJ",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 2,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "无我": {
+    "name": "无我",
+    "nativeName": "無我",
+    "id": "KFHCLHOENE",
+    "image": "entities/skills/TMS284/KFHCLHOENE.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOENE",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "d46300219d55bcb1913d88189ad9128a6d92a34b64ab63f250fe74044771d8c3",
+    "description": "台服传授技能。实际读取样本等级 3：战斗状态若持续 5秒就会发动，最多可重叠 5次，持续时间 5秒。\n发动时伤害增加 1%，每重叠伤害追加增加 3%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOENE",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 3,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "合成逻辑": {
+    "name": "合成逻辑",
+    "nativeName": "合成邏輯",
+    "id": "KFHCLHOBIH",
+    "image": "entities/skills/TMS284/KFHCLHOBIH.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBIH",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "e42279b14f854e78cc72681d68840e929b276c85b81f9276d70f6bf54cee2741",
+    "description": "台服传授技能。实际读取样本等级 3：所有能力值增加15%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBIH",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 3,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "探险家的好奇心": {
+    "name": "探险家的好奇心",
+    "nativeName": "探險家的好奇心",
+    "id": "KFHCLHMGKG",
+    "image": "entities/skills/TMS284/KFHCLHMGKG.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGKG",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340",
+    "sha256": "2f62f6607db15a7caf46f2ce050bb4e717d3a319d2981f6df0bdaa9824f4f5e1",
+    "description": "台服传授技能。实际读取样本等级 6：增加怪物收藏登录率35%、爆击机率10%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGKG",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_2",
+      "level": 6,
+      "responseTimestamp": "2026-12-06T19:20:10",
+      "ocid": "91b0c3ff2ca5622fd423fd66368d5340"
+    }
+  },
+  "轮之坚持": {
+    "name": "轮之坚持",
+    "nativeName": "輪之堅持",
+    "id": "KFHCLHOCKJ",
+    "image": "entities/skills/TMS284/KFHCLHOCKJ.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOCKJ",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "ece0e01df17c52b333a6418a1da70e5c9307d158052ceb548780bac48c30feeb",
+    "description": "台服传授技能。实际读取样本等级 2：解放的轮之力有效时间增加50%。",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOCKJ",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 2,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "连续击杀优势": {
+    "name": "连续击杀优势",
+    "nativeName": "連續擊殺優勢",
+    "id": "KFHCLHOCLA",
+    "image": "entities/skills/TMS284/KFHCLHOCLA.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOCLA",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340",
+    "sha256": "fb1628dcd9a2ef3d9495f8bd6e80a68d1fc2d0d2f00caf40a1e291d599530522",
+    "description": "台服传授技能。实际读取样本等级 2：连续击杀之珠经验值获得量永久增加650%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOCLA",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_2",
+      "level": 2,
+      "responseTimestamp": "2026-12-06T19:20:10",
+      "ocid": "91b0c3ff2ca5622fd423fd66368d5340"
+    }
+  },
+  "事前准备": {
+    "name": "事前准备",
+    "nativeName": "事前準備",
+    "id": "KFHCLHNBNF",
+    "image": "entities/skills/TMS284/KFHCLHNBNF.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHNBNF",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "c758a35c077c70c9df1d21408845781f61ca7c91b4ba62be28f8d3c619b82cb2",
+    "description": "台服传授技能。实际读取样本等级 3：解决敌人8名，或攻击BOSS怪物5次时，完成事前准备1次，完成5次事前准备时，连续20秒伤害增加25%。\n冷却时间40秒",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHNBNF",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 3,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "战斗的流动": {
+    "name": "战斗的流动",
+    "nativeName": "戰鬥的流動",
+    "id": "KFHCLHODKI",
+    "image": "entities/skills/TMS284/KFHCLHODKI.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHODKI",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=66fd1376bf3b7e89dfaa973dc653e4f3",
+    "sha256": "ecc02b68ba1941b501fc0070a829760dfeaf94b90eff884168ca5240be3b4367",
+    "description": "台服传授技能。实际读取样本等级 2：移动一定距离时发动，最多可重叠4次，持续时间10秒\n，各重叠的伤害增加3%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=66fd1376bf3b7e89dfaa973dc653e4f3",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=66fd1376bf3b7e89dfaa973dc653e4f3",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHODKI",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_1",
+      "level": 2,
+      "responseTimestamp": "2026-12-06T16:40:47",
+      "ocid": "66fd1376bf3b7e89dfaa973dc653e4f3"
+    }
+  },
+  "精灵的祝福": {
+    "name": "精灵的祝福",
+    "nativeName": "精靈的祝福",
+    "id": "KFHCLHPBIA",
+    "image": "entities/skills/TMS284/KFHCLHPBIA.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHPBIA",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "5a89325ca9656fba9a474e554ad6777ed2d435029f9b45078b0bcb365f3a9002",
+    "description": "台服传授技能。实际读取样本等级 2：使用时返回樱花处\n冷却时间1800秒\n[被动效果：经验值获得量增加15%]",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHPBIA",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 2,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "天赋": {
+    "name": "天赋",
+    "nativeName": "天賦",
+    "id": "KFHCLHNDOE",
+    "image": "entities/skills/TMS284/KFHCLHNDOE.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHNDOE",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "25611fdde64903a11b16d210e3e9e7ede600b45f9b460f0f6d7f30a065f41e43",
+    "description": "台服传授技能。实际读取样本等级 2：伤害增加5%\n攻击时，以100%的机率在5秒间，每秒最多恢复HP/MP的2% \n冷却时间为30秒",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHNDOE",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 2,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "海盗的祝福": {
+    "name": "海盗的祝福",
+    "nativeName": "海盜的祝福",
+    "id": "KFHCLHMGLE",
+    "image": "entities/skills/TMS284/KFHCLHMGLE.png",
+    "imageUrl": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGLE",
+    "source": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+    "sha256": "d4b5d14bc1632e98f2694cd70be15c4a78f953bf70e5f1516db10472b12ce741",
+    "description": "台服传授技能。实际读取样本等级 6：增加力量70、敏捷70、智力70、幸运70、最大HP1225、最大MP1225，被击伤害减少15%",
+    "descriptionKind": "TMS-public-API-transfer-sample",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-name"
+      },
+      "description": {
+        "url": "https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092",
+        "scope": "TMS-transfer-skill-sample"
+      },
+      "image": {
+        "url": "https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGLE",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "sample": {
+      "field": "character_link_skill_preset_3",
+      "level": 6,
+      "responseTimestamp": "2026-12-08T02:03:32",
+      "ocid": "ab918948538b1b79046df133fff52092"
+    }
+  },
+  "渗透": {
+    "name": "渗透",
+    "nativeName": "渗透",
+    "id": 80000005,
+    "image": "entities/skills/TMS284/80000005.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.2004.img.skill.20040218.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80000005&region=TMS&v=284",
+    "sha256": "85270a299bbfd124ff6f87f4a1b78cfd59a9e479d1f27596ae5e90f2b937668e",
+    "description": "夜光的Link技能，增加无视防御率；各级数值见Link表。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000005&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000005&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.2004.img.skill.20040218.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "契约": {
+    "name": "契约",
+    "nativeName": "契约",
+    "id": 80004160,
+    "image": "entities/skills/TMS284/80004160.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.19000.img.skill.190000000.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80004160&region=TMS&v=284",
+    "sha256": "80295d4daa15a137acff22184404d6ac1cb1b482134ff539f7348105d4d6599a",
+    "description": "蕾媞的Link技能，召唤兽召唤时触发总伤害；不是只提高召唤兽自身伤害。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80004160&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80004160&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.19000.img.skill.190000000.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "贵族": {
+    "name": "贵族",
+    "nativeName": "贵族",
+    "id": 80002857,
+    "image": "entities/skills/TMS284/80002857.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.15002.img.skill.150020241.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80002857&region=TMS&v=284",
+    "sha256": "534628fef028fc30476c310d47859f65c368d53653780aa2228c1d4ee5dfd9e4",
+    "description": "阿戴尔的Link技能，按组队和队友条件提高伤害及BOSS伤害。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80002857&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80002857&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.15002.img.skill.150020241.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "钢铁意志": {
+    "name": "钢铁意志",
+    "nativeName": "钢铁意志",
+    "id": 80000006,
+    "image": "entities/skills/TMS284/80000006.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.6000.img.skill.60000222.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80000006&region=TMS&v=284",
+    "sha256": "58c994797a1a38aa01a942f8d1674e4715b4b7e7ba6074104aa88e780f28ee4a",
+    "description": "凯撒的Link技能，提高最大HP。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000006&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000006&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.6000.img.skill.60000222.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "死里逃生": {
+    "name": "死里逃生",
+    "nativeName": "死里逃生",
+    "id": 80000169,
+    "image": "entities/skills/TMS284/80000169.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.2005.img.skill.20050286.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80000169&region=TMS&v=284",
+    "sha256": "d7c7b712354584a782e3d5a610f26fe9e82018b1f39a6ac81ff18a17d9145846",
+    "description": "隐月的Link技能，致命攻击时按概率生存。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000169&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000169&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.2005.img.skill.20050286.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "光之守护": {
+    "name": "光之守护",
+    "nativeName": "光之守护",
+    "id": 80001140,
+    "image": "entities/skills/TMS284/80001140.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.5000.img.skill.50001214.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80001140&region=TMS&v=284",
+    "sha256": "597ef6175df759a85fe4f2739af6fe14266a68811477e11fa3bbb0e27e29fbd1",
+    "description": "米哈逸的Link技能，按传授版说明提高异常状态抗性。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80001140&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80001140&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.5000.img.skill.50001214.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "护体": {
+    "name": "护体",
+    "nativeName": "护体",
+    "id": 80003877,
+    "image": "entities/skills/TMS284/80003877.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.16002.img.skill.160020001.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80003877&region=TMS&v=284",
+    "sha256": "e03ec275876f8cfe4578c4881ffe0cf8add46d70e9b281c5cc4020f2ca185cc3",
+    "description": "莲的Link技能，降低所受伤害，特殊不适用机制按技能原文。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003877&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003877&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.16002.img.skill.160020001.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "时之祝福": {
+    "name": "时之祝福",
+    "nativeName": "时之祝福",
+    "id": 80000110,
+    "image": "entities/skills/TMS284/80000110.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800001.img.skill.80000110.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80000110&region=TMS&v=284",
+    "sha256": "eab142b0ad93f6382beeb71abfb556d171a3610e3095f91ce8c5ab40194e4d25",
+    "description": "神之子的Link技能，按技能等级提供减伤和无视；与本人技能图标及限制区分。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000110&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000110&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800001.img.skill.80000110.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "不屈的信念": {
+    "name": "不屈的信念",
+    "nativeName": "不屈的信念",
+    "id": 80002758,
+    "image": "entities/skills/TMS284/80002758.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.000.img.skill.0000252.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80002758&region=TMS&v=284",
+    "sha256": "eea865e358668bb929f4718b825b67d39c722367beb08f6f9972d0ca9b87b447",
+    "description": "冒险战士组合Link，低HP条件触发恢复。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80002758&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80002758&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.000.img.skill.0000252.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "西格诺斯祝福": {
+    "name": "西格诺斯祝福",
+    "nativeName": "西格诺斯祝福",
+    "id": 80000055,
+    "image": "entities/skills/TMS284/80000055.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.1000.img.skill.10000255.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80000055&region=TMS&v=284",
+    "sha256": "42380b6b2e0a9d7373372019fada0875c773b62ebbfdac9a464da072d1b4cc8d",
+    "description": "皇家骑士团组合Link，提供攻击／魔攻与抗性。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000055&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000055&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.1000.img.skill.10000255.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "自由精神": {
+    "name": "自由精神",
+    "nativeName": "自由精神",
+    "id": 80000329,
+    "image": "entities/skills/TMS284/80000329.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.3000.img.skill.30000074.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80000329&region=TMS&v=284",
+    "sha256": "13f1e2131c06a51d5ac53f79fcb7d185b87588a89343d9d525125a18ccb7c9fc",
+    "description": "反抗军组合Link，复活后一段时间无敌；移动地图会解除。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "传授技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000329&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000329&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.3000.img.skill.30000074.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "三重冲击": {
+    "name": "三重冲击",
+    "nativeName": "三重冲击",
+    "id": 3311010,
+    "image": "entities/skills/TMS284/3311010.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.331.img.skill.3311010.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=3311010&region=TMS&v=284",
+    "sha256": "2a3d8b32f7c415b18076b0a91e90cbd5c378386e5c71111f6681154838308842",
+    "description": "开拓者自动起跳攻击技能；重置空打的依据仍是旧版台服实测，图标不能证明新版动作结果。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=3311010&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=3311010&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.331.img.skill.3311010.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "基本爆破 VI": {
+    "name": "基本爆破 VI",
+    "nativeName": "基本爆破 VI",
+    "id": 3341000,
+    "image": "entities/skills/TMS284/3341000.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341000.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=3341000&region=TMS&v=284",
+    "sha256": "a7bf5574213bdaffe8883cce8d9e5ecc786752212bf7fa5160eb48de510313b8",
+    "description": "开拓者六转基础攻击；目标数与内潜目标+1的实测范围见内潜配置。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=3341000&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=3341000&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341000.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "基本释放 VI": {
+    "name": "基本释放 VI",
+    "nativeName": "基本释放 VI",
+    "id": 3341004,
+    "image": "entities/skills/TMS284/3341004.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341004.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=3341004&region=TMS&v=284",
+    "sha256": "c388923a561af2bb9eac9fd82ef3b86c7c89afecc495a99777dc605c5de2e4d0",
+    "description": "开拓者六转基础攻击；目标数与内潜目标+1的实测范围见内潜配置。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=3341004&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=3341004&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341004.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "连段袭击 VI": {
+    "name": "连段袭击 VI",
+    "nativeName": "连段袭击 VI",
+    "id": 3341016,
+    "image": "entities/skills/TMS284/3341016.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341016.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=3341016&region=TMS&v=284",
+    "sha256": "ee5336a09a3f3697ebdc2d591fd48ba769be1c409a9b2f35deecc049177a6316",
+    "description": "开拓者六转技能；无冷配置是否适合取决于实际施放和刷图方式。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=3341016&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=3341016&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341016.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "棱之共鸣 VI": {
+    "name": "棱之共鸣 VI",
+    "nativeName": "棱之共鸣 VI",
+    "id": 3341006,
+    "image": "entities/skills/TMS284/3341006.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341006.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=3341006&region=TMS&v=284",
+    "sha256": "905ddc1e64861c1db00aa8edb856ae31ccc5f5b88ce5ebbc0b5c02938a425836",
+    "description": "开拓者六转技能，台服字形稜之共鳴VI。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=3341006&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=3341006&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341006.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "艾尔达斯喷泉": {
+    "name": "艾尔达斯喷泉",
+    "nativeName": "艾尔达斯喷泉",
+    "id": 400001064,
+    "image": "entities/skills/TMS284/400001064.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.40000.img.skill.400001064.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=400001064&region=TMS&v=284",
+    "sha256": "ce0f3e726a10e129e1d32eb2c88569702156477ec3035044e3b5ff6376d06d89",
+    "description": "五转共通放置技能，目标+1的台服玩家记录与适用范围见内潜专题。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=400001064&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=400001064&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.40000.img.skill.400001064.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "灵魂雅努斯": {
+    "name": "灵魂雅努斯",
+    "nativeName": "灵魂雅努斯",
+    "id": 500001000,
+    "image": "entities/skills/TMS284/500001000.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.50000.img.skill.500001000.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=500001000&region=TMS&v=284",
+    "sha256": "e69b7020df1546dc27fea5c55cd561669fb46c8763f065968d7bf655429f133c",
+    "description": "六转共通技能，可使用清晨与黄昏形态，不能把两者的选敌规则混用。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=500001000&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=500001000&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.50000.img.skill.500001000.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "雅努斯・黄昏": {
+    "name": "雅努斯・黄昏",
+    "nativeName": "雅努斯・黄昏",
+    "id": 500001001,
+    "image": "entities/skills/TMS284/500001001.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.50000.img.skill.500001001.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=500001001&region=TMS&v=284",
+    "sha256": "c55244a2019ad79d30d4e703d74dc17d2aba9796f2fe8f74aa674d97c3540b85",
+    "description": "灵魂雅努斯黄昏形态，固定攻击次数逐次选目标；目标+1不会额外生成攻击次数。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=500001001&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=500001001&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.50000.img.skill.500001001.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "雅努斯・清晨": {
+    "name": "雅努斯・清晨",
+    "nativeName": "雅努斯・清晨",
+    "id": 500001002,
+    "image": "entities/skills/TMS284/500001002.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.50000.img.skill.500001002.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=500001002&region=TMS&v=284",
+    "sha256": "4f7b521e9067c75ea4dd87196e1faa00c9c5a236eda82fe976951d00e2d7ab3a",
+    "description": "灵魂雅努斯清晨放置球；月光扩展影响清晨持续机制，按登记技能条件生效。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=500001002&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=500001002&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.50000.img.skill.500001002.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "爆击强化": {
+    "name": "爆击强化",
+    "nativeName": "爆击强化",
+    "id": 400031023,
+    "image": "entities/skills/TMS284/400031023.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.40003.img.skill.400031023.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=400031023&region=TMS&v=284",
+    "sha256": "ecb2dda9f0a75ec7c2412369e73a4bf39d8628e30273dfc885ba9123d1eb7768",
+    "description": "弓手五转共通技能，使爆击率在技能有效期间有额外输出价值；各职业按机制配置。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=400031023&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=400031023&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.40003.img.skill.400031023.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "幻影瞬步": {
+    "name": "幻影瞬步",
+    "nativeName": "幻影瞬步",
+    "id": 24001002,
+    "image": "entities/skills/TMS284/24001002.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.2400.img.skill.24001002.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=24001002&region=TMS&v=284",
+    "sha256": "179d075b40d7312a0eebb3bc34e358526a0f3fe67d87eb847fb7b16aa879595b",
+    "description": "幻影侠盗移动技能；旧版玩家记录用于原地上跳重置停攻，现版效果仍应实刷确认。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=24001002&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=24001002&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.2400.img.skill.24001002.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "心灵漫步": {
+    "name": "心灵漫步",
+    "nativeName": "心灵漫步",
+    "id": 142001003,
+    "image": "entities/skills/TMS284/142001003.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.14200.img.skill.142001003.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=142001003&region=TMS&v=284",
+    "sha256": "fae4ba5757704573b10c69d83d81d96563756567d4eb4808cdebfc5b8eabcd37",
+    "description": "凯内西斯移动技能；旧版战地玩家记录用于上跳解除停攻。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=142001003&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=142001003&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.14200.img.skill.142001003.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "破尘箭 VI": {
+    "name": "破尘箭 VI",
+    "nativeName": "破尘箭 VI",
+    "id": 63141000,
+    "image": "entities/skills/TMS284/63141000.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.6314.img.skill.63141000.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=63141000&region=TMS&v=284",
+    "sha256": "df2d51bca17affadabcb2257dbf42e95a30a83103a88e78b7cb2762fc14170e8",
+    "description": "凯殷六转自动起跳攻击；不能仅凭动作推定可重置停攻。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=63141000&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=63141000&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.6314.img.skill.63141000.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "海龙螺旋": {
+    "name": "海龙螺旋",
+    "nativeName": "海龙螺旋",
+    "id": 400051015,
+    "image": "entities/skills/TMS284/400051015.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.40005.img.skill.400051015.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=400051015&region=TMS&v=284",
+    "sha256": "9ed5f07b3003996fd5591d485ea7abdaa30fce588d736d9b635cf0655447ce1c",
+    "description": "拳霸技能；近期台服记录原地约50秒无法命中，不能外推所有职业。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=400051015&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=400051015&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.40005.img.skill.400051015.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "月光回归": {
+    "name": "月光回归",
+    "nativeName": "月光回归",
+    "id": 80004161,
+    "image": "entities/skills/TMS284/80004161.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800041.img.skill.80004161.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80004161&region=TMS&v=284",
+    "sha256": "a124e602ca6be20e0c9bfe56396be189d151c15fecc975a901c4a4d66a141452",
+    "description": "累计登记4只合资格P宠获得的月光技能；登记不可撤销，具体拾取效果见宠物登记专题。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80004161&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80004161&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800041.img.skill.80004161.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "月光扩展": {
+    "name": "月光扩展",
+    "nativeName": "月光扩展",
+    "id": 80004162,
+    "image": "entities/skills/TMS284/80004162.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800041.img.skill.80004162.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80004162&region=TMS&v=284",
+    "sha256": "71290e23a34543ee99bf16ba4115f79080be2020158cb291b4dc69abd9d87931",
+    "description": "累计登记5只合资格P宠获得的月光技能，涉及雅努斯清晨延长；与本身三宠套装效果不同。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80004162&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80004162&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800041.img.skill.80004162.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "月光力量提升": {
+    "name": "月光力量提升",
+    "nativeName": "月光力量提升",
+    "id": 80004163,
+    "image": "entities/skills/TMS284/80004163.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800041.img.skill.80004163.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80004163&region=TMS&v=284",
+    "sha256": "40bcd531c60294d6845392d2316c686a6c141ca90a5250d2c1a9b2486f986178",
+    "description": "累计登记6只合资格P宠获得的月光技能，具体攻魔和条件见P宠登记专题。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80004163&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80004163&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800041.img.skill.80004163.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "蝴蝶庭园之光 Lv.1": {
+    "name": "蝴蝶庭园之光 Lv.1",
+    "nativeName": "蝴蝶庭園之光Lv.1",
+    "id": 80000643,
+    "image": "entities/skills/TMS284/80000643.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800006.img.skill.80000643.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80000643&region=TMS&v=284",
+    "sha256": "de8222af6315323555bf9f39b569e842550c3258b32da4076796e6d8292da8be",
+    "description": "黄昏／新野／小铃兰套装对应的等级1技能；三项原文分别列攻魔+8／+10／+18，不能把第三档数值直接写作全部套装总加成。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000643&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000643&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800006.img.skill.80000643.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "蝴蝶庭园之光 Lv.2": {
+    "name": "蝴蝶庭园之光 Lv.2",
+    "nativeName": "蝴蝶庭園之光Lv.2",
+    "id": 80000644,
+    "image": "entities/skills/TMS284/80000644.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800006.img.skill.80000644.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80000644&region=TMS&v=284",
+    "sha256": "667066d6bb13b3c2f2d0241b8a8552401975b31cd426dc86d84544b04b0ecc72",
+    "description": "黄昏／新野／小铃兰套装对应的等级2技能；三项原文分别列攻魔+8／+10／+18，不能把第三档数值直接写作全部套装总加成。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000644&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000644&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800006.img.skill.80000644.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "蝴蝶庭园之光 Lv.3": {
+    "name": "蝴蝶庭园之光 Lv.3",
+    "nativeName": "蝴蝶庭園之光Lv.3",
+    "id": 80000645,
+    "image": "entities/skills/TMS284/80000645.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800006.img.skill.80000645.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80000645&region=TMS&v=284",
+    "sha256": "69f8f839fc36c3c016bf06afcb37728c56b282a0d2c92305ceebba1dfe0b90c2",
+    "description": "黄昏／新野／小铃兰套装对应的等级3技能；三项原文分别列攻魔+8／+10／+18，不能把第三档数值直接写作全部套装总加成。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "技能",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "detailNote": "图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。",
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000645&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80000645&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800006.img.skill.80000645.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "冠军徽章：全属性": {
+    "name": "冠军徽章：全属性",
+    "nativeName": "冠军徽章：全属性",
+    "id": 80003819,
+    "image": "entities/skills/TMS284/80003819.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80003819&region=TMS&v=284",
+    "sha256": "701b03605b05fa11a4e7c2f57c69083fba12f9231b85740559a85925ddc9bcbe",
+    "description": "冠军B级阶段永久徽章，登记冠军共享全属性和HP／MP；不是花币30分钟庇护。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "联盟冠军技能",
+    "detailNote": "共用图像是来源实际关联，徽章与庇护为不同技能身份；不以外观推定生效范围。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003819&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003819&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "冠军徽章：攻击力／魔力": {
+    "name": "冠军徽章：攻击力／魔力",
+    "nativeName": "冠军徽章：攻击力／魔力",
+    "id": 80003820,
+    "image": "entities/skills/TMS284/80003820.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80003820&region=TMS&v=284",
+    "sha256": "701b03605b05fa11a4e7c2f57c69083fba12f9231b85740559a85925ddc9bcbe",
+    "description": "冠军A级阶段新增攻魔永久徽章，登记和共享条件见联盟冠军。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "联盟冠军技能",
+    "detailNote": "共用图像是来源实际关联，徽章与庇护为不同技能身份；不以外观推定生效范围。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003820&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003820&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "冠军徽章：BOSS伤害": {
+    "name": "冠军徽章：BOSS伤害",
+    "nativeName": "冠军徽章：BOSS伤害",
+    "id": 80003821,
+    "image": "entities/skills/TMS284/80003821.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80003821&region=TMS&v=284",
+    "sha256": "701b03605b05fa11a4e7c2f57c69083fba12f9231b85740559a85925ddc9bcbe",
+    "description": "冠军S级阶段新增BOSS伤害永久徽章。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "联盟冠军技能",
+    "detailNote": "共用图像是来源实际关联，徽章与庇护为不同技能身份；不以外观推定生效范围。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003821&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003821&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "冠军徽章：爆击伤害": {
+    "name": "冠军徽章：爆击伤害",
+    "nativeName": "冠军徽章：爆击伤害",
+    "id": 80003822,
+    "image": "entities/skills/TMS284/80003822.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80003822&region=TMS&v=284",
+    "sha256": "701b03605b05fa11a4e7c2f57c69083fba12f9231b85740559a85925ddc9bcbe",
+    "description": "冠军SS级阶段新增爆击伤害永久徽章。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "联盟冠军技能",
+    "detailNote": "共用图像是来源实际关联，徽章与庇护为不同技能身份；不以外观推定生效范围。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003822&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003822&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "冠军徽章：无视防御率": {
+    "name": "冠军徽章：无视防御率",
+    "nativeName": "冠军徽章：无视防御率",
+    "id": 80003823,
+    "image": "entities/skills/TMS284/80003823.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80003823&region=TMS&v=284",
+    "sha256": "701b03605b05fa11a4e7c2f57c69083fba12f9231b85740559a85925ddc9bcbe",
+    "description": "冠军SSS阶段新增无视永久徽章，叠加口径尚缺当前原文。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "联盟冠军技能",
+    "detailNote": "共用图像是来源实际关联，徽章与庇护为不同技能身份；不以外观推定生效范围。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003823&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003823&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "冠军的庇护": {
+    "name": "冠军的庇护",
+    "nativeName": "冠军的庇护",
+    "id": 80003840,
+    "image": "entities/skills/TMS284/80003840.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80003840&region=TMS&v=284",
+    "sha256": "701b03605b05fa11a4e7c2f57c69083fba12f9231b85740559a85925ddc9bcbe",
+    "description": "使用冠军硬币购买的30分钟技能增益；与冠军BOSS永久徽章分开。",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "联盟冠军技能",
+    "detailNote": "共用图像是来源实际关联，徽章与庇护为不同技能身份；不以外观推定生效范围。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003840&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80003840&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  }
+}

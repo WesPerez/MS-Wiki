@@ -1,0 +1,1889 @@
+{
+  "欧佩龙": {
+    "name": "欧佩龙",
+    "id": 5000870,
+    "image": "entities/pets/TMS284/5000870.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5000870.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5000870&region=TMS&v=284",
+    "sha256": "ff7eabc053416a26b8127f8608eb20669437028b9407be15c84c8a7266481d74",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "歐佩龍",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5000870",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5000870.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 36,
+    "height": 32
+  },
+  "提塔尼亚": {
+    "name": "提塔尼亚",
+    "id": 5000871,
+    "image": "entities/pets/TMS284/5000871.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5000871.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5000871&region=TMS&v=284",
+    "sha256": "1c33ffe9655044a7d2fe2ce01aeffb484f032d000fb5571c3bf1104fe30e731c",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "提塔尼亞",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5000871",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5000871.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 36,
+    "height": 33
+  },
+  "可爱小皮克": {
+    "name": "可爱小皮克",
+    "id": 5000872,
+    "image": "entities/pets/TMS284/5000872.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5000872.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5000872&region=TMS&v=284",
+    "sha256": "883a3cacfa38dc0125b93f10b9ec0218af6af0cd21ee97950bb62512af3bde6e",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "可愛小皮克",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5000872",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5000872.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 35,
+    "height": 26
+  },
+  "胜利": {
+    "name": "胜利",
+    "id": 5000884,
+    "image": "entities/pets/TMS284/5000884.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5000884.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5000884&region=TMS&v=284",
+    "sha256": "adc16aa997b74edb72d020316d9af7389129ce7620a68535f2c8d0a435d4177d",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "勝利",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5000884",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5000884.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 33
+  },
+  "荣耀": {
+    "name": "荣耀",
+    "id": 5000885,
+    "image": "entities/pets/TMS284/5000885.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5000885.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5000885&region=TMS&v=284",
+    "sha256": "b22a8f1b2a0ff9bf9203b4b777c5632410d76b8df8fcd45c3aeaf1fef722d179",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "榮耀",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5000885",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5000885.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 34
+  },
+  "小马": {
+    "name": "小马",
+    "id": 5000886,
+    "image": "entities/pets/TMS284/5000886.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5000886.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5000886&region=TMS&v=284",
+    "sha256": "cc351bca1188da9746d702edcc64d02827ab52ae1fa667b3c0faaa9cfa91e28c",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "小馬",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5000886",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5000886.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 29
+  },
+  "黄昏": {
+    "name": "黄昏",
+    "id": 5002197,
+    "image": "entities/pets/TMS284/5002197.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002197.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002197&region=TMS&v=284",
+    "sha256": "6f97fbb07de320b0f9db3d407ce6a40e81e85759207789da73bf6b3ea38c62a7",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "黃昏",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5002197",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002197.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 35,
+    "height": 35
+  },
+  "新野": {
+    "name": "新野",
+    "id": 5002198,
+    "image": "entities/pets/TMS284/5002198.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002198.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002198&region=TMS&v=284",
+    "sha256": "44526e6e6bcc8fe429142e102be9abd6b9e1bc791d467903a51d14debe580a11",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "新野",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5002198",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002198.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 36
+  },
+  "小铃兰": {
+    "name": "小铃兰",
+    "id": 5002199,
+    "image": "entities/pets/TMS284/5002199.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002199.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002199&region=TMS&v=284",
+    "sha256": "77bda2d361393177379f4634db3cd8fd378b20158e805b8eabbbae90bed352ee",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "小鈴蘭",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5002199",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002199.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 31,
+    "height": 33
+  },
+  "托特": {
+    "name": "托特",
+    "id": 5002356,
+    "image": "entities/pets/TMS284/5002356.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002356.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002356&region=TMS&v=284",
+    "sha256": "61dc8667a5c6878e03ee3c1d54def85cd6917881bccec4aa27b2abe045c958a5",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "托特",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5002356",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002356.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 36,
+    "height": 36
+  },
+  "贝拉": {
+    "name": "贝拉",
+    "id": 5002357,
+    "image": "entities/pets/TMS284/5002357.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002357.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002357&region=TMS&v=284",
+    "sha256": "acedf4cb48482bf13cfe761a11627bfdf4523446ad86fdaee0a7110fb7608ca1",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "貝拉",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5002357",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002357.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 35,
+    "height": 35
+  },
+  "迷你死亡": {
+    "name": "迷你死亡",
+    "id": 5002358,
+    "image": "entities/pets/TMS284/5002358.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002358.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002358&region=TMS&v=284",
+    "sha256": "923a36100d6aa681e9b44a69ff67154a22f5915a3474148fbf0d61763c2810a9",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你死亡",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5002358",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002358.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 35
+  },
+  "协奏曲": {
+    "name": "协奏曲",
+    "id": 5002438,
+    "image": "entities/pets/TMS284/5002438.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002438.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002438&region=TMS&v=284",
+    "sha256": "e75d839ec1f3068ca670081440c54c75b35fa42ce28ff54250bbc89d20f81ca0",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "協奏曲",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5002438",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002438.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 35,
+    "height": 36
+  },
+  "交响曲": {
+    "name": "交响曲",
+    "id": 5002439,
+    "image": "entities/pets/TMS284/5002439.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002439.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002439&region=TMS&v=284",
+    "sha256": "b8f4c7fd9d00071359a1e73013d9a2cc2b65569c6fceb1a83b7829f20de1428e",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "交響曲",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5002439",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002439.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 35,
+    "height": 36
+  },
+  "迷你时间": {
+    "name": "迷你时间",
+    "id": 5002440,
+    "image": "entities/pets/TMS284/5002440.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002440.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002440&region=TMS&v=284",
+    "sha256": "bff073f32142fc450b229b2c575d48ef7c8fce103c620ab063d97e71650859ee",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你時間",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5002440",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002440.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 34,
+    "height": 36
+  },
+  "弗洛里安": {
+    "name": "弗洛里安",
+    "id": 5002451,
+    "image": "entities/pets/TMS284/5002451.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002451.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002451&region=TMS&v=284",
+    "sha256": "b52b4218fa3d80506cbb79b5c4537047245a28c27406deb293b9d12aabed3838",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "弗洛里安",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002451&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002451.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 36,
+    "height": 32
+  },
+  "佛罗伦斯": {
+    "name": "佛罗伦斯",
+    "id": 5002452,
+    "image": "entities/pets/TMS284/5002452.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002452.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002452&region=TMS&v=284",
+    "sha256": "d008a766e9b1f80ef234b292f737670bea4f60bfc69cd47d4296a691364a25ef",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "佛罗伦斯",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002452&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002452.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 37,
+    "height": 32
+  },
+  "小佛罗拉": {
+    "name": "小佛罗拉",
+    "id": 5002453,
+    "image": "entities/pets/TMS284/5002453.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002453.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002453&region=TMS&v=284",
+    "sha256": "81a69e7382fb792b7b4a95a7b64dd632bf545d7492f9f8918c7ce55cb1b0f3a8",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "小佛罗拉",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002453&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002453.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 33
+  },
+  "凯伊（P宠）": {
+    "name": "凯伊（P宠）",
+    "id": 5002492,
+    "image": "entities/pets/TMS284/5002492.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002492.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002492&region=TMS&v=284",
+    "sha256": "280f680744e7ab3a67c64890ed65c92536bedf6a9ce17af73f2c982b21b3a04b",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "凯伊（P宠）",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002492&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002492.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 37,
+    "height": 37
+  },
+  "爱戴尔": {
+    "name": "爱戴尔",
+    "id": 5002493,
+    "image": "entities/pets/TMS284/5002493.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002493.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002493&region=TMS&v=284",
+    "sha256": "62fb5076ea21ff1a8c8fec55ea3cfd3c939e6edc5400a5f839d574253d601004",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "爱戴尔",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002493&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002493.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 36,
+    "height": 37
+  },
+  "小雪狐": {
+    "name": "小雪狐",
+    "id": 5002494,
+    "image": "entities/pets/TMS284/5002494.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002494.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002494&region=TMS&v=284",
+    "sha256": "b4914e15bfda628109f78d4edbf28fa89648bdbe4a7bc12577ca5164e843a088",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "小雪狐",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002494&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002494.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 34,
+    "height": 29
+  },
+  "迷你炭治郎": {
+    "name": "迷你炭治郎",
+    "id": 5002732,
+    "image": "entities/pets/TMS284/5002732.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002732.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002732&region=TMS&v=284",
+    "sha256": "9a6e312fa5c52c0d850de6f6fde42b3c2a6068c909b6205011b9dc1b7a7314ff",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你炭治郎",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002732&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002732.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 31,
+    "height": 34
+  },
+  "迷你祢豆子": {
+    "name": "迷你祢豆子",
+    "id": 5002733,
+    "image": "entities/pets/TMS284/5002733.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002733.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002733&region=TMS&v=284",
+    "sha256": "a252a4b5593900ba551a77813f103544049606a02d7b516e374a64a362c5ab9b",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你祢豆子",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002733&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002733.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 31,
+    "height": 33
+  },
+  "迷你善逸": {
+    "name": "迷你善逸",
+    "id": 5002734,
+    "image": "entities/pets/TMS284/5002734.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002734.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002734&region=TMS&v=284",
+    "sha256": "8e54c2cb316dfeeb75c03a9489945a36c6cb438c943abd96a38905deb3deb466",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你善逸",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002734&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002734.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 33
+  },
+  "迷你埼玉": {
+    "name": "迷你埼玉",
+    "id": 5002850,
+    "image": "entities/pets/TMS284/5002850.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002850.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002850&region=TMS&v=284",
+    "sha256": "c5068147bdffb07dd21f2a84123bbab119cebdd3a2cb73fa16d309d9ea38145d",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你埼玉",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002850&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002850.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 32
+  },
+  "迷你杰诺斯": {
+    "name": "迷你杰诺斯",
+    "id": 5002851,
+    "image": "entities/pets/TMS284/5002851.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002851.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002851&region=TMS&v=284",
+    "sha256": "57e2f288caf3b12285e3d4202f6a5eb586c40774e51767a5c67348fc6553c937",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你杰诺斯",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002851&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002851.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 31,
+    "height": 33
+  },
+  "迷你龙卷": {
+    "name": "迷你龙卷",
+    "id": 5002852,
+    "image": "entities/pets/TMS284/5002852.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002852.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002852&region=TMS&v=284",
+    "sha256": "10fdc45f7504117d6c5ab837973c1e0851662ec62edb2d109645db600e40dad4",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你龙卷",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002852&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002852.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 32
+  },
+  "迷你芙莉莲": {
+    "name": "迷你芙莉莲",
+    "id": 5002828,
+    "image": "entities/pets/TMS284/5002828.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002828.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002828&region=TMS&v=284",
+    "sha256": "3a980dd236985bc10470f46962b42b5e5db9eb6fa9389a8a43592f5dd298ec90",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你芙莉莲",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002828&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002828.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 33
+  },
+  "迷你费伦": {
+    "name": "迷你费伦",
+    "id": 5002829,
+    "image": "entities/pets/TMS284/5002829.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002829.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002829&region=TMS&v=284",
+    "sha256": "30ce308921bcb444c667865efc31f39aeb83c09186467544400e43c092d9a9f6",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你费伦",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002829&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002829.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 33
+  },
+  "迷你修塔尔克": {
+    "name": "迷你修塔尔克",
+    "id": 5002830,
+    "image": "entities/pets/TMS284/5002830.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002830.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002830&region=TMS&v=284",
+    "sha256": "5577e2a69a02f34dd11b6f934f1b544a175e0e6a68b38665beb24b3f1dce7ceb",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你修塔尔克",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002830&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002830.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 34
+  },
+  "迷你尤蓓尔": {
+    "name": "迷你尤蓓尔",
+    "id": 5002831,
+    "image": "entities/pets/TMS284/5002831.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002831.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002831&region=TMS&v=284",
+    "sha256": "5237708d2db1171702ca8e0815f6291b4f6293d2dcd44ae43f6c691ec0612ef3",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你尤蓓尔",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002831&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002831.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 33
+  },
+  "迷你菇菇宝贝": {
+    "name": "迷你菇菇宝贝",
+    "id": 5002884,
+    "image": "entities/pets/TMS284/5002884.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002884.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002884&region=TMS&v=284",
+    "sha256": "78ae61041854ac05d79085b85a8ce44a9da4822ec67b2072c4eb5084d62f646c",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你菇菇宝贝",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002884&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002884.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 35,
+    "height": 29
+  },
+  "迷你蓝菇菇": {
+    "name": "迷你蓝菇菇",
+    "id": 5002886,
+    "image": "entities/pets/TMS284/5002886.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002886.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002886&region=TMS&v=284",
+    "sha256": "0a087699026ff8bb17b4377eba2420853f780e0a5b7d05792cfc259221e78e8a",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你蓝菇菇",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002886&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002886.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 34,
+    "height": 29
+  },
+  "迷你绿菇菇": {
+    "name": "迷你绿菇菇",
+    "id": 5002885,
+    "image": "entities/pets/TMS284/5002885.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002885.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002885&region=TMS&v=284",
+    "sha256": "ff645beb90b83cc4bfb9c8baac996336ddda70e0ee29bea382ae1fa77e87280e",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "迷你绿菇菇",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002885&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002885.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 34,
+    "height": 30
+  },
+  "喵宝": {
+    "name": "喵宝",
+    "id": 5002239,
+    "image": "entities/pets/TMS284/5002239.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002239.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002239&region=TMS&v=284",
+    "sha256": "c149e15d4737ad57e50eddeb77465643215a3b0ebb9ca214af3e80e3aba54b5b",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "喵寶",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5002239",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002239.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 21
+  },
+  "棉花糖皮卡啾": {
+    "name": "棉花糖皮卡啾",
+    "id": 5002500,
+    "image": "entities/pets/TMS284/5002500.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002500.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002500&region=TMS&v=284",
+    "sha256": "449ff0a6e6247b5f62cae8cc4a6b717b903091bebf817eae964f74892a708f95",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "棉花糖皮卡啾",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5002500",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002500.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 33
+  },
+  "小泰里": {
+    "name": "小泰里",
+    "id": 5002584,
+    "image": "entities/pets/TMS284/5002584.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002584.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002584&region=TMS&v=284",
+    "sha256": "eafed01d615c5105db8b51f71bee40bf5db2277d4cb480fe9260540d60f7188c",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "小泰里",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5002584",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002584.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 20
+  },
+  "粉红兔子": {
+    "name": "粉红兔子",
+    "id": 5000002,
+    "image": "entities/pets/TMS284/5000002.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5000002.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5000002&region=TMS&v=284",
+    "sha256": "f95e17ef1ce4e6c2552a2f239d812a545908d56a0e04fa03d2d9d15e14f85ded",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "粉紅兔子",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5000002",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5000002.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 31
+  },
+  "肥猫": {
+    "name": "肥猫",
+    "id": 5002722,
+    "image": "entities/pets/TMS284/5002722.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5002722.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5002722&region=TMS&v=284",
+    "sha256": "eb65a34f842d1f6e5073d5eb4fa4faa85717a61b840caf87221f503034e45188",
+    "description": "宠物外观对照。常规／联动／限时版本的取得、续期与交易条件分别见宠物专题；同外观可能有多个期限版本，不能由这张图判定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "肥猫",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5002722&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5002722.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 31,
+    "height": 24
+  },
+  "珍贵的毛线团": {
+    "name": "珍贵的毛线团",
+    "id": 1803079,
+    "image": "entities/pets/TMS284/1803079.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1803079.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1803079&region=TMS&v=284",
+    "sha256": "11b48262de75fd082531d6ba096dba0ec596e559f4261398ada6c6e96d0602a3",
+    "description": "肥猫对应的宠物装备；当前季度价格见里程商店专题。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "珍贵的毛线团",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1803079&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1803079.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 23
+  },
+  "月光水晶": {
+    "name": "月光水晶",
+    "id": 5069100,
+    "image": "entities/pets/TMS284/5069100.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5069100.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5069100&region=TMS&v=284",
+    "sha256": "b0caf067631934c9fa3ff6d642432f345de62fd16733f2dfad24ca65846b3c7b",
+    "description": "用合资格材料宠物进行月光水晶合成；不是已有三宠套装效果的激活道具。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "月光水晶",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5069100",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5069100.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 38,
+    "height": 37
+  },
+  "特殊月光水晶": {
+    "name": "特殊月光水晶",
+    "id": 5069101,
+    "image": "entities/pets/TMS284/5069101.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5069101.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5069101&region=TMS&v=284",
+    "sha256": "4f56cab30c218c8d658dea50d8eb3084cb2f43cc1821e77df2db886b2bfec29c",
+    "description": "使用当期特别奖池合宠；奖池、材料与售期按当期官方公告。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "特殊月光水晶",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5069101&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5069101.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 38,
+    "height": 38
+  },
+  "月光幻象": {
+    "name": "月光幻象",
+    "id": 5062406,
+    "image": "entities/pets/TMS284/5062406.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5062406.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5062406&region=TMS&v=284",
+    "sha256": "0da48df357163383129b757a8d534c87f050e4c3475b14ccebc48ce5afc84148",
+    "description": "用于合资格月光迷你／梦幻宠物的外观变更，不提高套组攻击力。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "月光幻象",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5062406&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5062406.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 36,
+    "height": 36
+  },
+  "极光幻象": {
+    "name": "极光幻象",
+    "id": 5062407,
+    "image": "entities/pets/TMS284/5062407.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5062407.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5062407&region=TMS&v=284",
+    "sha256": "08050fe9e55f1b716bf45e2af11d0863e2390991971587ca700c549428b2f295",
+    "description": "宠物装备外观变更道具；不是改变宠物本体的月光幻象。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "极光幻象",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5062407&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5062407.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 37,
+    "height": 36
+  },
+  "月光水晶钥匙": {
+    "name": "月光水晶钥匙",
+    "id": 1802653,
+    "image": "entities/pets/TMS284/1802653.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1802653.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1802653&region=TMS&v=284",
+    "sha256": "513d4315b12d4b11f26e634d050c3343105cb83a1fe18397a4ad4331d6840775",
+    "description": "月光迷你宠物用宠物装备，随佩戴宠物改变外观；不能使用宠装能力值转移咒文书。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "月光水晶鑰匙",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1802653",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1802653.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 38,
+    "height": 38
+  },
+  "深夜蝴蝶庭园": {
+    "name": "深夜蝴蝶庭园",
+    "id": 3018609,
+    "image": "entities/pets/TMS284/3018609.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/3018609.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=3018609&region=TMS&v=284",
+    "sha256": "302e46a2ed4bc0249b5dfeecd32b57d3de62dec5e0c8b9151b1408f912d64c3a",
+    "description": "小铃兰／黄昏／新野三宠收集任务的椅子奖励，不提供额外攻击力；服务器当前可接状态仍待核实。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "深夜蝴蝶庭園",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/3018609",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/3018609.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 35,
+    "height": 32
+  },
+  "优质生命水": {
+    "name": "优质生命水",
+    "id": 5689000,
+    "image": "entities/pets/TMS284/5689000.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5689000.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5689000&region=TMS&v=284",
+    "sha256": "c41560613024c203feedb3cb105d67bff8580c7f0236b87d817c8ba1e53b2b9b",
+    "description": "合资格宠物续期90天，剩余魔法时间最高365天；说明排除奇幻宠物。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "優質生命水",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5689000",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5689000.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 31,
+    "height": 31
+  },
+  "永恒的生命水": {
+    "name": "永恒的生命水",
+    "id": 5180003,
+    "image": "entities/pets/TMS284/5180003.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5180003.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5180003&region=TMS&v=284",
+    "sha256": "a05a19ced73a6b4659898017dee726561a7f39c7b080ecd1d17bad280811c0bf",
+    "description": "让合资格宠物的魔法时间变永久；排除奇迹宠物和闪亮星星宠物，当前兑换数量见专题限定。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "永恆的生命水",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5180003",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5180003.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 31,
+    "height": 31
+  },
+  "宠物硬币": {
+    "name": "宠物硬币",
+    "id": 2434162,
+    "image": "entities/pets/TMS284/2434162.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2434162.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2434162&region=TMS&v=284",
+    "sha256": "34060b5f486de50c27b5930f657343996b38f53b44c54fa92f7c00ab9f61c796",
+    "description": "合资格宠物交换取得；双击开启兑换选单。普通里程直售宠物不能据此当作换币材料。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "寵物硬幣",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2434162",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2434162.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 28,
+    "height": 29
+  },
+  "宠物白金剪刀": {
+    "name": "宠物白金剪刀",
+    "id": 5520003,
+    "image": "entities/pets/TMS284/5520003.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5520003.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5520003&region=TMS&v=284",
+    "sha256": "8afac1d6e64ca5a0321cb25a4d876b94e30b6d3f32aa5b69e102d77888200f90",
+    "description": "处理合资格宠物本体的交易；登记过四至六宠技能的宠物永久失去宠物剪刀资格。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "寵物白金剪刀",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5520003",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5520003.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 33
+  },
+  "宠物强化箱": {
+    "name": "宠物强化箱",
+    "id": 5192000,
+    "image": "entities/pets/TMS284/5192000.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5192000.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5192000&region=TMS&v=284",
+    "sha256": "ed89fa50c4d390405f3aa701550388a4dd2e6ea86843f006cb05d544a2829fb3",
+    "description": "重设合资格宠物的潜在能力；购买与适用范围按当前商品说明。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "寵物強化箱",
+    "itemType": "宠物／宠装／月光道具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/pets/generations/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5192000",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5192000.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 32
+  }
+}

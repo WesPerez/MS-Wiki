@@ -36,7 +36,7 @@ theme:
 
 extra_css:
   - assets/wiki-search.css
-  - assets/calculators.css?v=20261208-profession-visuals1
+  - assets/calculators.css?v=20261208-site-visuals1
 
 extra_javascript:
   - assets/search-core.js?v=20261208-guild-alias1
@@ -44,7 +44,7 @@ extra_javascript:
   - assets/calculator-core.js?v=20261206-import3
   - assets/screenshot-ocr.js?v=20261206-import3
   - assets/screenshot-library.js?v=20261207-screenshot-library1
-  - assets/calculators.js?v=20261208-profession-visuals1
+  - assets/calculators.js?v=20261208-site-visuals1
 
 plugins:
   - search:
@@ -109,6 +109,8 @@ nav:
       - S4 装备规划: events/challenger-s4-equipment.md
   - 资料维护:
       - 检索与来源: reference/research-guide.md
+      - 技能与人物: reference/entities.md
+      - 配图审查: reference/visual-audit.md
       - 核查记录: reference/current-audit.md
   - 待核实: reference/pending-verification.md
 

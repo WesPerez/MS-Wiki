@@ -1,0 +1,2558 @@
+{
+  "8645010": {
+    "name": "安萨斯迪温",
+    "status": "verified-image",
+    "id": 8645010,
+    "nativeName": "安薩斯迪溫",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645010",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645010/render/stand/0",
+    "width": 326,
+    "height": 334,
+    "nameStatus": "TWMS256-client",
+    "level": 260,
+    "image": "game/mob-TWMS-256-8645010.png",
+    "sha256": "71e59b3d85f82d11047d4a5c0f070423f3211bc04576924c8eaefbd10d85d595",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645010",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645010/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645011": {
+    "name": "奥赛西翁",
+    "status": "verified-image",
+    "id": 8645011,
+    "nativeName": "奧賽西翁",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645011",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645011/render/stand/0",
+    "width": 309,
+    "height": 334,
+    "nameStatus": "TWMS256-client",
+    "level": 262,
+    "image": "game/mob-TWMS-256-8645011.png",
+    "sha256": "9e6f95f063411fbd5700fae1b6c9cec25d8fcba5b59e6fbdd3bc7bf39d3647cb",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645011",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645011/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645012": {
+    "name": "特兰森迪温",
+    "status": "verified-image",
+    "id": 8645012,
+    "nativeName": "特蘭森迪溫",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645012",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645012/render/stand/0",
+    "width": 221,
+    "height": 292,
+    "nameStatus": "TWMS256-client",
+    "level": 261,
+    "image": "game/mob-TWMS-256-8645012.png",
+    "sha256": "15c0da81a67277ef9f11b977a43554b96b0c7a80c5e9fa730eedbaab734e859f",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645012",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645012/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645022": {
+    "name": "安普里欧",
+    "status": "verified-image",
+    "id": 8645022,
+    "nativeName": "安普里歐",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645022",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645022/render/stand/0",
+    "width": 325,
+    "height": 330,
+    "nameStatus": "TWMS256-client",
+    "level": 264,
+    "image": "game/mob-TWMS-256-8645022.png",
+    "sha256": "b3f90abdf87abce15c23109fc5064b26684867efaaa44281d3b477a0a6407a52",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645022",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645022/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645023": {
+    "name": "普欧维里",
+    "status": "verified-image",
+    "id": 8645023,
+    "nativeName": "普歐維里",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645023",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645023/render/stand/0",
+    "width": 183,
+    "height": 182,
+    "nameStatus": "TWMS256-client",
+    "level": 263,
+    "image": "game/mob-TWMS-256-8645023.png",
+    "sha256": "f0c1a5e2dea48b06ff3b92db272df988af08cca13489cbe2fa4658dc53972eef",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645023",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645023/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645070": {
+    "name": "强力的奥赛西翁",
+    "status": "verified-image",
+    "id": 8645070,
+    "nativeName": "強力的奧賽西翁",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645070",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645070/render/stand/0",
+    "width": 309,
+    "height": 334,
+    "nameStatus": "TWMS256-client",
+    "level": 262,
+    "image": "game/mob-TWMS-256-8645070.png",
+    "sha256": "e2b68a91c7d273e964050fdec37ab907b3ef5de6b59c2f2c5144bc3175c0e6d8",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645070",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645070/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645071": {
+    "name": "强力的普欧维里",
+    "status": "verified-image",
+    "id": 8645071,
+    "nativeName": "強力的普歐維里",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645071",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645071/render/stand/0",
+    "width": 183,
+    "height": 182,
+    "nameStatus": "TWMS256-client",
+    "level": 263,
+    "image": "game/mob-TWMS-256-8645071.png",
+    "sha256": "adbd9e9739fc4ae9e2be4acfcc1353ffe0771c8d0e06d8c9458ae1555305e3ed",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645071",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645071/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645072": {
+    "name": "强力的安普里欧",
+    "status": "verified-image",
+    "id": 8645072,
+    "nativeName": "強力的安普里歐",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645072",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645072/render/stand/0",
+    "width": 325,
+    "height": 330,
+    "nameStatus": "TWMS256-client",
+    "level": 264,
+    "image": "game/mob-TWMS-256-8645072.png",
+    "sha256": "334734e901a82d14cab91a1efb17b757540170084516fc69658f39a4bd0e636a",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645072",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645072/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645123": {
+    "name": "黑色太阳步兵",
+    "status": "verified-image",
+    "id": 8645123,
+    "nativeName": "黑色太陽步兵",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645123",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645123/render/stand/0",
+    "width": 78,
+    "height": 79,
+    "nameStatus": "TWMS256-client",
+    "level": 260,
+    "image": "game/mob-TWMS-256-8645123.png",
+    "sha256": "0f0708cfb4750cc449c435f61eddc73474562cb0c13e06b0143febfd2935d25f",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645123",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645123/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645124": {
+    "name": "黑色太阳弓兵",
+    "status": "verified-image",
+    "id": 8645124,
+    "nativeName": "黑色太陽弓兵",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645124",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645124/render/stand/0",
+    "width": 104,
+    "height": 79,
+    "nameStatus": "TWMS256-client",
+    "level": 260,
+    "image": "game/mob-TWMS-256-8645124.png",
+    "sha256": "933ea7db3b90079fd2ebb1f8b730e5e69025580468e31fc8c6a0b8efdeea9019",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645124",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645124/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645125": {
+    "name": "怪物海鸥",
+    "status": "verified-image",
+    "id": 8645125,
+    "nativeName": "怪物海鷗",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645125",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645125/render/stand/0",
+    "width": 140,
+    "height": 106,
+    "nameStatus": "TWMS256-client",
+    "level": 260,
+    "image": "game/mob-TWMS-256-8645125.png",
+    "sha256": "42c25ad20bb378af72e9e18f3ddf75b4c8a299bded33f0c055b9c79cd5b9c9f4",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645125",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645125/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645126": {
+    "name": "火焰精灵",
+    "status": "verified-image",
+    "id": 8645126,
+    "nativeName": "火焰精靈",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645126",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645126/render/stand/0",
+    "width": 170,
+    "height": 240,
+    "nameStatus": "TWMS256-client",
+    "level": 261,
+    "image": "game/mob-TWMS-256-8645126.png",
+    "sha256": "c0f8e6c520749dc6cee7107e90db1d42e231d402598228143a869981e2519bdd",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645126",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645126/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645127": {
+    "name": "漂泊的学者幽灵",
+    "status": "verified-image",
+    "id": 8645127,
+    "nativeName": "漂泊的學者幽靈",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645127",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645127/render/stand/0",
+    "width": 154,
+    "height": 209,
+    "nameStatus": "TWMS256-client",
+    "level": 261,
+    "image": "game/mob-TWMS-256-8645127.png",
+    "sha256": "768fb9616cae50a0ce725279c476b55b8286ee81ce7c32b3646c8649e232ffc0",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645127",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645127/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645128": {
+    "name": "充满好奇心的学者幽灵",
+    "status": "verified-image",
+    "id": 8645128,
+    "nativeName": "充滿好奇心的學者幽靈",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645128",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645128/render/stand/0",
+    "width": 125,
+    "height": 209,
+    "nameStatus": "TWMS256-client",
+    "level": 261,
+    "image": "game/mob-TWMS-256-8645128.png",
+    "sha256": "e69b41dd30744bf669e32089f77c85ee5516908f7ba6e3ae1986329ee50f5aa1",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645128",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645128/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645129": {
+    "name": "黑色太阳炸弹兵",
+    "status": "verified-image",
+    "id": 8645129,
+    "nativeName": "黑色太陽炸彈兵",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645129",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645129/render/stand/0",
+    "width": 79,
+    "height": 92,
+    "nameStatus": "TWMS256-client",
+    "level": 264,
+    "image": "game/mob-TWMS-256-8645129.png",
+    "sha256": "7d43079635aae39b011a8e3038111dd3dc03377db5daa0887f19d628b6dcd25d",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645129",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645129/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645130": {
+    "name": "黑色太阳士兵",
+    "status": "verified-image",
+    "id": 8645130,
+    "nativeName": "黑色太陽士兵",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645130",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645130/render/stand/0",
+    "width": 108,
+    "height": 92,
+    "nameStatus": "TWMS256-client",
+    "level": 264,
+    "image": "game/mob-TWMS-256-8645130.png",
+    "sha256": "67ccc56baaeba21c83cf5726231fa66c545bcad2eec18e967150cd92462fc5a4",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645130",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645130/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645131": {
+    "name": "雷普步兵",
+    "status": "verified-image",
+    "id": 8645131,
+    "nativeName": "雷普步兵",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645131",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645131/render/stand/0",
+    "width": 115,
+    "height": 90,
+    "nameStatus": "TWMS256-client",
+    "level": 262,
+    "image": "game/mob-TWMS-256-8645131.png",
+    "sha256": "31711e0b461b5036dbcc529f8be2d05037bddf6481bf198b74ffbcf973c46203",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645131",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645131/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645132": {
+    "name": "雷普法师",
+    "status": "verified-image",
+    "id": 8645132,
+    "nativeName": "雷普法師",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645132",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645132/render/stand/0",
+    "width": 78,
+    "height": 105,
+    "nameStatus": "TWMS256-client",
+    "level": 262,
+    "image": "game/mob-TWMS-256-8645132.png",
+    "sha256": "106ddcc9abdaa19d524ccb9d2939d82e59ea2c582696fce4eab4e2b4fedde9eb",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645132",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645132/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645133": {
+    "name": "雷普暗杀者",
+    "status": "verified-image",
+    "id": 8645133,
+    "nativeName": "雷普暗殺者",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645133",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645133/render/stand/0",
+    "width": 52,
+    "height": 85,
+    "nameStatus": "TWMS256-client",
+    "level": 263,
+    "image": "game/mob-TWMS-256-8645133.png",
+    "sha256": "b246385d7cdecd292c8ad79ebaf7a29a79d72b8cacaa3440bfda97f7ed7ae709",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645133",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645133/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645134": {
+    "name": "雷普机甲兵",
+    "status": "verified-image",
+    "id": 8645134,
+    "nativeName": "雷普機甲兵",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645134",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645134/render/stand/0",
+    "width": 150,
+    "height": 121,
+    "nameStatus": "TWMS256-client",
+    "level": 263,
+    "image": "game/mob-TWMS-256-8645134.png",
+    "sha256": "1673325fd5fb5e98458ed67faf890eb075e3d59fd6bc3f298b0b411fa46dfb5c",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645134",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645134/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645200": {
+    "name": "沙刃暴掠军",
+    "status": "verified-image",
+    "id": 8645200,
+    "nativeName": "沙刃暴掠軍",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645200",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645200/render/stand/0",
+    "width": 142,
+    "height": 112,
+    "nameStatus": "TWMS256-client",
+    "level": 265,
+    "image": "game/mob-TWMS-256-8645200.png",
+    "sha256": "6ba0da8e8dee9869dc071896f4fb70591a504fd54d85b3a58e86121460d38fbe",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645200",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645200/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645201": {
+    "name": "钢铁子弹杀手",
+    "status": "verified-image",
+    "id": 8645201,
+    "nativeName": "鋼鐵子彈殺手",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645201",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645201/render/stand/0",
+    "width": 132,
+    "height": 116,
+    "nameStatus": "TWMS256-client",
+    "level": 265,
+    "image": "game/mob-TWMS-256-8645201.png",
+    "sha256": "cafc63d0d080e038cb12d7cfccd77054e08a34e719c10a3f0fedfb8c6d495951",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645201",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645201/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645202": {
+    "name": "探索的福克斯里恩",
+    "status": "verified-image",
+    "id": 8645202,
+    "nativeName": "探索的福克斯里恩",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645202",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645202/render/stand/0",
+    "width": 103,
+    "height": 86,
+    "nameStatus": "TWMS256-client",
+    "level": 266,
+    "image": "game/mob-TWMS-256-8645202.png",
+    "sha256": "fccc976ad6f584de0bef4f03906ec360fb13c000036ea370b4f2529b1feab931",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645202",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645202/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645203": {
+    "name": "古物收集家福克斯里恩",
+    "status": "verified-image",
+    "id": 8645203,
+    "nativeName": "古物收集家福克斯里恩",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645203",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645203/render/stand/0",
+    "width": 103,
+    "height": 112,
+    "nameStatus": "TWMS256-client",
+    "level": 267,
+    "image": "game/mob-TWMS-256-8645203.png",
+    "sha256": "6c376c37c4365a66c92ed22759739090a86fe2a88b62ae04855de81a1e4599e3",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645203",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645203/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645204": {
+    "name": "严格的站务员",
+    "status": "verified-image",
+    "id": 8645204,
+    "nativeName": "嚴格的站務員",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645204",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645204/render/stand/0",
+    "width": 181,
+    "height": 160,
+    "nameStatus": "TWMS256-client",
+    "level": 268,
+    "image": "game/mob-TWMS-256-8645204.png",
+    "sha256": "c2244604bfeeee9d74d9da85e49340cdde9a213105603f0a9a19182457db094a",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645204",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645204/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645205": {
+    "name": "失去主人的看门狗",
+    "status": "verified-image",
+    "id": 8645205,
+    "nativeName": "失去主人的看門狗",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645205",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645205/render/stand/0",
+    "width": 125,
+    "height": 93,
+    "nameStatus": "TWMS256-client",
+    "level": 269,
+    "image": "game/mob-TWMS-256-8645205.png",
+    "sha256": "e195b4bd5b23a233b6879d6a9025d6b0b15b2e4fb566f410cd6c1e939a36f0ca",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645205",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645205/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645290": {
+    "name": "强化型珊瑚石守卫",
+    "status": "verified-image",
+    "id": 8645290,
+    "nativeName": "強化型珊瑚石守衛",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645290",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645290/render/stand/0",
+    "width": 172,
+    "height": 208,
+    "nameStatus": "TWMS256-client",
+    "level": 270,
+    "image": "game/mob-TWMS-256-8645290.png",
+    "sha256": "2ada12752611b30a799c6ef72270b7f6af42db786d325c58c11f4aaee077279e",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645290",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645290/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645291": {
+    "name": "强化型橄榄石守卫",
+    "status": "verified-image",
+    "id": 8645291,
+    "nativeName": "強化型橄欖石守衛",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645291",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645291/render/stand/0",
+    "width": 180,
+    "height": 194,
+    "nameStatus": "TWMS256-client",
+    "level": 270,
+    "image": "game/mob-TWMS-256-8645291.png",
+    "sha256": "4ab3e3b2e59c5b165f73eea39b9b53c099f862664296ce083644ce448debe373",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645291",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645291/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645292": {
+    "name": "强化型金刚石守卫",
+    "status": "verified-image",
+    "id": 8645292,
+    "nativeName": "強化型金剛石守衛",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645292",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645292/render/stand/0",
+    "width": 274,
+    "height": 219,
+    "nameStatus": "TWMS256-client",
+    "level": 270,
+    "image": "game/mob-TWMS-256-8645292.png",
+    "sha256": "ef7b4262d87d1f899a6022e5221d64662687c677b16bc666deca0491b80b7da0",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645292",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645292/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645293": {
+    "name": "安格洛机器人 A型",
+    "status": "verified-image",
+    "id": 8645293,
+    "nativeName": "安格洛機器人 A型",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645293",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645293/render/stand/0",
+    "width": 208,
+    "height": 196,
+    "nameStatus": "TWMS256-client",
+    "level": 271,
+    "image": "game/mob-TWMS-256-8645293.png",
+    "sha256": "f57fbf7c14301d525cf8681602711dcf8a898a1b54e2fc23531cfd82fba7514f",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645293",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645293/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645294": {
+    "name": "安格洛机器人 B型",
+    "status": "verified-image",
+    "id": 8645294,
+    "nativeName": "安格洛機器人 B型",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645294",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645294/render/stand/0",
+    "width": 172,
+    "height": 174,
+    "nameStatus": "TWMS256-client",
+    "level": 271,
+    "image": "game/mob-TWMS-256-8645294.png",
+    "sha256": "ccd2fc9792c5407c0618347100b2fd97b031dc4c2386bb3025bd2a189794b7ac",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645294",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645294/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645295": {
+    "name": "安格洛机器人 C型",
+    "status": "verified-image",
+    "id": 8645295,
+    "nativeName": "安格洛機器人 C型",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645295",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645295/render/stand/0",
+    "width": 215,
+    "height": 185,
+    "nameStatus": "TWMS256-client",
+    "level": 271,
+    "image": "game/mob-TWMS-256-8645295.png",
+    "sha256": "8c83747a48ee4ad36ef0c088499efbe1b7847f781ba813df9d7275828fe22d7e",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645295",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645295/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645296": {
+    "name": "刚玉警卫兵",
+    "status": "verified-image",
+    "id": 8645296,
+    "nativeName": "剛玉警衛兵",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645296",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645296/render/stand/0",
+    "width": 201,
+    "height": 166,
+    "nameStatus": "TWMS256-client",
+    "level": 272,
+    "image": "game/mob-TWMS-256-8645296.png",
+    "sha256": "31e42aea96509f77132b04cb6a81b03b85a7b8e6e54b186aaf7ea107ea997be8",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645296",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645296/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645297": {
+    "name": "玛瑙警卫兵",
+    "status": "verified-image",
+    "id": 8645297,
+    "nativeName": "瑪瑙警衛兵",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645297",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645297/render/stand/0",
+    "width": 124,
+    "height": 144,
+    "nameStatus": "TWMS256-client",
+    "level": 272,
+    "image": "game/mob-TWMS-256-8645297.png",
+    "sha256": "8076f7c0409b89bb0e47f662632b2d8fbfb4fa29999313d5e5d038e7c60f698b",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645297",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645297/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645298": {
+    "name": "坍塌的实验体",
+    "status": "verified-image",
+    "id": 8645298,
+    "nativeName": "坍塌的實驗體",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645298",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645298/render/stand/0",
+    "width": 289,
+    "height": 261,
+    "nameStatus": "TWMS256-client",
+    "level": 273,
+    "image": "game/mob-TWMS-256-8645298.png",
+    "sha256": "6748f63dc1ddc739afdaace7a6129d81218ff096f074159179431733a8d65bbc",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645298",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645298/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645299": {
+    "name": "失败的实验体",
+    "status": "verified-image",
+    "id": 8645299,
+    "nativeName": "失敗的實驗體",
+    "region": "TWMS",
+    "version": 256,
+    "source": "https://maplestory.io/api/TWMS/256/mob/8645299",
+    "action": "stand",
+    "scope": "historical-TWMS-client-image",
+    "imageUrl": "https://maplestory.io/api/TWMS/256/mob/8645299/render/stand/0",
+    "width": 282,
+    "height": 268,
+    "nameStatus": "TWMS256-client",
+    "level": 274,
+    "image": "game/mob-TWMS-256-8645299.png",
+    "sha256": "3dafbaeaf42feda0e6316f2fbc8727ea7299bc0605722fa5e9183bac703b61a4",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645299",
+        "scope": "historical-TWMS-client-image"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/TWMS/256/mob/8645299/render/stand/0",
+        "region": "TWMS",
+        "version": 256,
+        "scope": "historical-TWMS-client-image"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645365": {
+    "name": "墨影蝴蝶",
+    "status": "verified-image",
+    "id": 8645365,
+    "nativeName": "Ink-Shaded Butterfly",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645365",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645365/render/stand/0",
+    "width": 226,
+    "height": 215,
+    "nameStatus": "provisional-zh",
+    "level": 275,
+    "image": "game/mob-GMS-270-8645365.png",
+    "sha256": "fd71b31ef00003e40b2322383d363b7eaca73dc123bfc9ea32a295e6d2b7e3bf",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645365",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645365/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645366": {
+    "name": "凋零春季研究员",
+    "status": "verified-image",
+    "id": 8645366,
+    "nativeName": "Withered Spring Researcher",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645366",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645366/render/stand/0",
+    "width": 211,
+    "height": 179,
+    "nameStatus": "provisional-zh",
+    "level": 275,
+    "image": "game/mob-GMS-270-8645366.png",
+    "sha256": "14b55848f062a4b3f0db3cf805cbf1b72400121d90ebc4eca4abcf64735e3fd2",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645366",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645366/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645367": {
+    "name": "墨影丹顶鹤",
+    "status": "verified-image",
+    "id": 8645367,
+    "nativeName": "Ink-Shaded Red-Crowned Crane",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645367",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645367/render/stand/0",
+    "width": 241,
+    "height": 266,
+    "nameStatus": "provisional-zh",
+    "level": 276,
+    "image": "game/mob-GMS-270-8645367.png",
+    "sha256": "88bb070d6d481a82de09bcf76537341e1a4366c70834b080c987aaa86d3d9ccc",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645367",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645367/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645368": {
+    "name": "温和夏季研究员",
+    "status": "verified-image",
+    "id": 8645368,
+    "nativeName": "Gentle Summer Researcher",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645368",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645368/render/stand/0",
+    "width": 172,
+    "height": 189,
+    "nameStatus": "provisional-zh",
+    "level": 276,
+    "image": "game/mob-GMS-270-8645368.png",
+    "sha256": "b567b6afe7759aba6cf990e0bd7397f3fc03a48f0c76be884c2c0ca3c5ed07e9",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645368",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645368/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645369": {
+    "name": "墨斑貂",
+    "status": "verified-image",
+    "id": 8645369,
+    "nativeName": "Inkblot Sable",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645369",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645369/render/stand/0",
+    "width": 193,
+    "height": 220,
+    "nameStatus": "provisional-zh",
+    "level": 277,
+    "image": "game/mob-GMS-270-8645369.png",
+    "sha256": "97c4a7708fb0742d94a84b849e174b5402cee33211a217ecc00043ba458b9409",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645369",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645369/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645370": {
+    "name": "困倦秋季研究员",
+    "status": "verified-image",
+    "id": 8645370,
+    "nativeName": "Drowsy Autumn Researcher",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645370",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645370/render/stand/0",
+    "width": 172,
+    "height": 189,
+    "nameStatus": "provisional-zh",
+    "level": 277,
+    "image": "game/mob-GMS-270-8645370.png",
+    "sha256": "b739077b8fb5929fb2edd2e85fcda8348a2ad73e5e4d5379ab48d43dffa00099",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645370",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645370/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645371": {
+    "name": "墨翼猫头鹰",
+    "status": "verified-image",
+    "id": 8645371,
+    "nativeName": "Ink-Winged Owl",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645371",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645371/render/stand/0",
+    "width": 245,
+    "height": 239,
+    "nameStatus": "provisional-zh",
+    "level": 279,
+    "image": "game/mob-GMS-270-8645371.png",
+    "sha256": "0fd0d79819cea6f037a9fb0b04533cd8827d7592d2ce3be71eed57cdfe2fccf2",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645371",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645371/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645372": {
+    "name": "严寒冬季研究员",
+    "status": "verified-image",
+    "id": 8645372,
+    "nativeName": "Harsh Winter Researcher",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645372",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645372/render/stand/0",
+    "width": 185,
+    "height": 198,
+    "nameStatus": "provisional-zh",
+    "level": 278,
+    "image": "game/mob-GMS-270-8645372.png",
+    "sha256": "6bb10c84752c5f7417ac82ca7007e46b267a02369e82c06d3639442df0da4f4e",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645372",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645372/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645400": {
+    "name": "高等雷普步兵",
+    "status": "verified-image",
+    "id": 8645400,
+    "nativeName": "High Flora Foot Soldier",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645400",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645400/render/stand/0",
+    "width": 259,
+    "height": 260,
+    "nameStatus": "provisional-zh",
+    "level": 280,
+    "image": "game/mob-GMS-270-8645400.png",
+    "sha256": "e8b769ba1db71e1a40c3d062de742660cfd292c512ec56c515dcc72bf5563988",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645400",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645400/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645401": {
+    "name": "高等雷普法师",
+    "status": "verified-image",
+    "id": 8645401,
+    "nativeName": "High Flora Magician",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645401",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645401/render/stand/0",
+    "width": 242,
+    "height": 245,
+    "nameStatus": "provisional-zh",
+    "level": 281,
+    "image": "game/mob-GMS-270-8645401.png",
+    "sha256": "46408a315f11fc748522df9ff25ee8c3be8879be9d9272348766b34d03eebe34",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645401",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645401/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645402": {
+    "name": "高等雷普装甲兵",
+    "status": "verified-image",
+    "id": 8645402,
+    "nativeName": "High Flora Armored Soldier",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645402",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645402/render/stand/0",
+    "width": 369,
+    "height": 370,
+    "nameStatus": "provisional-zh",
+    "level": 282,
+    "image": "game/mob-GMS-270-8645402.png",
+    "sha256": "6db2ef19623eb0fd0b33d83c54aa06f0bd9009ba1f622b0e7b3a3d4154c09f94",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645402",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645402/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645403": {
+    "name": "高等雷普长剑兵",
+    "status": "verified-image",
+    "id": 8645403,
+    "nativeName": "High Flora Longswordsman",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645403",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645403/render/stand/0",
+    "width": 259,
+    "height": 260,
+    "nameStatus": "provisional-zh",
+    "level": 283,
+    "image": "game/mob-GMS-270-8645403.png",
+    "sha256": "5748af0ccfd4b8e1b3028109d2fba36a3ef8f6bf85c1e471c03747c92cd84214",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645403",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645403/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645404": {
+    "name": "冻结的雷普步兵",
+    "status": "verified-image",
+    "id": 8645404,
+    "nativeName": "Frozen Flora Foot Soldier",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645404",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645404/render/stand/0",
+    "width": 186,
+    "height": 183,
+    "nameStatus": "provisional-zh",
+    "level": 284,
+    "image": "game/mob-GMS-270-8645404.png",
+    "sha256": "881e43dc683e3bbf89c783c866b63807057ede6dd9e3ef04d50a943dffa7433d",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645404",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645404/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645405": {
+    "name": "冻结的雷普法师",
+    "status": "verified-image",
+    "id": 8645405,
+    "nativeName": "Frozen Flora Magician",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645405",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645405/render/stand/0",
+    "width": 145,
+    "height": 169,
+    "nameStatus": "provisional-zh",
+    "level": 284,
+    "image": "game/mob-GMS-270-8645405.png",
+    "sha256": "ff67a69e7df1a8bf1f743158e0d42198bf92b32b4bc48d2cd3e504bb9f96fade",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645405",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645405/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645420": {
+    "name": "绝望的守卫",
+    "status": "verified-image",
+    "id": 8645420,
+    "nativeName": "Despairing Guard",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645420",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645420/render/stand/0",
+    "width": 260,
+    "height": 269,
+    "nameStatus": "provisional-zh",
+    "level": 285,
+    "image": "game/mob-GMS-270-8645420.png",
+    "sha256": "60891faa85b24b842ae152ea6a47c84e04eb5caaf3ea8078536fd6a535de253e",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645420",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645420/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645421": {
+    "name": "怪异影鸟",
+    "status": "verified-image",
+    "id": 8645421,
+    "nativeName": "Monstrous Shadow Bird",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645421",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645421/render/stand/0",
+    "width": 258,
+    "height": 261,
+    "nameStatus": "provisional-zh",
+    "level": 286,
+    "image": "game/mob-GMS-270-8645421.png",
+    "sha256": "fd3fe3a04f24ce0427e7d7947605465bdcbcb86b1e06cdbd3014b37b5a997370",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645421",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645421/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645422": {
+    "name": "深渊守卫",
+    "status": "verified-image",
+    "id": 8645422,
+    "nativeName": "Abyssal Guard",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645422",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645422/render/stand/0",
+    "width": 237,
+    "height": 239,
+    "nameStatus": "provisional-zh",
+    "level": 286,
+    "image": "game/mob-GMS-270-8645422.png",
+    "sha256": "b3a1c13a08c39423527aa146ea2fd4202ff50875015771694b7cb356c90bb542",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645422",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645422/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645423": {
+    "name": "绝望的猎人",
+    "status": "verified-image",
+    "id": 8645423,
+    "nativeName": "Despairing Hunter",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645423",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645423/render/stand/0",
+    "width": 161,
+    "height": 225,
+    "nameStatus": "provisional-zh",
+    "level": 287,
+    "image": "game/mob-GMS-270-8645423.png",
+    "sha256": "adf92e2a456670f9d20ef577dde8eadf3b20027da76a79d52cae09c99848ba8b",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645423",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645423/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645424": {
+    "name": "暗影黑豹",
+    "status": "verified-image",
+    "id": 8645424,
+    "nativeName": "Shadowy Black Panther",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645424",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645424/render/stand/0",
+    "width": 262,
+    "height": 196,
+    "nameStatus": "provisional-zh",
+    "level": 288,
+    "image": "game/mob-GMS-270-8645424.png",
+    "sha256": "0f148a40626f592f833b15b22384132828cb7c7161bfd69a35a6d91c86482d07",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645424",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645424/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645425": {
+    "name": "深渊猎人",
+    "status": "verified-image",
+    "id": 8645425,
+    "nativeName": "Abyssal Hunter",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645425",
+    "action": "move",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645425/render/move/0",
+    "width": 191,
+    "height": 209,
+    "nameStatus": "provisional-zh",
+    "level": 288,
+    "image": "game/mob-GMS-270-8645425.png",
+    "sha256": "5a82c2e63109f158866df92acbf6237c79b0d425876fafaa5621bf115fcbed64",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645425",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645425/render/move/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645426": {
+    "name": "本源骑士",
+    "status": "verified-image",
+    "id": 8645426,
+    "nativeName": "Knight of the Source",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645426",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645426/render/stand/0",
+    "width": 233,
+    "height": 287,
+    "nameStatus": "provisional-zh",
+    "level": 289,
+    "image": "game/mob-GMS-270-8645426.png",
+    "sha256": "3021b65dcf649872c559f03709433f9a883e34fddfa64db83dbe8c47486c6e3b",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645426",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645426/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645427": {
+    "name": "本源祭司",
+    "status": "verified-image",
+    "id": 8645427,
+    "nativeName": "Priest of the Source",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645427",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645427/render/stand/0",
+    "width": 241,
+    "height": 272,
+    "nameStatus": "provisional-zh",
+    "level": 289,
+    "image": "game/mob-GMS-270-8645427.png",
+    "sha256": "8cb12e638fa3969356468debbc72b6b3190b6a26a4f9168352d4fa6dab3b6366",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645427",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645427/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645460": {
+    "name": "吞灰之魂",
+    "status": "verified-image",
+    "id": 8645460,
+    "nativeName": "Ash-Devouring Soul",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645460",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645460/render/stand/0",
+    "width": 348,
+    "height": 309,
+    "nameStatus": "provisional-zh",
+    "level": 290,
+    "image": "game/mob-GMS-270-8645460.png",
+    "sha256": "66e7b4ebb9e577c200c90fdf05b5665e0d5b25db871720408e73c2cbee21dba7",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645460",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645460/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645461": {
+    "name": "吞寂之魂",
+    "status": "verified-image",
+    "id": 8645461,
+    "nativeName": "Silence-Swallowing Soul",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645461",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645461/render/stand/0",
+    "width": 338,
+    "height": 309,
+    "nameStatus": "provisional-zh",
+    "level": 291,
+    "image": "game/mob-GMS-270-8645461.png",
+    "sha256": "2a066ecd07337f455fcde4211f7333542feb0d069cf523c3f25c1f4b1f1a0f04",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645461",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645461/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645462": {
+    "name": "风暴审判者",
+    "status": "verified-image",
+    "id": 8645462,
+    "nativeName": "Judge of Storms",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645462",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645462/render/stand/0",
+    "width": 350,
+    "height": 307,
+    "nameStatus": "provisional-zh",
+    "level": 292,
+    "image": "game/mob-GMS-270-8645462.png",
+    "sha256": "2aa7e08a4e93dcee7d52b4745948325d4da4e1dc9428d1dc86a400d2a1c56135",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645462",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645462/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645463": {
+    "name": "永恒执行者",
+    "status": "verified-image",
+    "id": 8645463,
+    "nativeName": "Executor of Eternity",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645463",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645463/render/stand/0",
+    "width": 350,
+    "height": 307,
+    "nameStatus": "provisional-zh",
+    "level": 293,
+    "image": "game/mob-GMS-270-8645463.png",
+    "sha256": "7492b715d297739bf3df1c032372bd2b19b590f2830b88b764ff48a18779fa82",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645463",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645463/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645464": {
+    "name": "黑夜引路人",
+    "status": "verified-image",
+    "id": 8645464,
+    "nativeName": "Night Guide",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645464",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645464/render/stand/0",
+    "width": 381,
+    "height": 358,
+    "nameStatus": "provisional-zh",
+    "level": 294,
+    "image": "game/mob-GMS-270-8645464.png",
+    "sha256": "05d49fed15911c4f246a62b8b69a7de3da670022d584df0a8d1a158f1eec82ff",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645464",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645464/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645465": {
+    "name": "幻影引路人",
+    "status": "verified-image",
+    "id": 8645465,
+    "nativeName": "Phantasmal Guide",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645465",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645465/render/stand/0",
+    "width": 398,
+    "height": 358,
+    "nameStatus": "provisional-zh",
+    "level": 294,
+    "image": "game/mob-GMS-270-8645465.png",
+    "sha256": "cd1ccae3901c92f9dd75f33401b7e3dbdd976e48efb8d9d8cfe09472714c7ee4",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645465",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645465/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645466": {
+    "name": "灵魂斩杀者",
+    "status": "verified-image",
+    "id": 8645466,
+    "nativeName": "Soul Slayer",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645466",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645466/render/stand/0",
+    "width": 311,
+    "height": 305,
+    "nameStatus": "provisional-zh",
+    "level": 291,
+    "image": "game/mob-GMS-270-8645466.png",
+    "sha256": "6c8beac3e278d9b71b4eb5407a4a9590aabdd71e16427cf2ebdf235b4aae62bf",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645466",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645466/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645481": {
+    "name": "巡逻警卫机器人",
+    "status": "verified-image",
+    "id": 8645481,
+    "nativeName": "Patrol Securitron",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645481",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645481/render/stand/0",
+    "width": 187,
+    "height": 190,
+    "nameStatus": "provisional-zh",
+    "level": 295,
+    "image": "game/mob-GMS-270-8645481.png",
+    "sha256": "847be23d81857409009adf02374e1abe7481eeb5a2289d2cac3fee65d8482f99",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645481",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645481/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645482": {
+    "name": "突击警卫机器人",
+    "status": "verified-image",
+    "id": 8645482,
+    "nativeName": "Strike Securitron",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645482",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645482/render/stand/0",
+    "width": 187,
+    "height": 190,
+    "nameStatus": "provisional-zh",
+    "level": 296,
+    "image": "game/mob-GMS-270-8645482.png",
+    "sha256": "662601ad02bea0f4e2cbdbe9ba0977e342d5d626a2839a22ae77f93933afecbd",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645482",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645482/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645483": {
+    "name": "战斗机器人 N",
+    "status": "verified-image",
+    "id": 8645483,
+    "nativeName": "Combatron N",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645483",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645483/render/stand/0",
+    "width": 386,
+    "height": 331,
+    "nameStatus": "provisional-zh",
+    "level": 297,
+    "image": "game/mob-GMS-270-8645483.png",
+    "sha256": "b0756ad0a0505afd5755b709bb8217b4a80142cb2c71e3914dbe6d5a9d236e98",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645483",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645483/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645484": {
+    "name": "战斗机器人 EX",
+    "status": "verified-image",
+    "id": 8645484,
+    "nativeName": "Combatron EX",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645484",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645484/render/stand/0",
+    "width": 386,
+    "height": 331,
+    "nameStatus": "provisional-zh",
+    "level": 298,
+    "image": "game/mob-GMS-270-8645484.png",
+    "sha256": "c18d35844fcfb6e3497bdaccb607babd0037ac792df169266705ab0ad2ef282d",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645484",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645484/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645485": {
+    "name": "克洛诺斯的残影",
+    "status": "verified-image",
+    "id": 8645485,
+    "nativeName": "Kronos's Remnant",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645485",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645485/render/stand/0",
+    "width": 298,
+    "height": 281,
+    "nameStatus": "provisional-zh",
+    "level": 299,
+    "image": "game/mob-GMS-270-8645485.png",
+    "sha256": "44958063e86696aec9a2175c4532a9c85ad7b721e9cfbbb7c840aab9f86c8053",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645485",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645485/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  },
+  "8645486": {
+    "name": "克洛诺斯的报复",
+    "status": "verified-image",
+    "id": 8645486,
+    "nativeName": "Kronos's Retribution",
+    "region": "GMS",
+    "version": 270,
+    "source": "https://maplestory.io/api/GMS/270/mob/8645486",
+    "action": "stand",
+    "scope": "GMS-image-same-boss-identity",
+    "imageUrl": "https://maplestory.io/api/GMS/270/mob/8645486/render/stand/0",
+    "width": 298,
+    "height": 281,
+    "nameStatus": "provisional-zh",
+    "level": 299,
+    "image": "game/mob-GMS-270-8645486.png",
+    "sha256": "3f0034735bb35b78911209e2eb908ede1fe900b023e3c663e46e13a39c41dbd4",
+    "fieldSources": {
+      "name": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645486",
+        "scope": "GMS-image-same-boss-identity"
+      },
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/grinding/monsters-260-plus/",
+        "scope": "editorial-navigation-summary"
+      },
+      "image": {
+        "url": "https://maplestory.io/api/GMS/270/mob/8645486/render/stand/0",
+        "region": "GMS",
+        "version": 270,
+        "scope": "GMS-image-same-boss-identity"
+      }
+    },
+    "description": "练级怪物外观对照；等级、地图、经验与枫币参考见260+怪物及经验枫币专题，图片不证明现行地图配置。",
+    "detailNote": "图像版本与当前玩法规则分别取证。"
+  }
+}

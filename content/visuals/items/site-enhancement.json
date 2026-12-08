@@ -1,0 +1,2893 @@
+{
+  "妖精之心": {
+    "name": "妖精之心",
+    "id": 1672073,
+    "image": "entities/enhancement/TMS284/1672073.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1672073.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1672073&region=TMS&v=284",
+    "sha256": "4f3af0aee97b8f92b998ad5369d453ca71426f0de2177e83764e97d1892f14e7",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "妖精之心",
+    "itemType": "装备／强化工具",
+    "stats": [
+      {
+        "label": "最大 HP",
+        "value": 100
+      }
+    ],
+    "requirements": [
+      "等级 100"
+    ],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。 已列数值为TWMS256未强化基础字段，不包含星力、卷轴、潜能、火花或当前版本变化。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/plasma-heart/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1672073",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1672073.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      },
+      "stats": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1672073",
+        "scope": "historical-clean-base-values-not-current-enhanced"
+      }
+    },
+    "width": 27,
+    "height": 30
+  },
+  "钛之心": {
+    "name": "钛之心",
+    "id": 1672040,
+    "image": "entities/enhancement/TMS284/1672040.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1672040.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1672040&region=TMS&v=284",
+    "sha256": "84cdc3e19113d36f7e0ef53b44de62db0e6848c2f0494ccaa379b94760ae67ca",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "鈦之心",
+    "itemType": "装备／强化工具",
+    "stats": [
+      {
+        "label": "力量 STR",
+        "value": 3
+      },
+      {
+        "label": "敏捷 DEX",
+        "value": 3
+      },
+      {
+        "label": "智力 INT",
+        "value": 3
+      },
+      {
+        "label": "幸运 LUK",
+        "value": 3
+      },
+      {
+        "label": "最大 HP",
+        "value": 50
+      }
+    ],
+    "requirements": [
+      "等级 100"
+    ],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。 已列数值为TWMS256未强化基础字段，不包含星力、卷轴、潜能、火花或当前版本变化。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/plasma-heart/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1672040",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1672040.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      },
+      "stats": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1672040",
+        "scope": "historical-clean-base-values-not-current-enhanced"
+      }
+    },
+    "width": 30,
+    "height": 31
+  },
+  "液体金属爱心": {
+    "name": "液体金属爱心",
+    "id": 1672077,
+    "image": "entities/enhancement/TMS284/1672077.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1672077.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1672077&region=TMS&v=284",
+    "sha256": "4f6cdd9e996a9c7a6c2f37fc8fa82a8667d258f71b6b22fe3844c8c14747b6ce",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "液體金屬愛心",
+    "itemType": "装备／强化工具",
+    "stats": [
+      {
+        "label": "力量 STR",
+        "value": 3
+      },
+      {
+        "label": "敏捷 DEX",
+        "value": 3
+      },
+      {
+        "label": "智力 INT",
+        "value": 3
+      },
+      {
+        "label": "幸运 LUK",
+        "value": 3
+      },
+      {
+        "label": "最大 HP",
+        "value": 100
+      }
+    ],
+    "requirements": [
+      "等级 120"
+    ],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。 已列数值为TWMS256未强化基础字段，不包含星力、卷轴、潜能、火花或当前版本变化。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/plasma-heart/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1672077",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1672077.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      },
+      "stats": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1672077",
+        "scope": "historical-clean-base-values-not-current-enhanced"
+      }
+    },
+    "width": 30,
+    "height": 32
+  },
+  "夫尼尔古代之弓": {
+    "name": "夫尼尔古代之弓",
+    "id": 1592018,
+    "image": "entities/enhancement/TMS284/1592018.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1592018.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1592018&region=TMS&v=284",
+    "sha256": "39e1b9401e437caaeb611ab8d9947962c1fc1b39788a873952d2166c4c8059aa",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "夫尼爾古代之弓",
+    "itemType": "装备／强化工具",
+    "stats": [
+      {
+        "label": "力量 STR",
+        "value": 40
+      },
+      {
+        "label": "敏捷 DEX",
+        "value": 40
+      },
+      {
+        "label": "攻击力",
+        "value": 160
+      }
+    ],
+    "requirements": [
+      "等级 150"
+    ],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。 已列数值为TWMS256未强化基础字段，不包含星力、卷轴、潜能、火花或当前版本变化。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1592018",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1592018.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      },
+      "stats": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1592018",
+        "scope": "historical-clean-base-values-not-current-enhanced"
+      }
+    },
+    "width": 32,
+    "height": 32
+  },
+  "航海师古代之弓": {
+    "name": "航海师古代之弓",
+    "id": 1592019,
+    "image": "entities/enhancement/TMS284/1592019.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1592019.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1592019&region=TMS&v=284",
+    "sha256": "26869363285939341cf3ddb57fc5cda6a4c711adc3a570d90f47a31163fe4de6",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "航海師古代之弓",
+    "itemType": "装备／强化工具",
+    "stats": [
+      {
+        "label": "力量 STR",
+        "value": 60
+      },
+      {
+        "label": "敏捷 DEX",
+        "value": 60
+      },
+      {
+        "label": "攻击力",
+        "value": 192
+      },
+      {
+        "label": "移动速度",
+        "value": 12
+      }
+    ],
+    "requirements": [
+      "等级 160"
+    ],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。 已列数值为TWMS256未强化基础字段，不包含星力、卷轴、潜能、火花或当前版本变化。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1592019",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1592019.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      },
+      "stats": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1592019",
+        "scope": "historical-clean-base-values-not-current-enhanced"
+      }
+    },
+    "width": 30,
+    "height": 27
+  },
+  "神秘冥界幽灵古代之弓": {
+    "name": "神秘冥界幽灵古代之弓",
+    "id": 1592020,
+    "image": "entities/enhancement/TMS284/1592020.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1592020.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1592020&region=TMS&v=284",
+    "sha256": "f0df06b5d97b663066855f908f2b83026c660f3452adf96b0d3a10b789150c45",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "神秘冥界幽靈古代之弓",
+    "itemType": "装备／强化工具",
+    "stats": [
+      {
+        "label": "力量 STR",
+        "value": 100
+      },
+      {
+        "label": "敏捷 DEX",
+        "value": 100
+      },
+      {
+        "label": "攻击力",
+        "value": 276
+      },
+      {
+        "label": "移动速度",
+        "value": 19
+      }
+    ],
+    "requirements": [
+      "等级 200"
+    ],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。 已列数值为TWMS256未强化基础字段，不包含星力、卷轴、潜能、火花或当前版本变化。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1592020",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1592020.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      },
+      "stats": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1592020",
+        "scope": "historical-clean-base-values-not-current-enhanced"
+      }
+    },
+    "width": 30,
+    "height": 28
+  },
+  "创世古代之弓": {
+    "name": "创世古代之弓",
+    "id": 1592022,
+    "image": "entities/enhancement/TMS284/1592022.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1592022.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1592022&region=TMS&v=284",
+    "sha256": "12de927bb58ce6dbb0bfc72d5af770eadc4aecbe90c1bc817eb87850ef6e39f9",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "創世古代之弓",
+    "itemType": "装备／强化工具",
+    "stats": [
+      {
+        "label": "力量 STR",
+        "value": 150
+      },
+      {
+        "label": "敏捷 DEX",
+        "value": 150
+      },
+      {
+        "label": "攻击力",
+        "value": 318
+      },
+      {
+        "label": "移动速度",
+        "value": 19
+      }
+    ],
+    "requirements": [
+      "等级 200"
+    ],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。 已列数值为TWMS256未强化基础字段，不包含星力、卷轴、潜能、火花或当前版本变化。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1592022",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1592022.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      },
+      "stats": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1592022",
+        "scope": "historical-clean-base-values-not-current-enhanced"
+      }
+    },
+    "width": 38,
+    "height": 38
+  },
+  "强力的轮回星火": {
+    "name": "强力的轮回星火",
+    "id": 2048716,
+    "image": "entities/enhancement/TMS284/2048716.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2048716.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2048716&region=TMS&v=284",
+    "sha256": "583d05b0ef66993b965b04302e5c230f947b931d50d8b2683f079a1998572792",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "強力的輪迴星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2048716",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2048716.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 28,
+    "height": 33
+  },
+  "永远的轮回星火": {
+    "name": "永远的轮回星火",
+    "id": 2048717,
+    "image": "entities/enhancement/TMS284/2048717.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2048717.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2048717&region=TMS&v=284",
+    "sha256": "ab18e4ae35d64f673d0500bfc9be3615f1c097531b8127401a45f2eaeb43c733",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "永遠的輪迴星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2048717",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2048717.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 28,
+    "height": 34
+  },
+  "暗黑轮回星火": {
+    "name": "暗黑轮回星火",
+    "id": 2048753,
+    "image": "entities/enhancement/TMS284/2048753.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2048753.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2048753&region=TMS&v=284",
+    "sha256": "7b8bf7878b1122f91c2d45394f54942ecc90c578046f6d273f8fdf5daf26f0e4",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "暗黑輪迴星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2048753",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2048753.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 34
+  },
+  "卡勒马永远的轮回星火": {
+    "name": "卡勒马永远的轮回星火",
+    "id": 2048757,
+    "image": "entities/enhancement/TMS284/2048757.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2048757.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2048757&region=TMS&v=284",
+    "sha256": "1cd97d3580988b9147050d3e44bb9b23c260e013649650a12a205a717a260b3d",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "卡勒馬永遠的輪迴星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2048757",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2048757.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 31,
+    "height": 34
+  },
+  "卡勒马强力轮回星火": {
+    "name": "卡勒马强力轮回星火",
+    "id": 2048759,
+    "image": "entities/enhancement/TMS284/2048759.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2048759.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2048759&region=TMS&v=284",
+    "sha256": "9ccbbe0d5644153ca30bca3a3d45a7e48688564927cb710602d9c80d644ca0b0",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "卡勒馬強力輪迴星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2048759",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2048759.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 34
+  },
+  "喷出岩轮回星火": {
+    "name": "喷出岩轮回星火",
+    "id": 2048760,
+    "image": "entities/enhancement/TMS284/2048760.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2048760.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2048760&region=TMS&v=284",
+    "sha256": "4fad639ba5cf46a87d1e066a4bddf1b8c798add17879144e3377403a7d6abe86",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "噴出岩輪迴星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2048760",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2048760.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 34,
+    "height": 36
+  },
+  "觉醒的轮回星火": {
+    "name": "觉醒的轮回星火",
+    "id": 5064502,
+    "image": "entities/enhancement/TMS284/5064502.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5064502.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5064502&region=TMS&v=284",
+    "sha256": "3fba982c4be50d5bcd5e286ab831b7477ef0a9a7d7773a58ce6717de25b8d95d",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "覺醒的輪迴星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5064502",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5064502.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 32
+  },
+  "炽烈的轮回星火": {
+    "name": "炽烈的轮回星火",
+    "id": 2048722,
+    "image": "entities/enhancement/TMS284/2048722.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2048722.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2048722&region=TMS&v=284",
+    "sha256": "5c28bedffb42236f12a5a21a1e1cfa7f2e4b3ce239ddd2f0e847c777d8c39037",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "熾烈的輪迴星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2048722",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2048722.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 27,
+    "height": 33
+  },
+  "米特拉的暗黑轮回星火箱子": {
+    "name": "米特拉的暗黑轮回星火箱子",
+    "id": 2636154,
+    "image": "entities/enhancement/TMS284/2636154.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2636154.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2636154&region=TMS&v=284",
+    "sha256": "5347630b0adb53ceceeff2d1e7b6621099a61c45b45f33062bc413292ce9af42",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "米特拉的暗黑輪迴星火箱子",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2636154",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2636154.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 34
+  },
+  "稀有潜在能力赋予卷轴100%": {
+    "name": "稀有潜在能力赋予卷轴100%",
+    "id": 2049717,
+    "image": "entities/enhancement/TMS284/2049717.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2049717.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2049717&region=TMS&v=284",
+    "sha256": "708c4904eb5286512750a5a87c5f7bfccb1b1a48af4a9e5b11076045b3406dca",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "稀有潛在能力賦予卷軸100%",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/scrolls/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2049717",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2049717.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 27
+  },
+  "附加潜在能力赋予卷轴100%": {
+    "name": "附加潜在能力赋予卷轴100%",
+    "id": 2048344,
+    "image": "entities/enhancement/TMS284/2048344.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2048344.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2048344&region=TMS&v=284",
+    "sha256": "110d982abd688fe6c8cafa91e6b3b7ae6e23becb2f4937be46b8ffa2a35cf6d4",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "附加潛在能力賦予卷軸100%",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/scrolls/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2048344",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2048344.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 28
+  },
+  "罕见潜在能力赋予卷轴100%": {
+    "name": "罕见潜在能力赋予卷轴100%",
+    "id": 2049741,
+    "image": "entities/enhancement/TMS284/2049741.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2049741.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2049741&region=TMS&v=284",
+    "sha256": "61e5e81ff1a3d148b14b0f352d7f1ab09e7ba6177ea73f91e2568e4b185ec294",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "罕見潛在能力賦予卷軸100%",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/scrolls/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2049741",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2049741.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 27
+  },
+  "附加罕见潜在能力赋予卷轴100%": {
+    "name": "附加罕见潜在能力赋予卷轴100%",
+    "id": 2049770,
+    "image": "entities/enhancement/TMS284/2049770.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2049770.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2049770&region=TMS&v=284",
+    "sha256": "ea03e4128aadc73af2667eed723154e7fd4313a53ba774ab176d8eefb7112c60",
+    "description": "对应装备／强化工具的同ID外观；基础值、强化效果、现行取得方式与适用条件见装备强化专题。历史客户端同名版本只用于辨认，不证明当前售卖或掉落。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "附加罕見潛在能力賦予卷軸100%",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/scrolls/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2049770",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2049770.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 38,
+    "height": 35
+  },
+  "燃烧的轮回星火": {
+    "name": "燃烧的轮回星火",
+    "id": 2536002,
+    "image": "entities/enhancement/TMS284/2536002.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2536002.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2536002&region=TMS&v=284",
+    "sha256": "655bb77b0c0f699ae1637bc13471a2c59c409feaaaac6e30311f1535af986511",
+    "description": "保留新旧选择的普通星火，具体T档机率与使用规则见星火选择；图为期限版本外观。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "燃烧的轮回星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2536002&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2536002.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 34
+  },
+  "卡勒马燃烧的轮回星火": {
+    "name": "卡勒马燃烧的轮回星火",
+    "id": 2536004,
+    "image": "entities/enhancement/TMS284/2536004.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2536004.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2536004&region=TMS&v=284",
+    "sha256": "33d68b1e01faee3a233bb2499cbd64762dd12c3661f6592664a3b3718a27fa51",
+    "description": "卡勒马燃烧星火用于已不可交易装备，不能当普通燃烧版的交易条件。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "卡勒马燃烧的轮回星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2536004&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2536004.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 34
+  },
+  "深渊轮回星火": {
+    "name": "深渊轮回星火",
+    "id": 2048796,
+    "image": "entities/enhancement/TMS284/2048796.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2048796.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2048796&region=TMS&v=284",
+    "sha256": "6e50912eba3edd8de0b645de858ce766ba216ed96d459679375c280a3f579378",
+    "description": "可选择是否套用结果的深渊星火；台服完整机率尚未取得官方数值。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "深渊轮回星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2048796&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2048796.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 33
+  },
+  "卡勒马深渊轮回星火": {
+    "name": "卡勒马深渊轮回星火",
+    "id": 2048794,
+    "image": "entities/enhancement/TMS284/2048794.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2048794.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2048794&region=TMS&v=284",
+    "sha256": "04a4bfe2eae49c5d47844c1a72722877fe19c442d758922c52a05d7bce1b27ca",
+    "description": "已不可交易装备专用的深渊星火；与普通版分别辨认。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "卡勒马深渊轮回星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2048794&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2048794.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 33
+  },
+  "觉醒的暗黑轮回星火": {
+    "name": "觉醒的暗黑轮回星火",
+    "id": 5064503,
+    "image": "entities/enhancement/TMS284/5064503.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5064503.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5064503&region=TMS&v=284",
+    "sha256": "f602248d8573b6a4aa1b5fd3565fcdc0f0967197a8a6f4938b75f5239058888a",
+    "description": "商城现金版本，可选择新旧追加属性结果；不同消耗版仍可能有期限差异。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "觉醒的暗黑轮回星火",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/flames-overview/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5064503&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5064503.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 27,
+    "height": 32
+  },
+  "永恒米特拉的愤怒选择箱": {
+    "name": "永恒米特拉的愤怒选择箱",
+    "id": 2639984,
+    "image": "entities/enhancement/TMS284/2639984.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2639984.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2639984&region=TMS&v=284",
+    "sha256": "57e084cf1b2356fa3cd51244fdee610bd91bac995bdce55677771345c69d926d",
+    "description": "可选择永恒能源或传说潜能100%奖励；不是旧版米特拉的愤怒选择箱。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "永恒米特拉的愤怒选择箱",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/challenger-s4-equipment/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2639984&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2639984.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 38,
+    "height": 36
+  },
+  "妖精之心交换券": {
+    "name": "妖精之心交换券",
+    "id": 2638098,
+    "image": "entities/enhancement/TMS284/2638098.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2638098.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2638098&region=TMS&v=284",
+    "sha256": "8a0e684d820be04b9e3c035a448798ea9b51953364a59738a3207221d59a3e9b",
+    "description": "使用后取得不可交换的永久妖精之心；券与心脏本体为不同物品。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "妖精之心交换券",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/plasma-heart/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2638098&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2638098.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 29
+  },
+  "灿烂英雄的证据": {
+    "name": "灿烂英雄的证据",
+    "id": 2830855,
+    "image": "entities/enhancement/TMS284/2830855.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2830855.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2830855&region=TMS&v=284",
+    "sha256": "55f2ebb2e52e36a7d5369407dd5f2842825c271bf7eff68615f07ceba6260dd3",
+    "description": "符合条件的285级角色取得，并交给同服符合五转等条件的角色，将其职业Link提升至Lv.3；当前提取费用见3级Link专题。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "灿烂英雄的证据",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/link-level3/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2830855&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2830855.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 35,
+    "height": 37
+  },
+  "卡勒马优质饰品卷轴选择券": {
+    "name": "卡勒马优质饰品卷轴选择券",
+    "id": 2636758,
+    "image": "entities/enhancement/TMS284/2636758.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2636758.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2636758&region=TMS&v=284",
+    "sha256": "5dc78bf3d26fa19ddcd7c3fa2dc11ce99401c6c23b6ed3183c964d06842abb3d",
+    "description": "选择饰品强化卷轴的券，与单张卷轴不同；使用时查看可选攻魔与绑定条件。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "卡勒马优质饰品卷轴选择券",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/scrolls/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2636758&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2636758.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 31
+  },
+  "卡勒马优质宠物装备卷轴选择券": {
+    "name": "卡勒马优质宠物装备卷轴选择券",
+    "id": 2636759,
+    "image": "entities/enhancement/TMS284/2636759.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2636759.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2636759&region=TMS&v=284",
+    "sha256": "b15036f69a755689138963b9431a5e0643ce1975b9a2de1542414f45a3877ec6",
+    "description": "选择宠装强化卷轴的券；与卷轴本体、宠装本体分别辨认。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "卡勒马优质宠物装备卷轴选择券",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/scrolls/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2636759&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2636759.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 31
+  },
+  "宠物装备卷轴选择券": {
+    "name": "宠物装备卷轴选择券",
+    "id": 2637165,
+    "image": "entities/enhancement/TMS284/2637165.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2637165.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2637165&region=TMS&v=284",
+    "sha256": "5abc6dbc3305d0b8cc0057b54583dd6a978512b4ab60bb1380a0ddfe70cf4fe6",
+    "description": "普通宠物装备卷轴选择券，具体可选项按当期说明。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "宠物装备卷轴选择券",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/scrolls/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2637165&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2637165.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 29
+  },
+  "永恒18星永恒防具选择箱": {
+    "name": "永恒18星永恒防具选择箱",
+    "id": 2832390,
+    "image": "entities/enhancement/TMS284/2832390.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2832390.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2832390&region=TMS&v=284",
+    "sha256": "bc89bbf685c92163782bf4ec61f2d7b4c08f841791fe81bd6892bbcab2058032",
+    "description": "获得永恒属性的18星永恒防具；当期领取段位和限制见S4装备规划。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "永恒18星永恒防具选择箱",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/challenger-s4-equipment/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2832390&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2832390.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 32
+  },
+  "永恒20星混沌的漆黑饰品箱": {
+    "name": "永恒20星混沌的漆黑饰品箱",
+    "id": 2832388,
+    "image": "entities/enhancement/TMS284/2832388.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2832388.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2832388&region=TMS&v=284",
+    "sha256": "15a54deec284cda9697cfcbc74d21ad43baafbdef8915e413ee61f5c2292acc3",
+    "description": "随机取得符合清单的20星混沌漆黑饰品，不能当作任选饰品箱。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "永恒20星混沌的漆黑饰品箱",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/challenger-s4-equipment/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2832388&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2832388.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 39,
+    "height": 38
+  },
+  "挑战者幸运票券": {
+    "name": "挑战者幸运票券",
+    "id": 4310480,
+    "image": "entities/enhancement/TMS284/4310480.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/4310480.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=4310480&region=TMS&v=284",
+    "sha256": "e6192451557fda328c75942c8c4315be968209ab02d5defe836344badb2975c0",
+    "description": "用于挑战者幸运箱商店；取得和可兑换项目按S4公告。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "挑战者幸运票券",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/challenger-s4-equipment/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=4310480&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/4310480.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 35,
+    "height": 35
+  },
+  "达成200级秘药": {
+    "name": "达成200级秘药",
+    "id": 2639010,
+    "image": "entities/enhancement/TMS284/2639010.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2639010.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2639010&region=TMS&v=284",
+    "sha256": "4c7d0b490edeaeb41c1290ad7bbf4b8ec13c84f12d03eb07bcc272d9c22a1469",
+    "description": "活动成长消耗品，等级和使用限制按当前活动说明，不是任意成长秘药。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "达成200级秘药",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/leveling-280/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2639010&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2639010.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 34,
+    "height": 35
+  },
+  "菇菇特制秘药（200～274）": {
+    "name": "菇菇特制秘药（200～274）",
+    "id": 2830623,
+    "image": "entities/enhancement/TMS284/2830623.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2830623.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2830623&region=TMS&v=284",
+    "sha256": "ff24911e6bbeb505f5d506b11509b9a14f47261c332bd3d4071f36fe7637ad4e",
+    "description": "200～274级对应版本，不能外推其他等级范围。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "菇菇特制秘药（200～274）",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/leveling-280/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2830623&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2830623.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 41,
+    "height": 42
+  },
+  "蓝莓农场入场券": {
+    "name": "蓝莓农场入场券",
+    "id": 2832350,
+    "image": "entities/enhancement/TMS284/2832350.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2832350.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2832350&region=TMS&v=284",
+    "sha256": "8498b32256373675904a5b425d4045ff9a04a711e623595846d3c16d15b22163",
+    "description": "蓝莓农场入场用券；当前活动可用性、次数和其他同名版本按活动说明。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "蓝莓农场入场券",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/leveling-280/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2832350&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2832350.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 28
+  },
+  "战斗训练晶片": {
+    "name": "战斗训练晶片",
+    "id": 4037494,
+    "image": "entities/enhancement/TMS284/4037494.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/4037494.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=4037494&region=TMS&v=284",
+    "sha256": "0528f9bef1ba0349da0c28e52025efa0b50d211fbfbf560717eaad00c964e35e",
+    "description": "活动战斗训练相关晶片，与特殊训练晶片分开。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "战斗训练晶片",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/leveling-280/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=4037494&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/4037494.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 29
+  },
+  "特殊训练晶片": {
+    "name": "特殊训练晶片",
+    "id": 4037495,
+    "image": "entities/enhancement/TMS284/4037495.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/4037495.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=4037495&region=TMS&v=284",
+    "sha256": "dbf035531da5bca89efcadbcd67c494a804a3bb3a1e2d465df161fa59d94b79a",
+    "description": "活动特殊训练晶片，不是普通战斗训练晶片。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "特殊训练晶片",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/leveling-280/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=4037495&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/4037495.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 29
+  },
+  "挑战者硬币": {
+    "name": "挑战者硬币",
+    "id": 4310386,
+    "image": "entities/enhancement/TMS284/4310386.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/4310386.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=4310386&region=TMS&v=284",
+    "sha256": "6bbe150b74f82d8c9077cd12a60b6cba51db552ee7f400f4c9fa063c11e1d5de",
+    "description": "挑战者普通硬币，与高级挑战者币、悬赏金币和普通联盟币不同。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "挑战者硬币",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/challenger-s4-equipment/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=4310386&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/4310386.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 30,
+    "height": 30
+  },
+  "高级挑战者硬币": {
+    "name": "高级挑战者硬币",
+    "id": 4310405,
+    "image": "entities/enhancement/TMS284/4310405.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/4310405.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=4310405&region=TMS&v=284",
+    "sha256": "9642b2215b7d3d57a56fcfec268038488896b2eb414651cb5edbddbf7b17c5a6",
+    "description": "高级挑战者商店货币；不是高级悬赏金硬币。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "高级挑战者硬币",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/challenger-s4-equipment/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=4310405&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/4310405.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 31,
+    "height": 31
+  },
+  "下级悬赏金硬币": {
+    "name": "下级悬赏金硬币",
+    "id": 4310483,
+    "image": "entities/enhancement/TMS284/4310483.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/4310483.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=4310483&region=TMS&v=284",
+    "sha256": "d1c098939ac5eae4573ec631afee722b3113efbdb171ca9fd29e18b8346bfa6a",
+    "description": "对应下级悬赏金商店货币。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "下级悬赏金硬币",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/challenger-s4-equipment/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=4310483&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/4310483.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 31,
+    "height": 31
+  },
+  "中级悬赏金硬币": {
+    "name": "中级悬赏金硬币",
+    "id": 4310484,
+    "image": "entities/enhancement/TMS284/4310484.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/4310484.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=4310484&region=TMS&v=284",
+    "sha256": "84ba989e290e90613c460a19252f453fbc268db0d20755103dcb6d6d39bbefc6",
+    "description": "对应中级悬赏金商店货币。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "中级悬赏金硬币",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/challenger-s4-equipment/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=4310484&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/4310484.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 31,
+    "height": 31
+  },
+  "高级悬赏金硬币": {
+    "name": "高级悬赏金硬币",
+    "id": 4310485,
+    "image": "entities/enhancement/TMS284/4310485.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/4310485.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=4310485&region=TMS&v=284",
+    "sha256": "276cd197b495610d9c05ce78f1c4145eb810c2ecf4e31100503fc1253469374e",
+    "description": "高级悬赏金货币；部分公告简称上级悬赏金，具体档位须对照商店。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "高级悬赏金硬币",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/challenger-s4-equipment/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=4310485&region=TMS&v=284",
+        "scope": "editorial-summary-from-linked-article"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/4310485.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 31,
+    "height": 31
+  },
+  "闪炫方块": {
+    "name": "闪炫方块",
+    "id": 5062020,
+    "image": "entities/enhancement/TMS284/5062020.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5062020.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5062020&region=TMS&v=284",
+    "sha256": "ab4716b01c9062b70e212a6446092a22d9cf0be237fa6a75b6943c5e75982e8a",
+    "description": "装备潜能强化工具，具体选项与重设规则见神秘气息和潜能说明。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "閃炫方塊",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/scrolls/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5062020",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5062020.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 25,
+    "height": 26
+  },
+  "珍贵附加方块": {
+    "name": "珍贵附加方块",
+    "id": 5062507,
+    "image": "entities/enhancement/TMS284/5062507.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5062507.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5062507&region=TMS&v=284",
+    "sha256": "d5bb20f224a9c3394cfe828d306906071ee1da7be2a869ed4bd3ddd54acdada3",
+    "description": "附加潜能重设的现金版道具，与卡勒马或永恒版本分别辨认。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "珍貴附加方塊",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/scrolls/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5062507",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5062507.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 31
+  },
+  "卡勒马珍贵附加方块": {
+    "name": "卡勒马珍贵附加方块",
+    "id": 5062508,
+    "image": "entities/enhancement/TMS284/5062508.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5062508.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5062508&region=TMS&v=284",
+    "sha256": "4adcb25267bc2d6d08a33181a8edf9f1cb44af21375363ea844198a93ec5cead",
+    "description": "卡勒马现金版珍贵附加方块，绑定与使用条件区别于普通版。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "卡勒馬珍貴附加方塊",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/scrolls/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5062508",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5062508.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 32
+  },
+  "卡勒马珍贵附加方块交换券": {
+    "name": "卡勒马珍贵附加方块交换券",
+    "id": 2636223,
+    "image": "entities/enhancement/TMS284/2636223.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2636223.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2636223&region=TMS&v=284",
+    "sha256": "5782716c385e9d65b0647533cb1d29600681420c518f71379b51af0d70804c34",
+    "description": "取得相应方块的交换券，不能用恢复方块交换券替代。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "卡勒馬珍貴附加方塊交換券",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/gear/scrolls/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2636223",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2636223.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 32,
+    "height": 32
+  },
+  "经验的核心宝石": {
+    "name": "经验的核心宝石",
+    "id": 2439279,
+    "image": "entities/enhancement/TMS284/2439279.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2439279.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2439279&region=TMS&v=284",
+    "sha256": "8b1a6fc287c2d8555d1ff748cfc3b0bddc7234bcf557c72837cc8a0dd1d27bed",
+    "description": "五转核心经验用品，具体使用和可交易版本须看物品说明。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "經驗的核心寶石",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/leveling-280/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2439279",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2439279.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 34,
+    "height": 35
+  },
+  "永恒火焰戒指": {
+    "name": "永恒火焰戒指",
+    "id": 1114324,
+    "image": "entities/enhancement/TMS284/1114324.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1114324.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1114324&region=TMS&v=284",
+    "sha256": "4f0e64b0f6d7dc278cf7e6f1647a454609cd9270e26f800d7429ea7ca2a1034a",
+    "description": "活动戒指本体，与永恒火焰戒指交换券是不同物品。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "永恆火焰戒指",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/leveling-280/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/1114324",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1114324.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 33
+  },
+  "永恒火焰戒指交换券": {
+    "name": "永恒火焰戒指交换券",
+    "id": 2632789,
+    "image": "entities/enhancement/TMS284/2632789.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2632789.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2632789&region=TMS&v=284",
+    "sha256": "4f0e64b0f6d7dc278cf7e6f1647a454609cd9270e26f800d7429ea7ca2a1034a",
+    "description": "兑换对应活动戒指的券，期限和可领条件按本期说明。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "永恆火焰戒指交換券",
+    "itemType": "装备／强化工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/events/leveling-280/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2632789",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2632789.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 33
+  },
+  "VIP加速器": {
+    "name": "VIP加速器",
+    "id": 2637168,
+    "image": "entities/enhancement/TMS284/2637168.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2637168.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2637168&region=TMS&v=284",
+    "sha256": "363a91f60a3238091e5a5232ad130a936d031088667dfd533649c9e12df367a7",
+    "description": "100秒召唤大量经验烟火怪；本图对应同账号移动期限版，其他版本交易限制分别看说明。",
+    "nativeName": "VIP加速器",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "资源／消耗品",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "TMS284第三方解析的精确ID外观与说明；是否叠加、现行获取及费用按对应专题的来源条件。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 34,
+    "height": 34,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2637168&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2637168&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2637168.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "香甜飘鲷鱼烧（强化天气）": {
+    "name": "香甜飘鲷鱼烧（强化天气）",
+    "id": 5121170,
+    "image": "entities/enhancement/TMS284/5121170.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5121170.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5121170&region=TMS&v=284",
+    "sha256": "8bd6b1bc1808c74c7b82148414526ee6f604d5f24947b7fae202e3ac0d61d8d5",
+    "description": "强化天气版：30分钟，地图内角色攻击与魔法攻击各+30；不是旧普通版5121014。",
+    "nativeName": "香甜飘鲷鱼烧（强化天气）",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "资源／消耗品",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "TMS284第三方解析的精确ID外观与说明；是否叠加、现行获取及费用按对应专题的来源条件。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 32,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5121170&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5121170&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5121170.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "可爱加倍派对熊（强化天气）": {
+    "name": "可爱加倍派对熊（强化天气）",
+    "id": 5121171,
+    "image": "entities/enhancement/TMS284/5121171.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5121171.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5121171&region=TMS&v=284",
+    "sha256": "2da48616240888896af64cfde851f30ffe3b0653f85c2718c11541ef093f0d20",
+    "description": "强化天气版：30分钟，地图内角色攻魔各+30并含背景音；不是旧普通版5122000。",
+    "nativeName": "可爱加倍派对熊（强化天气）",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "资源／消耗品",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "TMS284第三方解析的精确ID外观与说明；是否叠加、现行获取及费用按对应专题的来源条件。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 33,
+    "height": 34,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5121171&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5121171&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5121171.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "祝你生日快乐（强化天气）": {
+    "name": "祝你生日快乐（强化天气）",
+    "id": 5121172,
+    "image": "entities/enhancement/TMS284/5121172.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5121172.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5121172&region=TMS&v=284",
+    "sha256": "c9c55434cab7baab8b67f02dcf292afb0be1fd752c07d79e1fb21fe5376da836",
+    "description": "强化天气版：30分钟，地图内角色攻魔各+30；不是旧普通版5121008。",
+    "nativeName": "祝你生日快乐（强化天气）",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "资源／消耗品",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "TMS284第三方解析的精确ID外观与说明；是否叠加、现行获取及费用按对应专题的来源条件。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 35,
+    "height": 35,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5121172&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5121172&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5121172.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "灵魂艾尔达": {
+    "name": "灵魂艾尔达",
+    "id": 4009546,
+    "image": "entities/enhancement/TMS284/4009546.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/4009546.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=4009546&region=TMS&v=284",
+    "sha256": "61646a7360e7f237644fc591c89691ac8c720fac64b1fe37042d8d8558a29ed7",
+    "description": "HEXA技能与属性使用的资源本体；不是灵魂艾尔达碎片，也不是有期限的消耗版本2636656。",
+    "nativeName": "灵魂艾尔达",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "资源／消耗品",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "TMS284第三方解析的精确ID外观与说明；是否叠加、现行获取及费用按对应专题的来源条件。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 32,
+    "height": 33,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=4009546&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=4009546&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/4009546.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "挑战者的图腾属性卷轴": {
+    "name": "挑战者的图腾属性卷轴",
+    "id": 5420022,
+    "image": "entities/enhancement/TMS284/5420022.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5420022.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5420022&region=TMS&v=284",
+    "sha256": "73592bbff1bb99045d14fe22ab03c6236ce650f7e7f73ef0acebaa7e79f01b5c",
+    "description": "变更挑战者图腾特殊属性的商城道具，不能与段位图腾强化卷2618002混用。",
+    "nativeName": "挑战者的图腾属性卷轴",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 30,
+    "height": 31,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5420022&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=5420022&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5420022.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "迷你黄金菇菇的翅膀": {
+    "name": "迷你黄金菇菇的翅膀",
+    "id": 1803265,
+    "image": "entities/enhancement/TMS284/1803265.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1803265.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1803265&region=TMS&v=284",
+    "sha256": "da1097beb53b6c872be5ab8dbfb50c83c1889d9785aa2aba0e8ca69236b1fa55",
+    "description": "迷你黄金菇菇宠物装备，TMS284解析为攻魔各+42，不可用宠装能力转移书；与小泰里宠装不同。",
+    "nativeName": "迷你黄金菇菇的翅膀",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 31,
+    "height": 27,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1803265&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1803265&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1803265.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "泰里的眼镜": {
+    "name": "泰里的眼镜",
+    "id": 1802987,
+    "image": "entities/enhancement/TMS284/1802987.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1802987.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1802987&region=TMS&v=284",
+    "sha256": "a8876b917126bb2a7ec2fde6f51fa3f929893da6406e7af9997d8b7ae87e6e8d",
+    "description": "小泰里宠物装备，TMS284解析为攻魔各+10，无法强化且不适用能力转移；期限看具体版本。",
+    "nativeName": "泰里的眼镜",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 30,
+    "height": 23,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1802987&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1802987&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1802987.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "菇菇机器人专用心脏": {
+    "name": "菇菇机器人专用心脏",
+    "id": 1672091,
+    "image": "entities/enhancement/TMS284/1672091.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1672091.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=1672091&region=TMS&v=284",
+    "sha256": "59e870acf13b289b7f001e6df83b954af663060886cf380b721310d082f19002",
+    "description": "菇菇通行证机器人专用心脏，Lv100、HP100、11卷；满卷99攻是社区成品，不是基础攻击力。",
+    "nativeName": "菇菇机器人专用心脏",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 30,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1672091&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=1672091&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/1672091.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "永恒星力20星强化券（200级）": {
+    "name": "永恒星力20星强化券（200级）",
+    "id": 2644325,
+    "image": "entities/enhancement/TMS284/2644325.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2644325.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2644325&region=TMS&v=284",
+    "sha256": "dc3a2f6eefa6a87ece709f3e5b7277db2d331d87559ecdc1856dfecd24d3b86d",
+    "description": "作者配装截图印有02644325的200级版本，适用范围与2644354等同名限定版本不同。",
+    "nativeName": "永恒星力20星强化券（200级）",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 36,
+    "height": 33,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2644325&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2644325&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2644325.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "9周年白色防具组合箱子": {
+    "name": "9周年白色防具组合箱子",
+    "id": 2435851,
+    "image": "entities/enhancement/TMS284/2435851.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2435851.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2435851&region=TMS&v=284",
+    "sha256": "84ab565ec1df64c2f338fc27f678404f02f5ac5cf3499923a1f26205643823b4",
+    "description": "本期S4官方创角奖励所列的正式箱名，不能用旧单箱或箱中防具图代替。",
+    "nativeName": "9周年白色防具组合箱子",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 31,
+    "height": 27,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2435851&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2435851&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2435851.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "黑副手武器箱子": {
+    "name": "黑副手武器箱子",
+    "id": 2433510,
+    "image": "entities/enhancement/TMS284/2433510.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2433510.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2433510&region=TMS&v=284",
+    "sha256": "c8aef91846069df06a3ccc362b83a2a7c0d6e185bafa7102d5e89ced8db95d77",
+    "description": "官方创角奖励的按职业给予黑副手箱，箱与实际副武本体分别辨认。",
+    "nativeName": "黑副手武器箱子",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 31,
+    "height": 28,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2433510&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2433510&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2433510.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "永恒传说顶级培罗德饰品选择箱": {
+    "name": "永恒传说顶级培罗德饰品选择箱",
+    "id": 2832387,
+    "image": "entities/enhancement/TMS284/2832387.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2832387.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2832387&region=TMS&v=284",
+    "sha256": "d935044ccb210c976abc7085bb154fdde1264a0f11df123606aeda47fef7e32c",
+    "description": "可选顶级耳环／戒指／坠饰／腰带的活动箱，当前取得按本期活动，不表示培罗德BOSS仍开放。",
+    "nativeName": "永恒传说顶级培罗德饰品选择箱",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 31,
+    "height": 32,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2832387&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2832387&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2832387.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "星彩宠物装备攻击力卷轴": {
+    "name": "星彩宠物装备攻击力卷轴",
+    "id": 2048866,
+    "image": "entities/enhancement/TMS284/2048866.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2048866.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2048866&region=TMS&v=284",
+    "sha256": "3f3759304935b81efeb3fb1ffa89d172c028d78ceaba2457cb5cdb136eb52b02",
+    "description": "星彩系列宠物装备攻击力卷轴的精确身份图；发行、期限和完整随机增量尚待对应公告，不把七月已结束发行当十二月在售。",
+    "nativeName": "星彩宠物装备攻击力卷轴",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 34,
+    "height": 31,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2048866&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2048866&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2048866.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "星彩宠物装备魔力卷轴": {
+    "name": "星彩宠物装备魔力卷轴",
+    "id": 2048867,
+    "image": "entities/enhancement/TMS284/2048867.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2048867.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2048867&region=TMS&v=284",
+    "sha256": "3f3759304935b81efeb3fb1ffa89d172c028d78ceaba2457cb5cdb136eb52b02",
+    "description": "星彩系列宠物装备魔力卷轴的精确身份图；发行、期限和完整随机增量尚待对应公告，不把七月已结束发行当十二月在售。",
+    "nativeName": "星彩宠物装备魔力卷轴",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 34,
+    "height": 31,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2048867&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2048867&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2048867.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "星彩双手武器攻击力卷轴": {
+    "name": "星彩双手武器攻击力卷轴",
+    "id": 2612105,
+    "image": "entities/enhancement/TMS284/2612105.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2612105.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2612105&region=TMS&v=284",
+    "sha256": "3f3759304935b81efeb3fb1ffa89d172c028d78ceaba2457cb5cdb136eb52b02",
+    "description": "星彩系列双手武器攻击力卷轴的精确身份图；发行、期限和完整随机增量尚待对应公告，不把七月已结束发行当十二月在售。",
+    "nativeName": "星彩双手武器攻击力卷轴",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 34,
+    "height": 31,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2612105&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2612105&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2612105.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "星彩双手武器魔力卷轴": {
+    "name": "星彩双手武器魔力卷轴",
+    "id": 2612106,
+    "image": "entities/enhancement/TMS284/2612106.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2612106.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2612106&region=TMS&v=284",
+    "sha256": "3f3759304935b81efeb3fb1ffa89d172c028d78ceaba2457cb5cdb136eb52b02",
+    "description": "星彩系列双手武器魔力卷轴的精确身份图；发行、期限和完整随机增量尚待对应公告，不把七月已结束发行当十二月在售。",
+    "nativeName": "星彩双手武器魔力卷轴",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 34,
+    "height": 31,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2612106&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2612106&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2612106.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "星彩单手武器攻击力卷轴": {
+    "name": "星彩单手武器攻击力卷轴",
+    "id": 2613090,
+    "image": "entities/enhancement/TMS284/2613090.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2613090.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2613090&region=TMS&v=284",
+    "sha256": "3f3759304935b81efeb3fb1ffa89d172c028d78ceaba2457cb5cdb136eb52b02",
+    "description": "星彩系列单手武器攻击力卷轴的精确身份图；发行、期限和完整随机增量尚待对应公告，不把七月已结束发行当十二月在售。",
+    "nativeName": "星彩单手武器攻击力卷轴",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 34,
+    "height": 31,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2613090&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2613090&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2613090.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "星彩单手武器魔力卷轴": {
+    "name": "星彩单手武器魔力卷轴",
+    "id": 2613091,
+    "image": "entities/enhancement/TMS284/2613091.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2613091.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2613091&region=TMS&v=284",
+    "sha256": "3f3759304935b81efeb3fb1ffa89d172c028d78ceaba2457cb5cdb136eb52b02",
+    "description": "星彩系列单手武器魔力卷轴的精确身份图；发行、期限和完整随机增量尚待对应公告，不把七月已结束发行当十二月在售。",
+    "nativeName": "星彩单手武器魔力卷轴",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 34,
+    "height": 31,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2613091&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2613091&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2613091.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "星彩饰品攻击力卷轴": {
+    "name": "星彩饰品攻击力卷轴",
+    "id": 2615074,
+    "image": "entities/enhancement/TMS284/2615074.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2615074.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2615074&region=TMS&v=284",
+    "sha256": "3f3759304935b81efeb3fb1ffa89d172c028d78ceaba2457cb5cdb136eb52b02",
+    "description": "星彩系列饰品攻击力卷轴的精确身份图；发行、期限和完整随机增量尚待对应公告，不把七月已结束发行当十二月在售。",
+    "nativeName": "星彩饰品攻击力卷轴",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 34,
+    "height": 31,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2615074&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2615074&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2615074.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "星彩饰品魔力卷轴": {
+    "name": "星彩饰品魔力卷轴",
+    "id": 2615075,
+    "image": "entities/enhancement/TMS284/2615075.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2615075.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2615075&region=TMS&v=284",
+    "sha256": "3f3759304935b81efeb3fb1ffa89d172c028d78ceaba2457cb5cdb136eb52b02",
+    "description": "星彩系列饰品魔力卷轴的精确身份图；发行、期限和完整随机增量尚待对应公告，不把七月已结束发行当十二月在售。",
+    "nativeName": "星彩饰品魔力卷轴",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 34,
+    "height": 31,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2615075&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2615075&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2615075.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "星彩防具攻击力卷轴": {
+    "name": "星彩防具攻击力卷轴",
+    "id": 2616240,
+    "image": "entities/enhancement/TMS284/2616240.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2616240.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2616240&region=TMS&v=284",
+    "sha256": "3f3759304935b81efeb3fb1ffa89d172c028d78ceaba2457cb5cdb136eb52b02",
+    "description": "星彩系列防具攻击力卷轴的精确身份图；发行、期限和完整随机增量尚待对应公告，不把七月已结束发行当十二月在售。",
+    "nativeName": "星彩防具攻击力卷轴",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 34,
+    "height": 31,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2616240&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2616240&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2616240.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "星彩防具魔力卷轴": {
+    "name": "星彩防具魔力卷轴",
+    "id": 2616241,
+    "image": "entities/enhancement/TMS284/2616241.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2616241.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2616241&region=TMS&v=284",
+    "sha256": "3f3759304935b81efeb3fb1ffa89d172c028d78ceaba2457cb5cdb136eb52b02",
+    "description": "星彩系列防具魔力卷轴的精确身份图；发行、期限和完整随机增量尚待对应公告，不把七月已结束发行当十二月在售。",
+    "nativeName": "星彩防具魔力卷轴",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "装备／强化工具",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "同ID外观与读取的身份字段，现行获取和限制依各专题来源；图标不证明活动仍在进行。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 34,
+    "height": 31,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2616241&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=2616241&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2616241.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "武器锻炼": {
+    "id": 80002362,
+    "name": "武器锻炼",
+    "nativeName": "武器鍛鍊",
+    "image": "professions/skill-80002362.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002362.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80002362&region=TMS&v=284",
+    "region": "TMS",
+    "version": 284,
+    "width": 32,
+    "height": 32,
+    "sha256": "0a694e374a4960fe965ea89c017a4be47dcee02e6964179db2dad700923851dc",
+    "status": "verified-image",
+    "itemType": "专业技术技能",
+    "description": "装备制作匠人技能。消耗1个魔法砺石，40分钟爆击伤害+3%；冷却0秒。不受加持持续时间增加影响，解除或更换主武器／副武器时效果消失。",
+    "descriptionKind": "translated-TMS284-parser",
+    "detailNote": "TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [
+      "使用两种非枫币／经验／掉落增益药水时无法施放；武器锻炼与饰品强化系列之间互斥。"
+    ],
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80002362&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80002362&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002362.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "高级武器锻炼": {
+    "id": 80002363,
+    "name": "高级武器锻炼",
+    "nativeName": "高級武器鍛鍊",
+    "image": "professions/skill-80002363.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002363.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80002363&region=TMS&v=284",
+    "region": "TMS",
+    "version": 284,
+    "width": 32,
+    "height": 32,
+    "sha256": "b045f6c8467c2b2bc29090d8773134daf34ced1a734f952fc828a8e1a38dae6e",
+    "status": "verified-image",
+    "itemType": "专业技术技能",
+    "description": "装备制作名匠技能。消耗2个魔法砺石，40分钟爆击伤害+5%；冷却0秒。不受加持持续时间增加影响，解除或更换主武器／副武器时效果消失。",
+    "descriptionKind": "translated-TMS284-parser",
+    "detailNote": "TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [
+      "使用两种非枫币／经验／掉落增益药水时无法施放；武器锻炼与饰品强化系列之间互斥。"
+    ],
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80002363&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80002363&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002363.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "装饰品强化": {
+    "id": 80002364,
+    "name": "装饰品强化",
+    "nativeName": "裝飾品強化",
+    "image": "professions/skill-80002364.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002364.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80002364&region=TMS&v=284",
+    "region": "TMS",
+    "version": 284,
+    "width": 32,
+    "height": 32,
+    "sha256": "7265244250181af1745487a2292d63b24dbfb6744ca1eb67b5383fa51dcbb514",
+    "status": "verified-image",
+    "itemType": "专业技术技能",
+    "description": "饰品制作匠人技能。消耗1个魔力石，20分钟内防御致命异常状态1次；冷却3600秒。不表示可挡所有BOSS机制或死亡。",
+    "descriptionKind": "translated-TMS284-parser",
+    "detailNote": "TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [
+      "使用两种非枫币／经验／掉落增益药水时无法施放；武器锻炼与饰品强化系列之间互斥。"
+    ],
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80002364&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80002364&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002364.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  },
+  "上级装饰品强化": {
+    "id": 80002365,
+    "name": "上级装饰品强化",
+    "nativeName": "上級裝飾品強化",
+    "image": "professions/skill-80002365.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002365.icon.png",
+    "source": "https://mxd.dvg.cn/skill_info.php?id=80002365&region=TMS&v=284",
+    "region": "TMS",
+    "version": 284,
+    "width": 32,
+    "height": 32,
+    "sha256": "0c50cd04a2993c288baf6d1c66552d5ec39a1529ac45d028f567e019b436b499",
+    "status": "verified-image",
+    "itemType": "专业技术技能",
+    "description": "饰品制作名匠技能。消耗2个魔力石，30分钟内防御致命异常状态1次；冷却3000秒。不表示可挡所有BOSS机制或死亡。",
+    "descriptionKind": "translated-TMS284-parser",
+    "detailNote": "TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [
+      "使用两种非枫币／经验／掉落增益药水时无法施放；武器锻炼与饰品强化系列之间互斥。"
+    ],
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80002365&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/skill_info.php?id=80002365&region=TMS&v=284",
+        "scope": "translated-TMS284-parser"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002365.icon.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  }
+}

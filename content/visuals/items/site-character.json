@@ -1,0 +1,187 @@
+{
+  "奇幻传播者": {
+    "name": "奇幻传播者",
+    "id": 5062800,
+    "image": "entities/character/TMS284/5062800.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5062800.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5062800&region=TMS&v=284",
+    "sha256": "0f1e1a611c35597f3051756bf5c70c9acf1e019f4fe69a3d8d074702eee98177",
+    "description": "内在潜能重设或等级相关工具；与黑色传播者等功能和适用词条不同，具体重设规则见内潜配置。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "奇幻傳播者",
+    "itemType": "内潜重设工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/inner-ability/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5062800",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5062800.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 33
+  },
+  "超级传播者": {
+    "name": "超级传播者",
+    "id": 5062802,
+    "image": "entities/character/TMS284/5062802.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/5062802.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=5062802&region=TMS&v=284",
+    "sha256": "1d267cd62815bc39f4d4d3e50b79c10c082e054cf88ffb395b71861d722f96a2",
+    "description": "内在潜能重设或等级相关工具；与黑色传播者等功能和适用词条不同，具体重设规则见内潜配置。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "超級傳播者",
+    "itemType": "内潜重设工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/inner-ability/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/5062802",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/5062802.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 35,
+    "height": 34
+  },
+  "混沌传播者": {
+    "name": "混沌传播者",
+    "id": 2702003,
+    "image": "entities/character/TMS284/2702003.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2702003.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2702003&region=TMS&v=284",
+    "sha256": "43d3164f8957ec89f57faa1d6631323ae9b9303a0ea1679e11bb072a74e16a37",
+    "description": "内在潜能重设或等级相关工具；与黑色传播者等功能和适用词条不同，具体重设规则见内潜配置。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "混沌傳播者",
+    "itemType": "内潜重设工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/inner-ability/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2702003",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2702003.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 33,
+    "height": 33
+  },
+  "传说传播者": {
+    "name": "传说传播者",
+    "id": 2702006,
+    "image": "entities/character/TMS284/2702006.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/2702006.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=2702006&region=TMS&v=284",
+    "sha256": "2d449268a8c4d7c88edc3b17b568497f0e0fe3e3d59addd2280fb0da2a6e4696",
+    "description": "内在潜能重设或等级相关工具；与黑色传播者等功能和适用词条不同，具体重设规则见内潜配置。",
+    "status": "verified-image",
+    "region": "TMS",
+    "version": 284,
+    "nativeName": "傳說傳播者",
+    "itemType": "内潜重设工具",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "descriptionKind": "editorial-summary-from-linked-article",
+    "detailNote": "同ID图用于辨认外观；现行期限、交易、取得和效果按对应专题官方依据，不能由图像推断。",
+    "fieldSources": {
+      "description": {
+        "url": "https://wesperez.github.io/MS-Wiki/character/inner-ability/",
+        "scope": "editorial-summary-not-client-tooltip"
+      },
+      "name": {
+        "url": "https://maplestory.io/api/TWMS/256/item/2702006",
+        "scope": "historical-exact-ID-name"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/2702006.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    },
+    "width": 38,
+    "height": 38
+  },
+  "冠军硬币": {
+    "name": "冠军硬币",
+    "id": 4310387,
+    "image": "entities/character/TMS284/4310387.png",
+    "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/4310387.png",
+    "source": "https://mxd.dvg.cn/item_info.php?id=4310387&region=TMS&v=284",
+    "sha256": "d168c0d3344aae043a3d56fa220304dd84a953a2548f0ecfb686dda16258d2af",
+    "description": "龙之岛按战场成绩取得，用于冠军的庇护；不是挑战者硬币4310386。",
+    "nativeName": "冠军硬币",
+    "region": "TMS",
+    "version": 284,
+    "status": "verified-image",
+    "itemType": "资源／消耗品",
+    "descriptionKind": "editorial-summary-TMS284-linked-evidence",
+    "detailNote": "TMS284第三方解析的精确ID外观与说明；是否叠加、现行获取及费用按对应专题的来源条件。",
+    "stats": [],
+    "requirements": [],
+    "restrictions": [],
+    "width": 31,
+    "height": 31,
+    "fieldSources": {
+      "name": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=4310387&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "description": {
+        "url": "https://mxd.dvg.cn/item_info.php?id=4310387&region=TMS&v=284",
+        "scope": "editorial-summary-TMS284-linked-evidence"
+      },
+      "image": {
+        "url": "https://mxd.dvg.cn/dbsource/icon/item/4310387.png",
+        "region": "TMS",
+        "version": 284,
+        "scope": "exact-identity-image"
+      }
+    }
+  }
+}
