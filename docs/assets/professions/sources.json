@@ -1,0 +1,29 @@
+{
+  "article": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1028871",
+  "images": [
+    {
+      "file": "whetstone-recipe.png",
+      "source": "https://truth.bahamut.com.tw/s01/202404/forum/7650/54919c7734ec9339db99e96049cb163c.PNG",
+      "sourceDate": "2024-04",
+      "retrieved": "2026-12-08",
+      "sha256": "11747656aa3b6c82edc1ade5b2e2872b2f87ed217f170e51dc0f25fc34888c08",
+      "size": [
+        250,
+        295
+      ],
+      "scope": "旧台服配方示意；不可认证为V284当前材料或概率实机截图"
+    },
+    {
+      "file": "ring-recipe.png",
+      "source": "https://truth.bahamut.com.tw/s01/202404/forum/7650/26aab2499df9d17c03d49620f8a98ffb.PNG",
+      "sourceDate": "2024-04",
+      "retrieved": "2026-12-08",
+      "sha256": "4f5ff53580fa2d78b8fe6f0e9cab94eaceefe5186abd30030624a93c38146951",
+      "size": [
+        492,
+        296
+      ],
+      "scope": "旧台服配方示意；不可认证为V284当前材料或概率实机截图"
+    }
+  ]
+}

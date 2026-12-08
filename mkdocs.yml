@@ -70,6 +70,7 @@ nav:
   - 首页: index.md
   - 角色养成:
       - 公会城: character/guild-castle.md
+      - 专业技术: character/professions.md
       - 内潜配置: character/inner-ability.md
       - 角色卡: character/legion.md
       - 联盟神器: character/legion-artifact.md

@@ -4,6 +4,7 @@ const root=new URL('../',import.meta.url);
 const read=async p=>JSON.parse(await readFile(new URL(p,root),'utf8'));
 const bosses=await read('docs/assets/data/bosses.json'),levels=await read('docs/assets/data/levels.json'),visuals=await read('docs/assets/data/visuals.json');
 const pages={
+ 'character/professions.md':['专业技术／名匠爆伤／升级与制作','12/8核官方10172、10784、13019、19035、19036及2026玩家路线；第三方TMS284主流配方分级记录，技能完整互斥与部分现行配方仍缺实机'],
  'character/guild-castle.md':['公会城任务／研究／奖励','12/7核对当周结算与主卧能量矿石领奖，附官方位置图；33周／136周为规划，首次逐NPC及计时器尚缺实机'],
  'character/legion-artifact.md':['联盟神器点法与任务','12/7官方16项逐级能力、AP／水晶／周任务及职业点法；旧BOSS任务按V284剔除，续期现价和完整升级周期未认证'],
  'character/legion-champion.md':['联盟冠军／龙之岛／庇护','12/7核对V278第4格和每角100秒、V284冠军限时与第5格及官方满级庇护图；低档费用海外，战力产币、余额跨月和精确公式仍缺证据'],
@@ -48,7 +49,7 @@ await writeFile(new URL('docs/assets/data/audit-coverage.json',root),JSON.string
 const current=bosses.rows.filter(b=>b.currentCommunitySource).length,hp=bosses.rows.filter(b=>b.currentCommunityHp).length,rewards=bosses.rows.reduce((n,b)=>n+(b.currentCommunityRewards||[]).length,0);
 let page=`# 资料核查记录
 
-**核查基准：台服PC V284.2，2026-12-06；公会城、内潜、神器、冠军、消耗品、电浆、神秘气息与S4补核于12-07。** 已按下列范围重新审查来源、版本和冲突，并修正得到证据支持的结论。**这不表示每个字段都已取得现行台服原始资料。** 剩余缺口在原页和[待核实清单](pending-verification.md)同步列出。
+**核查基准：台服PC V284.2，2026-12-06；公会城、内潜、神器、冠军、消耗品、电浆、神秘气息与S4补核于12-07；专业技术补核于12-08。** 已按下列范围重新审查来源、版本和冲突，并修正得到证据支持的结论。**这不表示每个字段都已取得现行台服原始资料。** 剩余缺口在原页和[待核实清单](pending-verification.md)同步列出。
 
 ## 数据覆盖
 
