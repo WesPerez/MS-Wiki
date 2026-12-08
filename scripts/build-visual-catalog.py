@@ -51,7 +51,28 @@ def compile_catalog():
         for file in sorted((SOURCE / group).glob("*.json")):
             records = json.loads(file.read_text(encoding="utf-8"))
             for key, record in records.items():
-                if record.get("sourceRef", {}).get("dataset") == "puzzles":
+                if record.get("sourceRef", {}).get("family") == "friendCombat":
+                    reference = record["sourceRef"]
+                    family = puzzles["friend"]["combatSets"].get(reference.get("set"), {})
+                    member = family.get("members", {}).get(key)
+                    if reference.get("dataset") != "puzzles" or group != "items" or not member or member["id"] != record["id"]:
+                        raise ValueError(f"Friend puzzle identity mismatch: {key}")
+                    if {"stats", "description"} & record.keys():
+                        raise ValueError(f"Duplicated derived Friend puzzle fields: {key}")
+                    quality = "全普通" if member["quality"] == "normal" else "全觉醒"
+                    record = {**record, "description": (
+                        f"{family['name']}的第1号拼图，属于Friend’s{family['stat']}套。"
+                        f"历史资料中，{quality}完整12片合计{family[member['quality']]}{family['stat']}，已含两档套装；这是整套值，不是这一片的属性。"
+                        "经Friend’s碎片兑换随机拼图收集编号；当前兑换数和12月整套现价未核实。"
+                    ), "stats": [
+                        {"label": f"{quality}完整12片合计（历史；非单片）", "value": f"{family[member['quality']]}{family['stat']}，已含套装"},
+                        {"label": "9件套额外", "value": f"+{family['set9']}{family['stat']}"},
+                        {"label": "12件套继续增加", "value": f"+{family['set12']}{family['stat']}"},
+                    ]}
+                    record["fieldSources"] = {**record["fieldSources"], "stats": {
+                        "url": family["source"], "scope": "2019-TMS-whole-set-totals; not-single-piece-or-current-official-validation",
+                    }}
+                elif record.get("sourceRef", {}).get("dataset") == "puzzles":
                     reference = record["sourceRef"]
                     series, slot = reference["series"], reference["slot"]
                     starts = {"normalAttack": 1680651, "awakeAttack": 1680663,

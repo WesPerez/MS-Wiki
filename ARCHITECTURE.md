@@ -40,7 +40,7 @@ flowchart TD
 | 业务交互 | `frontend/*.js` | `docs/assets/frontend/<内容哈希>/*.js` |
 | 样式、配色 | `frontend/styles/` | `docs/assets/calculators.css` |
 
-`combat/items.md`、`combat/bosses.md`、`grinding/monsters-260-plus.md`、`reference/entities.md`、两张审查页由生成器整体拥有，不直接编辑生成结果。`combat/consumables.md` 的 `consumables` 区块、`grinding/exp-meso.md` 的 `exp-reference` / `meso-reference` 区块由生成器拥有，其余正文可写。`character/puzzles.md` 的五个 `puzzle-*` 表格区块由 `content/datasets/puzzles.json` 生成，规则正文手写。区块标记缺失、重复或倒置会报错。
+`combat/items.md`、`combat/bosses.md`、`grinding/monsters-260-plus.md`、`reference/entities.md`、两张审查页由生成器整体拥有，不直接编辑生成结果。`combat/consumables.md` 的 `consumables` 区块、`grinding/exp-meso.md` 的 `exp-reference` / `meso-reference` 区块由生成器拥有，其余正文可写。`character/puzzles.md` 的六个 `puzzle-*` 表格区块由 `content/datasets/puzzles.json` 生成，规则正文手写。区块标记缺失、重复或倒置会报错。
 
 名称、图片和规则的证据仍按字段分别记录。多来源不等于多份可编辑事实；同一事实先确定所有者，其余页面引用。`sourceRef` 编译时检查 ID 和名称一致，不按近似名称猜测。
 

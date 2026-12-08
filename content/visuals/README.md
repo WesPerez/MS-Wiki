@@ -7,7 +7,7 @@
 - 新图片按 `docs/assets/entities/<类型>/<区服版本>/` 保存。既有图片路径保持，避免无意义搬迁和旧链接失效。
 - 简称与歧义限定编辑于 `content/datasets/visual-aliases.json`，发布为 `docs/assets/data/visual-aliases.json`，只在已确认的页面生效；不做全站模糊猜测。
 - 消耗品的 `sourceRef` 指向 `content/datasets/consumables.json` 的准确 ID。效果、时长、取得、互斥、描述与规则来源由该记录生成，视觉记录仅保留图片证据和独立名称证据；不在两边重复填写。
-- 拼图物攻片的 `sourceRef` 指向 `content/datasets/puzzles.json` 的系列和编号；逐片表与图标数值共用来源，官方概率、历史属性与挂牌价分别标明证据范围。
+- 拼图物攻片的 `sourceRef` 指向 `content/datasets/puzzles.json` 的系列和编号；逐片表与图标数值共用来源；Friend’s攻魔套完整套总值也由该数据源生成正文表和图标详情，官方概率、历史属性与挂牌价分别标明证据范围。
 - `python scripts/build-visual-catalog.py` 合并生成浏览器兼容的 `docs/assets/data/visuals.json`；`--check` 会阻止重复身份、失效图片、校验值不符和生成文件漂移。
 - 执行相关内容生成器后，运行 `python scripts/annotate-article-visuals.py` 添加就近图标。标题、链接、代码和原有行内图不会被覆盖。配图审查表逐页记录用途、缺口与来源范围，数量不代表内容已经全面核实。
 

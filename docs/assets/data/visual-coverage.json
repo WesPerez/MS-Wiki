@@ -37,7 +37,7 @@
     {
       "page": "character/puzzles.md",
       "menu": "角色养成 / 拼图",
-      "lines": 330,
+      "lines": 350,
       "references": 86,
       "uniqueEntities": 81,
       "staticImages": 4,
@@ -45,7 +45,7 @@
         "周年／精钢其它编号存在混名，未据此推断全部年代；历史家族已补精确A号图，不代表当前可取得。",
         "当前V284完整操作界面和旧真皮卡啾属性冲突仍需实机；现有装盒图及官方旧图已明确年代。"
       ],
-      "scope": "全部正文、逐片表、概率、历史家族与成本；81个精确ID图标、5张来源图；抽象数值不配伪图"
+      "scope": "全部正文、逐片表、概率、历史家族与成本；81个精确ID图标、5张来源图；抽象数值不配伪图；各家族目录直达，西格诺斯／那因哈特完整套说明与图标同源"
     },
     {
       "page": "character/inner-ability.md",
@@ -329,7 +329,7 @@
     {
       "page": "combat/items.md",
       "menu": "战斗生存 / 道具图鉴",
-      "lines": 19697,
+      "lines": 19705,
       "references": 1055,
       "uniqueEntities": 1055,
       "staticImages": 0,

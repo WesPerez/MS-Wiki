@@ -9,6 +9,9 @@ const o = d.orca, p = o.probabilities, f = d.friend;
 if (sum(p.normal) + sum(p.awake) !== 100 || sum(p.true) + sum(p.trueAwake) !== 100 || sum(f.probabilities.normal) + sum(f.probabilities.awake) !== 100) throw Error('Puzzle probability totals must be 100%');
 for (const list of [o.normalAttack, o.awakeAttack, o.trueAttack, o.trueAwakeAttack, ...Object.values(p), ...Object.values(f.probabilities)]) if (list.length !== 12) throw Error('Expected twelve puzzle slots');
 const blocks = {};
+blocks['puzzle-friend-combat'] = table(['套组', '全普通完整12片（历史）', '全觉醒完整12片（历史）', '套装额外效果'], Object.values(f.combatSets).map(r => [
+  r.name, `${r.normal}${r.stat}`, `${r.awake}${r.stat}`, `9套+${r.set9}${r.stat}；12套再+${r.set12}${r.stat}`,
+]));
 blocks['puzzle-slots'] = table(['编号／普通片→觉醒片', '杀人鲸 攻', '真杀人鲸 攻', '真系列升级增加'], Array.from({length: 12}, (_, i) => [
   `${i + 1} <span data-ms-item="真杀人鲸拼图(攻击力)${i + 1}"></span> → <span data-ms-item="真觉醒杀人鲸拼图(攻击力)${i + 1}"></span>`,
   `${o.normalAttack[i]} → ${o.awakeAttack[i]}`, `${o.trueAttack[i]} → ${o.trueAwakeAttack[i]}`, `+${o.trueAwakeAttack[i] - o.trueAttack[i]}`,

@@ -187,7 +187,47 @@
       30,
       35,
       10
-    ]
+    ],
+    "combatSets": {
+      "cygnus": {
+        "name": "西格诺斯（女皇）",
+        "stat": "物攻",
+        "normal": 35,
+        "awake": 40,
+        "set9": 5,
+        "set12": 15,
+        "source": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+        "members": {
+          "西格诺斯拼图1": {
+            "id": 1680299,
+            "quality": "normal"
+          },
+          "觉醒西格诺斯拼图1": {
+            "id": 1680311,
+            "quality": "awake"
+          }
+        }
+      },
+      "neinheart": {
+        "name": "那因哈特",
+        "stat": "魔力",
+        "normal": 35,
+        "awake": 40,
+        "set9": 5,
+        "set12": 15,
+        "source": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+        "members": {
+          "那因哈特拼图1": {
+            "id": 1680323,
+            "quality": "normal"
+          },
+          "觉醒那因哈特拼图1": {
+            "id": 1680335,
+            "quality": "awake"
+          }
+        }
+      }
+    }
   },
   "pink": {
     "normalFragmentProbabilities": [

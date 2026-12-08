@@ -47913,7 +47913,6 @@
       "id": 1680299,
       "name": "西格诺斯拼图1",
       "nativeName": "西格諾斯拼圖1",
-      "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
       "image": "entities/items/puzzles/TMS284/1680299.png",
       "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680299.png",
       "source": "https://mxd.dvg.cn/item_info.php?id=1680299&region=TMS&v=284",
@@ -47924,7 +47923,6 @@
       "region": "TMS",
       "version": 284,
       "itemType": "拼图／容器与材料",
-      "stats": [],
       "requirements": [],
       "restrictions": [],
       "descriptionKind": "editorial-summary-from-linked-article",
@@ -47935,22 +47933,45 @@
           "scope": "TMS284-directory-identity; official-name-in-article-where-available"
         },
         "description": {
-          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
-          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "historical-2019-TMS-set-total; not-single-piece-or-current-official-validation"
         },
         "image": {
           "url": "https://mxd.dvg.cn/dbsource/icon/item/1680299.png",
           "region": "TMS",
           "version": 284,
           "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "2019-TMS-whole-set-totals; not-single-piece-or-current-official-validation"
         }
-      }
+      },
+      "sourceRef": {
+        "dataset": "puzzles",
+        "family": "friendCombat",
+        "set": "cygnus"
+      },
+      "description": "西格诺斯（女皇）的第1号拼图，属于Friend’s物攻套。历史资料中，全普通完整12片合计35物攻，已含两档套装；这是整套值，不是这一片的属性。经Friend’s碎片兑换随机拼图收集编号；当前兑换数和12月整套现价未核实。",
+      "stats": [
+        {
+          "label": "全普通完整12片合计（历史；非单片）",
+          "value": "35物攻，已含套装"
+        },
+        {
+          "label": "9件套额外",
+          "value": "+5物攻"
+        },
+        {
+          "label": "12件套继续增加",
+          "value": "+15物攻"
+        }
+      ]
     },
     "觉醒西格诺斯拼图1": {
       "id": 1680311,
       "name": "觉醒西格诺斯拼图1",
       "nativeName": "覺醒西格諾斯拼圖1",
-      "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
       "image": "entities/items/puzzles/TMS284/1680311.png",
       "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680311.png",
       "source": "https://mxd.dvg.cn/item_info.php?id=1680311&region=TMS&v=284",
@@ -47961,7 +47982,6 @@
       "region": "TMS",
       "version": 284,
       "itemType": "拼图／容器与材料",
-      "stats": [],
       "requirements": [],
       "restrictions": [],
       "descriptionKind": "editorial-summary-from-linked-article",
@@ -47972,22 +47992,45 @@
           "scope": "TMS284-directory-identity; official-name-in-article-where-available"
         },
         "description": {
-          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
-          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "historical-2019-TMS-set-total; not-single-piece-or-current-official-validation"
         },
         "image": {
           "url": "https://mxd.dvg.cn/dbsource/icon/item/1680311.png",
           "region": "TMS",
           "version": 284,
           "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "2019-TMS-whole-set-totals; not-single-piece-or-current-official-validation"
         }
-      }
+      },
+      "sourceRef": {
+        "dataset": "puzzles",
+        "family": "friendCombat",
+        "set": "cygnus"
+      },
+      "description": "西格诺斯（女皇）的第1号拼图，属于Friend’s物攻套。历史资料中，全觉醒完整12片合计40物攻，已含两档套装；这是整套值，不是这一片的属性。经Friend’s碎片兑换随机拼图收集编号；当前兑换数和12月整套现价未核实。",
+      "stats": [
+        {
+          "label": "全觉醒完整12片合计（历史；非单片）",
+          "value": "40物攻，已含套装"
+        },
+        {
+          "label": "9件套额外",
+          "value": "+5物攻"
+        },
+        {
+          "label": "12件套继续增加",
+          "value": "+15物攻"
+        }
+      ]
     },
     "那因哈特拼图1": {
       "id": 1680323,
       "name": "那因哈特拼图1",
       "nativeName": "那因哈特拼圖1",
-      "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
       "image": "entities/items/puzzles/TMS284/1680323.png",
       "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680323.png",
       "source": "https://mxd.dvg.cn/item_info.php?id=1680323&region=TMS&v=284",
@@ -47998,7 +48041,6 @@
       "region": "TMS",
       "version": 284,
       "itemType": "拼图／容器与材料",
-      "stats": [],
       "requirements": [],
       "restrictions": [],
       "descriptionKind": "editorial-summary-from-linked-article",
@@ -48009,22 +48051,45 @@
           "scope": "TMS284-directory-identity; official-name-in-article-where-available"
         },
         "description": {
-          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
-          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "historical-2019-TMS-set-total; not-single-piece-or-current-official-validation"
         },
         "image": {
           "url": "https://mxd.dvg.cn/dbsource/icon/item/1680323.png",
           "region": "TMS",
           "version": 284,
           "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "2019-TMS-whole-set-totals; not-single-piece-or-current-official-validation"
         }
-      }
+      },
+      "sourceRef": {
+        "dataset": "puzzles",
+        "family": "friendCombat",
+        "set": "neinheart"
+      },
+      "description": "那因哈特的第1号拼图，属于Friend’s魔力套。历史资料中，全普通完整12片合计35魔力，已含两档套装；这是整套值，不是这一片的属性。经Friend’s碎片兑换随机拼图收集编号；当前兑换数和12月整套现价未核实。",
+      "stats": [
+        {
+          "label": "全普通完整12片合计（历史；非单片）",
+          "value": "35魔力，已含套装"
+        },
+        {
+          "label": "9件套额外",
+          "value": "+5魔力"
+        },
+        {
+          "label": "12件套继续增加",
+          "value": "+15魔力"
+        }
+      ]
     },
     "觉醒那因哈特拼图1": {
       "id": 1680335,
       "name": "觉醒那因哈特拼图1",
       "nativeName": "覺醒那因哈特拼圖1",
-      "description": "Friend’s系列第1号拼图；官方有普通及觉醒各12个编号。主属性四套与西格诺斯物攻／那因哈特魔力套分开，旧售卖和现行获取不混用。",
       "image": "entities/items/puzzles/TMS284/1680335.png",
       "imageUrl": "https://mxd.dvg.cn/dbsource/icon/item/1680335.png",
       "source": "https://mxd.dvg.cn/item_info.php?id=1680335&region=TMS&v=284",
@@ -48035,7 +48100,6 @@
       "region": "TMS",
       "version": 284,
       "itemType": "拼图／容器与材料",
-      "stats": [],
       "requirements": [],
       "restrictions": [],
       "descriptionKind": "editorial-summary-from-linked-article",
@@ -48046,16 +48110,40 @@
           "scope": "TMS284-directory-identity; official-name-in-article-where-available"
         },
         "description": {
-          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
-          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "historical-2019-TMS-set-total; not-single-piece-or-current-official-validation"
         },
         "image": {
           "url": "https://mxd.dvg.cn/dbsource/icon/item/1680335.png",
           "region": "TMS",
           "version": 284,
           "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "2019-TMS-whole-set-totals; not-single-piece-or-current-official-validation"
         }
-      }
+      },
+      "sourceRef": {
+        "dataset": "puzzles",
+        "family": "friendCombat",
+        "set": "neinheart"
+      },
+      "description": "那因哈特的第1号拼图，属于Friend’s魔力套。历史资料中，全觉醒完整12片合计40魔力，已含两档套装；这是整套值，不是这一片的属性。经Friend’s碎片兑换随机拼图收集编号；当前兑换数和12月整套现价未核实。",
+      "stats": [
+        {
+          "label": "全觉醒完整12片合计（历史；非单片）",
+          "value": "40魔力，已含套装"
+        },
+        {
+          "label": "9件套额外",
+          "value": "+5魔力"
+        },
+        {
+          "label": "12件套继续增加",
+          "value": "+15魔力"
+        }
+      ]
     },
     "新星物攻拼图1": {
       "id": 1680347,

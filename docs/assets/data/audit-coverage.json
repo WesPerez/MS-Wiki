@@ -191,7 +191,7 @@
     {
       "path": "character/puzzles.md",
       "topic": "拼图种类／属性／概率／价格",
-      "result": "12/9核官方12609、8380、8382、71979、82436及2026实机、卖场；补81精确ID图与5来源图；逐片表标旧来源，真皮卡啾冲突和V284完整实机、当前成交价仍缺"
+      "result": "12/9核官方12609、8380、8382、71979、82436及2026实机、卖场；补81精确ID图与5来源图；逐片表标旧来源，真皮卡啾冲突和V284完整实机、当前成交价仍缺；西格诺斯／那因哈特独立入口与详情已补，历史35／40整套值明确不当单片或现售价格"
     }
   ],
   "bosses": [
@@ -23466,14 +23466,18 @@
           "scope": "TMS284-directory-identity; official-name-in-article-where-available"
         },
         "description": {
-          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
-          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "historical-2019-TMS-set-total; not-single-piece-or-current-official-validation"
         },
         "image": {
           "url": "https://mxd.dvg.cn/dbsource/icon/item/1680299.png",
           "region": "TMS",
           "version": 284,
           "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "2019-TMS-whole-set-totals; not-single-piece-or-current-official-validation"
         }
       },
       "fullyCurrent": false
@@ -23489,14 +23493,18 @@
           "scope": "TMS284-directory-identity; official-name-in-article-where-available"
         },
         "description": {
-          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
-          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "historical-2019-TMS-set-total; not-single-piece-or-current-official-validation"
         },
         "image": {
           "url": "https://mxd.dvg.cn/dbsource/icon/item/1680311.png",
           "region": "TMS",
           "version": 284,
           "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "2019-TMS-whole-set-totals; not-single-piece-or-current-official-validation"
         }
       },
       "fullyCurrent": false
@@ -23512,14 +23520,18 @@
           "scope": "TMS284-directory-identity; official-name-in-article-where-available"
         },
         "description": {
-          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
-          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "historical-2019-TMS-set-total; not-single-piece-or-current-official-validation"
         },
         "image": {
           "url": "https://mxd.dvg.cn/dbsource/icon/item/1680323.png",
           "region": "TMS",
           "version": 284,
           "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "2019-TMS-whole-set-totals; not-single-piece-or-current-official-validation"
         }
       },
       "fullyCurrent": false
@@ -23535,14 +23547,18 @@
           "scope": "TMS284-directory-identity; official-name-in-article-where-available"
         },
         "description": {
-          "url": "https://wesperez.github.io/MS-Wiki/character/puzzles/",
-          "scope": "editorial-summary-with-field-specific-evidence-in-article"
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "historical-2019-TMS-set-total; not-single-piece-or-current-official-validation"
         },
         "image": {
           "url": "https://mxd.dvg.cn/dbsource/icon/item/1680335.png",
           "region": "TMS",
           "version": 284,
           "scope": "exact-ID-shared-database-sprite"
+        },
+        "stats": {
+          "url": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=999803",
+          "scope": "2019-TMS-whole-set-totals; not-single-piece-or-current-official-validation"
         }
       },
       "fullyCurrent": false
