@@ -1,2 +1,8 @@
+# Generated hashes must be identical on Windows and Linux CI.
 # Preserve pinned upstream bytes and the checksums recorded in sources.json.
 docs/assets/vendor/paddle/** -text
+frontend/** text eol=lf
+docs/assets/frontend/** text eol=lf
+docs/assets/calculators.js text eol=lf
+docs/assets/calculators.css text eol=lf
+docs/assets/frontend-manifest.json text eol=lf

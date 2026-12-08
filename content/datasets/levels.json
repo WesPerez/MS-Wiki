@@ -1,0 +1,6439 @@
+{
+  "verifiedAt": "2026-12-05",
+  "scope": "海外参考：GMS270怪物与StrategyWiki New Age经验表，尚非台服V284官方现行数值；选择怪物填入基础经验与平均金币袋额。",
+  "sources": {
+    "monsters": "https://maplestory.io/api/GMS/270/mob/",
+    "tmsNames": "https://maplestory.io/api/TWMS/256/mob/",
+    "versions": "https://maplestory.io/api/wz",
+    "expTable": "https://strategywiki.org/wiki/MapleStory/EXP_and_Pet_Closeness#Sixth_Job",
+    "expApi": "https://strategywiki.org/w/api.php?action=parse&page=MapleStory/EXP_and_Pet_Closeness&prop=wikitext&format=json",
+    "formulas": "https://strategywiki.org/wiki/MapleStory/Formulas#Experience",
+    "mesos": "https://strategywiki.org/wiki/MapleStory/Formulas#Meso_Drop",
+    "mesoResearch": "http://www.southperry.net/showthread.php?t=82898",
+    "tms284": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20389",
+    "tmsCommunityNames": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+    "tmsCommunityContext": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+    "tmsCommunityIndependent": [
+      "https://forum.gamer.com.tw/C.php?bsn=7650&snA=946674",
+      "https://forum.gamer.com.tw/C.php?bsn=7650&snA=986191",
+      "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037981"
+    ]
+  },
+  "experience": [
+    {
+      "level": 260,
+      "next": "1731919984062"
+    },
+    {
+      "level": 261,
+      "next": "1749239183902"
+    },
+    {
+      "level": 262,
+      "next": "1766731575741"
+    },
+    {
+      "level": 263,
+      "next": "1784398891498"
+    },
+    {
+      "level": 264,
+      "next": "1802242880412"
+    },
+    {
+      "level": 265,
+      "next": "2342915744535"
+    },
+    {
+      "level": 266,
+      "next": "2366344901980"
+    },
+    {
+      "level": 267,
+      "next": "2390008350999"
+    },
+    {
+      "level": 268,
+      "next": "2413908434508"
+    },
+    {
+      "level": 269,
+      "next": "2438047518853"
+    },
+    {
+      "level": 270,
+      "next": "5412465491853"
+    },
+    {
+      "level": 271,
+      "next": "5466590146771"
+    },
+    {
+      "level": 272,
+      "next": "5521256048238"
+    },
+    {
+      "level": 273,
+      "next": "5576468608720"
+    },
+    {
+      "level": 274,
+      "next": "5632233294807"
+    },
+    {
+      "level": 275,
+      "next": "11377111255510"
+    },
+    {
+      "level": 276,
+      "next": "12514822381061"
+    },
+    {
+      "level": 277,
+      "next": "13766304619167"
+    },
+    {
+      "level": 278,
+      "next": "15142935081083"
+    },
+    {
+      "level": 279,
+      "next": "16657228589191"
+    },
+    {
+      "level": 280,
+      "next": "33647601750165"
+    },
+    {
+      "level": 281,
+      "next": "37012361925181"
+    },
+    {
+      "level": 282,
+      "next": "40713598117699"
+    },
+    {
+      "level": 283,
+      "next": "44784957929468"
+    },
+    {
+      "level": 284,
+      "next": "49263453722414"
+    },
+    {
+      "level": 285,
+      "next": "99512176519276"
+    },
+    {
+      "level": 286,
+      "next": "109463394171203"
+    },
+    {
+      "level": 287,
+      "next": "120409733588323"
+    },
+    {
+      "level": 288,
+      "next": "132450706947155"
+    },
+    {
+      "level": 289,
+      "next": "145695777641870"
+    },
+    {
+      "level": 290,
+      "next": "294305470836577"
+    },
+    {
+      "level": 291,
+      "next": "323736017920234"
+    },
+    {
+      "level": 292,
+      "next": "356109619712257"
+    },
+    {
+      "level": 293,
+      "next": "391720581683483"
+    },
+    {
+      "level": 294,
+      "next": "430892639851831"
+    },
+    {
+      "level": 295,
+      "next": "870403132500699"
+    },
+    {
+      "level": 296,
+      "next": "957443445750769"
+    },
+    {
+      "level": 297,
+      "next": "1053187790325845"
+    },
+    {
+      "level": 298,
+      "next": "1158506569358425"
+    },
+    {
+      "level": 299,
+      "next": "1737759854037637"
+    }
+  ],
+  "monsters": [
+    {
+      "id": 8645010,
+      "name": "安萨斯迪温",
+      "traditionalName": "安薩斯迪溫",
+      "english": "Ancestion",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 260,
+      "region": "利曼",
+      "world": "奥术之河",
+      "hp": 633547200,
+      "exp": 680638,
+      "map": 450012020,
+      "maps": [
+        450012020,
+        450012030
+      ],
+      "mapNames": [
+        {
+          "id": 450012020,
+          "name": "世界的眼泪下方1",
+          "english": "World's Sorrow Depths 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012020"
+        },
+        {
+          "id": 450012030,
+          "name": "世界的眼泪下方2",
+          "english": "World's Sorrow Depths 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012030"
+        }
+      ],
+      "baseMesoMin": 1560,
+      "baseMesoMax": 2340,
+      "baseMesoAverage": 1950,
+      "baseMesoExpectedAt60Percent": 1170,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645010",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645010",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645010&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645123,
+      "name": "黑色太阳步兵",
+      "traditionalName": "黑色太陽步兵",
+      "english": "Ebonstar Foot Soldier",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 260,
+      "region": "赛尔尼温",
+      "world": "格兰蒂斯",
+      "hp": 3743688000,
+      "exp": 1725461,
+      "map": 410000520,
+      "maps": [
+        410000520,
+        410000530
+      ],
+      "mapNames": [
+        {
+          "id": 410000520,
+          "name": "海边岩石地带 1",
+          "english": "Rocky Overlook 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000520"
+        },
+        {
+          "id": 410000530,
+          "name": "海边岩石地带 2",
+          "english": "Rocky Overlook 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000530"
+        }
+      ],
+      "baseMesoMin": 1560,
+      "baseMesoMax": 2340,
+      "baseMesoAverage": 1950,
+      "baseMesoExpectedAt60Percent": 1170,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645123",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645123",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645123&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645124,
+      "name": "黑色太阳弓兵",
+      "traditionalName": "黑色太陽弓兵",
+      "english": "Ebonstar Archer",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 260,
+      "region": "赛尔尼温",
+      "world": "格兰蒂斯",
+      "hp": 3743688000,
+      "exp": 1725461,
+      "map": 410000540,
+      "maps": [
+        410000540,
+        410000550
+      ],
+      "mapNames": [
+        {
+          "id": 410000540,
+          "name": "海边岩石地带 3",
+          "english": "Rocky Overlook 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000540"
+        },
+        {
+          "id": 410000550,
+          "name": "海边岩石地带 4",
+          "english": "Rocky Overlook 4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000550"
+        }
+      ],
+      "baseMesoMin": 1560,
+      "baseMesoMax": 2340,
+      "baseMesoAverage": 1950,
+      "baseMesoExpectedAt60Percent": 1170,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645124",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645124",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645124&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645125,
+      "name": "怪物海鸥",
+      "traditionalName": "怪物海鷗",
+      "english": "Monster Gull",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 260,
+      "region": "赛尔尼温",
+      "world": "格兰蒂斯",
+      "hp": 3743688000,
+      "exp": 1725461,
+      "map": 410000590,
+      "maps": [
+        410000590,
+        410000600,
+        410000610
+      ],
+      "mapNames": [
+        {
+          "id": 410000590,
+          "name": "赛尔尼温西方城墙 1",
+          "english": "Cernium Western City Ramparts 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000590"
+        },
+        {
+          "id": 410000600,
+          "name": "赛尔尼温西方城墙 2",
+          "english": "Cernium Western City Ramparts 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000600"
+        },
+        {
+          "id": 410000610,
+          "name": "赛尔尼温西方城墙 3",
+          "english": "Cernium Western City Ramparts 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000610"
+        }
+      ],
+      "baseMesoMin": 1560,
+      "baseMesoMax": 2340,
+      "baseMesoAverage": 1950,
+      "baseMesoExpectedAt60Percent": 1170,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645125",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645125",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645125&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645012,
+      "name": "特兰森迪温",
+      "traditionalName": "特蘭森迪溫",
+      "english": "Transcendion",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 261,
+      "region": "利曼",
+      "world": "奥术之河",
+      "hp": 644226000,
+      "exp": 690432,
+      "map": 450012030,
+      "maps": [
+        450012030,
+        450012040,
+        450012100,
+        450012110
+      ],
+      "mapNames": [
+        {
+          "id": 450012030,
+          "name": "世界的眼泪下方2",
+          "english": "World's Sorrow Depths 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012030"
+        },
+        {
+          "id": 450012040,
+          "name": "世界的眼泪下方3",
+          "english": "World's Sorrow Depths 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012040"
+        },
+        {
+          "id": 450012100,
+          "name": "世界的眼泪中段1",
+          "english": "World's Sorrow Midpoint 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012100"
+        },
+        {
+          "id": 450012110,
+          "name": "世界的眼泪中段2",
+          "english": "World's Sorrow Midpoint 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012110"
+        }
+      ],
+      "baseMesoMin": 1566,
+      "baseMesoMax": 2349,
+      "baseMesoAverage": 1957.5,
+      "baseMesoExpectedAt60Percent": 1174.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645012",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645012",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645012&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645126,
+      "name": "火焰精灵",
+      "traditionalName": "火焰精靈",
+      "english": "Fire Spirit",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 261,
+      "region": "赛尔尼温",
+      "world": "格兰蒂斯",
+      "hp": 3806790000,
+      "exp": 1750290,
+      "map": 410000640,
+      "maps": [
+        410000640,
+        410000650,
+        410000660
+      ],
+      "mapNames": [
+        {
+          "id": 410000640,
+          "name": "赛尔尼温东边城墙 1",
+          "english": "Cernium Eastern City Ramparts 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000640"
+        },
+        {
+          "id": 410000650,
+          "name": "赛尔尼温东边城墙 2",
+          "english": "Cernium Eastern City Ramparts 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000650"
+        },
+        {
+          "id": 410000660,
+          "name": "赛尔尼温东边城墙 3",
+          "english": "Cernium Eastern City Ramparts 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000660"
+        }
+      ],
+      "baseMesoMin": 1566,
+      "baseMesoMax": 2349,
+      "baseMesoAverage": 1957.5,
+      "baseMesoExpectedAt60Percent": 1174.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645126",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645126",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645126&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645127,
+      "name": "漂泊的学者幽灵",
+      "traditionalName": "漂泊的學者幽靈",
+      "english": "Wandering Scholar Ghost",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 261,
+      "region": "赛尔尼温",
+      "world": "格兰蒂斯",
+      "hp": 3806790000,
+      "exp": 1750290,
+      "map": 410000700,
+      "maps": [
+        410000700,
+        410000710,
+        410000720
+      ],
+      "mapNames": [
+        {
+          "id": 410000700,
+          "name": "王立图书馆第1区域",
+          "english": "Royal Library Section 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000700"
+        },
+        {
+          "id": 410000710,
+          "name": "王立图书馆第2区域",
+          "english": "Royal Library Section 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000710"
+        },
+        {
+          "id": 410000720,
+          "name": "王立图书馆第3区域",
+          "english": "Royal Library Section 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000720"
+        }
+      ],
+      "baseMesoMin": 1566,
+      "baseMesoMax": 2349,
+      "baseMesoAverage": 1957.5,
+      "baseMesoExpectedAt60Percent": 1174.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645127",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645127",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645127&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645128,
+      "name": "充满好奇心的学者幽灵",
+      "traditionalName": "充滿好奇心的學者幽靈",
+      "english": "Curious Scholar Ghost",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 261,
+      "region": "赛尔尼温",
+      "world": "格兰蒂斯",
+      "hp": 3806790000,
+      "exp": 1750290,
+      "map": 410000730,
+      "maps": [
+        410000730,
+        410000740,
+        410000750
+      ],
+      "mapNames": [
+        {
+          "id": 410000730,
+          "name": "王立图书馆第4区域",
+          "english": "Royal Library Section 4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000730"
+        },
+        {
+          "id": 410000740,
+          "name": "王立图书馆第5区域",
+          "english": "Royal Library Section 5",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000740"
+        },
+        {
+          "id": 410000750,
+          "name": "王立图书馆第6区域",
+          "english": "Royal Library Section 6",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000750"
+        }
+      ],
+      "baseMesoMin": 1566,
+      "baseMesoMax": 2349,
+      "baseMesoAverage": 1957.5,
+      "baseMesoExpectedAt60Percent": 1174.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645128",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645128",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645128&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645011,
+      "name": "奥赛西翁",
+      "traditionalName": "奧賽西翁",
+      "english": "Ascendion",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 262,
+      "region": "利曼",
+      "world": "奥术之河",
+      "hp": 655470200,
+      "exp": 700242,
+      "map": 450012110,
+      "maps": [
+        450012110,
+        450012120,
+        450012330,
+        450012340
+      ],
+      "mapNames": [
+        {
+          "id": 450012110,
+          "name": "世界的眼泪中段2",
+          "english": "World's Sorrow Midpoint 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012110"
+        },
+        {
+          "id": 450012120,
+          "name": "世界的眼泪中段3",
+          "english": "World's Sorrow Midpoint 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012120"
+        },
+        {
+          "id": 450012330,
+          "name": "世界终结之处 1-4",
+          "english": "End of the World 1-4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012330"
+        },
+        {
+          "id": 450012340,
+          "name": "世界终结之处 1-5",
+          "english": "End of the World 1-5",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012340"
+        }
+      ],
+      "baseMesoMin": 1572,
+      "baseMesoMax": 2358,
+      "baseMesoAverage": 1965,
+      "baseMesoExpectedAt60Percent": 1179,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645011",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645011",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645011&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645070,
+      "name": "强力的奥赛西翁",
+      "traditionalName": "強力的奧賽西翁",
+      "english": "Powerful Ascendion",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 262,
+      "region": "利曼",
+      "world": "奥术之河",
+      "hp": 1310940400,
+      "exp": 840290,
+      "map": 450012130,
+      "maps": [
+        450012130
+      ],
+      "mapNames": [
+        {
+          "id": 450012130,
+          "name": "世界的眼泪中间点 4",
+          "english": "World's Sorrow Midpoint 4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012130"
+        }
+      ],
+      "baseMesoMin": 1572,
+      "baseMesoMax": 2358,
+      "baseMesoAverage": 1965,
+      "baseMesoExpectedAt60Percent": 1179,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645070",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645070",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645070&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645131,
+      "name": "雷普步兵",
+      "traditionalName": "雷普步兵",
+      "english": "Flora Foot Soldier",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 262,
+      "region": "燃烧的赛尔尼温",
+      "world": "格兰蒂斯",
+      "hp": 3873233000,
+      "exp": 1775159,
+      "map": 410000920,
+      "maps": [
+        410000920,
+        410000930
+      ],
+      "mapNames": [
+        {
+          "id": 410000920,
+          "name": "决战的西方城墙 1",
+          "english": "Western City Ramparts in Battle 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000920"
+        },
+        {
+          "id": 410000930,
+          "name": "决战的西方城墙 2",
+          "english": "Western City Ramparts in Battle 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000930"
+        }
+      ],
+      "baseMesoMin": 1572,
+      "baseMesoMax": 2358,
+      "baseMesoAverage": 1965,
+      "baseMesoExpectedAt60Percent": 1179,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645131",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645131",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645131&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645132,
+      "name": "雷普法师",
+      "traditionalName": "雷普法師",
+      "english": "Flora Magician",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 262,
+      "region": "燃烧的赛尔尼温",
+      "world": "格兰蒂斯",
+      "hp": 3873233000,
+      "exp": 1775159,
+      "map": 410000940,
+      "maps": [
+        410000940,
+        410000950
+      ],
+      "mapNames": [
+        {
+          "id": 410000940,
+          "name": "决战的西方城墙 3",
+          "english": "Western City Ramparts in Battle 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000940"
+        },
+        {
+          "id": 410000950,
+          "name": "决战的西方城墙 4",
+          "english": "Western City Ramparts in Battle 4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000950"
+        }
+      ],
+      "baseMesoMin": 1572,
+      "baseMesoMax": 2358,
+      "baseMesoAverage": 1965,
+      "baseMesoExpectedAt60Percent": 1179,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645132",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645132",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645132&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645023,
+      "name": "普欧维里",
+      "traditionalName": "普歐維里",
+      "english": "Foreberion",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 263,
+      "region": "利曼",
+      "world": "奥术之河",
+      "hp": 666329400,
+      "exp": 710121,
+      "map": 450012340,
+      "maps": [
+        450012340,
+        450012350,
+        450012370,
+        450012380,
+        450012420,
+        450012430
+      ],
+      "mapNames": [
+        {
+          "id": 450012340,
+          "name": "世界终结之处 1-5",
+          "english": "End of the World 1-5",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012340"
+        },
+        {
+          "id": 450012350,
+          "name": "世界终结之处 1-6",
+          "english": "End of the World 1-6",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012350"
+        },
+        {
+          "id": 450012370,
+          "name": "世界的末端 1-7",
+          "english": "End of the World 1-7",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012370"
+        },
+        {
+          "id": 450012380,
+          "name": "世界的末端 1-8",
+          "english": "End of the World 1-8",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012380"
+        },
+        {
+          "id": 450012420,
+          "name": "世界终结之处 2-3",
+          "english": "End of the World 2-3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012420"
+        },
+        {
+          "id": 450012430,
+          "name": "世界终结之处 2-4",
+          "english": "End of the World 2-4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012430"
+        }
+      ],
+      "baseMesoMin": 1578,
+      "baseMesoMax": 2367,
+      "baseMesoAverage": 1972.5,
+      "baseMesoExpectedAt60Percent": 1183.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645023",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645023",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645023&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645071,
+      "name": "强力的普欧维里",
+      "traditionalName": "強力的普歐維里",
+      "english": "Powerful Foreberion",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 263,
+      "region": "利曼",
+      "world": "奥术之河",
+      "hp": 1332658800,
+      "exp": 852145,
+      "map": 450012360,
+      "maps": [
+        450012360
+      ],
+      "mapNames": [
+        {
+          "id": 450012360,
+          "name": "世界终结之处 1-9",
+          "english": "End of the World 1-9",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012360"
+        }
+      ],
+      "baseMesoMin": 1578,
+      "baseMesoMax": 2367,
+      "baseMesoAverage": 1972.5,
+      "baseMesoExpectedAt60Percent": 1183.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645071",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645071",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645071&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645133,
+      "name": "雷普暗杀者",
+      "traditionalName": "雷普暗殺者",
+      "english": "Flora Assassin",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 263,
+      "region": "燃烧的赛尔尼温",
+      "world": "格兰蒂斯",
+      "hp": 3937401000,
+      "exp": 1800203,
+      "map": 410000980,
+      "maps": [
+        410000980,
+        410000990,
+        410001000
+      ],
+      "mapNames": [
+        {
+          "id": 410000980,
+          "name": "决战的东边城墙 1",
+          "english": "Eastern City Ramparts in Battle 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000980"
+        },
+        {
+          "id": 410000990,
+          "name": "决战的东边城墙 2",
+          "english": "Eastern City Ramparts in Battle 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000990"
+        },
+        {
+          "id": 410001000,
+          "name": "决战的东边城墙 3",
+          "english": "Eastern City Ramparts in Battle 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410001000"
+        }
+      ],
+      "baseMesoMin": 1578,
+      "baseMesoMax": 2367,
+      "baseMesoAverage": 1972.5,
+      "baseMesoExpectedAt60Percent": 1183.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645133",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645133",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645133&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645134,
+      "name": "雷普机甲兵",
+      "traditionalName": "雷普機甲兵",
+      "english": "Flora Heavy Infantry",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 263,
+      "region": "燃烧的赛尔尼温",
+      "world": "格兰蒂斯",
+      "hp": 3937401000,
+      "exp": 1800203,
+      "map": 410001010,
+      "maps": [
+        410001010,
+        410001020,
+        410001030
+      ],
+      "mapNames": [
+        {
+          "id": 410001010,
+          "name": "决战的东边城墙 4",
+          "english": "Eastern City Ramparts in Battle 4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410001010"
+        },
+        {
+          "id": 410001020,
+          "name": "决战的东边城墙 5",
+          "english": "Eastern City Ramparts in Battle 5",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410001020"
+        },
+        {
+          "id": 410001030,
+          "name": "决战的东边城墙 6",
+          "english": "Eastern City Ramparts in Battle 6",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410001030"
+        }
+      ],
+      "baseMesoMin": 1578,
+      "baseMesoMax": 2367,
+      "baseMesoAverage": 1972.5,
+      "baseMesoExpectedAt60Percent": 1183.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645134",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645134",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645134&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645022,
+      "name": "安普里欧",
+      "traditionalName": "安普里歐",
+      "english": "Embrion",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 264,
+      "region": "利曼",
+      "world": "奥术之河",
+      "hp": 677762800,
+      "exp": 721247,
+      "map": 450012430,
+      "maps": [
+        450012430,
+        450012440,
+        450012460,
+        450012470
+      ],
+      "mapNames": [
+        {
+          "id": 450012430,
+          "name": "世界终结之处 2-4",
+          "english": "End of the World 2-4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012430"
+        },
+        {
+          "id": 450012440,
+          "name": "世界终结之处 2-5",
+          "english": "End of the World 2-5",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012440"
+        },
+        {
+          "id": 450012460,
+          "name": "世界的末端 2-6",
+          "english": "End of the World 2-6",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012460"
+        },
+        {
+          "id": 450012470,
+          "name": "世界的末端 2-7",
+          "english": "End of the World 2-7",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012470"
+        }
+      ],
+      "baseMesoMin": 1584,
+      "baseMesoMax": 2376,
+      "baseMesoAverage": 1980,
+      "baseMesoExpectedAt60Percent": 1188,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645022",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645022",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645022&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645072,
+      "name": "强力的安普里欧",
+      "traditionalName": "強力的安普里歐",
+      "english": "Powerful Embrion",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 264,
+      "region": "利曼",
+      "world": "奥术之河",
+      "hp": 1355525600,
+      "exp": 865496,
+      "map": 450012450,
+      "maps": [
+        450012450
+      ],
+      "mapNames": [
+        {
+          "id": 450012450,
+          "name": "世界终结之处 2-8",
+          "english": "End of the World 2-8",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/450012450"
+        }
+      ],
+      "baseMesoMin": 1584,
+      "baseMesoMax": 2376,
+      "baseMesoAverage": 1980,
+      "baseMesoExpectedAt60Percent": 1188,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645072",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645072",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645072&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645129,
+      "name": "黑色太阳炸弹兵",
+      "traditionalName": "黑色太陽炸彈兵",
+      "english": "Ebonstar Bombardier",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 264,
+      "region": "燃烧的赛尔尼温",
+      "world": "格兰蒂斯",
+      "hp": 4004962000,
+      "exp": 1828409,
+      "map": 410000840,
+      "maps": [
+        410000840,
+        410000850,
+        410000860
+      ],
+      "mapNames": [
+        {
+          "id": 410000840,
+          "name": "燃烧的王立图书馆第1区域",
+          "english": "Burning Royal Library Section 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000840"
+        },
+        {
+          "id": 410000850,
+          "name": "燃烧的王立图书馆第2区域",
+          "english": "Burning Royal Library Section 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000850"
+        },
+        {
+          "id": 410000860,
+          "name": "燃烧的王立图书馆第3区域",
+          "english": "Burning Royal Library Section 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000860"
+        }
+      ],
+      "baseMesoMin": 1584,
+      "baseMesoMax": 2376,
+      "baseMesoAverage": 1980,
+      "baseMesoExpectedAt60Percent": 1188,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645129",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645129",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645129&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645130,
+      "name": "黑色太阳士兵",
+      "traditionalName": "黑色太陽士兵",
+      "english": "Ebonstar Magician",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 264,
+      "region": "燃烧的赛尔尼温",
+      "world": "格兰蒂斯",
+      "hp": 4004962000,
+      "exp": 1828409,
+      "map": 410000870,
+      "maps": [
+        410000870,
+        410000880,
+        410000890
+      ],
+      "mapNames": [
+        {
+          "id": 410000870,
+          "name": "燃烧的王立图书馆第4区域",
+          "english": "Burning Royal Library Section 4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000870"
+        },
+        {
+          "id": 410000880,
+          "name": "燃烧的王立图书馆第5区域",
+          "english": "Burning Royal Library Section 5",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000880"
+        },
+        {
+          "id": 410000890,
+          "name": "燃烧的王立图书馆第6区域",
+          "english": "Burning Royal Library Section 6",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410000890"
+        }
+      ],
+      "baseMesoMin": 1584,
+      "baseMesoMax": 2376,
+      "baseMesoAverage": 1980,
+      "baseMesoExpectedAt60Percent": 1188,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645130",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645130",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645130&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645200,
+      "name": "沙刃暴掠军",
+      "traditionalName": "沙刃暴掠軍",
+      "english": "Sandblade Marauder",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 265,
+      "region": "阿尔克斯",
+      "world": "格兰蒂斯",
+      "hp": 5295023500,
+      "exp": 2056974,
+      "map": 410003040,
+      "maps": [
+        410003040,
+        410003050
+      ],
+      "mapNames": [
+        {
+          "id": 410003040,
+          "name": "不法之徒所支配的荒野1",
+          "english": "Outlaw-Infested Wastes 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003040"
+        },
+        {
+          "id": 410003050,
+          "name": "不法之徒所支配的荒野2",
+          "english": "Outlaw-Infested Wastes 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003050"
+        }
+      ],
+      "baseMesoMin": 1590,
+      "baseMesoMax": 2385,
+      "baseMesoAverage": 1987.5,
+      "baseMesoExpectedAt60Percent": 1192.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645200",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645200",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645200&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645201,
+      "name": "钢铁子弹杀手",
+      "traditionalName": "鋼鐵子彈殺手",
+      "english": "Ironshot Desperado",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 265,
+      "region": "阿尔克斯",
+      "world": "格兰蒂斯",
+      "hp": 5295023500,
+      "exp": 2056974,
+      "map": 410003060,
+      "maps": [
+        410003060,
+        410003070
+      ],
+      "mapNames": [
+        {
+          "id": 410003060,
+          "name": "不法之徒所支配的荒野3",
+          "english": "Outlaw-Infested Wastes 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003060"
+        },
+        {
+          "id": 410003070,
+          "name": "不法之徒所支配的荒野4",
+          "english": "Outlaw-Infested Wastes 4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003070"
+        }
+      ],
+      "baseMesoMin": 1590,
+      "baseMesoMax": 2385,
+      "baseMesoAverage": 1987.5,
+      "baseMesoExpectedAt60Percent": 1192.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645201",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645201",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645201&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645202,
+      "name": "探索的福克斯里恩",
+      "traditionalName": "探索的福克斯里恩",
+      "english": "Puxillian Rover",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 266,
+      "region": "阿尔克斯",
+      "world": "格兰蒂斯",
+      "hp": 5380537500,
+      "exp": 2085219,
+      "map": 410003090,
+      "maps": [
+        410003090,
+        410003100,
+        410003110
+      ],
+      "mapNames": [
+        {
+          "id": 410003090,
+          "name": "浪漫日落的汽车戏院1",
+          "english": "Nostalgic Drive-in Theater 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003090"
+        },
+        {
+          "id": 410003100,
+          "name": "浪漫日落的汽车戏院2",
+          "english": "Nostalgic Drive-in Theater 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003100"
+        },
+        {
+          "id": 410003110,
+          "name": "浪漫日落的汽车戏院3",
+          "english": "Nostalgic Drive-in Theater 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003110"
+        }
+      ],
+      "baseMesoMin": 1596,
+      "baseMesoMax": 2394,
+      "baseMesoAverage": 1995,
+      "baseMesoExpectedAt60Percent": 1197,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645202",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645202",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645202&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645203,
+      "name": "古物收集家福克斯里恩",
+      "traditionalName": "古物收集家福克斯里恩",
+      "english": "Puxillian Scrounger",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 267,
+      "region": "阿尔克斯",
+      "world": "格兰蒂斯",
+      "hp": 5470563800,
+      "exp": 2113572,
+      "map": 410003120,
+      "maps": [
+        410003120,
+        410003130,
+        410003140
+      ],
+      "mapNames": [
+        {
+          "id": 410003120,
+          "name": "浪漫日落的汽车戏院4",
+          "english": "Nostalgic Drive-in Theater 4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003120"
+        },
+        {
+          "id": 410003130,
+          "name": "浪漫日落的汽车戏院5",
+          "english": "Nostalgic Drive-in Theater 5",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003130"
+        },
+        {
+          "id": 410003140,
+          "name": "浪漫日落的汽车戏院6",
+          "english": "Nostalgic Drive-in Theater 6",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003140"
+        }
+      ],
+      "baseMesoMin": 1602,
+      "baseMesoMax": 2403,
+      "baseMesoAverage": 2002.5,
+      "baseMesoExpectedAt60Percent": 1201.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645203",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645203",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645203&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645204,
+      "name": "严格的站务员",
+      "traditionalName": "嚴格的站務員",
+      "english": "Conductorbot",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 268,
+      "region": "阿尔克斯",
+      "world": "格兰蒂斯",
+      "hp": 5557463600,
+      "exp": 2145596,
+      "map": 410003150,
+      "maps": [
+        410003150,
+        410003160,
+        410003170
+      ],
+      "mapNames": [
+        {
+          "id": 410003150,
+          "name": "没有目的地的横贯列车1",
+          "english": "Train with No Destination 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003150"
+        },
+        {
+          "id": 410003160,
+          "name": "没有目的地的横贯列车2",
+          "english": "Train with No Destination 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003160"
+        },
+        {
+          "id": 410003170,
+          "name": "没有目的地的横贯列车3",
+          "english": "Train with No Destination 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003170"
+        }
+      ],
+      "baseMesoMin": 1608,
+      "baseMesoMax": 2412,
+      "baseMesoAverage": 2010,
+      "baseMesoExpectedAt60Percent": 1206,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645204",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645204",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645204&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645205,
+      "name": "失去主人的看门狗",
+      "traditionalName": "失去主人的看門狗",
+      "english": "Houndbot",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 269,
+      "region": "阿尔克斯",
+      "world": "格兰蒂斯",
+      "hp": 5648943300,
+      "exp": 2174274,
+      "map": 410003180,
+      "maps": [
+        410003180,
+        410003190,
+        410003200
+      ],
+      "mapNames": [
+        {
+          "id": 410003180,
+          "name": "没有目的地的横贯列车4",
+          "english": "Train with No Destination 4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003180"
+        },
+        {
+          "id": 410003190,
+          "name": "没有目的地的横贯列车5",
+          "english": "Train with No Destination 5",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003190"
+        },
+        {
+          "id": 410003200,
+          "name": "没有目的地的横贯列车6",
+          "english": "Train with No Destination 6",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410003200"
+        }
+      ],
+      "baseMesoMin": 1614,
+      "baseMesoMax": 2421,
+      "baseMesoAverage": 2017.5,
+      "baseMesoExpectedAt60Percent": 1210.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645205",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645205",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645205&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645290,
+      "name": "强化型珊瑚石守卫",
+      "traditionalName": "強化型珊瑚石守衛",
+      "english": "Enhanced Corallite Guardian",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 270,
+      "region": "奥迪温",
+      "world": "格兰蒂斯",
+      "hp": 7463516580,
+      "exp": 2445217,
+      "map": 410007005,
+      "maps": [
+        410007005,
+        410007051
+      ],
+      "mapNames": [
+        {
+          "id": 410007005,
+          "name": "通往城门的路 4",
+          "english": "Road to the Castle's Gate 5",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007005"
+        },
+        {
+          "id": 410007051,
+          "name": "通往城门的路 4",
+          "english": "Road to the Castle's Gate 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007051"
+        }
+      ],
+      "baseMesoMin": 1620,
+      "baseMesoMax": 2430,
+      "baseMesoAverage": 2025,
+      "baseMesoExpectedAt60Percent": 1215,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645290",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645290",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645290&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645291,
+      "name": "强化型橄榄石守卫",
+      "traditionalName": "強化型橄欖石守衛",
+      "english": "Enhanced Olivine Guardian",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 270,
+      "region": "奥迪温",
+      "world": "格兰蒂斯",
+      "hp": 7463516580,
+      "exp": 2445217,
+      "map": 410007003,
+      "maps": [
+        410007003,
+        410007004
+      ],
+      "mapNames": [
+        {
+          "id": 410007003,
+          "name": "通往城门的路 2",
+          "english": "Road to the Castle's Gate 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007003"
+        },
+        {
+          "id": 410007004,
+          "name": "通往城门的路 3",
+          "english": "Road to the Castle's Gate 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007004"
+        }
+      ],
+      "baseMesoMin": 1620,
+      "baseMesoMax": 2430,
+      "baseMesoAverage": 2025,
+      "baseMesoExpectedAt60Percent": 1215,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645291",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645291",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645291&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645292,
+      "name": "强化型金刚石守卫",
+      "traditionalName": "強化型金剛石守衛",
+      "english": "Enhanced Diamond Guardian",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 270,
+      "region": "奥迪温",
+      "world": "格兰蒂斯",
+      "hp": 7463516580,
+      "exp": 2445217,
+      "map": 410007002,
+      "maps": [
+        410007002,
+        410007003
+      ],
+      "mapNames": [
+        {
+          "id": 410007002,
+          "name": "通往城门的路 1",
+          "english": "Road to the Castle's Gate 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007002"
+        },
+        {
+          "id": 410007003,
+          "name": "通往城门的路 2",
+          "english": "Road to the Castle's Gate 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007003"
+        }
+      ],
+      "baseMesoMin": 1620,
+      "baseMesoMax": 2430,
+      "baseMesoAverage": 2025,
+      "baseMesoExpectedAt60Percent": 1215,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645292",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645292",
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645292&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645293,
+      "name": "安格洛炮击型试验机",
+      "traditionalName": "安格洛砲擊型試驗機",
+      "english": "Angler Bomb Tester",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 271,
+      "region": "奥迪温",
+      "world": "格兰蒂斯",
+      "hp": 7584373550,
+      "exp": 2481337,
+      "map": 410007006,
+      "maps": [
+        410007006
+      ],
+      "mapNames": [
+        {
+          "id": 410007006,
+          "name": "被占领的巷道 1",
+          "english": "Captured Alley 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007006"
+        }
+      ],
+      "baseMesoMin": 1626,
+      "baseMesoMax": 2439,
+      "baseMesoAverage": 2032.5,
+      "baseMesoExpectedAt60Percent": 1219.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645293",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "安格洛机器人 A型",
+        "安格洛機器人 A型"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE27",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE27",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP + map family; updated name corroborated by TMS community guide",
+        "checkedAt": "2026-12-06"
+      },
+      "previousNameEvidence": {
+        "name": "安格洛机器人 A型",
+        "traditionalName": "安格洛機器人 A型",
+        "source": "https://maplestory.io/api/TWMS/256/mob/8645293",
+        "status": "TWMS256-client"
+      },
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645293&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645294,
+      "name": "安格洛近距型试验机",
+      "traditionalName": "安格洛近距型試驗機",
+      "english": "Angler Melee Tester",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 271,
+      "region": "奥迪温",
+      "world": "格兰蒂斯",
+      "hp": 7584373550,
+      "exp": 2481337,
+      "map": 410007007,
+      "maps": [
+        410007007,
+        410007008
+      ],
+      "mapNames": [
+        {
+          "id": 410007007,
+          "name": "被占领的巷道 2",
+          "english": "Captured Alley 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007007"
+        },
+        {
+          "id": 410007008,
+          "name": "被占领的巷道 3",
+          "english": "Captured Alley 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007008"
+        }
+      ],
+      "baseMesoMin": 1626,
+      "baseMesoMax": 2439,
+      "baseMesoAverage": 2032.5,
+      "baseMesoExpectedAt60Percent": 1219.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645294",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "安格洛机器人 B型",
+        "安格洛機器人 B型"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE28",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE28",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP + map family; updated name corroborated by TMS community guide",
+        "checkedAt": "2026-12-06"
+      },
+      "previousNameEvidence": {
+        "name": "安格洛机器人 B型",
+        "traditionalName": "安格洛機器人 B型",
+        "source": "https://maplestory.io/api/TWMS/256/mob/8645294",
+        "status": "TWMS256-client"
+      },
+      "currentEvidence": {
+        "source": "https://mxd.dvg.cn/mob_info.php?id=8645294&region=TMS&v=284",
+        "version": "TMS284",
+        "kind": "third-party-client-fields",
+        "checkedAt": "2026-12-06",
+        "fields": [
+          "name",
+          "level",
+          "hp",
+          "exp"
+        ],
+        "note": "第三方TMS284页面基础字段对照；不包含页面旧掉落表或地图配置。"
+      }
+    },
+    {
+      "id": 8645295,
+      "name": "安格洛电子战试验机",
+      "traditionalName": "安格洛電子戰試驗機",
+      "english": "Angler Electro Tester",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 271,
+      "region": "奥迪温",
+      "world": "格兰蒂斯",
+      "hp": 7584373550,
+      "exp": 2481337,
+      "map": 410007008,
+      "maps": [
+        410007008,
+        410007009
+      ],
+      "mapNames": [
+        {
+          "id": 410007008,
+          "name": "被占领的巷道 3",
+          "english": "Captured Alley 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007008"
+        },
+        {
+          "id": 410007009,
+          "name": "被占领的巷道 4",
+          "english": "Captured Alley 4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007009"
+        }
+      ],
+      "baseMesoMin": 1626,
+      "baseMesoMax": 2439,
+      "baseMesoAverage": 2032.5,
+      "baseMesoExpectedAt60Percent": 1219.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645295",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "安格洛机器人 C型",
+        "安格洛機器人 C型"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE29",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE29",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP + map family; updated name corroborated by TMS community guide",
+        "checkedAt": "2026-12-06"
+      },
+      "previousNameEvidence": {
+        "name": "安格洛机器人 C型",
+        "traditionalName": "安格洛機器人 C型",
+        "source": "https://maplestory.io/api/TWMS/256/mob/8645295",
+        "status": "TWMS256-client"
+      }
+    },
+    {
+      "id": 8645296,
+      "name": "刚玉警卫兵",
+      "traditionalName": "剛玉警衛兵",
+      "english": "Guard Corundum",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 272,
+      "region": "奥迪温",
+      "world": "格兰蒂斯",
+      "hp": 7706197200,
+      "exp": 2513634,
+      "map": 410007012,
+      "maps": [
+        410007012,
+        410007013
+      ],
+      "mapNames": [
+        {
+          "id": 410007012,
+          "name": "阳光洒落的实验室 1",
+          "english": "Sunny Laboratory 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007012"
+        },
+        {
+          "id": 410007013,
+          "name": "阳光洒落的实验室 2",
+          "english": "Sunny Laboratory 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007013"
+        }
+      ],
+      "baseMesoMin": 1632,
+      "baseMesoMax": 2448,
+      "baseMesoAverage": 2040,
+      "baseMesoExpectedAt60Percent": 1224,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645296",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645296"
+    },
+    {
+      "id": 8645297,
+      "name": "玛瑙警卫兵",
+      "traditionalName": "瑪瑙警衛兵",
+      "english": "Guard Agate",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 272,
+      "region": "奥迪温",
+      "world": "格兰蒂斯",
+      "hp": 7706197200,
+      "exp": 2513634,
+      "map": 410007013,
+      "maps": [
+        410007013,
+        410007014
+      ],
+      "mapNames": [
+        {
+          "id": 410007013,
+          "name": "阳光洒落的实验室 2",
+          "english": "Sunny Laboratory 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007013"
+        },
+        {
+          "id": 410007014,
+          "name": "阳光洒落的实验室 3",
+          "english": "Sunny Laboratory 3",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007014"
+        }
+      ],
+      "baseMesoMin": 1632,
+      "baseMesoMax": 2448,
+      "baseMesoAverage": 2040,
+      "baseMesoExpectedAt60Percent": 1224,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645297",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645297"
+    },
+    {
+      "id": 8645298,
+      "name": "坍塌的实验体",
+      "traditionalName": "坍塌的實驗體",
+      "english": "Disintegrating Test Subject",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 273,
+      "region": "奥迪温",
+      "world": "格兰蒂斯",
+      "hp": 7828987530,
+      "exp": 2546149,
+      "map": 410007015,
+      "maps": [
+        410007015,
+        410007016
+      ],
+      "mapNames": [
+        {
+          "id": 410007015,
+          "name": "大门深锁的实验室 1",
+          "english": "Laboratory Behind Locked Door 1",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007015"
+        },
+        {
+          "id": 410007016,
+          "name": "大门深锁的实验室 2",
+          "english": "Laboratory Behind Locked Door 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007016"
+        }
+      ],
+      "baseMesoMin": 1638,
+      "baseMesoMax": 2457,
+      "baseMesoAverage": 2047.5,
+      "baseMesoExpectedAt60Percent": 1228.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645298",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645298"
+    },
+    {
+      "id": 8645299,
+      "name": "失败的实验体",
+      "traditionalName": "失敗的實驗體",
+      "english": "Failed Subject",
+      "nameStatus": "TWMS256-client",
+      "nameNote": "旧台服客户端同ID名称，现版可能调整",
+      "level": 274,
+      "region": "奥迪温",
+      "world": "格兰蒂斯",
+      "hp": 7952744540,
+      "exp": 2582906,
+      "map": 410007016,
+      "maps": [
+        410007016,
+        410007017,
+        410007052
+      ],
+      "mapNames": [
+        {
+          "id": 410007016,
+          "name": "大门深锁的实验室 2",
+          "english": "Laboratory Behind Locked Door 2",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007016"
+        },
+        {
+          "id": 410007017,
+          "name": "大门深锁的实验室 3",
+          "english": "Laboratory Behind Locked Door 4",
+          "nameStatus": "TWMS256-client",
+          "source": "https://maplestory.io/api/GMS/270/map/410007017"
+        },
+        {
+          "id": 410007052,
+          "name": "上锁的实验室 3",
+          "english": "Laboratory Behind Locked Door 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007052"
+        }
+      ],
+      "baseMesoMin": 1644,
+      "baseMesoMax": 2466,
+      "baseMesoAverage": 2055,
+      "baseMesoExpectedAt60Percent": 1233,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645299",
+      "nameSource": "https://maplestory.io/api/TWMS/256/mob/8645299"
+    },
+    {
+      "id": 8645365,
+      "name": "墨影蝶",
+      "traditionalName": "墨影蝶",
+      "english": "Ink-Shaded Butterfly",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 275,
+      "region": "桃源境",
+      "world": "格兰蒂斯",
+      "hp": 10500341040,
+      "exp": 2903024,
+      "map": 410007027,
+      "maps": [
+        410007027,
+        410007028,
+        410007038,
+        410007039
+      ],
+      "mapNames": [
+        {
+          "id": 410007027,
+          "name": "盛开的春天 2",
+          "english": "Blooming Spring 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007027"
+        },
+        {
+          "id": 410007028,
+          "name": "盛开的春天 5",
+          "english": "Blooming Spring 5",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007028"
+        },
+        {
+          "id": 410007038,
+          "name": "盛开的春天 3",
+          "english": "Blooming Spring 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007038"
+        },
+        {
+          "id": 410007039,
+          "name": "盛开的春天 4",
+          "english": "Blooming Spring 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007039"
+        }
+      ],
+      "baseMesoMin": 1650,
+      "baseMesoMax": 2475,
+      "baseMesoAverage": 2062.5,
+      "baseMesoExpectedAt60Percent": 1237.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645365",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "墨影蝴蝶"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE36",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE36",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645366,
+      "name": "枯萎的春天研究者",
+      "traditionalName": "枯萎的春天研究者",
+      "english": "Withered Spring Researcher",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 275,
+      "region": "桃源境",
+      "world": "格兰蒂斯",
+      "hp": 10500341040,
+      "exp": 2903024,
+      "map": 410007026,
+      "maps": [
+        410007026,
+        410007027
+      ],
+      "mapNames": [
+        {
+          "id": 410007026,
+          "name": "盛开的春天 1",
+          "english": "Blooming Spring 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007026"
+        },
+        {
+          "id": 410007027,
+          "name": "盛开的春天 2",
+          "english": "Blooming Spring 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007027"
+        }
+      ],
+      "baseMesoMin": 1650,
+      "baseMesoMax": 2475,
+      "baseMesoAverage": 2062.5,
+      "baseMesoExpectedAt60Percent": 1237.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645366",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "凋零春季研究员"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE35",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE35",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645367,
+      "name": "墨影丹顶鹤",
+      "traditionalName": "墨影丹頂鶴",
+      "english": "Ink-Shaded Red-Crowned Crane",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 276,
+      "region": "桃源境",
+      "world": "格兰蒂斯",
+      "hp": 10663732800,
+      "exp": 2939616,
+      "map": 410007030,
+      "maps": [
+        410007030,
+        410007031,
+        410007040,
+        410007041
+      ],
+      "mapNames": [
+        {
+          "id": 410007030,
+          "name": "温和的夏天 2",
+          "english": "Gentle Summer 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007030"
+        },
+        {
+          "id": 410007031,
+          "name": "温和的夏天 5",
+          "english": "Gentle Summer 5",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007031"
+        },
+        {
+          "id": 410007040,
+          "name": "温和的夏天 3",
+          "english": "Gentle Summer 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007040"
+        },
+        {
+          "id": 410007041,
+          "name": "温和的夏天 4",
+          "english": "Gentle Summer 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007041"
+        }
+      ],
+      "baseMesoMin": 1656,
+      "baseMesoMax": 2484,
+      "baseMesoAverage": 2070,
+      "baseMesoExpectedAt60Percent": 1242,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645367",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE38",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE38",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645368,
+      "name": "黯淡的夏天研究者",
+      "traditionalName": "黯淡的夏天研究者",
+      "english": "Gentle Summer Researcher",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 276,
+      "region": "桃源境",
+      "world": "格兰蒂斯",
+      "hp": 10663732800,
+      "exp": 2939616,
+      "map": 410007029,
+      "maps": [
+        410007029,
+        410007030
+      ],
+      "mapNames": [
+        {
+          "id": 410007029,
+          "name": "温和的夏天 1",
+          "english": "Gentle Summer 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007029"
+        },
+        {
+          "id": 410007030,
+          "name": "温和的夏天 2",
+          "english": "Gentle Summer 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007030"
+        }
+      ],
+      "baseMesoMin": 1656,
+      "baseMesoMax": 2484,
+      "baseMesoAverage": 2070,
+      "baseMesoExpectedAt60Percent": 1242,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645368",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "温和夏季研究员"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE37",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE37",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645369,
+      "name": "墨水痕雪貂",
+      "traditionalName": "墨水痕雪貂",
+      "english": "Inkblot Sable",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 277,
+      "region": "桃源境",
+      "world": "格兰蒂斯",
+      "hp": 10828381200,
+      "exp": 2981010,
+      "map": 410007033,
+      "maps": [
+        410007033,
+        410007034,
+        410007042,
+        410007043
+      ],
+      "mapNames": [
+        {
+          "id": 410007033,
+          "name": "困倦的秋天 2",
+          "english": "Drowsy Autumn 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007033"
+        },
+        {
+          "id": 410007034,
+          "name": "困倦的秋天 5",
+          "english": "Drowsy Autumn 5",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007034"
+        },
+        {
+          "id": 410007042,
+          "name": "困倦的秋天 3",
+          "english": "Drowsy Autumn 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007042"
+        },
+        {
+          "id": 410007043,
+          "name": "困倦的秋天 4",
+          "english": "Drowsy Autumn 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007043"
+        }
+      ],
+      "baseMesoMin": 1662,
+      "baseMesoMax": 2493,
+      "baseMesoAverage": 2077.5,
+      "baseMesoExpectedAt60Percent": 1246.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645369",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "墨斑貂"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE40",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE40",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645370,
+      "name": "失色的秋天研究者",
+      "traditionalName": "失色的秋天研究者",
+      "english": "Drowsy Autumn Researcher",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 277,
+      "region": "桃源境",
+      "world": "格兰蒂斯",
+      "hp": 10828381200,
+      "exp": 2981010,
+      "map": 410007032,
+      "maps": [
+        410007032,
+        410007033
+      ],
+      "mapNames": [
+        {
+          "id": 410007032,
+          "name": "困倦的秋天 1",
+          "english": "Drowsy Autumn 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007032"
+        },
+        {
+          "id": 410007033,
+          "name": "困倦的秋天 2",
+          "english": "Drowsy Autumn 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007033"
+        }
+      ],
+      "baseMesoMin": 1662,
+      "baseMesoMax": 2493,
+      "baseMesoAverage": 2077.5,
+      "baseMesoExpectedAt60Percent": 1246.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645370",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "困倦秋季研究员"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE39",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE39",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645372,
+      "name": "残酷的冬天研究者",
+      "traditionalName": "殘酷的冬天研究者",
+      "english": "Harsh Winter Researcher",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 278,
+      "region": "桃源境",
+      "world": "格兰蒂斯",
+      "hp": 10994286240,
+      "exp": 3017988,
+      "map": 410007035,
+      "maps": [
+        410007035,
+        410007036
+      ],
+      "mapNames": [
+        {
+          "id": 410007035,
+          "name": "严寒的冬天 1",
+          "english": "Harsh Winter 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007035"
+        },
+        {
+          "id": 410007036,
+          "name": "严寒的冬天 2",
+          "english": "Harsh Winter 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007036"
+        }
+      ],
+      "baseMesoMin": 1668,
+      "baseMesoMax": 2502,
+      "baseMesoAverage": 2085,
+      "baseMesoExpectedAt60Percent": 1251,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645372",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "严寒冬季研究员"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE41",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE41",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645371,
+      "name": "墨翅猫头鹰",
+      "traditionalName": "墨翅貓頭鷹",
+      "english": "Ink-Winged Owl",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 279,
+      "region": "桃源境",
+      "world": "格兰蒂斯",
+      "hp": 11161447920,
+      "exp": 3059716,
+      "map": 410007036,
+      "maps": [
+        410007036,
+        410007037,
+        410007044,
+        410007045
+      ],
+      "mapNames": [
+        {
+          "id": 410007036,
+          "name": "严寒的冬天 2",
+          "english": "Harsh Winter 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007036"
+        },
+        {
+          "id": 410007037,
+          "name": "严寒的冬天 5",
+          "english": "Harsh Winter 5",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007037"
+        },
+        {
+          "id": 410007044,
+          "name": "严寒的冬天 3",
+          "english": "Harsh Winter 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007044"
+        },
+        {
+          "id": 410007045,
+          "name": "严寒的冬天 4",
+          "english": "Harsh Winter 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007045"
+        }
+      ],
+      "baseMesoMin": 1674,
+      "baseMesoMax": 2511,
+      "baseMesoAverage": 2092.5,
+      "baseMesoExpectedAt60Percent": 1255.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645371",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "墨翼猫头鹰"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE42",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE42",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645400,
+      "name": "亥雷普步兵",
+      "traditionalName": "亥雷普步兵",
+      "english": "High Flora Foot Soldier",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 280,
+      "region": "阿尔特利亚",
+      "world": "格兰蒂斯",
+      "hp": 14728826112,
+      "exp": 3436027,
+      "map": 410007522,
+      "maps": [
+        410007522,
+        410007523,
+        410007546
+      ],
+      "mapNames": [
+        {
+          "id": 410007522,
+          "name": "北部郊外",
+          "english": "Northern Outskirts",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007522"
+        },
+        {
+          "id": 410007523,
+          "name": "西部郊外",
+          "english": "Western Outskirts",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007523"
+        },
+        {
+          "id": 410007546,
+          "name": "战区外围 1",
+          "english": "Combat Zone Outskirts 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007546"
+        }
+      ],
+      "baseMesoMin": 1680,
+      "baseMesoMax": 2520,
+      "baseMesoAverage": 2100,
+      "baseMesoExpectedAt60Percent": 1260,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645400",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "高等雷普步兵"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE44",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE44",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645401,
+      "name": "亥雷普法师",
+      "traditionalName": "亥雷普法師",
+      "english": "High Flora Magician",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 281,
+      "region": "阿尔特利亚",
+      "world": "格兰蒂斯",
+      "hp": 14949403560,
+      "exp": 3482914,
+      "map": 410007524,
+      "maps": [
+        410007524,
+        410007525,
+        410007547
+      ],
+      "mapNames": [
+        {
+          "id": 410007524,
+          "name": "南部郊外",
+          "english": "Southern Outskirts",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007524"
+        },
+        {
+          "id": 410007525,
+          "name": "东部郊外",
+          "english": "Eastern Outskirts",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007525"
+        },
+        {
+          "id": 410007547,
+          "name": "战区外围 2",
+          "english": "Combat Zone Outskirts 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007547"
+        }
+      ],
+      "baseMesoMin": 1686,
+      "baseMesoMax": 2529,
+      "baseMesoAverage": 2107.5,
+      "baseMesoExpectedAt60Percent": 1264.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645401",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "高等雷普法师"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE45",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE45",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645402,
+      "name": "亥雷普装甲兵",
+      "traditionalName": "亥雷普裝甲兵",
+      "english": "High Flora Armored Soldier",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 282,
+      "region": "阿尔特利亚",
+      "world": "格兰蒂斯",
+      "hp": 15171614640,
+      "exp": 3524768,
+      "map": 410007527,
+      "maps": [
+        410007527,
+        410007528,
+        410007529
+      ],
+      "mapNames": [
+        {
+          "id": 410007527,
+          "name": "下层甲板通道 1",
+          "english": "Bottom Deck Passage 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007527"
+        },
+        {
+          "id": 410007528,
+          "name": "下层甲板通道 2",
+          "english": "Bottom Deck Passage 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007528"
+        },
+        {
+          "id": 410007529,
+          "name": "下层甲板通道 3",
+          "english": "Bottom Deck Passage 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007529"
+        }
+      ],
+      "baseMesoMin": 1692,
+      "baseMesoMax": 2538,
+      "baseMesoAverage": 2115,
+      "baseMesoExpectedAt60Percent": 1269,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645402",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "高等雷普装甲兵"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE46",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE46",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645403,
+      "name": "亥雷普长剑兵",
+      "traditionalName": "亥雷普長劍兵",
+      "english": "High Flora Longswordsman",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 283,
+      "region": "阿尔特利亚",
+      "world": "格兰蒂斯",
+      "hp": 15405075504,
+      "exp": 3572010,
+      "map": 410007530,
+      "maps": [
+        410007530,
+        410007548,
+        410007549
+      ],
+      "mapNames": [
+        {
+          "id": 410007530,
+          "name": "下层甲板通道 6",
+          "english": "Bottom Deck Passage 6",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007530"
+        },
+        {
+          "id": 410007548,
+          "name": "下层甲板通道 4",
+          "english": "Bottom Deck Passage 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007548"
+        },
+        {
+          "id": 410007549,
+          "name": "下层甲板通道 5",
+          "english": "Bottom Deck Passage 5",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007549"
+        }
+      ],
+      "baseMesoMin": 1698,
+      "baseMesoMax": 2547,
+      "baseMesoAverage": 2122.5,
+      "baseMesoExpectedAt60Percent": 1273.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645403",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "高等雷普长剑兵"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE47",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE47",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645404,
+      "name": "冰冻的雷普步兵",
+      "traditionalName": "冰凍的雷普步兵",
+      "english": "Frozen Flora Foot Soldier",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 284,
+      "region": "阿尔特利亚",
+      "world": "格兰蒂斯",
+      "hp": 15630628104,
+      "exp": 3614278,
+      "map": 410007537,
+      "maps": [
+        410007537,
+        410007538,
+        410007539,
+        410007540,
+        410007550,
+        410007553
+      ],
+      "mapNames": [
+        {
+          "id": 410007537,
+          "name": "上层甲板通道 1",
+          "english": "Top Deck Passage 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007537"
+        },
+        {
+          "id": 410007538,
+          "name": "上层甲板通道 2",
+          "english": "Top Deck Passage 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007538"
+        },
+        {
+          "id": 410007539,
+          "name": "上层甲板通道 3",
+          "english": "Top Deck Passage 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007539"
+        },
+        {
+          "id": 410007540,
+          "name": "上层甲板通道 8",
+          "english": "Top Deck Passage 8",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007540"
+        },
+        {
+          "id": 410007550,
+          "name": "上层甲板通道 4",
+          "english": "Top Deck Passage 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007550"
+        },
+        {
+          "id": 410007553,
+          "name": "上层甲板通道 7",
+          "english": "Top Deck Passage 7",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007553"
+        }
+      ],
+      "baseMesoMin": 1704,
+      "baseMesoMax": 2556,
+      "baseMesoAverage": 2130,
+      "baseMesoExpectedAt60Percent": 1278,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645404",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "冻结的雷普步兵"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE49",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE49",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645405,
+      "name": "冰冻的雷普法师",
+      "traditionalName": "冰凍的雷普法師",
+      "english": "Frozen Flora Magician",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 284,
+      "region": "阿尔特利亚",
+      "world": "格兰蒂斯",
+      "hp": 15630628104,
+      "exp": 3614278,
+      "map": 410007539,
+      "maps": [
+        410007539,
+        410007540,
+        410007550,
+        410007551,
+        410007552,
+        410007553
+      ],
+      "mapNames": [
+        {
+          "id": 410007539,
+          "name": "上层甲板通道 3",
+          "english": "Top Deck Passage 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007539"
+        },
+        {
+          "id": 410007540,
+          "name": "上层甲板通道 8",
+          "english": "Top Deck Passage 8",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007540"
+        },
+        {
+          "id": 410007550,
+          "name": "上层甲板通道 4",
+          "english": "Top Deck Passage 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007550"
+        },
+        {
+          "id": 410007551,
+          "name": "上层甲板通道 5",
+          "english": "Top Deck Passage 5",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007551"
+        },
+        {
+          "id": 410007552,
+          "name": "上层甲板通道 6",
+          "english": "Top Deck Passage 6",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007552"
+        },
+        {
+          "id": 410007553,
+          "name": "上层甲板通道 7",
+          "english": "Top Deck Passage 7",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007553"
+        }
+      ],
+      "baseMesoMin": 1704,
+      "baseMesoMax": 2556,
+      "baseMesoAverage": 2130,
+      "baseMesoExpectedAt60Percent": 1278,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645405",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "冻结的雷普法师"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE48",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE48",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645420,
+      "name": "绝望的守卫",
+      "traditionalName": "絕望的守衛",
+      "english": "Despairing Guard",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 285,
+      "region": "卡尔西温",
+      "world": "格兰蒂斯",
+      "hp": 20627681750,
+      "exp": 4062965,
+      "map": 410007620,
+      "maps": [
+        410007620,
+        410007621
+      ],
+      "mapNames": [
+        {
+          "id": 410007620,
+          "name": "巨大珊瑚群落 1",
+          "english": "Giant Coral Colony 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007620"
+        },
+        {
+          "id": 410007621,
+          "name": "巨大珊瑚群落 2",
+          "english": "Giant Coral Colony 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007621"
+        }
+      ],
+      "baseMesoMin": 1710,
+      "baseMesoMax": 2565,
+      "baseMesoAverage": 2137.5,
+      "baseMesoExpectedAt60Percent": 1282.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645420",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE51",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE51",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645421,
+      "name": "黑暗侵袭的怪鸟",
+      "traditionalName": "黑暗侵襲的怪鳥",
+      "english": "Monstrous Shadow Bird",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 286,
+      "region": "卡尔西温",
+      "world": "格兰蒂斯",
+      "hp": 20925241640,
+      "exp": 4110304,
+      "map": 410007622,
+      "maps": [
+        410007622,
+        410007623
+      ],
+      "mapNames": [
+        {
+          "id": 410007622,
+          "name": "巨大珊瑚群落 3",
+          "english": "Giant Coral Colony 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007622"
+        },
+        {
+          "id": 410007623,
+          "name": "宁静海滩 1",
+          "english": "Calm Beach 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007623"
+        }
+      ],
+      "baseMesoMin": 1716,
+      "baseMesoMax": 2574,
+      "baseMesoAverage": 2145,
+      "baseMesoExpectedAt60Percent": 1287,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645421",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "怪异影鸟"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE52",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE52",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645422,
+      "name": "深渊的看守",
+      "traditionalName": "深淵的看守",
+      "english": "Abyssal Guard",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 286,
+      "region": "卡尔西温",
+      "world": "格兰蒂斯",
+      "hp": 20925241640,
+      "exp": 4110304,
+      "map": 410007624,
+      "maps": [
+        410007624,
+        410007625
+      ],
+      "mapNames": [
+        {
+          "id": 410007624,
+          "name": "宁静海滩 2",
+          "english": "Calm Beach 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007624"
+        },
+        {
+          "id": 410007625,
+          "name": "宁静海滩 3",
+          "english": "Calm Beach 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007625"
+        }
+      ],
+      "baseMesoMin": 1716,
+      "baseMesoMax": 2574,
+      "baseMesoAverage": 2145,
+      "baseMesoExpectedAt60Percent": 1287,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645422",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "深渊守卫"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE53",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE53",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645423,
+      "name": "绝望的猎人",
+      "traditionalName": "絕望的獵人",
+      "english": "Despairing Hunter",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 287,
+      "region": "卡尔西温",
+      "world": "格兰蒂斯",
+      "hp": 21224925234,
+      "exp": 4163751,
+      "map": 410007640,
+      "maps": [
+        410007640,
+        410007641
+      ],
+      "mapNames": [
+        {
+          "id": 410007640,
+          "name": "环抱森林 1",
+          "english": "Enfolding Forest 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007640"
+        },
+        {
+          "id": 410007641,
+          "name": "环抱森林 2",
+          "english": "Enfolding Forest 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007641"
+        }
+      ],
+      "baseMesoMin": 1722,
+      "baseMesoMax": 2583,
+      "baseMesoAverage": 2152.5,
+      "baseMesoExpectedAt60Percent": 1291.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645423",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE54",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE54",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645424,
+      "name": "黑暗侵袭的黑豹",
+      "traditionalName": "黑暗侵襲的黑豹",
+      "english": "Shadowy Black Panther",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 288,
+      "region": "卡尔西温",
+      "world": "格兰蒂斯",
+      "hp": 21539716086,
+      "exp": 4217526,
+      "map": 410007642,
+      "maps": [
+        410007642,
+        410007643
+      ],
+      "mapNames": [
+        {
+          "id": 410007642,
+          "name": "环抱森林 3",
+          "english": "Enfolding Forest 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007642"
+        },
+        {
+          "id": 410007643,
+          "name": "受污染的树林 1",
+          "english": "Among Tainted Trees 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007643"
+        }
+      ],
+      "baseMesoMin": 1728,
+      "baseMesoMax": 2592,
+      "baseMesoAverage": 2160,
+      "baseMesoExpectedAt60Percent": 1296,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645424",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "暗影黑豹"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE55",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE55",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645425,
+      "name": "深渊的猎人",
+      "traditionalName": "深淵的獵人",
+      "english": "Abyssal Hunter",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 288,
+      "region": "卡尔西温",
+      "world": "格兰蒂斯",
+      "hp": 21539716086,
+      "exp": 4217526,
+      "map": 410007644,
+      "maps": [
+        410007644,
+        410007645
+      ],
+      "mapNames": [
+        {
+          "id": 410007644,
+          "name": "受污染的树林 2",
+          "english": "Among Tainted Trees 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007644"
+        },
+        {
+          "id": 410007645,
+          "name": "受污染的树林 3",
+          "english": "Among Tainted Trees 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007645"
+        }
+      ],
+      "baseMesoMin": 1728,
+      "baseMesoMax": 2592,
+      "baseMesoAverage": 2160,
+      "baseMesoExpectedAt60Percent": 1296,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645425",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "深渊猎人"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE56",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE56",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645426,
+      "name": "接近根源的骑士",
+      "traditionalName": "接近根源的騎士",
+      "english": "Knight of the Source",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 289,
+      "region": "卡尔西温",
+      "world": "格兰蒂斯",
+      "hp": 21843743620,
+      "exp": 4265489,
+      "map": 410007660,
+      "maps": [
+        410007660,
+        410007661,
+        410007662,
+        410007663
+      ],
+      "mapNames": [
+        {
+          "id": 410007660,
+          "name": "屏息洞穴 1",
+          "english": "Breathtaking Cave 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007660"
+        },
+        {
+          "id": 410007661,
+          "name": "屏息洞穴 2",
+          "english": "Breathtaking Cave 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007661"
+        },
+        {
+          "id": 410007662,
+          "name": "屏息洞穴 3",
+          "english": "Breathtaking Cave 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007662"
+        },
+        {
+          "id": 410007663,
+          "name": "屏息洞穴 4",
+          "english": "Breathtaking Cave 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007663"
+        }
+      ],
+      "baseMesoMin": 1734,
+      "baseMesoMax": 2601,
+      "baseMesoAverage": 2167.5,
+      "baseMesoExpectedAt60Percent": 1300.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645426",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "本源骑士"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE58",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE58",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645427,
+      "name": "靠近根源的祭司",
+      "traditionalName": "靠近根源的祭司",
+      "english": "Priest of the Source",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 289,
+      "region": "卡尔西温",
+      "world": "格兰蒂斯",
+      "hp": 21843743620,
+      "exp": 4265489,
+      "map": 410007664,
+      "maps": [
+        410007664,
+        410007665,
+        410007666,
+        410007667
+      ],
+      "mapNames": [
+        {
+          "id": 410007664,
+          "name": "沉没遗迹 1",
+          "english": "Sunken Ruins 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007664"
+        },
+        {
+          "id": 410007665,
+          "name": "沉没遗迹 2",
+          "english": "Sunken Ruins 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007665"
+        },
+        {
+          "id": 410007666,
+          "name": "沉没遗迹 3",
+          "english": "Sunken Ruins 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007666"
+        },
+        {
+          "id": 410007667,
+          "name": "沉没遗迹 4",
+          "english": "Sunken Ruins 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410007667"
+        }
+      ],
+      "baseMesoMin": 1734,
+      "baseMesoMax": 2601,
+      "baseMesoAverage": 2167.5,
+      "baseMesoExpectedAt60Percent": 1300.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645427",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "本源祭司"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE57",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE57",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645460,
+      "name": "吞食灰烬的邪念",
+      "traditionalName": "吞食灰燼的邪念",
+      "english": "Ash-Devouring Soul",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 290,
+      "region": "塔拉哈特",
+      "world": "格兰蒂斯",
+      "hp": 28811166384,
+      "exp": 4793318,
+      "map": 410013620,
+      "maps": [
+        410013620,
+        410013621,
+        410013622
+      ],
+      "mapNames": [
+        {
+          "id": 410013620,
+          "name": "寂静灰烬地 1",
+          "english": "Silent Ashlands 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013620"
+        },
+        {
+          "id": 410013621,
+          "name": "寂静灰烬地 2",
+          "english": "Silent Ashlands 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013621"
+        },
+        {
+          "id": 410013622,
+          "name": "寂静灰烬地 3",
+          "english": "Silent Ashlands 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013622"
+        }
+      ],
+      "baseMesoMin": 1740,
+      "baseMesoMax": 2610,
+      "baseMesoAverage": 2175,
+      "baseMesoExpectedAt60Percent": 1305,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645460",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "吞灰之魂"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE60",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE60",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645461,
+      "name": "吞食沉默的邪念",
+      "traditionalName": "吞食沉默的邪念",
+      "english": "Silence-Swallowing Soul",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 291,
+      "region": "塔拉哈特",
+      "world": "格兰蒂斯",
+      "hp": 29229292400,
+      "exp": 4847012,
+      "map": 410013622,
+      "maps": [
+        410013622,
+        410013623,
+        410013624
+      ],
+      "mapNames": [
+        {
+          "id": 410013622,
+          "name": "寂静灰烬地 3",
+          "english": "Silent Ashlands 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013622"
+        },
+        {
+          "id": 410013623,
+          "name": "寂静灰烬地 4",
+          "english": "Silent Ashlands 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013623"
+        },
+        {
+          "id": 410013624,
+          "name": "寂静灰烬地 5",
+          "english": "Silent Ashlands 5",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013624"
+        }
+      ],
+      "baseMesoMin": 1746,
+      "baseMesoMax": 2619,
+      "baseMesoAverage": 2182.5,
+      "baseMesoExpectedAt60Percent": 1309.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645461",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "吞寂之魂"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE61",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE61",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645466,
+      "name": "灵魂屠杀者",
+      "traditionalName": "靈魂屠殺者",
+      "english": "Soul Slayer",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 291,
+      "region": "塔拉哈特",
+      "world": "格兰蒂斯",
+      "hp": 29229292400,
+      "exp": 4847012,
+      "map": 410013640,
+      "maps": [
+        410013640,
+        410013641,
+        410013642
+      ],
+      "mapNames": [
+        {
+          "id": 410013640,
+          "name": "命运战场：天意 1",
+          "english": "Fate-Fields of Providence 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013640"
+        },
+        {
+          "id": 410013641,
+          "name": "命运战场：天意 2",
+          "english": "Fate-Fields of Providence 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013641"
+        },
+        {
+          "id": 410013642,
+          "name": "命运战场：天意 3",
+          "english": "Fate-Fields of Providence 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013642"
+        }
+      ],
+      "baseMesoMin": 1746,
+      "baseMesoMax": 2619,
+      "baseMesoAverage": 2182.5,
+      "baseMesoExpectedAt60Percent": 1309.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645466",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "灵魂斩杀者"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE62",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE62",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645462,
+      "name": "暴风的审判者",
+      "traditionalName": "暴風的審判者",
+      "english": "Judge of Storms",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 292,
+      "region": "塔拉哈特",
+      "world": "格兰蒂斯",
+      "hp": 29633050040,
+      "exp": 4907812,
+      "map": 410013643,
+      "maps": [
+        410013643,
+        410013644,
+        410013645
+      ],
+      "mapNames": [
+        {
+          "id": 410013643,
+          "name": "命运战场：审判 1",
+          "english": "Fate-Fields of Judgment 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013643"
+        },
+        {
+          "id": 410013644,
+          "name": "命运战场：审判 2",
+          "english": "Fate-Fields of Judgment 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013644"
+        },
+        {
+          "id": 410013645,
+          "name": "命运战场：审判 3",
+          "english": "Fate-Fields of Judgment 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013645"
+        }
+      ],
+      "baseMesoMin": 1752,
+      "baseMesoMax": 2628,
+      "baseMesoAverage": 2190,
+      "baseMesoExpectedAt60Percent": 1314,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645462",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "风暴审判者"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE63",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE63",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645463,
+      "name": "永恒的执行者",
+      "traditionalName": "永恆的執行者",
+      "english": "Executor of Eternity",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 293,
+      "region": "塔拉哈特",
+      "world": "格兰蒂斯",
+      "hp": 30057073992,
+      "exp": 4968977,
+      "map": 410013646,
+      "maps": [
+        410013646,
+        410013647,
+        410013648
+      ],
+      "mapNames": [
+        {
+          "id": 410013646,
+          "name": "命运战场：永恒 1",
+          "english": "Fate-Fields of Eternity 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013646"
+        },
+        {
+          "id": 410013647,
+          "name": "命运战场：永恒 2",
+          "english": "Fate-Fields of Eternity 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013647"
+        },
+        {
+          "id": 410013648,
+          "name": "命运战场：永恒 3",
+          "english": "Fate-Fields of Eternity 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013648"
+        }
+      ],
+      "baseMesoMin": 1758,
+      "baseMesoMax": 2637,
+      "baseMesoAverage": 2197.5,
+      "baseMesoExpectedAt60Percent": 1318.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645463",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "永恒执行者"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE64",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE64",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645464,
+      "name": "夜的引导者",
+      "traditionalName": "夜的引導者",
+      "english": "Night Guide",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 294,
+      "region": "塔拉哈特",
+      "world": "格兰蒂斯",
+      "hp": 30484109656,
+      "exp": 5023491,
+      "map": 410013660,
+      "maps": [
+        410013660,
+        410013661,
+        410013662,
+        410013663
+      ],
+      "mapNames": [
+        {
+          "id": 410013660,
+          "name": "黑夜之路 1",
+          "english": "Night Road 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013660"
+        },
+        {
+          "id": 410013661,
+          "name": "黑夜之路 2",
+          "english": "Night Road 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013661"
+        },
+        {
+          "id": 410013662,
+          "name": "黑夜之路 3",
+          "english": "Night Road 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013662"
+        },
+        {
+          "id": 410013663,
+          "name": "黑夜之路 4",
+          "english": "Night Road 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013663"
+        }
+      ],
+      "baseMesoMin": 1764,
+      "baseMesoMax": 2646,
+      "baseMesoAverage": 2205,
+      "baseMesoExpectedAt60Percent": 1323,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645464",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "黑夜引路人"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE66",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE66",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645465,
+      "name": "幻影的引导者",
+      "traditionalName": "幻影的引導者",
+      "english": "Phantasmal Guide",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 294,
+      "region": "塔拉哈特",
+      "world": "格兰蒂斯",
+      "hp": 30484109656,
+      "exp": 5023491,
+      "map": 410013664,
+      "maps": [
+        410013664,
+        410013665,
+        410013666,
+        410013667
+      ],
+      "mapNames": [
+        {
+          "id": 410013664,
+          "name": "幻影之路 1",
+          "english": "Phantasmal Road 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013664"
+        },
+        {
+          "id": 410013665,
+          "name": "幻影之路 2",
+          "english": "Phantasmal Road 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013665"
+        },
+        {
+          "id": 410013666,
+          "name": "幻影之路 3",
+          "english": "Phantasmal Road 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013666"
+        },
+        {
+          "id": 410013667,
+          "name": "幻影之路 4",
+          "english": "Phantasmal Road 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013667"
+        }
+      ],
+      "baseMesoMin": 1764,
+      "baseMesoMax": 2646,
+      "baseMesoAverage": 2205,
+      "baseMesoExpectedAt60Percent": 1323,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645465",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "幻影引路人"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE65",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE65",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645481,
+      "name": "巡逻型警备机器人",
+      "traditionalName": "巡邏型警備機器人",
+      "english": "Patrol Securitron",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 295,
+      "region": "基尔德拉",
+      "world": "格兰蒂斯",
+      "hp": 40187812898,
+      "exp": 5643220,
+      "map": 410013703,
+      "maps": [
+        410013703,
+        410013704,
+        410013705
+      ],
+      "mapNames": [
+        {
+          "id": 410013703,
+          "name": "地下1层",
+          "english": "B1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013703"
+        },
+        {
+          "id": 410013704,
+          "name": "地下2层 区域1",
+          "english": "B2 Zone 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013704"
+        },
+        {
+          "id": 410013705,
+          "name": "地下2层 区域2",
+          "english": "B2 Zone 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013705"
+        }
+      ],
+      "baseMesoMin": 1770,
+      "baseMesoMax": 2655,
+      "baseMesoAverage": 2212.5,
+      "baseMesoExpectedAt60Percent": 1327.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645481",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "巡逻警卫机器人"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE68",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE68",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645482,
+      "name": "攻击型警备机器人",
+      "traditionalName": "攻擊型警備機器人",
+      "english": "Strike Securitron",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 296,
+      "region": "基尔德拉",
+      "world": "格兰蒂斯",
+      "hp": 40727535120,
+      "exp": 5711948,
+      "map": 410013706,
+      "maps": [
+        410013706,
+        410013707,
+        410013708
+      ],
+      "mapNames": [
+        {
+          "id": 410013706,
+          "name": "地下3层 区域1",
+          "english": "B3 Zone 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013706"
+        },
+        {
+          "id": 410013707,
+          "name": "地下3层 区域2",
+          "english": "B3 Zone 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013707"
+        },
+        {
+          "id": 410013708,
+          "name": "地下4层",
+          "english": "B4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013708"
+        }
+      ],
+      "baseMesoMin": 1776,
+      "baseMesoMax": 2664,
+      "baseMesoAverage": 2220,
+      "baseMesoExpectedAt60Percent": 1332,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645482",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "突击警卫机器人"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE69",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE69",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645483,
+      "name": "一般型兵器机器人",
+      "traditionalName": "一般型兵器機器人",
+      "english": "Combatron N",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 297,
+      "region": "基尔德拉",
+      "world": "格兰蒂斯",
+      "hp": 41294255688,
+      "exp": 5781080,
+      "map": 410013710,
+      "maps": [
+        410013710,
+        410013711,
+        410013712,
+        410013713
+      ],
+      "mapNames": [
+        {
+          "id": 410013710,
+          "name": "机器人仓库 1",
+          "english": "Robot Depot 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013710"
+        },
+        {
+          "id": 410013711,
+          "name": "机器人仓库 2",
+          "english": "Robot Depot 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013711"
+        },
+        {
+          "id": 410013712,
+          "name": "机器人仓库 3",
+          "english": "Robot Depot 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013712"
+        },
+        {
+          "id": 410013713,
+          "name": "机器人仓库 4",
+          "english": "Robot Depot 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013713"
+        }
+      ],
+      "baseMesoMin": 1782,
+      "baseMesoMax": 2673,
+      "baseMesoAverage": 2227.5,
+      "baseMesoExpectedAt60Percent": 1336.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645483",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "战斗机器人 N"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE70",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE70",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": 8645484,
+      "name": "强化型兵器机器人",
+      "traditionalName": "強化型兵器機器人",
+      "english": "Combatron EX",
+      "nameStatus": "TMS-community-correlated",
+      "nameNote": "台服社区名称；以显示等级、HP、EXP及区域对应GMS同ID，不等同已取得现行台服客户端。",
+      "level": 298,
+      "region": "基尔德拉",
+      "world": "格兰蒂斯",
+      "hp": 41864891424,
+      "exp": 5842650,
+      "map": 410013714,
+      "maps": [
+        410013714,
+        410013715,
+        410013716,
+        410013717
+      ],
+      "mapNames": [
+        {
+          "id": 410013714,
+          "name": "机器人仓库 5",
+          "english": "Robot Depot 5",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013714"
+        },
+        {
+          "id": 410013715,
+          "name": "机器人仓库 6",
+          "english": "Robot Depot 6",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013715"
+        },
+        {
+          "id": 410013716,
+          "name": "机器人仓库 7",
+          "english": "Robot Depot 7",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013716"
+        },
+        {
+          "id": 410013717,
+          "name": "机器人仓库 8",
+          "english": "Robot Depot 8",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013717"
+        }
+      ],
+      "baseMesoMin": 1788,
+      "baseMesoMax": 2682,
+      "baseMesoAverage": 2235,
+      "baseMesoExpectedAt60Percent": 1341,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645484",
+      "nameSource": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+      "aliases": [
+        "战斗机器人 EX"
+      ],
+      "nameContextSource": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+      "nameSourceCell": "AE71",
+      "nameCheckedAt": "2026-12-06",
+      "nameEvidence": {
+        "type": "TMS-community-correlated",
+        "source": "https://docs.google.com/spreadsheets/d/11PZPI3yqieRJJum_-h9l3a4RujxcmJhpyc1bNJreuy8/edit",
+        "cell": "AE71",
+        "context": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1037900",
+        "correlation": "displayed level + HP + EXP exact; associated map family corroborates ID",
+        "checkedAt": "2026-12-06",
+        "caveat": "来源表AG71的公式等级误写293，名称行显示298；本站只取名称，不导入该表等级或公式。"
+      }
+    },
+    {
+      "id": 8645485,
+      "name": "克洛诺斯的残影",
+      "traditionalName": null,
+      "english": "Kronos's Remnant",
+      "nameStatus": "provisional-zh",
+      "nameNote": "台服名称待核实：社区表将两只克罗诺斯怪物写成同名并加地图编号，无法确认正式名称；保留英文与ID检索。",
+      "level": 299,
+      "region": "基尔德拉",
+      "world": "格兰蒂斯",
+      "hp": 42439442328,
+      "exp": 5912186,
+      "map": 410013718,
+      "maps": [
+        410013718,
+        410013719,
+        410013720,
+        410013721
+      ],
+      "mapNames": [
+        {
+          "id": 410013718,
+          "name": "哥布的工坊 1",
+          "english": "Gob's Workshop 1",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013718"
+        },
+        {
+          "id": 410013719,
+          "name": "哥布的工坊 2",
+          "english": "Gob's Workshop 2",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013719"
+        },
+        {
+          "id": 410013720,
+          "name": "哥布的工坊 3",
+          "english": "Gob's Workshop 3",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013720"
+        },
+        {
+          "id": 410013721,
+          "name": "哥布的工坊 4",
+          "english": "Gob's Workshop 4",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013721"
+        }
+      ],
+      "baseMesoMin": 1794,
+      "baseMesoMax": 2691,
+      "baseMesoAverage": 2242.5,
+      "baseMesoExpectedAt60Percent": 1345.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645485",
+      "nameSource": null
+    },
+    {
+      "id": 8645486,
+      "name": "克洛诺斯的报复",
+      "traditionalName": null,
+      "english": "Kronos's Retribution",
+      "nameStatus": "provisional-zh",
+      "nameNote": "台服名称待核实：社区表将两只克罗诺斯怪物写成同名并加地图编号，无法确认正式名称；保留英文与ID检索。",
+      "level": 299,
+      "region": "基尔德拉",
+      "world": "格兰蒂斯",
+      "hp": 42439442328,
+      "exp": 5912186,
+      "map": 410013722,
+      "maps": [
+        410013722,
+        410013723,
+        410013724,
+        410013725
+      ],
+      "mapNames": [
+        {
+          "id": 410013722,
+          "name": "哥布的工坊 5",
+          "english": "Gob's Workshop 5",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013722"
+        },
+        {
+          "id": 410013723,
+          "name": "哥布的工坊 6",
+          "english": "Gob's Workshop 6",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013723"
+        },
+        {
+          "id": 410013724,
+          "name": "哥布的工坊 7",
+          "english": "Gob's Workshop 7",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013724"
+        },
+        {
+          "id": 410013725,
+          "name": "哥布的工坊 8",
+          "english": "Gob's Workshop 8",
+          "nameStatus": "provisional-zh",
+          "source": "https://maplestory.io/api/GMS/270/map/410013725"
+        }
+      ],
+      "baseMesoMin": 1794,
+      "baseMesoMax": 2691,
+      "baseMesoAverage": 2242.5,
+      "baseMesoExpectedAt60Percent": 1345.5,
+      "mesoStatus": "overseas-formula-estimate",
+      "source": "https://maplestory.io/api/GMS/270/mob/8645486",
+      "nameSource": null
+    }
+  ],
+  "mesosReference": {
+    "baseMinPerLevel91Plus": 6,
+    "baseMaxPerLevel91Plus": 9,
+    "baseAveragePerLevel91Plus": 7.5,
+    "bagChance": 0.6,
+    "bagChanceFormula": "min(1, 0.6 * (1 + eligible item drop percent / 100))",
+    "hourlyFormula": "kills/hour * bagChance * averageMesosPerBag * levelPenalty * pickupEfficiency",
+    "bagAmountFormula": "monsterLevel * 7.5 * (1 + additiveMesosPercent / 100) * independentMultiplier",
+    "caveat": "GMS/MSEA community reference only. TMS-specific bonuses and cap groups must be checked separately; allow editable measured amount and level multiplier. Drop chance and bag amount are separate. Do not apply item drop percent to amount. Do not treat all familiar/consumable categories as additive.",
+    "status": "overseas-formula-estimate",
+    "conditions": "91级以上、非Reboot、未套用金币加成／等级差／漏捡。每袋金额与每怪期望分开，60%为基础钱袋率；尚非已核实台服标准掉落表。",
+    "byLevel": [
+      {
+        "level": 260,
+        "minPerBag": 1560,
+        "maxPerBag": 2340,
+        "averagePerBag": 1950,
+        "expectedPerKillAt60Percent": 1170,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 261,
+        "minPerBag": 1566,
+        "maxPerBag": 2349,
+        "averagePerBag": 1957.5,
+        "expectedPerKillAt60Percent": 1174.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 262,
+        "minPerBag": 1572,
+        "maxPerBag": 2358,
+        "averagePerBag": 1965,
+        "expectedPerKillAt60Percent": 1179,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 263,
+        "minPerBag": 1578,
+        "maxPerBag": 2367,
+        "averagePerBag": 1972.5,
+        "expectedPerKillAt60Percent": 1183.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 264,
+        "minPerBag": 1584,
+        "maxPerBag": 2376,
+        "averagePerBag": 1980,
+        "expectedPerKillAt60Percent": 1188,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 265,
+        "minPerBag": 1590,
+        "maxPerBag": 2385,
+        "averagePerBag": 1987.5,
+        "expectedPerKillAt60Percent": 1192.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 266,
+        "minPerBag": 1596,
+        "maxPerBag": 2394,
+        "averagePerBag": 1995,
+        "expectedPerKillAt60Percent": 1197,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 267,
+        "minPerBag": 1602,
+        "maxPerBag": 2403,
+        "averagePerBag": 2002.5,
+        "expectedPerKillAt60Percent": 1201.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 268,
+        "minPerBag": 1608,
+        "maxPerBag": 2412,
+        "averagePerBag": 2010,
+        "expectedPerKillAt60Percent": 1206,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 269,
+        "minPerBag": 1614,
+        "maxPerBag": 2421,
+        "averagePerBag": 2017.5,
+        "expectedPerKillAt60Percent": 1210.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 270,
+        "minPerBag": 1620,
+        "maxPerBag": 2430,
+        "averagePerBag": 2025,
+        "expectedPerKillAt60Percent": 1215,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 271,
+        "minPerBag": 1626,
+        "maxPerBag": 2439,
+        "averagePerBag": 2032.5,
+        "expectedPerKillAt60Percent": 1219.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 272,
+        "minPerBag": 1632,
+        "maxPerBag": 2448,
+        "averagePerBag": 2040,
+        "expectedPerKillAt60Percent": 1224,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 273,
+        "minPerBag": 1638,
+        "maxPerBag": 2457,
+        "averagePerBag": 2047.5,
+        "expectedPerKillAt60Percent": 1228.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 274,
+        "minPerBag": 1644,
+        "maxPerBag": 2466,
+        "averagePerBag": 2055,
+        "expectedPerKillAt60Percent": 1233,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 275,
+        "minPerBag": 1650,
+        "maxPerBag": 2475,
+        "averagePerBag": 2062.5,
+        "expectedPerKillAt60Percent": 1237.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 276,
+        "minPerBag": 1656,
+        "maxPerBag": 2484,
+        "averagePerBag": 2070,
+        "expectedPerKillAt60Percent": 1242,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 277,
+        "minPerBag": 1662,
+        "maxPerBag": 2493,
+        "averagePerBag": 2077.5,
+        "expectedPerKillAt60Percent": 1246.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 278,
+        "minPerBag": 1668,
+        "maxPerBag": 2502,
+        "averagePerBag": 2085,
+        "expectedPerKillAt60Percent": 1251,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 279,
+        "minPerBag": 1674,
+        "maxPerBag": 2511,
+        "averagePerBag": 2092.5,
+        "expectedPerKillAt60Percent": 1255.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 280,
+        "minPerBag": 1680,
+        "maxPerBag": 2520,
+        "averagePerBag": 2100,
+        "expectedPerKillAt60Percent": 1260,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 281,
+        "minPerBag": 1686,
+        "maxPerBag": 2529,
+        "averagePerBag": 2107.5,
+        "expectedPerKillAt60Percent": 1264.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 282,
+        "minPerBag": 1692,
+        "maxPerBag": 2538,
+        "averagePerBag": 2115,
+        "expectedPerKillAt60Percent": 1269,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 283,
+        "minPerBag": 1698,
+        "maxPerBag": 2547,
+        "averagePerBag": 2122.5,
+        "expectedPerKillAt60Percent": 1273.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 284,
+        "minPerBag": 1704,
+        "maxPerBag": 2556,
+        "averagePerBag": 2130,
+        "expectedPerKillAt60Percent": 1278,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 285,
+        "minPerBag": 1710,
+        "maxPerBag": 2565,
+        "averagePerBag": 2137.5,
+        "expectedPerKillAt60Percent": 1282.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 286,
+        "minPerBag": 1716,
+        "maxPerBag": 2574,
+        "averagePerBag": 2145,
+        "expectedPerKillAt60Percent": 1287,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 287,
+        "minPerBag": 1722,
+        "maxPerBag": 2583,
+        "averagePerBag": 2152.5,
+        "expectedPerKillAt60Percent": 1291.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 288,
+        "minPerBag": 1728,
+        "maxPerBag": 2592,
+        "averagePerBag": 2160,
+        "expectedPerKillAt60Percent": 1296,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 289,
+        "minPerBag": 1734,
+        "maxPerBag": 2601,
+        "averagePerBag": 2167.5,
+        "expectedPerKillAt60Percent": 1300.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 290,
+        "minPerBag": 1740,
+        "maxPerBag": 2610,
+        "averagePerBag": 2175,
+        "expectedPerKillAt60Percent": 1305,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 291,
+        "minPerBag": 1746,
+        "maxPerBag": 2619,
+        "averagePerBag": 2182.5,
+        "expectedPerKillAt60Percent": 1309.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 292,
+        "minPerBag": 1752,
+        "maxPerBag": 2628,
+        "averagePerBag": 2190,
+        "expectedPerKillAt60Percent": 1314,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 293,
+        "minPerBag": 1758,
+        "maxPerBag": 2637,
+        "averagePerBag": 2197.5,
+        "expectedPerKillAt60Percent": 1318.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 294,
+        "minPerBag": 1764,
+        "maxPerBag": 2646,
+        "averagePerBag": 2205,
+        "expectedPerKillAt60Percent": 1323,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 295,
+        "minPerBag": 1770,
+        "maxPerBag": 2655,
+        "averagePerBag": 2212.5,
+        "expectedPerKillAt60Percent": 1327.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 296,
+        "minPerBag": 1776,
+        "maxPerBag": 2664,
+        "averagePerBag": 2220,
+        "expectedPerKillAt60Percent": 1332,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 297,
+        "minPerBag": 1782,
+        "maxPerBag": 2673,
+        "averagePerBag": 2227.5,
+        "expectedPerKillAt60Percent": 1336.5,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 298,
+        "minPerBag": 1788,
+        "maxPerBag": 2682,
+        "averagePerBag": 2235,
+        "expectedPerKillAt60Percent": 1341,
+        "status": "overseas-formula-estimate"
+      },
+      {
+        "level": 299,
+        "minPerBag": 1794,
+        "maxPerBag": 2691,
+        "averagePerBag": 2242.5,
+        "expectedPerKillAt60Percent": 1345.5,
+        "status": "overseas-formula-estimate"
+      }
+    ]
+  },
+  "officialTms284Notes": [
+    "Arcane River/Grandis daily quests require 100 monsters.",
+    "Monster Park Extreme removed; replacement weekly quest requires completing Monster Park 5 times; level 260+; two characters per world each once weekly.",
+    "Golden Strawberry Farm no longer applies any additional EXP effects.",
+    "Some 295-299 event content EXP increased; applies to Mecha Berry Farm and VIP Sauna, not automatically all base hunting EXP."
+  ],
+  "gaps": [
+    "No current official TMS full 260-299 EXP table found; imported table is StrategyWiki New Age reference.",
+    "GMS270 and TWMS256 differ in several monster HP/EXP values; old TMS numbers must not silently override GMS reference.",
+    "EXP level advantage reference assumes character level capped at294; mesos reference page says cap289. These may be old and must not be presented as current TMS caps without confirmation.",
+    "Two Lv299 Kronos monster names remain provisional because the community table uses one name for both IDs; 36 community-correlated names are not current TMS client verification.",
+    "Map data/terrain changed in TMS V284, so map IDs and recommendations need current gameplay confirmation."
+  ],
+  "coverage": {
+    "version": "GMS270",
+    "retrievedAt": "2026-12-05",
+    "totalMobsInApi": 12160,
+    "nonBoss260PlusCandidates": 277,
+    "normalHuntingSpecies": 71,
+    "grandisSpecies": 63,
+    "liminaSpecies": 8,
+    "regions": {
+      "利曼": 8,
+      "赛尔尼温": 6,
+      "燃烧的赛尔尼温": 6,
+      "阿尔克斯": 6,
+      "奥迪温": 10,
+      "桃源境": 8,
+      "阿尔特利亚": 6,
+      "卡尔西温": 8,
+      "塔拉哈特": 7,
+      "基尔德拉": 6
+    },
+    "excludedCount": 206,
+    "mapCount": 187,
+    "nameCounts": {
+      "TWMS256-client": 33,
+      "TMS-community-correlated": 36,
+      "provisional-zh": 2
+    },
+    "scope": "GMS270全量API筛选260级以上非Boss候选，逐条读取HP/EXP及foundAt；纳入有正常格兰蒂斯或利曼练级地图且基础EXP>0的怪物ID。排除剧情/任务/精英/活动/召唤、Boss附属、无正常地图或零EXP变体。本数据是海外快照完整枚举，不代表台服V284现行完整客户端清单。",
+    "candidateListSource": "https://maplestory.io/api/GMS/270/mob",
+    "mapListSource": "https://maplestory.io/api/GMS/270/map",
+    "mesoSource": "https://strategywiki.org/wiki/MapleStory/Formulas#Meso_Drop",
+    "mesoConditions": "91+非Reboot基础公式，掉袋后单袋6L至9L、均值7.5L；未套用金币加成或等级差，60%为基础钱袋生成率。不是每只怪保证获得均值。台服数值需实测确认。",
+    "nameEvidenceScope": "33项旧台服TWMS256同ID名称、36项台服社区对应名称、2项暂译；社区表仅导入名称，未导入其数值或公式。地图暂译另按各项状态标示。"
+  },
+  "excluded": [
+    {
+      "id": 8645024,
+      "english": "Turbion",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645026,
+      "english": "Disturbion",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645030,
+      "english": "Ancestion",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993070100,
+        993070200,
+        993070300
+      ]
+    },
+    {
+      "id": 8645031,
+      "english": "Transcendion",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8645032,
+      "english": "Ascendion",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8645033,
+      "english": "Corrupted Warrior",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993071300,
+        993071400,
+        993071500
+      ]
+    },
+    {
+      "id": 8645040,
+      "english": "Ascendion",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        450012310,
+        450012320,
+        450012400,
+        450012410
+      ]
+    },
+    {
+      "id": 8645041,
+      "english": "Foreberion",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993072000,
+        993072100,
+        993072200
+      ]
+    },
+    {
+      "id": 8645042,
+      "english": "Embrion",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993072300,
+        993072400,
+        993072500
+      ]
+    },
+    {
+      "id": 8645135,
+      "english": "Chief Monster Gull",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645137,
+      "english": "Enraged Fire Spirit",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645139,
+      "english": "Ebonstar Foot Soldier",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993142100,
+        993142200,
+        993147100,
+        993149100
+      ]
+    },
+    {
+      "id": 8645140,
+      "english": "Ebonstar Archer",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993142300,
+        993147100,
+        993149100
+      ]
+    },
+    {
+      "id": 8645141,
+      "english": "Flora Foot Soldier",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993148100,
+        993148200,
+        993148300,
+        993155100,
+        993155200,
+        993155300,
+        993156100,
+        993159100
+      ]
+    },
+    {
+      "id": 8645142,
+      "english": "Flora Magician",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993155100,
+        993155200,
+        993155300,
+        993156100,
+        993159100
+      ]
+    },
+    {
+      "id": 8645143,
+      "english": "Court Knight",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993142100,
+        993142200,
+        993142300,
+        993148100,
+        993148200,
+        993148300,
+        993159100
+      ]
+    },
+    {
+      "id": 8645144,
+      "english": "Templar",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8645145,
+      "english": "Seren",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993147100
+      ]
+    },
+    {
+      "id": 8645149,
+      "english": "Haunted Tome",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645151,
+      "english": "Burning Tome",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645153,
+      "english": "Apostle's Lightning",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993159100
+      ]
+    },
+    {
+      "id": 8645161,
+      "english": "Soot Core",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993130150,
+        993130300
+      ]
+    },
+    {
+      "id": 8645162,
+      "english": "Dreamkeeper",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993131100,
+        993131150,
+        993131200
+      ]
+    },
+    {
+      "id": 8645163,
+      "english": "Thralled Warhammer Knight",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993132100,
+        993132150,
+        993132200
+      ]
+    },
+    {
+      "id": 8645164,
+      "english": "Aranea",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993133100,
+        993133150,
+        993133200
+      ]
+    },
+    {
+      "id": 8645165,
+      "english": "Transcendion",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993134100,
+        993134150,
+        993134200
+      ]
+    },
+    {
+      "id": 8645206,
+      "english": "Stone Kiwi",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645208,
+      "english": "Ironshot Desperado",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993165300
+      ]
+    },
+    {
+      "id": 8645209,
+      "english": "Senyabot Alpha",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993165400
+      ]
+    },
+    {
+      "id": 8645210,
+      "english": "Senyabot Beta",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993165400
+      ]
+    },
+    {
+      "id": 8645211,
+      "english": "Senyabot Gamma",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993165400
+      ]
+    },
+    {
+      "id": 8645240,
+      "english": "Corallite Guardian",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993165850
+      ]
+    },
+    {
+      "id": 8645241,
+      "english": "Olivine Guardian",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993165900
+      ]
+    },
+    {
+      "id": 8645242,
+      "english": "Diamond Guardian",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993165950
+      ]
+    },
+    {
+      "id": 8645301,
+      "english": "Angler Bomb Tester",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217110
+      ]
+    },
+    {
+      "id": 8645302,
+      "english": "Angler Melee Tester",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217110
+      ]
+    },
+    {
+      "id": 8645303,
+      "english": "Angler Electro Tester",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217110
+      ]
+    },
+    {
+      "id": 8645304,
+      "english": "Disintegrating Test Subject",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217140,
+        993217200
+      ]
+    },
+    {
+      "id": 8645305,
+      "english": "Failed Subject",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217170
+      ]
+    },
+    {
+      "id": 8645307,
+      "english": "Odium's Scout",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645309,
+      "english": "Enhanced Corallite Guardian",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217050
+      ]
+    },
+    {
+      "id": 8645327,
+      "english": "Odium's Broken Scout",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645340,
+      "english": "Shangri-La Assailant",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217270
+      ]
+    },
+    {
+      "id": 8645373,
+      "english": "Shangri-La Skylark",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645376,
+      "english": "Ink-Shaded Butterfly",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217450
+      ]
+    },
+    {
+      "id": 8645377,
+      "english": "Withered Spring Researcher",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217420
+      ]
+    },
+    {
+      "id": 8645390,
+      "english": "Enigmatic Erdas",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217501
+      ]
+    },
+    {
+      "id": 8645391,
+      "english": "Unstable Erdas",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217501
+      ]
+    },
+    {
+      "id": 8645406,
+      "english": "High Flora Reconnaissance Drone",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645409,
+      "english": "High Flora Foot Soldier",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217630
+      ]
+    },
+    {
+      "id": 8645410,
+      "english": "High Flora Magician",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217630
+      ]
+    },
+    {
+      "id": 8645411,
+      "english": "High Flora Armored Soldier",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217640,
+        993217650
+      ]
+    },
+    {
+      "id": 8645412,
+      "english": "High Flora Longswordsman",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217640,
+        993217650
+      ]
+    },
+    {
+      "id": 8645413,
+      "english": "Frozen Flora Foot Soldier",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8645414,
+      "english": "Frozen Flora Magician",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8645428,
+      "english": "Abyssal Informant",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645431,
+      "english": "Despairing Guard",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217890
+      ]
+    },
+    {
+      "id": 8645432,
+      "english": "Shadowy Black Panther",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217900,
+        993217910
+      ]
+    },
+    {
+      "id": 8645433,
+      "english": "Despairing Hunter",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217910,
+        993217920
+      ]
+    },
+    {
+      "id": 8645434,
+      "english": "Knight of the Source",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217930,
+        993217940
+      ]
+    },
+    {
+      "id": 8645435,
+      "english": "Priest of the Source",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217940,
+        993217950
+      ]
+    },
+    {
+      "id": 8645437,
+      "english": "Malefic Spirit",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993218080
+      ]
+    },
+    {
+      "id": 8645438,
+      "english": "Strike Securitron",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993267410
+      ]
+    },
+    {
+      "id": 8645469,
+      "english": "Lost Soul",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645475,
+      "english": "Ash-Devouring Soul",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993263050
+      ]
+    },
+    {
+      "id": 8645476,
+      "english": "Soul Slayer",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993263060
+      ]
+    },
+    {
+      "id": 8645477,
+      "english": "Silence-Swallowing Soul",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993267310
+      ]
+    },
+    {
+      "id": 8645480,
+      "english": "Luce",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993263050
+      ]
+    },
+    {
+      "id": 8645487,
+      "english": "Surveillance Robot",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8645488,
+      "english": "Surveillance Robot",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 8880513,
+      "english": "Aeonian Rise Soul",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880514,
+      "english": "Tanadian Ruin Soul",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880515,
+      "english": "Black Mage Soul",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880517,
+      "english": "Black Mage",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880543,
+      "english": "Aeonian Rise Soul",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880544,
+      "english": "Tanadian Ruin Soul",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880545,
+      "english": "Black Mage Soul",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880547,
+      "english": "Black Mage",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880615,
+      "english": "Chosen Seren",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880616,
+      "english": "Chosen Seren",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880617,
+      "english": "Chosen Seren",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880645,
+      "english": "Chosen Seren",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880646,
+      "english": "Chosen Seren",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880647,
+      "english": "Chosen Seren",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880665,
+      "english": "Chosen Seren",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880666,
+      "english": "Chosen Seren",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880667,
+      "english": "Chosen Seren",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8880811,
+      "english": "Kalos the Guardian",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8881020,
+      "english": "Kalos the Guardian",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8881040,
+      "english": "Kalos the Guardian",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 8881060,
+      "english": "Kalos the Guardian",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9001065,
+      "english": "Unstable Erdas",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217730,
+        993217750
+      ]
+    },
+    {
+      "id": 9001066,
+      "english": "Enigmatic Erdas",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993217750
+      ]
+    },
+    {
+      "id": 9001069,
+      "english": "Unstable Erdas",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9001070,
+      "english": "Unstable Erdas",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9001071,
+      "english": "Enigmatic Erdas",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9601541,
+      "english": "Oda Soldier",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        874002680
+      ]
+    },
+    {
+      "id": 9601710,
+      "english": "Boss (Luska)",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 9601748,
+      "english": "Small Iceberg",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9601914,
+      "english": "Shipwreck Debris",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9602177,
+      "english": "Fury's Flame (Ride or Die)",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9602229,
+      "english": "Master Chronos (Ride or Die)",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9602397,
+      "english": "Guardian Angel Slime (Ride or Die)",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9602484,
+      "english": "Master Chronos (Ride or Die)",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9801500,
+      "english": "Myst. Slime",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9801501,
+      "english": "Myst. Mutated Slime",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9801502,
+      "english": "Myst. Archaeopteryx",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9801503,
+      "english": "Myst. Thunder Bird",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9801504,
+      "english": "Myst. Venom Snake",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9801505,
+      "english": "Myst. Viper",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9801506,
+      "english": "Myst. Sabertooth",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9801507,
+      "english": "Myst. Elite Sabertooth",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9801508,
+      "english": "Mysterious Jackalope",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9833377,
+      "english": "So Gong Dummy",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9833387,
+      "english": "Pixel Iron Hog",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9833904,
+      "english": "Crystal Specter Battle Hound",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9833933,
+      "english": "Punch Machine",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9833958,
+      "english": "? ??",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834017,
+      "english": "French Fries",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834131,
+      "english": "Cherry Tomato",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834341,
+      "english": "Trace of Pestilence",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993242000,
+        993242200
+      ]
+    },
+    {
+      "id": 9834342,
+      "english": "Rite of Pestilence",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993242000,
+        993242200
+      ]
+    },
+    {
+      "id": 9834343,
+      "english": "Zeal of Pestilence",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993242000,
+        993242200
+      ]
+    },
+    {
+      "id": 9834344,
+      "english": "Judgment of Pestilence",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834347,
+      "english": "Trace of Blasphemy",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993242600,
+        993242800
+      ]
+    },
+    {
+      "id": 9834348,
+      "english": "Rite of Blasphemy",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993242600,
+        993242800
+      ]
+    },
+    {
+      "id": 9834349,
+      "english": "Zeal of Blasphemy",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993242600,
+        993242800
+      ]
+    },
+    {
+      "id": 9834350,
+      "english": "Judgment of Blasphemy",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834353,
+      "english": "Trace of Dread",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993243200,
+        993243400
+      ]
+    },
+    {
+      "id": 9834354,
+      "english": "Rite of Dread",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993243200,
+        993243400
+      ]
+    },
+    {
+      "id": 9834355,
+      "english": "Zeal of Dread",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993243200,
+        993243400
+      ]
+    },
+    {
+      "id": 9834356,
+      "english": "Judgment of Dread",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834363,
+      "english": "Trace of Pestilence",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993241100
+      ]
+    },
+    {
+      "id": 9834364,
+      "english": "Rite of Pestilence",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993241100
+      ]
+    },
+    {
+      "id": 9834365,
+      "english": "Zeal of Pestilence",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993241100
+      ]
+    },
+    {
+      "id": 9834366,
+      "english": "Judgment of Pestilence",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834367,
+      "english": "Trace of Blasphemy",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993241300
+      ]
+    },
+    {
+      "id": 9834368,
+      "english": "Rite of Blasphemy",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993241300
+      ]
+    },
+    {
+      "id": 9834369,
+      "english": "Zeal of Blasphemy",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993241300
+      ]
+    },
+    {
+      "id": 9834370,
+      "english": "Judgment of Blasphemy",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834371,
+      "english": "Rage of Blasphemy",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834372,
+      "english": "Trace of Dread",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993241500
+      ]
+    },
+    {
+      "id": 9834373,
+      "english": "Rite of Dread",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993241500
+      ]
+    },
+    {
+      "id": 9834374,
+      "english": "Zeal of Dread",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993241500
+      ]
+    },
+    {
+      "id": 9834375,
+      "english": "Judgment of Dread",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834376,
+      "english": "Rage of Dread",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834381,
+      "english": "Debilitant",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834382,
+      "english": "Rage of Blasphemy",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834383,
+      "english": "Rage of Dread",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834392,
+      "english": "Spawn of Pestilence",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834397,
+      "english": "Spawn of Blasphemy",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834402,
+      "english": "Spawn of Dread",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834407,
+      "english": "Viscid Abyss",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834408,
+      "english": "Storming Gluttony",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834409,
+      "english": "Storming Frenzy",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834412,
+      "english": "Spawn of Pestilence",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834417,
+      "english": "Spawn of Blasphemy",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834422,
+      "english": "Spawn of Dread",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834427,
+      "english": "Viscid Abyss",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834428,
+      "english": "Storming Gluttony",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834429,
+      "english": "Storming Frenzy",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834472,
+      "english": "Angler Scout",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993250000,
+        993250200,
+        993250400,
+        993250600,
+        993250800
+      ]
+    },
+    {
+      "id": 9834473,
+      "english": "Angler Trooper",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993250000,
+        993250200,
+        993250400,
+        993250600,
+        993250800
+      ]
+    },
+    {
+      "id": 9834474,
+      "english": "Angler Titan",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993250000,
+        993250200,
+        993250400,
+        993250600,
+        993250800
+      ]
+    },
+    {
+      "id": 9834475,
+      "english": "Angler Hornet",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834476,
+      "english": "Enhanced Angler Scout",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993252000,
+        993252200,
+        993252400,
+        993252600,
+        993252800
+      ]
+    },
+    {
+      "id": 9834477,
+      "english": "Enhanced Angler Trooper",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993252000,
+        993252200,
+        993252400,
+        993252600,
+        993252800
+      ]
+    },
+    {
+      "id": 9834478,
+      "english": "Enhanced Angler Titan",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993252000,
+        993252200,
+        993252400,
+        993252600,
+        993252800
+      ]
+    },
+    {
+      "id": 9834480,
+      "english": "Angler Early Alarm",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834512,
+      "english": "Angler Scout",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993254000,
+        993254100
+      ]
+    },
+    {
+      "id": 9834513,
+      "english": "Angler Trooper",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993254000,
+        993254100
+      ]
+    },
+    {
+      "id": 9834514,
+      "english": "Angler Titan",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993254000,
+        993254100
+      ]
+    },
+    {
+      "id": 9834515,
+      "english": "Enhanced Angler Scout",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993254300,
+        993254400
+      ]
+    },
+    {
+      "id": 9834516,
+      "english": "Enhanced Angler Trooper",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993254300,
+        993254400
+      ]
+    },
+    {
+      "id": 9834517,
+      "english": "Enhanced Angler Titan",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993254300,
+        993254400
+      ]
+    },
+    {
+      "id": 9834518,
+      "english": "Angler Hornet",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834519,
+      "english": "Enhanced Angler Hornet",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834538,
+      "english": "Jade Scout",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834539,
+      "english": "Jade Brute",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834541,
+      "english": "Azure Scout",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834542,
+      "english": "Azure Brute",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834544,
+      "english": "Scarlet Scout",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834545,
+      "english": "Scarlet Brute",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834547,
+      "english": "Jade Viper",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834548,
+      "english": "Jade Elite",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834550,
+      "english": "Azure Viper",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834551,
+      "english": "Azure Elite",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834553,
+      "english": "Scarlet Viper",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834554,
+      "english": "Scarlet Elite",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834556,
+      "english": "Dragon Breath",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834557,
+      "english": "Dragon Breath",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834558,
+      "english": "Dragon Breath",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834620,
+      "english": "Contaminated Tree Toad",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993270000,
+        993270200,
+        993270400,
+        993270600,
+        993271000,
+        993274000,
+        993274100,
+        993274200,
+        993274400
+      ]
+    },
+    {
+      "id": 9834621,
+      "english": "Contaminated Snake",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993270000,
+        993270200,
+        993270400,
+        993270600,
+        993271000,
+        993274000,
+        993274100,
+        993274200,
+        993274400
+      ]
+    },
+    {
+      "id": 9834622,
+      "english": "Contaminated Bear",
+      "reason": "no-positive-exp",
+      "foundAt": [
+        993270000,
+        993270200,
+        993270400,
+        993270600,
+        993271000,
+        993274000,
+        993274100,
+        993274200,
+        993274400
+      ]
+    },
+    {
+      "id": 9834624,
+      "english": "Contaminated Shensung",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834625,
+      "english": "Contaminated Shensung",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834627,
+      "english": "Contaminated Owl",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834640,
+      "english": "Contaminated Bat",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834641,
+      "english": "Contaminated Owl",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834642,
+      "english": "Contaminated Rock",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834643,
+      "english": "Contaminated Rock",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834644,
+      "english": "Contaminated Rock",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834645,
+      "english": "Contaminated Rock",
+      "reason": "no-positive-exp",
+      "foundAt": []
+    },
+    {
+      "id": 9834650,
+      "english": "Contaminated Ara",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    },
+    {
+      "id": 9834655,
+      "english": "Contaminated Zigang",
+      "reason": "no-normal-hunting-map",
+      "foundAt": []
+    }
+  ],
+  "nameCheckedAt": "2026-12-06",
+  "currentAudit": {
+    "checkedAt": "2026-12-06",
+    "clientCorroboratedMonsters": 31,
+    "mapConfiguration": "V284地形及配置已改动，旧地图只数未升级为现行",
+    "expSource": "https://www.maplerhouse.com/zh-tw/guide/basic/experience-table",
+    "expSourceUpdated": "2026-08-12",
+    "expSourceScope": "TMS栏目沿用MapleSEA来源链，不是独立台服客户端证据",
+    "expConflicts": [
+      286,
+      287,
+      288,
+      293,
+      294,
+      295,
+      296,
+      297
+    ]
+  }
+}

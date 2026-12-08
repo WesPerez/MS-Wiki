@@ -8,6 +8,8 @@
 
 新增或更新内容先读 [维护约定](AGENTS.md)，可复制 [条目模板](templates/article.md) 后按需取舍；后续模型在本仓库工作时应沿用同一约定。
 
+架构、源文件所有权、模块边界及更新流程见 [架构说明](ARCHITECTURE.md)。沿用 Material 文档框架，交互使用原生 ES 模块；内容组件示例见 [组件模板](templates/components.md)。统一生成入口：`python scripts/generate.py`。
+
 ## 内容分类
 
 | 目录分类 | 内容 |
@@ -37,6 +39,10 @@
 |---|---|
 | `docs/` | Markdown 正文、SVG 配图；分类由 `mkdocs.yml` 统一定义 |
 | `content/visuals/` | 按类型和专题管理的图片、描述、身份与分字段来源；统一编译为前端数据 |
+| `content/datasets/` | BOSS、怪物、经验、消耗品及别名的唯一资料源；发布到原有数据 URL |
+| `frontend/` | 按业务拆分的原生 JS 模块，以及颜色、工具、实体、图片库、主题五层样式 |
+| `templates/fragments/` | 构建时展开的跨页共用内容片段 |
+| `ARCHITECTURE.md` | 架构边界、文件所有权、模板用法与审查结论 |
 | `content/visual-usage.json` | 全部菜单页面的实体引用、同名排除和待补配图清单 |
 | `mkdocs.yml` | 左侧目录、主题、搜索与 Markdown 设置 |
 | `overrides/` | 基于 Material 主题定制的菜单和全站搜索模板 |
@@ -69,5 +75,5 @@ mkdocs serve
 - 计算核心为 `docs/assets/calculator-core.js`，界面用游戏能力值／装备提示的字段。`node --test tests/calculator-core.test.cjs` 验证公式边界与替换可逆性。
 - OCR 使用本地托管 PaddleOCR 浏览器SDK及PP-OCRv5模型，浏览器内处理图片，不发送到识别服务；资源及校验记录在 `docs/assets/vendor/paddle/`。
 - `docs/assets/screenshot-library.js` 使用IndexedDB保存原图、缩略图及元数据，支持去重、预览、重命名和删除。每浏览器配置独立，无账号或云同步；限制100张／200 MB，不自动淘汰旧图片。UI版本与OCR兼容版本分开管理，避免修改无关界面后阻断识图。
-- 版本数据在 `docs/assets/data/`；`node scripts/render-reference-data.mjs` 机械生成可搜索怪物／BOSS正文。数值缺口及海外范围须与[待核实清单](docs/reference/pending-verification.md)同步，不能因有数字就称为台服现行官方值。
+- 版本数据编辑于 `content/datasets/`，发布副本在 `docs/assets/data/`；统一生成命令会同步可搜索正文、图标详情和审查清单。数值缺口及海外范围须与[待核实清单](docs/reference/pending-verification.md)同步，不能因有数字就称为台服现行官方值。
 - [检索指引](docs/reference/research-guide.md)记录官方公告、TMS Open API、版本化客户端与社区源码入口；每次更新仍核对区服和日期。

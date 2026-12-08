@@ -34,6 +34,19 @@ const site=path.resolve(__dirname,'../site');
   await page.goto(base+'grinding/maps-285-plus/?msq='+encodeURIComponent('295 · AUT 770'),{waitUntil:'networkidle'});
   await page.waitForFunction(()=>!!document.querySelector('.tabbed-labels mark[data-ms-hit]'));
   const label=page.locator('.tabbed-labels label').filter({hasText:'295 · AUT 770'});const tab=await label.getAttribute('for');assert.equal(await page.locator(`[id="${tab}"]`).isChecked(),true);
+  // Use real Material internal links: preserve the JS document across navigation.
+  await page.evaluate(()=>window.__navigationIdentity='same-document');
+  for(let i=0;i<2;i++){
+    await page.locator('.ms-quick-links a').filter({hasText:'伤害换装'}).click();
+    await page.waitForURL(u=>u.pathname.endsWith('/gear/damage-calculator/'));
+    await page.getByRole('button',{name:'我的截图',exact:true}).waitFor();
+    assert.equal(await page.evaluate(()=>window.__navigationIdentity),'same-document');
+    assert.equal(await page.locator('.ms-profile').count(),1);
+    await page.locator('.ms-quick-links a').filter({hasText:'经验枫币'}).click();
+    await page.waitForURL(u=>u.pathname.endsWith('/grinding/exp-meso/'));
+    await page.getByRole('button',{name:'选择怪物 ›',exact:true}).waitFor();
+    assert.equal(await page.locator('.ms-library').count(),0);
+  }
   await page.setViewportSize({width:390,height:844});await page.locator('.md-header__button[for="__search"]').click();await page.locator('[data-ms-content-query]').fill('Ferocious Beast Entanglement Ring');await page.locator('#wiki-content-results a[href*="combat/items/"]').first().waitFor();await page.waitForTimeout(400);
   assert.ok(await page.locator('.md-search__inner').evaluate(el=>el.getBoundingClientRect().right<=innerWidth+1));
   if(process.env.MS_WIKI_SCREENSHOT_DIR)await page.screenshot({path:path.join(process.env.MS_WIKI_SCREENSHOT_DIR,'mswiki-fulltext-mobile.png')});

@@ -58,9 +58,8 @@
   });
   const size=n=>n<1024*1024?`${Math.ceil(n/1024)} KB`:`${(n/1024/1024).toFixed(1)} MB`;
   const message=error=>error?.name==="QuotaExceededError"?"浏览器存储空间不足，请在图片库删除旧图片；本次仍可识别":error?.name==="SecurityError"?"浏览器不允许保存图片；可继续识别，或更换浏览器设置后重试":error.message||"图片库暂时不可用";
-  function create(root) {
-    const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
-    const button=(parent,text,handler)=>{const b=el("button",text);b.type="button";b.addEventListener("click",handler);parent.append(b);return b;};
+  function create(root, ui) {
+    const {element:el, button} = ui;
     const dialog=el("dialog",undefined,"ms-library");dialog.setAttribute("aria-label","我的截图");root.append(dialog);
     const heading=el("div",undefined,"ms-library-heading");heading.append(el("strong","我的截图"));dialog.append(heading);
     const body=el("div",undefined,"ms-library-body");dialog.append(body);

@@ -1,24 +1,17 @@
 """Re-run the lightweight pipeline and reject any tracked output drift."""
 import hashlib
+import json
 import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STEPS = [
-    ["python", "scripts/build-visual-catalog.py"],
-    ["node", "scripts/render-reference-data.mjs"],
-    ["node", "scripts/render-consumables.mjs"],
-    ["node", "scripts/render-item-catalog.mjs"],
-    ["python", "scripts/render-entity-catalog.py"],
-    ["node", "scripts/render-audit-coverage.mjs"],
-    ["python", "scripts/annotate-article-visuals.py"],
-    ["python", "scripts/audit-visual-coverage.py"],
-]
+STEPS = json.loads((ROOT / "scripts/content-pipeline.json").read_text())
 
 
 def snapshot():
-    return {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
-            for p in (ROOT / "docs").rglob("*") if p.is_file() and (p.suffix == ".md" or (p.suffix == ".json" and "data" in p.parts))}
+    files = [ROOT / "mkdocs.yml"] + [p for p in (ROOT / "docs").rglob("*")
+            if p.is_file() and p.suffix in (".md", ".json", ".js", ".css") and "vendor" not in p.parts]
+    return {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_text(encoding="utf-8").encode()).hexdigest() for p in files}
 
 
 before = snapshot()

@@ -20,7 +20,7 @@ const server=http.createServer(async(req,res)=>{
 });
 (async()=>{
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const port=server.address().port;
-  const browser=await chromium.launch({channel:'msedge',headless:true});
+  const browser=await chromium.launch({channel:process.env.MS_WIKI_BROWSER_CHANNEL||'msedge',headless:true});
   const page=await browser.newPage({viewport:{width:1440,height:1000}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
   try{
     await page.goto(`http://127.0.0.1:${port}/fixture`);
@@ -122,13 +122,13 @@ const server=http.createServer(async(req,res)=>{
     assert.equal(await detail.locator('[data-field="base"]').inputValue(),'4731');assert.equal(await detail.locator('[data-field="pct"]').inputValue(),'185');assert.equal(await detail.locator('[data-field="fixed"]').inputValue(),'27940');
     await detail.getByRole('button',{name:'核对并填回明细'}).click();
     await page.evaluate(()=>window.scrollTo(0,0));
-    await page.screenshot({path:process.env.MS_WIKI_SCREENSHOT||path.join(process.env.TEMP,'ms-wiki-tools-desktop-v2.png'),fullPage:false});
+    await page.screenshot({path:process.env.MS_WIKI_SCREENSHOT||path.join(require('node:os').tmpdir(),'ms-wiki-tools-desktop-v2.png'),fullPage:false});
     await page.setViewportSize({width:390,height:844});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),'mobile layout overflows');
     await damage.getByRole('button',{name:'粘贴角色面板 ›'}).click();
     assert.ok(await page.getByRole('dialog',{name:'角色面板识图'}).isVisible());
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),'mobile drawer overflows');
-    await page.screenshot({path:path.join(process.env.TEMP,'ms-wiki-tools-mobile-v2.png'),fullPage:false});
+    await page.screenshot({path:path.join(require('node:os').tmpdir(),'ms-wiki-tools-mobile-v2.png'),fullPage:false});
     console.log('Passed desktop/mobile UI, boss filtering, formula update and real clipboard OCR.');assert.deepEqual(errors,[]);
   }finally{await browser.close();server.close();}
 })().catch(error=>{console.error(error);server.close();process.exitCode=1;});

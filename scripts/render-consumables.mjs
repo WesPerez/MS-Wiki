@@ -1,5 +1,6 @@
 // Keep searchable tables and icon galleries aligned with the reviewed item data.
 import {readFile, writeFile} from 'node:fs/promises';
+import {replaceBlock} from './lib/generated-block.mjs';
 const root = new URL('../', import.meta.url);
 const {rows} = JSON.parse(await readFile(new URL('docs/assets/data/consumables.json', root), 'utf8'));
 const {items} = JSON.parse(await readFile(new URL('docs/assets/data/visuals.json', root), 'utf8'));
@@ -33,5 +34,5 @@ for (const [title, groups] of sections) {
 if (rendered.size !== rows.length) throw new Error('Unrendered consumable group');
 const file = new URL('docs/combat/consumables.md', root);
 const text = await readFile(file, 'utf8');
-await writeFile(file, text.replace(/<!-- consumables-start -->[\s\S]*?<!-- consumables-end -->/, `<!-- consumables-start -->\n\n已整理 **${rows.length} 个具体道具记录**，包括不同阶段及便于核对旧攻略的停用道具；相同效果的绑定版本不计作可叠层数。\n${content}\n<!-- consumables-end -->`));
+await writeFile(file, replaceBlock(text, 'consumables', `<!-- consumables-start -->\n\n已整理 **${rows.length} 个具体道具记录**，包括不同阶段及便于核对旧攻略的停用道具；相同效果的绑定版本不计作可叠层数。\n${content}\n<!-- consumables-end -->`));
 console.log(`Rendered ${rows.length} consumable records`);

@@ -1,0 +1,17 @@
+:root {
+  --ms-text: #302d29;
+  --ms-border: #d8d1c7;
+  --ms-surface: #ffffff;
+  --ms-panel: #fffdfa;
+  --ms-background: #f7f5f1;
+  --ms-accent: #8a571d;
+  --ms-button: #87623c;
+  --ms-button-hover: #6f4d2b;
+  --ms-danger: #a52c28;
+  --ms-muted: #eee7dc;
+  --ms-heading: #63451e;
+  --ms-highlight: #fff0cf;
+  --ms-soft: #faf7f1;
+  --ms-text-muted: #6d655c;
+  --ms-panel-border: #c9b596;
+}

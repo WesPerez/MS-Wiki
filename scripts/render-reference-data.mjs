@@ -1,5 +1,6 @@
 // Render searchable Markdown from versioned research snapshots; do not invent missing values.
 import {readFile,writeFile} from "node:fs/promises";
+import {replaceBlock} from "./lib/generated-block.mjs";
 import {createRequire} from "node:module";
 const C=createRequire(import.meta.url)("../docs/assets/calculator-core.js");
 const root=new URL("../",import.meta.url);
@@ -76,14 +77,15 @@ ${levels.mesosReference.byLevel.map(row=>`| ${row.level} | ${fmt(row.minPerBag)}
 同级怪物在这个模型中使用相同袋额；每种怪物的等级和对应金额也列在[怪物表](monsters-260-plus.md)。台服怪物特例、袋额分布与加成分组尚未取得现行完整官方表，实测时用无加成状态核对，计算器允许覆盖袋额。
 
 <!-- meso-reference-end -->`;
-let expOutput=expPage.replace(/<!-- exp-reference-start -->[\s\S]*?<!-- exp-reference-end -->/,expText);
-if(expOutput.includes('<!-- meso-reference-start -->'))expOutput=expOutput.replace(/<!-- meso-reference-start -->[\s\S]*?<!-- meso-reference-end -->/,mesoText);
-else expOutput=expOutput.replace('## V284 已确认的练级改动',`## 每级基础金币参考\n\n${mesoText}\n\n## V284 已确认的练级改动`);
+let expOutput=replaceBlock(expPage,"exp-reference",expText);
+expOutput=replaceBlock(expOutput,"meso-reference",mesoText);
 await writeFile(expPath,expOutput);
 const bosses=await read("docs/assets/data/bosses.json");
 let doc=`# BOSS 图鉴
 
 **台服 V284.2 · 核查日期 ${bosses.checkedAt}。** 当前表优先采用 2026 年台服社区整理，并逐项对照官方改动。图标支持悬停查看、点击固定说明。
+
+--8<-- "entity-details.md"
 
 ## 先看结论
 

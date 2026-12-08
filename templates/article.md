@@ -1,4 +1,4 @@
-<!-- 复制到 docs/合适目录/英文短名.md；替换示例、删除不适用章节与本注释，再加入 mkdocs.yml。 -->
+<!-- 复制到 docs/合适目录/英文短名.md；替换示例、删除不适用章节与本注释，再加入 mkdocs.yml、content/visual-usage.json 与 content/page-reviews.json。生成文件和片段用法见 ARCHITECTURE.md；内容组件见 templates/components.md。 -->
 # 简短专题标题
 
 适用：台服电脑版 · 版本／资料日期。用一句话说明本页解决的问题。

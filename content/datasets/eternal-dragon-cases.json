@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-12-07",
+  "scope": "Independent reproduction of a 2026 Taiwan community workbook; not an in-game damage measurement",
+  "source": "https://forum.gamer.com.tw/C.php?bsn=7650&snA=1036607",
+  "workbook": "https://docs.google.com/spreadsheets/d/1aW7C6g1tKunD2S26qauabum8u90jUz3FY8hCiTDI8Io/edit",
+  "base": {"mainBase":5219,"mainPct":494,"fixedMain":32655,"subBase":3076,"subPct":112,"fixedSub":530,"attackBase":3979,"attackPct":134,"damage":138,"boss":533},
+  "assumptions": {"mainPotentialPerItem":30,"additionalMainPerItem":8,"eternalFlameMainPerItem":36,"dragonFlameMain":27,"flameAllPctPerItem":3,"eternalSlotsPerItem":8,"dragonSlots":11,"scrollAttack":7,"platinumHammer":0,"defense":380,"setAll":50,"setAttack":80,"setBoss":30},
+  "stars": [
+    {"stars":17,"eternalStat":74,"eternalAttack":29,"dragonStat":66,"dragonAttack":21,"workbookRow":11,"expected":[-2.69335441,-0.42042695,1.58968865]},
+    {"stars":20,"eternalStat":125,"eternalAttack":80,"dragonStat":105,"dragonAttack":60,"workbookRow":32,"expected":[-0.61745024,1.70396703,3.75696569]},
+    {"stars":22,"eternalStat":159,"eternalAttack":120,"dragonStat":131,"dragonAttack":92,"workbookRow":46,"expected":[0.88536480,3.24188541,5.32592853]},
+    {"stars":25,"eternalStat":159,"eternalAttack":195,"dragonStat":131,"dragonAttack":155,"workbookRow":67,"expected":[2.82140044,5.22314375,7.34718060]}
+  ],
+  "baselineIed": [93,95,97],
+  "rounding": "Floor main, sub and attack separately; compare unrounded calculator core separately"
+}

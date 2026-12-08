@@ -41,11 +41,44 @@ def normalized_sources(record):
 
 def compile_catalog():
     result = json.loads((SOURCE / "metadata.json").read_text(encoding="utf-8"))
+    consumables = json.loads((ROOT / "content/datasets/consumables.json").read_text(encoding="utf-8"))
+    rows = {r["id"]: r for r in consumables["rows"]}
+    if len(rows) != len(consumables["rows"]):
+        raise ValueError("Duplicate consumable ID")
     for group in GROUPS:
         result[group] = {}
         for file in sorted((SOURCE / group).glob("*.json")):
             records = json.loads(file.read_text(encoding="utf-8"))
             for key, record in records.items():
+                if record.get("sourceRef"):
+                    reference = record["sourceRef"]
+                    if reference.get("dataset") != "consumables" or reference.get("id") not in rows:
+                        raise ValueError(f"Unknown source reference: {group}/{key}")
+                    row = rows[reference["id"]]
+                    if group != "items" or key != row["name"] or record["id"] != row["id"]:
+                        raise ValueError(f"Consumable identity mismatch: {key}")
+                    derived = {
+                        "nativeName": row["nativeName"], "source": row["source"],
+                        "itemType": "消耗品／增益 · " + row["availability"],
+                        "description": f"{row['effect']}。持续：{row['duration']}。取得：{row['acquisition']}。",
+                        "stats": [{"label": "效果", "value": row["effect"]}, {"label": "持续时间", "value": row["duration"]}],
+                        "restrictions": [row["restriction"]], "descriptionKind": "reviewed-consumable-summary",
+                        "detailStatus": row["evidence"], "detailNote": row.get("sourceNote"),
+                    }
+                    if row.get("ruleSource"):
+                        derived["ruleSource"] = row["ruleSource"]
+                    derived = {field: value for field, value in derived.items() if value is not None}
+                    if set(derived) & record.keys():
+                        raise ValueError(f"Duplicated derived consumable fields: {key}")
+                    record = {**record, **derived}
+                    sources = dict(record["fieldSources"])
+                    for field in ("description", "stats"):
+                        sources[field] = {"url": row["source"], "scope": row["evidence"]}
+                    sources.setdefault("name", {"url": row["source"], "scope": row["evidence"]})
+                    if row.get("ruleSource"):
+                        sources["rules"] = {"url": row["ruleSource"], "scope": "rule-specific-see-description"}
+                        sources["currentRule"] = {"url": row["ruleSource"], "scope": "current-rule-reference"}
+                    record["fieldSources"] = sources
                 if key in result[group]:
                     raise ValueError(f"Duplicate {group} identity: {key} ({file})")
                 if not record.get("name") or not record.get("source"):
@@ -68,6 +101,17 @@ def main():
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     catalog = compile_catalog()
+    # Versioned topic data has one editable home; public URLs remain stable.
+    datasets = list((ROOT / "content/datasets").glob("*.json"))
+    for source in datasets:
+        output = ASSETS / "data" / source.name
+        data = source.read_text(encoding="utf-8")
+        json.loads(data)
+        if args.check:
+            if not output.exists() or data != output.read_text(encoding="utf-8"):
+                raise ValueError(f"Generated {source.name} is stale")
+        else:
+            output.write_text(data, encoding="utf-8")
     if args.check:
         if catalog != json.loads(TARGET.read_text(encoding="utf-8")):
             raise ValueError("Generated visuals.json is stale; run scripts/build-visual-catalog.py")

@@ -1,0 +1,5 @@
+<nav class="ms-quick-links" aria-label="常用工具">
+  {% for item in config.extra.quick_links %}
+    <a href="{{ item.page | replace('.md', '/') | url }}">{{ item.label }}</a>
+  {% endfor %}
+</nav>

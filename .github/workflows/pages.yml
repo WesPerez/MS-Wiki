@@ -33,10 +33,12 @@ jobs:
 
       - name: Verify damage formulas and versioned data
         run: |
+          python scripts/check-project-structure.py
           python scripts/build-visual-catalog.py --check
+          python scripts/build-frontend.py --check
           python scripts/audit-visual-coverage.py --check
           python scripts/check-generated-content.py
-          node --test tests/calculator-core.test.cjs tests/screenshot-ocr.test.cjs
+          node --test tests/calculator-core.test.cjs tests/screenshot-ocr.test.cjs tests/generated-block.test.cjs
           node scripts/check-eternal-dragon.cjs
 
       - name: Verify menu filtering, full-text search and deep links (DOM only)
@@ -51,6 +53,7 @@ jobs:
         run: |
           python -m unittest discover -s tests -p 'test_*.py'
           python scripts/build-fulltext-index.py site
+          python scripts/check-project-structure.py --site site
 
       - name: Verify local screenshot persistence and reuse in a real browser
         run: |
@@ -59,6 +62,8 @@ jobs:
           sudo apt-get install -y fonts-noto-cjk
           MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium MS_WIKI_REAL_OCR=1 node scripts/check-screenshot-library.cjs
           MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-fulltext-browser.cjs
+          MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-tools-browser.cjs
+          MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-navigation-lifecycle.cjs
           MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-profession-visuals.cjs
           MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium MS_WIKI_SITE=site node scripts/check-all-visuals-browser.cjs
 
@@ -71,53 +76,25 @@ jobs:
           import sys
 
           site = Path("site")
-          required = [
-              "index.html",
+          import yaml
+          def nav_pages(entries):
+              for entry in entries:
+                  for value in entry.values():
+                      if isinstance(value, list):
+                          yield from nav_pages(value)
+                      else:
+                          yield "index.html" if value == "index.md" else value[:-3] + "/index.html"
+          required = list(nav_pages(yaml.safe_load(Path("mkdocs.yml").read_text())["nav"])) + [
               "sitemap.xml",
               "search/search_index.json",
               "search/fulltext-index.json",
-              "pets/luna-skills/index.html",
-              "pets/generations/index.html",
-              "pets/grinding-videos/index.html",
-              "pets/lifewater-scissors/index.html",
-              "cash-shop/mileage/index.html",
-              "cash-shop/death-and-wheel/index.html",
-              "gear/flames-overview/index.html",
-              "gear/flames-tables/index.html",
-              "gear/totems/index.html",
-              "gear/eternal-vs-dragon/index.html",
-              "gear/scrolls/index.html",
-              "gear/mystic-breath/index.html",
               "assets/mystic-breath/entry.png",
               "assets/mystic-breath/lock-and-cost.png",
               "assets/mystic-breath/sources.json",
-              "character/guild-castle/index.html",
-              "character/professions/index.html",
               "assets/professions/whetstone-recipe.png",
               "assets/professions/ring-recipe.png",
               "assets/professions/sources.json",
               "assets/data/eternal-dragon-cases.json",
-              "gear/plasma-heart/index.html",
-              "character/inner-ability/index.html",
-              "character/afk-attack-reset/index.html",
-              "character/link-level3/index.html",
-              "character/legion/index.html",
-              "character/legion-artifact/index.html",
-              "character/legion-champion/index.html",
-              "character/links/index.html",
-              "combat/items/index.html",
-              "combat/consumables/index.html",
-              "grinding/maps-285-plus/index.html",
-              "events/challenger-s4/index.html",
-              "events/leveling-280/index.html",
-              "reference/pending-verification/index.html",
-              "reference/current-audit/index.html",
-              "reference/research-guide/index.html",
-              "gear/damage-calculator/index.html",
-              "grinding/exp-meso/index.html",
-              "grinding/monsters-260-plus/index.html",
-              "combat/bosses/index.html",
-              "events/challenger-s4-equipment/index.html",
               "assets/calculator-core.js",
               "assets/calculators.js",
               "assets/screenshot-ocr.js",

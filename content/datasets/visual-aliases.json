@@ -1,0 +1,1005 @@
+{
+  "scope": "页面限定且已审查的显示别名；不改变实体身份",
+  "aliases": [
+    {
+      "pages": [
+        "gear/mystic-breath.md"
+      ],
+      "text": "真・希拉",
+      "kind": "boss",
+      "key": "真希拉"
+    },
+    {
+      "pages": [
+        "pets/generations.md"
+      ],
+      "text": "凯伊",
+      "kind": "item",
+      "key": "凯伊（P宠）"
+    },
+    {
+      "pages": [
+        "pets/generations.md"
+      ],
+      "text": "深夜蝴蝶庭园椅子",
+      "kind": "item",
+      "key": "深夜蝴蝶庭园"
+    },
+    {
+      "pages": [
+        "pets/generations.md"
+      ],
+      "text": "神祕铁砧",
+      "kind": "item",
+      "key": "神秘铁砧"
+    },
+    {
+      "pages": [
+        "pets/generations.md"
+      ],
+      "text": "普通彩色稜镜",
+      "kind": "item",
+      "key": "普通彩色棱镜"
+    },
+    {
+      "pages": [
+        "pets/lifewater-scissors.md"
+      ],
+      "text": "神祕铁砧",
+      "kind": "item",
+      "key": "神秘铁砧"
+    },
+    {
+      "pages": [
+        "pets/lifewater-scissors.md"
+      ],
+      "text": "普通彩色稜镜",
+      "kind": "item",
+      "key": "普通彩色棱镜"
+    },
+    {
+      "pages": [
+        "pets/luna-skills.md"
+      ],
+      "text": "神祕铁砧",
+      "kind": "item",
+      "key": "神秘铁砧"
+    },
+    {
+      "pages": [
+        "pets/luna-skills.md"
+      ],
+      "text": "普通彩色稜镜",
+      "kind": "item",
+      "key": "普通彩色棱镜"
+    },
+    {
+      "pages": [
+        "cash-shop/mileage.md"
+      ],
+      "text": "神祕铁砧",
+      "kind": "item",
+      "key": "神秘铁砧"
+    },
+    {
+      "pages": [
+        "cash-shop/mileage.md"
+      ],
+      "text": "普通彩色稜镜",
+      "kind": "item",
+      "key": "普通彩色棱镜"
+    },
+    {
+      "pages": [
+        "character/professions.md"
+      ],
+      "text": "杜松的**种子**精油",
+      "kind": "item",
+      "key": "杜松的种子精油"
+    },
+    {
+      "pages": [
+        "character/professions.md"
+      ],
+      "text": "杜松**花**精油",
+      "kind": "item",
+      "key": "杜松花精油"
+    },
+    {
+      "pages": [
+        "character/professions.md"
+      ],
+      "text": "7000 魔力药水",
+      "kind": "item",
+      "key": "魔力恢复药水7000"
+    },
+    {
+      "pages": [
+        "character/professions.md"
+      ],
+      "text": "7000 魔力药丸",
+      "kind": "item",
+      "key": "魔力恢复药丸7000"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "精灵游侠",
+      "kind": "skill",
+      "key": "精灵的祝福"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "龙魔导士",
+      "kind": "skill",
+      "key": "轮之坚持"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "狂狼勇士",
+      "kind": "skill",
+      "key": "连续击杀优势"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "恶魔复仇者",
+      "kind": "skill",
+      "key": "狂暴斗气"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "阴阳师",
+      "kind": "skill",
+      "key": "紫扇传授"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "恶魔杀手",
+      "kind": "skill",
+      "key": "恶魔之怒"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "夜光",
+      "kind": "skill",
+      "key": "渗透"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "幻影侠盗",
+      "kind": "skill",
+      "key": "致命本能"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "凯内西斯",
+      "kind": "skill",
+      "key": "判断"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "杰诺",
+      "kind": "skill",
+      "key": "合成逻辑"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "剑豪",
+      "kind": "skill",
+      "key": "苍刃传授"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "琳恩",
+      "kind": "skill",
+      "key": "精灵集中"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "蕾媞",
+      "kind": "skill",
+      "key": "契约"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "天使破坏者",
+      "kind": "skill",
+      "key": "灵魂契约"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "卡蒂娜",
+      "kind": "skill",
+      "key": "集中狂攻"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "虎影",
+      "kind": "skill",
+      "key": "自信心"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "阿戴尔",
+      "kind": "skill",
+      "key": "贵族"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "墨玄",
+      "kind": "skill",
+      "key": "气魄"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "凯殷",
+      "kind": "skill",
+      "key": "事前准备"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "菈菈",
+      "kind": "skill",
+      "key": "大自然夥伴"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "卡莉",
+      "kind": "skill",
+      "key": "天赋"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "伊利恩",
+      "kind": "skill",
+      "key": "战斗的流动"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "亚克",
+      "kind": "skill",
+      "key": "无我"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "凯撒",
+      "kind": "skill",
+      "key": "钢铁意志"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "隐月",
+      "kind": "skill",
+      "key": "死里逃生"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "米哈逸",
+      "kind": "skill",
+      "key": "光之守护"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "莲",
+      "kind": "skill",
+      "key": "护体"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "神之子",
+      "kind": "skill",
+      "key": "时之祝福"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "冒险弓",
+      "kind": "skill",
+      "key": "探险家的好奇心"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "冒险法",
+      "kind": "skill",
+      "key": "实战的知识"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "冒险贼",
+      "kind": "skill",
+      "key": "小偷的狡诈"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "冒险海盗",
+      "kind": "skill",
+      "key": "海盗的祝福"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "冒险战士",
+      "kind": "skill",
+      "key": "不屈的信念"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "皇家",
+      "kind": "skill",
+      "key": "西格诺斯祝福"
+    },
+    {
+      "pages": [
+        "character/links.md"
+      ],
+      "text": "反抗军",
+      "kind": "skill",
+      "key": "自由精神"
+    },
+    {
+      "pages": [
+        "character/afk-attack-reset.md"
+      ],
+      "text": "灵魂雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "character/afk-attack-reset.md"
+      ],
+      "text": "雅努斯清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "character/afk-attack-reset.md"
+      ],
+      "text": "雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "character/afk-attack-reset.md"
+      ],
+      "text": "雅努斯・清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "character/afk-attack-reset.md"
+      ],
+      "text": "雅努斯・黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "character/afk-attack-reset.md"
+      ],
+      "text": "雅努斯黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "character/inner-ability.md"
+      ],
+      "text": "灵魂雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "character/inner-ability.md"
+      ],
+      "text": "雅努斯清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "character/inner-ability.md"
+      ],
+      "text": "雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "character/inner-ability.md"
+      ],
+      "text": "雅努斯・清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "character/inner-ability.md"
+      ],
+      "text": "雅努斯・黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "character/inner-ability.md"
+      ],
+      "text": "雅努斯黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "events/leveling-280.md"
+      ],
+      "text": "灵魂雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "events/leveling-280.md"
+      ],
+      "text": "雅努斯清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "events/leveling-280.md"
+      ],
+      "text": "雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "events/leveling-280.md"
+      ],
+      "text": "雅努斯・清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "events/leveling-280.md"
+      ],
+      "text": "雅努斯・黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "events/leveling-280.md"
+      ],
+      "text": "雅努斯黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "grinding/maps-285-plus.md"
+      ],
+      "text": "灵魂雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "grinding/maps-285-plus.md"
+      ],
+      "text": "雅努斯清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "grinding/maps-285-plus.md"
+      ],
+      "text": "雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "grinding/maps-285-plus.md"
+      ],
+      "text": "雅努斯・清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "grinding/maps-285-plus.md"
+      ],
+      "text": "雅努斯・黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "grinding/maps-285-plus.md"
+      ],
+      "text": "雅努斯黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "pets/generations.md"
+      ],
+      "text": "灵魂雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/generations.md"
+      ],
+      "text": "雅努斯清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/generations.md"
+      ],
+      "text": "雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/generations.md"
+      ],
+      "text": "雅努斯・清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/generations.md"
+      ],
+      "text": "雅努斯・黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "pets/generations.md"
+      ],
+      "text": "雅努斯黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "pets/grinding-videos.md"
+      ],
+      "text": "灵魂雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/grinding-videos.md"
+      ],
+      "text": "雅努斯清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/grinding-videos.md"
+      ],
+      "text": "雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/grinding-videos.md"
+      ],
+      "text": "雅努斯・清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/grinding-videos.md"
+      ],
+      "text": "雅努斯・黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "pets/grinding-videos.md"
+      ],
+      "text": "雅努斯黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "pets/lifewater-scissors.md"
+      ],
+      "text": "灵魂雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/lifewater-scissors.md"
+      ],
+      "text": "雅努斯清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/lifewater-scissors.md"
+      ],
+      "text": "雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/lifewater-scissors.md"
+      ],
+      "text": "雅努斯・清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/lifewater-scissors.md"
+      ],
+      "text": "雅努斯・黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "pets/lifewater-scissors.md"
+      ],
+      "text": "雅努斯黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "pets/luna-skills.md"
+      ],
+      "text": "灵魂雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/luna-skills.md"
+      ],
+      "text": "雅努斯清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/luna-skills.md"
+      ],
+      "text": "雅努斯「清晨」",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/luna-skills.md"
+      ],
+      "text": "雅努斯・清晨",
+      "kind": "skill",
+      "key": "雅努斯・清晨"
+    },
+    {
+      "pages": [
+        "pets/luna-skills.md"
+      ],
+      "text": "雅努斯・黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "pets/luna-skills.md"
+      ],
+      "text": "雅努斯黄昏",
+      "kind": "skill",
+      "key": "雅努斯・黄昏"
+    },
+    {
+      "pages": [
+        "events/challenger-s4-equipment.md"
+      ],
+      "text": "支配者",
+      "kind": "item",
+      "key": "支配者坠饰"
+    },
+    {
+      "pages": [
+        "events/challenger-s4-equipment.md"
+      ],
+      "text": "苦痛",
+      "kind": "item",
+      "key": "苦痛的根源"
+    },
+    {
+      "pages": [
+        "events/challenger-s4-equipment.md"
+      ],
+      "text": "口红",
+      "kind": "item",
+      "key": "口红控制器标志"
+    },
+    {
+      "pages": [
+        "events/challenger-s4-equipment.md"
+      ],
+      "text": "眼罩",
+      "kind": "item",
+      "key": "附有魔力的眼罩"
+    },
+    {
+      "pages": [
+        "events/challenger-s4.md"
+      ],
+      "text": "图腾强化卷",
+      "kind": "item",
+      "key": "命运挑战者的图腾强化卷轴"
+    },
+    {
+      "pages": [
+        "grinding/exp-meso.md"
+      ],
+      "text": "公园金药",
+      "kind": "item",
+      "key": "终极经验药水"
+    },
+    {
+      "pages": [
+        "grinding/exp-meso.md"
+      ],
+      "text": "VIP经验",
+      "kind": "item",
+      "key": "VIP BUFF（经验值）"
+    },
+    {
+      "pages": [
+        "grinding/exp-meso.md"
+      ],
+      "text": "经验秘药",
+      "kind": "item",
+      "key": "经验累积的秘药"
+    },
+    {
+      "pages": [
+        "cash-shop/death-and-wheel.md"
+      ],
+      "text": "意志 I",
+      "kind": "item",
+      "key": "复仇女神的意志 I"
+    },
+    {
+      "pages": [
+        "cash-shop/death-and-wheel.md"
+      ],
+      "text": "意志 II",
+      "kind": "item",
+      "key": "复仇女神的意志 II"
+    },
+    {
+      "pages": [
+        "cash-shop/death-and-wheel.md"
+      ],
+      "text": "意志 III",
+      "kind": "item",
+      "key": "复仇女神的意志 III"
+    },
+    {
+      "pages": [
+        "cash-shop/death-and-wheel.md"
+      ],
+      "text": "意志 IV",
+      "kind": "item",
+      "key": "复仇女神的意志 IV"
+    },
+    {
+      "pages": [
+        "pets/generations.md"
+      ],
+      "text": "小精灵",
+      "kind": "npc",
+      "key": "小精灵（三宠任务）"
+    },
+    {
+      "pages": [
+        "gear/flames-tables.md"
+      ],
+      "text": "创世弓",
+      "kind": "item",
+      "key": "创世古代之弓"
+    },
+    {
+      "pages": [
+        "gear/flames-tables.md"
+      ],
+      "text": "神秘弓",
+      "kind": "item",
+      "key": "神秘冥界幽灵古代之弓"
+    },
+    {
+      "pages": [
+        "events/challenger-s4-equipment.md"
+      ],
+      "text": "拉图斯",
+      "kind": "item",
+      "key": "拉图斯标志"
+    },
+    {
+      "pages": [
+        "index.md"
+      ],
+      "text": "恢复方块",
+      "kind": "item",
+      "key": "卡勒马恢复方块交换券"
+    },
+    {
+      "pages": [
+        "character/guild-castle.md"
+      ],
+      "text": "恢复方块",
+      "kind": "item",
+      "key": "卡勒马恢复方块交换券"
+    },
+    {
+      "pages": [
+        "character/professions.md"
+      ],
+      "text": "魔力恢复药水 7000",
+      "kind": "item",
+      "key": "魔力恢复药水7000"
+    },
+    {
+      "pages": [
+        "character/professions.md"
+      ],
+      "text": "魔力恢复药丸 7000",
+      "kind": "item",
+      "key": "魔力恢复药丸7000"
+    },
+    {
+      "pages": [
+        "combat/consumables.md"
+      ],
+      "text": "香甜飘鲷鱼烧",
+      "kind": "item",
+      "key": "香甜飘鲷鱼烧（强化天气）"
+    },
+    {
+      "pages": [
+        "combat/consumables.md"
+      ],
+      "text": "可爱加倍派对熊",
+      "kind": "item",
+      "key": "可爱加倍派对熊（强化天气）"
+    },
+    {
+      "pages": [
+        "combat/consumables.md"
+      ],
+      "text": "祝你生日快乐",
+      "kind": "item",
+      "key": "祝你生日快乐（强化天气）"
+    },
+    {
+      "pages": [
+        "events/leveling-280.md"
+      ],
+      "text": "白色防具箱",
+      "kind": "item",
+      "key": "9周年白色防具组合箱子"
+    },
+    {
+      "pages": [
+        "events/challenger-s4-equipment.md"
+      ],
+      "text": "菇菇通行证专用心脏",
+      "kind": "item",
+      "key": "菇菇机器人专用心脏"
+    },
+    {
+      "pages": [
+        "gear/plasma-heart.md"
+      ],
+      "text": "菇菇通行证专用心脏",
+      "kind": "item",
+      "key": "菇菇机器人专用心脏"
+    },
+    {
+      "pages": [
+        "events/challenger-s4-equipment.md"
+      ],
+      "text": "小泰里宠装",
+      "kind": "item",
+      "key": "泰里的眼镜"
+    }
+  ]
+}

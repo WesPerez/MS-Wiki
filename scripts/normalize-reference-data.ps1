@@ -1,6 +1,6 @@
 # Mechanical display conversion only; URLs remain byte-for-byte unchanged.
 $ErrorActionPreference = 'Stop'
-$dataRoot = Join-Path $PSScriptRoot '../docs/assets/data'
+$dataRoot = Join-Path $PSScriptRoot '../content/datasets'
 function Convert-DisplayText($value) {
     if ($value -is [string]) {
         if ($value.StartsWith('http')) { return $value }

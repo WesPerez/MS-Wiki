@@ -1,0 +1,11 @@
+[
+  ["python", "scripts/build-visual-catalog.py"],
+  ["python", "scripts/build-frontend.py"],
+  ["node", "scripts/render-reference-data.mjs"],
+  ["node", "scripts/render-consumables.mjs"],
+  ["node", "scripts/render-item-catalog.mjs"],
+  ["python", "scripts/render-entity-catalog.py"],
+  ["node", "scripts/render-audit-coverage.mjs"],
+  ["python", "scripts/annotate-article-visuals.py"],
+  ["python", "scripts/audit-visual-coverage.py"]
+]
