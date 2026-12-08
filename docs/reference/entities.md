@@ -18,11 +18,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 使用两种非枫币／经验／掉落增益药水时无法施放；武器锻炼与饰品强化系列之间互斥。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80002362&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80002362&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80002362&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80002362&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002362.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002362.icon.png)
 
 ### 高级武器锻炼
 
@@ -38,11 +38,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 使用两种非枫币／经验／掉落增益药水时无法施放；武器锻炼与饰品强化系列之间互斥。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80002363&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80002363&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80002363&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80002363&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002363.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002363.icon.png)
 
 ### 装饰品强化
 
@@ -58,11 +58,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 使用两种非枫币／经验／掉落增益药水时无法施放；武器锻炼与饰品强化系列之间互斥。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80002364&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80002364&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80002364&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80002364&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002364.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002364.icon.png)
 
 ### 上级装饰品强化
 
@@ -78,11 +78,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 使用两种非枫币／经验／掉落增益药水时无法施放；武器锻炼与饰品强化系列之间互斥。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80002365&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80002365&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80002365&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80002365&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002365.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800023.img.skill.80002365.icon.png)
 
 ### 判断
 
@@ -96,11 +96,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOAEI)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOAEI)
 
 ### 恶魔之怒
 
@@ -114,11 +114,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBMB)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBMB)
 
 ### 气魄
 
@@ -132,11 +132,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLGPIKE)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLGPIKE)
 
 ### 紫扇传授
 
@@ -151,11 +151,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBME)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBME)
 
 ### 集中狂攻
 
@@ -169,11 +169,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHODKB)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHODKB)
 
 ### 实战的知识
 
@@ -188,11 +188,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGKC)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGKC)
 
 ### 灵魂契约
 
@@ -207,11 +207,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHPAJF)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHPAJF)
 
 ### 精灵集中
 
@@ -228,11 +228,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLGOBMG)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLGOBMG)
 
 ### 小偷的狡诈
 
@@ -247,11 +247,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGLA)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGLA)
 
 ### 苍刃传授
 
@@ -265,11 +265,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBMD)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBMD)
 
 ### 致命本能
 
@@ -283,11 +283,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBMC)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBMC)
 
 ### 狂暴斗气
 
@@ -301,11 +301,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBJA)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBJA)
 
 ### 大自然夥伴
 
@@ -321,11 +321,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHNBJI)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHNBJI)
 
 ### 自信心
 
@@ -339,11 +339,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOHMJ)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOHMJ)
 
 ### 无我
 
@@ -358,11 +358,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOENE)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOENE)
 
 ### 合成逻辑
 
@@ -376,11 +376,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBIH)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOBIH)
 
 ### 探险家的好奇心
 
@@ -394,11 +394,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGKG)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGKG)
 
 ### 轮之坚持
 
@@ -412,11 +412,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOCKJ)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOCKJ)
 
 ### 连续击杀优势
 
@@ -430,11 +430,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=91b0c3ff2ca5622fd423fd66368d5340)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOCLA)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHOCLA)
 
 ### 事前准备
 
@@ -449,11 +449,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHNBNF)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHNBNF)
 
 ### 战斗的流动
 
@@ -468,11 +468,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=66fd1376bf3b7e89dfaa973dc653e4f3)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=66fd1376bf3b7e89dfaa973dc653e4f3)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=66fd1376bf3b7e89dfaa973dc653e4f3)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=66fd1376bf3b7e89dfaa973dc653e4f3)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHODKI)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHODKI)
 
 ### 精灵的祝福
 
@@ -488,11 +488,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHPBIA)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHPBIA)
 
 ### 天赋
 
@@ -508,11 +508,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHNDOE)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHNDOE)
 
 ### 海盗的祝福
 
@@ -526,11 +526,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[名称来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[description 来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
+[说明来源](https://msapi.misaka-site.co/api/v1/maplestorytw/v1/character/link-skill?refresh=false&ocid=ab918948538b1b79046df133fff52092)
 
-[image 来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGLE)
+[图片来源](https://open.api.nexon.com/static/maplestorytw/skill/icon/KFHCLHMGLE)
 
 ### 渗透
 
@@ -544,11 +544,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80000005&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80000005&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80000005&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80000005&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.2004.img.skill.20040218.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.2004.img.skill.20040218.icon.png)
 
 ### 契约
 
@@ -562,11 +562,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80004160&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80004160&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80004160&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80004160&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.19000.img.skill.190000000.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.19000.img.skill.190000000.icon.png)
 
 ### 贵族
 
@@ -580,11 +580,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80002857&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80002857&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80002857&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80002857&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.15002.img.skill.150020241.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.15002.img.skill.150020241.icon.png)
 
 ### 钢铁意志
 
@@ -598,11 +598,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80000006&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80000006&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80000006&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80000006&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.6000.img.skill.60000222.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.6000.img.skill.60000222.icon.png)
 
 ### 死里逃生
 
@@ -616,11 +616,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80000169&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80000169&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80000169&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80000169&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.2005.img.skill.20050286.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.2005.img.skill.20050286.icon.png)
 
 ### 光之守护
 
@@ -634,11 +634,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80001140&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80001140&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80001140&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80001140&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.5000.img.skill.50001214.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.5000.img.skill.50001214.icon.png)
 
 ### 护体
 
@@ -652,11 +652,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80003877&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80003877&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80003877&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80003877&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.16002.img.skill.160020001.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.16002.img.skill.160020001.icon.png)
 
 ### 时之祝福
 
@@ -670,11 +670,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80000110&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80000110&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80000110&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80000110&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800001.img.skill.80000110.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800001.img.skill.80000110.icon.png)
 
 ### 不屈的信念
 
@@ -688,11 +688,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80002758&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80002758&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80002758&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80002758&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.000.img.skill.0000252.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.000.img.skill.0000252.icon.png)
 
 ### 西格诺斯祝福
 
@@ -706,11 +706,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80000055&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80000055&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80000055&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80000055&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.1000.img.skill.10000255.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.1000.img.skill.10000255.icon.png)
 
 ### 自由精神
 
@@ -724,11 +724,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80000329&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80000329&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80000329&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80000329&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.3000.img.skill.30000074.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.3000.img.skill.30000074.icon.png)
 
 ### 三重冲击
 
@@ -742,11 +742,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=3311010&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=3311010&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=3311010&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=3311010&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.331.img.skill.3311010.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.331.img.skill.3311010.icon.png)
 
 ### 基本爆破 VI
 
@@ -760,11 +760,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=3341000&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=3341000&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=3341000&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=3341000&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341000.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341000.icon.png)
 
 ### 基本释放 VI
 
@@ -778,11 +778,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=3341004&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=3341004&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=3341004&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=3341004&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341004.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341004.icon.png)
 
 ### 连段袭击 VI
 
@@ -796,11 +796,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=3341016&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=3341016&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=3341016&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=3341016&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341016.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341016.icon.png)
 
 ### 棱之共鸣 VI
 
@@ -814,11 +814,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=3341006&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=3341006&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=3341006&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=3341006&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341006.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.334.img.skill.3341006.icon.png)
 
 ### 艾尔达斯喷泉
 
@@ -832,11 +832,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=400001064&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=400001064&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=400001064&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=400001064&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.40000.img.skill.400001064.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.40000.img.skill.400001064.icon.png)
 
 ### 灵魂雅努斯
 
@@ -850,11 +850,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=500001000&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=500001000&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=500001000&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=500001000&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.50000.img.skill.500001000.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.50000.img.skill.500001000.icon.png)
 
 ### 雅努斯・黄昏
 
@@ -868,11 +868,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=500001001&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=500001001&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=500001001&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=500001001&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.50000.img.skill.500001001.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.50000.img.skill.500001001.icon.png)
 
 ### 雅努斯・清晨
 
@@ -886,11 +886,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=500001002&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=500001002&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=500001002&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=500001002&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.50000.img.skill.500001002.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.50000.img.skill.500001002.icon.png)
 
 ### 爆击强化
 
@@ -904,11 +904,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=400031023&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=400031023&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=400031023&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=400031023&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.40003.img.skill.400031023.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.40003.img.skill.400031023.icon.png)
 
 ### 幻影瞬步
 
@@ -922,11 +922,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=24001002&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=24001002&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=24001002&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=24001002&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.2400.img.skill.24001002.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.2400.img.skill.24001002.icon.png)
 
 ### 心灵漫步
 
@@ -940,11 +940,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=142001003&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=142001003&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=142001003&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=142001003&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.14200.img.skill.142001003.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.14200.img.skill.142001003.icon.png)
 
 ### 破尘箭 VI
 
@@ -958,11 +958,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=63141000&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=63141000&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=63141000&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=63141000&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.6314.img.skill.63141000.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.6314.img.skill.63141000.icon.png)
 
 ### 海龙螺旋
 
@@ -976,11 +976,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=400051015&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=400051015&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=400051015&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=400051015&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.40005.img.skill.400051015.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.40005.img.skill.400051015.icon.png)
 
 ### 月光回归
 
@@ -994,11 +994,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80004161&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80004161&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80004161&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80004161&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800041.img.skill.80004161.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800041.img.skill.80004161.icon.png)
 
 ### 月光扩展
 
@@ -1012,11 +1012,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80004162&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80004162&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80004162&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80004162&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800041.img.skill.80004162.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800041.img.skill.80004162.icon.png)
 
 ### 月光力量提升
 
@@ -1030,11 +1030,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80004163&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80004163&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80004163&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80004163&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800041.img.skill.80004163.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800041.img.skill.80004163.icon.png)
 
 ### 蝴蝶庭园之光 Lv.1
 
@@ -1048,11 +1048,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80000643&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80000643&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80000643&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80000643&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800006.img.skill.80000643.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800006.img.skill.80000643.icon.png)
 
 ### 蝴蝶庭园之光 Lv.2
 
@@ -1066,11 +1066,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80000644&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80000644&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80000644&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80000644&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800006.img.skill.80000644.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800006.img.skill.80000644.icon.png)
 
 ### 蝴蝶庭园之光 Lv.3
 
@@ -1084,11 +1084,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 图标与该技能精确来源对应；台服API样本等级不代表所有等级，第三方解析也不代替实际施放验证。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80000645&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80000645&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80000645&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80000645&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800006.img.skill.80000645.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800006.img.skill.80000645.icon.png)
 
 ### 冠军徽章：全属性
 
@@ -1102,11 +1102,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 共用图像是来源实际关联，徽章与庇护为不同技能身份；不以外观推定生效范围。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80003819&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80003819&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80003819&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80003819&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png)
 
 ### 冠军徽章：攻击力／魔力
 
@@ -1120,11 +1120,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 共用图像是来源实际关联，徽章与庇护为不同技能身份；不以外观推定生效范围。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80003820&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80003820&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80003820&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80003820&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png)
 
 ### 冠军徽章：BOSS伤害
 
@@ -1138,11 +1138,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 共用图像是来源实际关联，徽章与庇护为不同技能身份；不以外观推定生效范围。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80003821&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80003821&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80003821&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80003821&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png)
 
 ### 冠军徽章：爆击伤害
 
@@ -1156,11 +1156,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 共用图像是来源实际关联，徽章与庇护为不同技能身份；不以外观推定生效范围。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80003822&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80003822&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80003822&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80003822&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png)
 
 ### 冠军徽章：无视防御率
 
@@ -1174,11 +1174,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 共用图像是来源实际关联，徽章与庇护为不同技能身份；不以外观推定生效范围。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80003823&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80003823&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80003823&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80003823&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png)
 
 ### 冠军的庇护
 
@@ -1192,11 +1192,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 共用图像是来源实际关联，徽章与庇护为不同技能身份；不以外观推定生效范围。
 
-[name 来源](https://mxd.dvg.cn/skill_info.php?id=80003840&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/skill_info.php?id=80003840&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/skill_info.php?id=80003840&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/skill_info.php?id=80003840&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png)
+[图片来源](https://mxd.dvg.cn/dbsource/skillsource/Skill.800038.img.skill.80003819.icon.png)
 
 ## NPC
 
@@ -1212,11 +1212,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
-[name 来源](https://mxd.dvg.cn/npc_info.php?id=9031000&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/npc_info.php?id=9031000&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/npc_info.php?id=9031000&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/npc_info.php?id=9031000&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9031000.img.stand.0.png)
+[图片来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9031000.img.stand.0.png)
 
 ### 斯塔切
 
@@ -1230,11 +1230,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
-[name 来源](https://mxd.dvg.cn/npc_info.php?id=9031001&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/npc_info.php?id=9031001&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/npc_info.php?id=9031001&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/npc_info.php?id=9031001&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9031001.img.stand.0.png)
+[图片来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9031001.img.stand.0.png)
 
 ### 诺本
 
@@ -1248,11 +1248,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
-[name 来源](https://mxd.dvg.cn/npc_info.php?id=9031002&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/npc_info.php?id=9031002&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/npc_info.php?id=9031002&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/npc_info.php?id=9031002&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9031002.img.stand.0.png)
+[图片来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9031002.img.stand.0.png)
 
 ### 爱尔森
 
@@ -1266,11 +1266,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
-[name 来源](https://mxd.dvg.cn/npc_info.php?id=9031003&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/npc_info.php?id=9031003&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/npc_info.php?id=9031003&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/npc_info.php?id=9031003&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.3006926.img.stand.0.png)
+[图片来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.3006926.img.stand.0.png)
 
 ### 梅尔茨
 
@@ -1284,11 +1284,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
-[name 来源](https://mxd.dvg.cn/npc_info.php?id=9031004&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/npc_info.php?id=9031004&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/npc_info.php?id=9031004&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/npc_info.php?id=9031004&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9031004.img.stand.0.png)
+[图片来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9031004.img.stand.0.png)
 
 ### 卡力安
 
@@ -1302,11 +1302,11 @@ TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收
 
 TMS284第三方解析的同ID图像与说明；不是游戏内逐项操作验收。
 
-[name 来源](https://mxd.dvg.cn/npc_info.php?id=9031005&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/npc_info.php?id=9031005&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/npc_info.php?id=9031005&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/npc_info.php?id=9031005&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9031005.img.stand.0.png)
+[图片来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9031005.img.stand.0.png)
 
 ### 亚乌尔
 
@@ -1320,11 +1320,11 @@ NPC外观
 
 同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。
 
-[name 来源](https://mxd.dvg.cn/npc_info.php?id=1531004&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/npc_info.php?id=1531004&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/npc_info.php?id=1531004&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/npc_info.php?id=1531004&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.1531004.img.stand.0.png)
+[图片来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.1531004.img.stand.0.png)
 
 ### 皇家骑士STR.汉姆斯洛特
 
@@ -1338,11 +1338,11 @@ NPC外观
 
 同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。
 
-[name 来源](https://mxd.dvg.cn/npc_info.php?id=3006971&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/npc_info.php?id=3006971&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/npc_info.php?id=3006971&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/npc_info.php?id=3006971&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.3006971.img.stand.0.png)
+[图片来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.3006971.img.stand.0.png)
 
 ### 小精灵（三宠任务）
 
@@ -1356,11 +1356,11 @@ NPC外观
 
 同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。
 
-[name 来源](https://mxd.dvg.cn/npc_info.php?id=2040030&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/npc_info.php?id=2040030&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/npc_info.php?id=2040030&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/npc_info.php?id=2040030&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.2040030.img.stand.0.png)
+[图片来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.2040030.img.stand.0.png)
 
 ### 布雷妮小姐
 
@@ -1374,11 +1374,11 @@ NPC外观
 
 同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。
 
-[name 来源](https://mxd.dvg.cn/npc_info.php?id=9062008&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/npc_info.php?id=9062008&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/npc_info.php?id=9062008&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/npc_info.php?id=9062008&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9062008.img.stand.0.png)
+[图片来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9062008.img.stand.0.png)
 
 ### 休菲凯曼
 
@@ -1392,11 +1392,11 @@ NPC外观
 
 同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。
 
-[name 来源](https://mxd.dvg.cn/npc_info.php?id=2042000&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/npc_info.php?id=2042000&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/npc_info.php?id=2042000&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/npc_info.php?id=2042000&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.2042000.img.stand.0.png)
+[图片来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.2042000.img.stand.0.png)
 
 ### 休菲凯拉
 
@@ -1410,11 +1410,11 @@ NPC外观
 
 同ID人物／职业外观，不代表角色卡效果或该NPC当前活动状态。
 
-[name 来源](https://mxd.dvg.cn/npc_info.php?id=9062006&region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/npc_info.php?id=9062006&region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/npc_info.php?id=9062006&region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/npc_info.php?id=9062006&region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9062006.img.stand.0.png)
+[图片来源](https://mxd.dvg.cn/dbsource/npcsource/Npc.9062006.img.stand.0.png)
 
 ## 职业标识
 
@@ -1432,11 +1432,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/110.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/110.png)
 
 ### 圣骑士
 
@@ -1452,11 +1452,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/120.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/120.png)
 
 ### 黑骑士
 
@@ -1472,11 +1472,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/130.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/130.png)
 
 ### 大魔导士（火、毒）
 
@@ -1492,11 +1492,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/210.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/210.png)
 
 ### 大魔导士（冰、雷）
 
@@ -1512,11 +1512,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/220.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/220.png)
 
 ### 主教
 
@@ -1532,11 +1532,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/230.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/230.png)
 
 ### 箭神
 
@@ -1552,11 +1552,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/310.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/310.png)
 
 ### 神射手
 
@@ -1572,11 +1572,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/320.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/320.png)
 
 ### 开拓者
 
@@ -1592,11 +1592,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/330.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/330.png)
 
 ### 夜使者
 
@@ -1612,11 +1612,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/410.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/410.png)
 
 ### 暗影神偷
 
@@ -1632,11 +1632,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/420.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/420.png)
 
 ### 影武者
 
@@ -1652,11 +1652,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/430.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/430.png)
 
 ### 拳霸
 
@@ -1672,11 +1672,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/510.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/510.png)
 
 ### 枪神
 
@@ -1692,11 +1692,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/520.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/520.png)
 
 ### 重砲指挥官
 
@@ -1712,11 +1712,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/530.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/530.png)
 
 ### 圣魂剑士
 
@@ -1732,11 +1732,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1100.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1100.png)
 
 ### 烈焰巫师
 
@@ -1752,11 +1752,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1200.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1200.png)
 
 ### 破风使者
 
@@ -1772,11 +1772,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1300.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1300.png)
 
 ### 暗夜行者
 
@@ -1792,11 +1792,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1400.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1400.png)
 
 ### 闪雷悍将
 
@@ -1812,11 +1812,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1500.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/1500.png)
 
 ### 米哈逸
 
@@ -1832,11 +1832,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/5100.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/5100.png)
 
 ### 狂狼勇士
 
@@ -1852,11 +1852,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2100.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2100.png)
 
 ### 龙魔导士
 
@@ -1872,11 +1872,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2200.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2200.png)
 
 ### 精灵游侠
 
@@ -1892,11 +1892,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2300.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2300.png)
 
 ### 幻影侠盗
 
@@ -1912,11 +1912,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2400.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2400.png)
 
 ### 隐月
 
@@ -1932,11 +1932,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2500.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2500.png)
 
 ### 夜光
 
@@ -1952,11 +1952,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2700.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/2700.png)
 
 ### 恶魔杀手
 
@@ -1972,11 +1972,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3100.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3100.png)
 
 ### 恶魔复仇者
 
@@ -1992,11 +1992,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3101.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3101.png)
 
 ### 炼狱巫师
 
@@ -2012,11 +2012,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3200.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3200.png)
 
 ### 狂豹猎人
 
@@ -2032,11 +2032,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3300.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3300.png)
 
 ### 机甲战神
 
@@ -2052,11 +2052,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3500.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3500.png)
 
 ### 杰诺
 
@@ -2072,11 +2072,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3600.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3600.png)
 
 ### 爆拳枪神
 
@@ -2092,11 +2092,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3700.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/3700.png)
 
 ### 剑豪
 
@@ -2112,11 +2112,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/4100.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/4100.png)
 
 ### 阴阳师
 
@@ -2132,11 +2132,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/4200.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/4200.png)
 
 ### 凯撒
 
@@ -2152,11 +2152,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6100.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6100.png)
 
 ### 凯殷
 
@@ -2172,11 +2172,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6300.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6300.png)
 
 ### 卡蒂娜
 
@@ -2192,11 +2192,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6400.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6400.png)
 
 ### 天使破坏者
 
@@ -2212,11 +2212,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6500.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/6500.png)
 
 ### 神之子
 
@@ -2232,11 +2232,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/10100.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/10100.png)
 
 ### 凯内西斯
 
@@ -2252,11 +2252,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/14200.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/14200.png)
 
 ### 阿戴尔
 
@@ -2272,11 +2272,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15100.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15100.png)
 
 ### 伊利恩
 
@@ -2292,11 +2292,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15200.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15200.png)
 
 ### 卡莉
 
@@ -2312,11 +2312,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15400.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15400.png)
 
 ### 亚克
 
@@ -2332,11 +2332,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15500.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/15500.png)
 
 ### 莲
 
@@ -2352,11 +2352,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/16100.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/16100.png)
 
 ### 菈菈
 
@@ -2372,11 +2372,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/16200.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/16200.png)
 
 ### 虎影
 
@@ -2392,11 +2392,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/16400.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/16400.png)
 
 ### 琳恩
 
@@ -2412,11 +2412,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/17200.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/17200.png)
 
 ### 墨玄
 
@@ -2432,11 +2432,11 @@ NPC外观
 
 来源目录为CMS职业立绘，仅作职业外观示意；台服箭神／神射手名称已按实际职业对应转换。
 
-[name 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[名称来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[description 来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
+[说明来源](https://mxd.dvg.cn/tools/link/?region=TMS&v=284)
 
-[image 来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/17500.png)
+[图片来源](https://mxd.dvg.cn/tools/skilltools/public/class-select/cms/17500.png)
 
 ### 蕾媞
 
@@ -2450,8 +2450,8 @@ NPC外观
 
 从台服20381官方透明立绘裁取头部与上身，原图2048×1765；裁切框(580,100,1510,1030)，不改写图中文字。
 
-[name 来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20381)
+[名称来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20381)
 
-[description 来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20381)
+[说明来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20381)
 
-[image 来源](https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060100635.png)
+[图片来源](https://tw.hicdn.beanfun.com/beanfun/WebImage/1796060100635.png)

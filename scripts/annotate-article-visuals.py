@@ -31,6 +31,22 @@ def annotate(path, visuals, aliases, usage):
     protected = re.compile(r'<span\b[^>]*data-ms-(?:item|skill|npc|boss|monster|job|system)="[^"]+"[^>]*></span>\s*(?:\*\*)?[^\s<>|；，、。]*|!?\[[^\]]*\]\([^)]*\)(?:\{[^}]*\})?|`[^`]*`|<[^>]+>|https?://[^\s<>]+')
     result, fenced, inserted = [], False, 0
     for line in original.splitlines(keepends=True):
+        # Pet set names sometimes equal a member; keep the image with that pet.
+        if relative == "pets/generations.md" and re.match(r'^\|\s*(?:\*\*)?[1-7](?:\*\*)?\s*\|', line):
+            cells = line.split("|")
+            if len(cells) >= 5:
+                members = re.sub(r'<span data-ms-item="[^"]+"></span>', '', cells[3])
+                cells[2] = re.sub(r'<span data-ms-item="[^"]+"></span>', '', cells[2])
+                for entity in usage.get(relative, {}).get("entities", []):
+                    key = entity["key"]
+                    if entity["kind"] == "item" and key in members:
+                        members = members.replace(key, f'<span data-ms-item="{html.escape(key, quote=True)}"></span>{key}', 1)
+                for alias in aliases.get("aliases", []):
+                    if relative in alias["pages"] and alias["text"] == "凯伊":
+                        members = members.replace('凯伊、', '<span data-ms-item="凯伊（P宠）"></span>凯伊、')
+                cells[3] = members
+                result.append("|".join(cells))
+                continue
         if line.lstrip().startswith("```"):
             fenced = not fenced
             result.append(line)

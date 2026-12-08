@@ -18,7 +18,8 @@ for kind, group, label in (("skill", "skills", "技能"), ("npc", "npcs", "NPC")
         for key in ("requirements", "restrictions"):
             out.extend(str(v) + "\n" for v in r.get(key, []))
         out.extend(f'{s["label"]} {s["value"]}\n' for s in r.get("stats", []))
+        labels = {"name": "名称", "description": "说明", "image": "图片", "stats": "数值", "currentRule": "现行规则", "rules": "规则"}
         for field, source in r.get("fieldSources", {}).items():
-            out.append(f'[{field} 来源]({source["url"]})\n')
+            out.append(f'[{labels.get(field, field)}来源]({source["url"]})\n')
 (ROOT / "docs/reference/entities.md").write_text("\n".join(line.rstrip() for line in "\n".join(out).splitlines()) + "\n", encoding="utf-8")
 print("Rendered searchable skill, NPC, job and system records.")

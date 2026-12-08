@@ -12,11 +12,11 @@
 | 代数 | 套组名称 | 台服宠物名（简体转写） | 首发公告 |
 |---:|---|---|---|
 | 1 | 可爱小精灵 | <span data-ms-item="欧佩龙"></span>欧佩龙、<span data-ms-item="提塔尼亚"></span>提塔尼亚、<span data-ms-item="可爱小皮克"></span>可爱小皮克 | [2019/07/24](https://maplestory.beanfun.com/bulletin?bid=54635) |
-| 2 | <span data-ms-item="小马"></span>小马 | <span data-ms-item="胜利"></span>胜利、<span data-ms-item="荣耀"></span>荣耀、小马 | [2020/07/22](https://maplestory.beanfun.com/bulletin?bid=57687) |
+| 2 | 小马 | <span data-ms-item="胜利"></span>胜利、<span data-ms-item="荣耀"></span>荣耀、<span data-ms-item="小马"></span>小马 | [2020/07/22](https://maplestory.beanfun.com/bulletin?bid=57687) |
 | 3 | 可爱凤蝶 | <span data-ms-item="黄昏"></span>黄昏、**<span data-ms-item="新野"></span>新野**、<span data-ms-item="小铃兰"></span>小铃兰 | [2021/07/14](https://maplestory.beanfun.com/bulletin?bid=60824) |
-| 4 | <span data-ms-item="迷你死亡"></span>迷你死亡收割者 | <span data-ms-item="托特"></span>托特、<span data-ms-item="贝拉"></span>贝拉、迷你死亡 | [2022/07/13](https://maplestory.beanfun.com/bulletin?bid=63824) |
+| 4 | 迷你死亡收割者 | <span data-ms-item="托特"></span>托特、<span data-ms-item="贝拉"></span>贝拉、<span data-ms-item="迷你死亡"></span>迷你死亡 | [2022/07/13](https://maplestory.beanfun.com/bulletin?bid=63824) |
 | 5 | 小小时光音乐会 | <span data-ms-item="协奏曲"></span>协奏曲、<span data-ms-item="交响曲"></span>交响曲、<span data-ms-item="迷你时间"></span>迷你时间 | [2023/07/12](https://maplestory.beanfun.com/bulletin?bid=66364) |
-| **6** | **<span data-ms-item="小佛罗拉"></span>小佛罗拉** | **<span data-ms-item="弗洛里安"></span>弗洛里安、<span data-ms-item="佛罗伦斯"></span>佛罗伦斯、小佛罗拉** | [2024/07/24](https://maplestory.beanfun.com/bulletin?bid=68938) |
+| **6** | **小佛罗拉** | **<span data-ms-item="弗洛里安"></span>弗洛里安、<span data-ms-item="佛罗伦斯"></span>佛罗伦斯、<span data-ms-item="小佛罗拉"></span>小佛罗拉** | [2024/07/24](https://maplestory.beanfun.com/bulletin?bid=68938) |
 | 7 | 组名待核实 | <span data-ms-item="凯伊（P宠）"></span>凯伊、<span data-ms-item="爱戴尔"></span>爱戴尔、<span data-ms-item="小雪狐"></span>小雪狐 | [2025/12/03](https://maplestory.beanfun.com/bulletin?bid=77087) |
 
 

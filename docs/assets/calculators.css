@@ -88,6 +88,11 @@
 .ms-item-inline .ms-item-icon:hover{background:#fff0cf}
 .ms-npc-portrait .ms-item-icon{width:5rem;height:5rem;padding:4px}
 .ms-image-retry{border:1px solid #c9b596;border-radius:4px;background:#fffaf0;color:#795017;padding:2px 5px;font:inherit;font-size:.65rem;cursor:pointer}
+.ms-item-inline[data-ms-job] .ms-item-icon{width:3.3rem;height:1.9rem}
+.ms-item-inline[data-ms-job="蕾媞"] .ms-item-icon{width:2rem;height:2rem}
+.md-typeset :is(.admonition,details):is(.tip,.hint,.success,.check,.done){border-color:#c3a16b}
+.md-typeset :is(.tip,.hint,.success,.check,.done)>:is(.admonition-title,summary){background:#f4ead9;color:#63451e}
+.md-typeset :is(.tip,.hint,.success,.check,.done)>:is(.admonition-title,summary)::before{background-color:#99703b}
 
 /* Local screenshot library; native modal isolates focus from import drawers. */
 .ms-library{box-sizing:border-box;width:min(58rem,calc(100vw - 24px));max-width:calc(100vw - 24px);height:min(42rem,calc(100dvh - 32px));max-height:calc(100dvh - 32px);padding:0;border:1px solid #c9b596;border-radius:10px;background:#fffdfa;color:#302d29;box-shadow:0 12px 48px #39271455;margin:auto;font:inherit}

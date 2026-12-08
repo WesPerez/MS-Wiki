@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  const version="20261208-site-visuals1";
+  const version="20261208-site-visuals2";
   const importVersion="20261206-import3";
   if (window.__msCalculators===version) return;
   if (window.__msCalculators) { location.reload(); return; }
