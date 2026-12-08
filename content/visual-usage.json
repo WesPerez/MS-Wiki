@@ -1028,7 +1028,7 @@
     "remaining": []
   },
   "character/professions.md": {
-    "reviewedAt": "2026-12-08",
+    "reviewedAt": "2026-12-09",
     "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图",
     "entities": [
       {
@@ -2849,7 +2849,7 @@
     "remaining": []
   },
   "combat/consumables.md": {
-    "reviewedAt": "2026-12-08",
+    "reviewedAt": "2026-12-09",
     "scope": "逐页正文、表格、详情、已有图及实体身份对照；数值／抽象概念不机械配图",
     "entities": [
       {
@@ -3566,6 +3566,11 @@
         "kind": "item",
         "key": "祝你生日快乐（强化天气）",
         "text": "祝你生日快乐（强化天气）"
+      },
+      {
+        "kind": "skill",
+        "key": "高级武器锻炼",
+        "text": "高级武器锻炼"
       }
     ],
     "exclude": [

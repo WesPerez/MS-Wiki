@@ -2952,11 +2952,11 @@
         }
       ],
       "restrictions": [
-        "基础四类提示互斥；高级版本排除文字有差异，与旧实测表不完全一致。当前高级／星药完整配对未确认，不因炼金两格就保证任意两种可并用。"
+        "战斗秘药一般1种、炼金2种，同类型不叠；道具明确不可与大英雄的秘药、贯通的秘药、大祝福的秘药同用，炼金两格不解除这些限制。"
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "TMS284第三方道具文字已核；不等于游戏内逐项实测。获取与配对另按所列依据。",
+      "detailNote": "2026-12-09复核TMS284第三方道具文字；经济／战斗跨组另有官方14773，武器锻炼限制见技能80002363。未作游戏内逐项配对测试。",
       "ruleSource": "https://mxd.dvg.cn/item_info.php?id=2003592&region=TMS&v=284"
     },
     "高级BOSS杀手的秘药": {
@@ -3021,11 +3021,11 @@
         }
       ],
       "restrictions": [
-        "基础四类提示互斥；高级版本排除文字有差异，与旧实测表不完全一致。当前高级／星药完整配对未确认，不因炼金两格就保证任意两种可并用。"
+        "战斗秘药一般1种、炼金2种，同类型不叠；原文排除大英雄、贯通、大祝福的秘药，名称未写高级。高级BOSS与高级贯通的当前精确配对未实测，不能凭遗漏高级二字保证可叠；名匠是制作条件。"
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "TMS284第三方道具文字已核；不等于游戏内逐项实测。获取与配对另按所列依据。",
+      "detailNote": "2026-12-09复核TMS284第三方道具文字；经济／战斗跨组另有官方14773，武器锻炼限制见技能80002363。未作游戏内逐项配对测试。",
       "ruleSource": "https://mxd.dvg.cn/item_info.php?id=2003596&region=TMS&v=284"
     },
     "大英雄的秘药": {
@@ -3228,11 +3228,11 @@
         }
       ],
       "restrictions": [
-        "基础四类提示互斥；高级版本排除文字有差异，与旧实测表不完全一致。当前高级／星药完整配对未确认，不因炼金两格就保证任意两种可并用。"
+        "战斗秘药一般1种、炼金2种，同类型不叠；道具明确不可与BOSS杀手的秘药、大英雄的秘药、大祝福的秘药同用，炼金两格不解除这些限制。"
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "TMS284第三方道具文字已核；不等于游戏内逐项实测。获取与配对另按所列依据。",
+      "detailNote": "2026-12-09复核TMS284第三方道具文字；经济／战斗跨组另有官方14773，武器锻炼限制见技能80002363。未作游戏内逐项配对测试。",
       "ruleSource": "https://mxd.dvg.cn/item_info.php?id=2003594&region=TMS&v=284"
     },
     "高级贯通的秘药": {
@@ -3297,11 +3297,11 @@
         }
       ],
       "restrictions": [
-        "基础四类提示互斥；高级版本排除文字有差异，与旧实测表不完全一致。当前高级／星药完整配对未确认，不因炼金两格就保证任意两种可并用。"
+        "战斗秘药一般1种、炼金2种，同类型不叠；原文排除BOSS杀手、大英雄、大祝福的秘药，名称未写高级。高级贯通与高级BOSS的当前精确配对未实测，不能凭遗漏高级二字保证可叠；名匠是制作条件。"
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "TMS284第三方道具文字已核；不等于游戏内逐项实测。获取与配对另按所列依据。",
+      "detailNote": "2026-12-09复核TMS284第三方道具文字；经济／战斗跨组另有官方14773，武器锻炼限制见技能80002363。未作游戏内逐项配对测试。",
       "ruleSource": "https://mxd.dvg.cn/item_info.php?id=2003598&region=TMS&v=284"
     },
     "大祝福的秘药": {
@@ -4056,11 +4056,11 @@
         }
       ],
       "restrictions": [
-        "经验／枫币／掉落秘药组一般角色1种、炼金术师2种；10%／20%经验秘药不同时计入。可与战斗秘药跨组并用。"
+        "经济秘药组一般角色1种、炼金术师2种；经验与财物占同一组两个名额，非炼金不能各吃一种。10%／20%经验及大小瓶同效果不叠。可与战斗秘药跨组并用。"
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "TMS284第三方道具文字已核；不等于游戏内逐项实测。获取与配对另按所列依据。",
+      "detailNote": "2026-12-09复核TMS284第三方道具文字；经济／战斗跨组另有官方14773，武器锻炼限制见技能80002363。未作游戏内逐项配对测试。",
       "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14773"
     },
     "获得财物的秘药": {
@@ -4125,11 +4125,11 @@
         }
       ],
       "restrictions": [
-        "和经验秘药共用经济秘药名额：一般角色选一，炼金术师可各用一种；与英雄等战斗秘药跨组并用。"
+        "与经验秘药共用经济组名额：一般角色选一，炼金术师可各一种；本药的枫币与掉落两项合计只算一种药。与战斗秘药跨组并用，不计入武器锻炼的两种战斗药限制。"
       ],
       "descriptionKind": "reviewed-consumable-summary",
       "detailStatus": "current-client",
-      "detailNote": "TMS284第三方道具文字已核；不等于游戏内逐项实测。获取与配对另按所列依据。",
+      "detailNote": "2026-12-09复核TMS284第三方道具文字；经济／战斗跨组另有官方14773，武器锻炼限制见技能80002363。未作游戏内逐项配对测试。",
       "ruleSource": "https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14773"
     },
     "VIP追加经验值50%券": {

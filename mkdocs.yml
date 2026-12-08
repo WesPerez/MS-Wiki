@@ -44,7 +44,7 @@ extra_javascript:
   - assets/calculator-core.js?v=20261206-import3
   - assets/screenshot-ocr.js?v=20261206-import3
   - assets/screenshot-library.js?v=20261207-screenshot-library2
-  - assets/calculators.js?v=c3953e4fc48e9eeb
+  - assets/calculators.js?v=28f67381013e8a5c
 
 extra:
   quick_links:

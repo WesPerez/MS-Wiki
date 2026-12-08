@@ -1,6 +1,6 @@
 # 药水与增益
 
-**台服电脑版 · 整理至 2026-12-07。** 本页汇总加攻击力、魔攻和经验的药水、食品、券、天气及便当，并补充会占用同类名额的战斗／财物秘药。先按下面的分组选，再查对应道具。图标可悬停或点击查看数值、时长、取得方式和来源。
+**台服电脑版 · 道具表整理于 2026-12-07；秘药名额、BOSS／贯通互斥与名匠爆伤补核于 12-09。** 本页汇总加攻击力、魔攻和经验的药水、食品、券、天气及便当，并补充会占用同类名额的战斗／财物秘药。先按下面的分组选，再查对应道具。图标可悬停或点击查看数值、时长、取得方式和来源。
 
 这里的“可叠加”表示效果可同时存在，**不表示经验倍率全部相乘，也不表示同名不同交易版本能叠两份**。数值为旧台服记录的条目会明确标出；今年公告提到某道具，不等于今年仍有新的获取渠道。活动食品与商城货架持续轮换，尚未取得当前证据的组合见页末缺口，不把数据库残留都列作现在可买。
 
@@ -22,7 +22,7 @@
 
 ### 秘药名额怎么分
 
-自己制作药物、炼金升级与装备名匠5%爆伤见[专业技术](../character/professions.md)。技术可全学，不代表两种战斗秘药与<span data-ms-skill="武器锻炼"></span>武器锻炼可以无条件叠满，仍须看当前排除提示。
+**不是所有人都能同时喝经验秘药＋财物秘药，也不是炼金术师全身最多只能两瓶秘药。** 先分经济与战斗两组，再检查各组的 1／2 种上限和具体互斥。自己制作、炼金升级，以及[第二瓶战斗秘药与 5% 爆伤的收益比较](../character/professions.md#alchemy-choice)见专业技术；现在同角色可以同时学习三种制作。
 
 [官方改动14773](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14773)明确：具有枫币、经验值、掉落率上升效果的秘药，可与其他效果的秘药重复使用。
 
@@ -33,7 +33,23 @@
 | 跨上述两组 | 可并用 | 可并用 | **一个经验秘药 + 一个英雄秘药**不再占同一个总名额 |
 | 星星药水／高级四类秘药 | 另查道具排除条款 | 同样需要另查 | 旧实测表与部分物品文案存在差异，不能凭炼金职业就保证任意两瓶可同吃 |
 
-“BOSS杀手／大英雄／贯通／大祝福”基础四类的道具说明列有互斥；高级版本的文字不完全一致。**高级大英雄加的是伤害10%，不是攻击力10%**。目前不提供“高级BOSS秘药 + 蓝星”之类未经当前配对验证的保证方案。
+经济组内的上限来自当前 [TMS284 经验秘药](https://mxd.dvg.cn/item_info.php?id=2003550&region=TMS&v=284)与[财物秘药](https://mxd.dvg.cn/item_info.php?id=2003551&region=TMS&v=284)文字：“具有楓幣、經驗值、掉落率提升效果的藥水一次只能使用1個，煉金術師可以使用2個。”官方上面的改动确认**跨组并用**，不是取消组内上限。
+
+因此：非炼金可以“一种经济秘药＋一种相容战斗秘药”；炼金可以在经济组用<span data-ms-item="经验累积的秘药"></span>经验秘药＋<span data-ms-item="获得财物的秘药"></span>财物秘药，再按条件选战斗组。财物药的枫币、掉落两项只算**一种药**，同名药或相同效果的大小瓶不能多算一层。
+
+装备制作名匠的<span data-ms-skill="高级武器锻炼"></span>高级武器锻炼与第二种战斗秘药存在名额冲突，按“一瓶战斗秘药＋5% 爆伤”或“两瓶相容战斗秘药”准备；经验／财物不在技能所列的战斗药排除范围内。炼金术本身不授予 5% 爆伤，也不需要为了练装备制作放弃炼金。详见[技能原文与限制](../character/professions.md#与炼金饰品技能能一起用吗)。
+
+### BOSS 药和无视药能各吃一瓶吗 {#boss-ied-pairing}
+
+**非炼金受战斗秘药一瓶上限限制；炼金有两瓶名额，也不代表任意 BOSS 药＋无视药都能同吃。** 这些简称对应不同道具，要先看完整名称。
+
+| 具体道具 | 当前文字与判定 |
+|---|---|
+| <span data-ms-item="BOSS杀手的秘药"></span>BOSS 杀手的秘药＋<span data-ms-item="贯通的秘药"></span>贯通的秘药（基础版各 10%） | 两者说明明确相互排除，**即使炼金也不能用“双药”忽略该限制**；[基础贯通原文](https://mxd.dvg.cn/item_info.php?id=2003594&region=TMS&v=284)同时排除大英雄／大祝福 |
+| <span data-ms-item="高级BOSS杀手的秘药"></span>高级 BOSS 杀手＋<span data-ms-item="高级贯通的秘药"></span>高级贯通（各 20%，40 分钟） | [高级 BOSS](https://mxd.dvg.cn/item_info.php?id=2003596&region=TMS&v=284)与[高级贯通](https://mxd.dvg.cn/item_info.php?id=2003598&region=TMS&v=284)仍写一般 1、炼金 2，但排除名单只写基础名称。**未取得当前精确配对实测，不把未写“高级”解释成保证可叠** |
+| <span data-ms-item="闪闪发亮的红色星星药水"></span>闪闪红星＋另一种 20% 无视药 | [2024 台服精灵攻略](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1027786)记载“原本只吃闪红，转炼金后多 20 无视”；是历史实战线索，未明确到另一瓶的当前 ID，不能代替 2026 所有红星／蓝星／高级贯通组合验收 |
+
+**高级大英雄加的是伤害 10%，不是攻击力 10%**。高级秘药的“只有炼金名匠才能做出”描述制作资格，不表示购买者必须名匠才可以喝。当前第三方 TMS284 文字是道具层面的证据，尚无实机的精确配对继续列在[待核实清单](../reference/pending-verification.md)，不拼成保证生效的药单。
 
 ### 操作顺序与经验计算
 
@@ -106,10 +122,10 @@
 
 | 道具／效果时长 | 效果 | 获取与证据 | 叠加或冲突 |
 |---|---|---|---|
-| <span data-ms-item="经验累积的秘药"></span> **经验累积的秘药**<br>2小时 | 经验获得量 +10% | 炼金制作／拍卖；小型高浓缩另有BOSS奖励<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003550&region=TMS&v=284)；当前系统／活动 | 经验／枫币／掉落秘药组一般角色1种、炼金术师2种；10%／20%经验秘药不同时计入。可与战斗秘药跨组并用。 [依据](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14773) |
+| <span data-ms-item="经验累积的秘药"></span> **经验累积的秘药**<br>2小时 | 经验获得量 +10% | 炼金制作／拍卖；小型高浓缩另有BOSS奖励<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003550&region=TMS&v=284)；当前系统／活动 | 经济秘药组一般角色1种、炼金术师2种；经验与财物占同一组两个名额，非炼金不能各吃一种。10%／20%经验及大小瓶同效果不叠。可与战斗秘药跨组并用。 [依据](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14773) |
 | <span data-ms-item="小型经验累积秘药"></span> **小型经验累积秘药**<br>30分钟 | 经验获得量 +10% | 炼金制作／拍卖；小型高浓缩另有BOSS奖励<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003607&region=TMS&v=284)；当前系统／活动 | 经验／枫币／掉落秘药组一般角色1种、炼金术师2种；10%／20%经验秘药不同时计入。可与战斗秘药跨组并用。 [依据](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14773) |
 | <span data-ms-item="小型高浓缩经验累积秘药"></span> **小型高浓缩经验累积秘药**<br>30分钟 | 经验获得量 +20% | 炼金制作／拍卖；小型高浓缩另有BOSS奖励<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003612&region=TMS&v=284)；当前系统／活动 | 经验／枫币／掉落秘药组一般角色1种、炼金术师2种；10%／20%经验秘药不同时计入。可与战斗秘药跨组并用。 [依据](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14773) |
-| <span data-ms-item="获得财物的秘药"></span> **获得财物的秘药**<br>2小时 | 枫币获得量／道具掉落率各 +20% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003551&region=TMS&v=284)；当前系统／活动 | 和经验秘药共用经济秘药名额：一般角色选一，炼金术师可各用一种；与英雄等战斗秘药跨组并用。 [依据](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14773) |
+| <span data-ms-item="获得财物的秘药"></span> **获得财物的秘药**<br>2小时 | 枫币获得量／道具掉落率各 +20% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003551&region=TMS&v=284)；当前系统／活动 | 与经验秘药共用经济组名额：一般角色选一，炼金术师可各一种；本药的枫币与掉落两项合计只算一种药。与战斗秘药跨组并用，不计入<span data-ms-skill="武器锻炼"></span>武器锻炼的两种战斗药限制。 [依据](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=14773) |
 
 ### 公园、联盟、VIP与月光药
 
@@ -140,12 +156,12 @@
 | <span data-ms-item="闪闪发亮的黄金星星药水"></span> **闪闪发亮的黄金星星药水**<br>2小时 | 攻击／魔攻各 +20 | BOSS奖励／拍卖；当前逐难度掉落另看BOSS表<br>[旧台服字段](https://maplestory.io/api/TWMS/256/item/2003583)；渠道有现行记录；数值含旧字段 | 道具文字对其他秘药／星星药水有排除提示；V249实测表与两瓶炼金规则的解释不完全一致。当前不保证与其他战斗秘药或异色星星并用；经济秘药和战斗秘药分组的官方改动见正文。 [依据](https://maplestory.io/api/TWMS/256/item/2003583) |
 | <span data-ms-item="闪闪发亮的蓝色星星药水"></span> **闪闪发亮的蓝色星星药水**<br>2小时 | 无视防御率 +20% | BOSS奖励／拍卖；当前逐难度掉落另看BOSS表<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003586&region=TMS&v=284)；当前系统／活动 | 道具文字对其他秘药／星星药水有排除提示；V249实测表与两瓶炼金规则的解释不完全一致。当前不保证与其他战斗秘药或异色星星并用；经济秘药和战斗秘药分组的官方改动见正文。 [依据](https://mxd.dvg.cn/item_info.php?id=2003586&region=TMS&v=284) |
 | <span data-ms-item="闪闪发亮的红色星星药水"></span> **闪闪发亮的红色星星药水**<br>2小时 | BOSS伤害 +20% | BOSS奖励／拍卖；当前逐难度掉落另看BOSS表<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003587&region=TMS&v=284)；当前系统／活动 | 道具文字对其他秘药／星星药水有排除提示；V249实测表与两瓶炼金规则的解释不完全一致。当前不保证与其他战斗秘药或异色星星并用；经济秘药和战斗秘药分组的官方改动见正文。 [依据](https://mxd.dvg.cn/item_info.php?id=2003587&region=TMS&v=284) |
-| <span data-ms-item="BOSS杀手的秘药"></span> **BOSS杀手的秘药**<br>40分钟 | BOSS伤害 +10% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003592&region=TMS&v=284)；当前系统／活动 | 基础四类提示互斥；高级版本排除文字有差异，与旧实测表不完全一致。当前高级／星药完整配对未确认，不因炼金两格就保证任意两种可并用。 [依据](https://mxd.dvg.cn/item_info.php?id=2003592&region=TMS&v=284) |
-| <span data-ms-item="高级BOSS杀手的秘药"></span> **高级BOSS杀手的秘药**<br>40分钟 | BOSS伤害 +20% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003596&region=TMS&v=284)；当前系统／活动 | 基础四类提示互斥；高级版本排除文字有差异，与旧实测表不完全一致。当前高级／星药完整配对未确认，不因炼金两格就保证任意两种可并用。 [依据](https://mxd.dvg.cn/item_info.php?id=2003596&region=TMS&v=284) |
+| <span data-ms-item="BOSS杀手的秘药"></span> **BOSS杀手的秘药**<br>40分钟 | BOSS伤害 +10% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003592&region=TMS&v=284)；当前系统／活动 | 战斗秘药一般1种、炼金2种，同类型不叠；道具明确不可与<span data-ms-item="大英雄的秘药"></span>大英雄的秘药、<span data-ms-item="贯通的秘药"></span>贯通的秘药、<span data-ms-item="大祝福的秘药"></span>大祝福的秘药同用，炼金两格不解除这些限制。 [依据](https://mxd.dvg.cn/item_info.php?id=2003592&region=TMS&v=284) |
+| <span data-ms-item="高级BOSS杀手的秘药"></span> **高级BOSS杀手的秘药**<br>40分钟 | BOSS伤害 +20% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003596&region=TMS&v=284)；当前系统／活动 | 战斗秘药一般1种、炼金2种，同类型不叠；原文排除大英雄、贯通、<span data-ms-item="大祝福的秘药"></span>大祝福的秘药，名称未写高级。高级BOSS与高级贯通的当前精确配对未实测，不能凭遗漏高级二字保证可叠；名匠是制作条件。 [依据](https://mxd.dvg.cn/item_info.php?id=2003596&region=TMS&v=284) |
 | <span data-ms-item="大英雄的秘药"></span> **大英雄的秘药**<br>40分钟 | 伤害 +5% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003593&region=TMS&v=284)；当前系统／活动 | 基础四类提示互斥；高级版本排除文字有差异，与旧实测表不完全一致。当前高级／星药完整配对未确认，不因炼金两格就保证任意两种可并用。 [依据](https://mxd.dvg.cn/item_info.php?id=2003593&region=TMS&v=284) |
 | <span data-ms-item="高级大英雄的秘药"></span> **高级大英雄的秘药**<br>40分钟 | 伤害 +10% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003597&region=TMS&v=284)；当前系统／活动 | 基础四类提示互斥；高级版本排除文字有差异，与旧实测表不完全一致。当前高级／星药完整配对未确认，不因炼金两格就保证任意两种可并用。 [依据](https://mxd.dvg.cn/item_info.php?id=2003597&region=TMS&v=284) |
-| <span data-ms-item="贯通的秘药"></span> **贯通的秘药**<br>40分钟 | 无视防御率 +10% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003594&region=TMS&v=284)；当前系统／活动 | 基础四类提示互斥；高级版本排除文字有差异，与旧实测表不完全一致。当前高级／星药完整配对未确认，不因炼金两格就保证任意两种可并用。 [依据](https://mxd.dvg.cn/item_info.php?id=2003594&region=TMS&v=284) |
-| <span data-ms-item="高级贯通的秘药"></span> **高级贯通的秘药**<br>40分钟 | 无视防御率 +20% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003598&region=TMS&v=284)；当前系统／活动 | 基础四类提示互斥；高级版本排除文字有差异，与旧实测表不完全一致。当前高级／星药完整配对未确认，不因炼金两格就保证任意两种可并用。 [依据](https://mxd.dvg.cn/item_info.php?id=2003598&region=TMS&v=284) |
+| <span data-ms-item="贯通的秘药"></span> **贯通的秘药**<br>40分钟 | 无视防御率 +10% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003594&region=TMS&v=284)；当前系统／活动 | 战斗秘药一般1种、炼金2种，同类型不叠；道具明确不可与<span data-ms-item="BOSS杀手的秘药"></span>BOSS杀手的秘药、<span data-ms-item="大英雄的秘药"></span>大英雄的秘药、<span data-ms-item="大祝福的秘药"></span>大祝福的秘药同用，炼金两格不解除这些限制。 [依据](https://mxd.dvg.cn/item_info.php?id=2003594&region=TMS&v=284) |
+| <span data-ms-item="高级贯通的秘药"></span> **高级贯通的秘药**<br>40分钟 | 无视防御率 +20% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003598&region=TMS&v=284)；当前系统／活动 | 战斗秘药一般1种、炼金2种，同类型不叠；原文排除BOSS杀手、大英雄、<span data-ms-item="大祝福的秘药"></span>大祝福的秘药，名称未写高级。高级贯通与高级BOSS的当前精确配对未实测，不能凭遗漏高级二字保证可叠；名匠是制作条件。 [依据](https://mxd.dvg.cn/item_info.php?id=2003598&region=TMS&v=284) |
 | <span data-ms-item="大祝福的秘药"></span> **大祝福的秘药**<br>40分钟 | 全属性 +5% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003595&region=TMS&v=284)；当前系统／活动 | 基础四类提示互斥；高级版本排除文字有差异，与旧实测表不完全一致。当前高级／星药完整配对未确认，不因炼金两格就保证任意两种可并用。 [依据](https://mxd.dvg.cn/item_info.php?id=2003595&region=TMS&v=284) |
 | <span data-ms-item="高级大祝福的秘药"></span> **高级大祝福的秘药**<br>40分钟 | 全属性 +10% | 炼金制作／拍卖<br>[资料库TMS284](https://mxd.dvg.cn/item_info.php?id=2003599&region=TMS&v=284)；当前系统／活动 | 基础四类提示互斥；高级版本排除文字有差异，与旧实测表不完全一致。当前高级／星药完整配对未确认，不因炼金两格就保证任意两种可并用。 [依据](https://mxd.dvg.cn/item_info.php?id=2003599&region=TMS&v=284) |
 
