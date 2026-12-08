@@ -30,8 +30,8 @@
 .ms-tool [hidden] {display:none!important;}
 .ms-tool .ms-table-filter {max-width:22rem;}
 /* Material's unclassed-table and note styles otherwise override the game panel palette. */
-.md-typeset .ms-tool .md-button.ms-button {padding:.28rem .48rem;border-width:1px;font:inherit;line-height:inherit;color:var(--ms-surface);background:var(--ms-button);border-color:#a98965;border-radius:6px;transition:background-color 125ms}
-.md-typeset .ms-tool .md-button.ms-button:hover {background:var(--ms-button-hover)}
+:where(.md-typeset) .ms-tool .md-button {padding:.28rem .48rem;border-width:1px;font:inherit;line-height:inherit;color:var(--ms-surface);background:var(--ms-button);border-color:#a98965;border-radius:6px;transition:background-color 125ms}
+:where(.md-typeset) .ms-tool .md-button:hover {background:var(--ms-button-hover)}
 .ms-side-panel {margin:0 0 0 auto;left:auto;max-width:none;max-height:none;height:auto;padding:0;font:inherit}
 .md-typeset .ms-tool table:not([class]) {background:var(--ms-surface);color:var(--ms-text);border:1px solid var(--ms-border);display:table;width:100%;}
 .md-typeset .ms-tool table:not([class]) th {background:var(--ms-muted);color:var(--ms-heading);}
@@ -70,7 +70,7 @@
 @media(max-width:760px){.ms-workspace{grid-template-columns:1fr}.ms-results-rail{position:static;max-height:none;grid-row:1}.ms-results-rail h3,.ms-results-rail>.ms-hint{display:none}.ms-results-rail .ms-scroll{max-height:8rem}.ms-equipment{grid-template-columns:1fr 1fr}.ms-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ms-profile{grid-template-columns:repeat(2,minmax(0,1fr))}.ms-split-row{grid-template-columns:repeat(3,minmax(0,1fr))}.ms-split-row button{grid-column:1/-1}.ms-boss-grid,.ms-monster-list{grid-template-columns:1fr}.ms-side-panel{top:3rem;right:.4rem;bottom:.4rem;width:calc(100vw - .8rem)}.ms-tool{padding:.45rem}.ms-equipment .ms-grid{grid-template-columns:1fr}.ms-quick-links{gap:.2rem}.ms-quick-links a{padding:.18rem .35rem}.ms-article-image{max-height:14rem}}
 
 .ms-crop-wrap{position:relative;align-self:flex-start;max-width:100%;line-height:0}.ms-crop-wrap img{max-height:24rem;display:block;cursor:crosshair}.ms-crop-selection{position:absolute;border:2px solid #b57623;background:#fbc85c26;pointer-events:none}
-.ms-import-guide{background:#fff8e9;border:1px solid #d6bb8c;border-radius:7px;padding:.5rem;margin:.45rem 0}.ms-import-steps{display:flex;flex-wrap:wrap;gap:.35rem}.ms-import-steps button{background:var(--ms-surface);color:#6d481c;border-color:#bca17a}.ms-import-steps button[data-complete="true"]{background:var(--ms-muted);color:#40382f}.ms-import-steps button:hover{background:#f0e3cb}
+.ms-import-guide{background:#fff8e9;border:1px solid #d6bb8c;border-radius:7px;padding:.5rem;margin:.45rem 0}.ms-import-steps{display:flex;flex-wrap:wrap;gap:.35rem}.ms-import-steps button.ms-button{background:var(--ms-surface);color:#6d481c;border-color:#bca17a}.ms-import-steps button.ms-button[data-complete="true"]{background:var(--ms-muted);color:#40382f}.ms-import-steps button.ms-button:hover{background:#f0e3cb}
 
 /* Hover previews must never cover the tap/click target on small screens. */
 

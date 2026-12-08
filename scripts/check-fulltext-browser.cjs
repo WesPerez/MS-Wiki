@@ -46,6 +46,8 @@ const site=path.resolve(__dirname,'../site');
     await page.getByRole('button',{name:'我的截图',exact:true}).waitFor();
     assert.equal(await page.evaluate(()=>window.__navigationIdentity),'same-document');
     assert.equal(await page.locator('.ms-profile').count(),1);
+    const tabStyles=await page.locator('.ms-tabs button').evaluateAll(buttons=>buttons.map(button=>({selected:button.getAttribute('aria-selected')==='true',background:getComputedStyle(button).backgroundColor})));
+    assert.notEqual(tabStyles.find(tab=>tab.selected).background,tabStyles.find(tab=>!tab.selected).background,'selected tab must remain visible under Material CSS');
     await page.locator('.ms-quick-links a').filter({hasText:'经验枫币'}).click();
     await page.waitForURL(u=>u.pathname.endsWith('/grinding/exp-meso/'));
     await page.getByRole('button',{name:'选择怪物 ›',exact:true}).waitFor();

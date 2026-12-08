@@ -36,7 +36,7 @@ theme:
 
 extra_css:
   - assets/wiki-search.css
-  - assets/calculators.css?v=062aac82cb43cc1b
+  - assets/calculators.css?v=778714c08110e453
 
 extra_javascript:
   - assets/search-core.js?v=20261208-guild-alias1
