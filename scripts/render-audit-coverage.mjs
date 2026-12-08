@@ -4,7 +4,7 @@ const root=new URL('../',import.meta.url);
 const read=async p=>JSON.parse(await readFile(new URL(p,root),'utf8'));
 const bosses=await read('docs/assets/data/bosses.json'),levels=await read('docs/assets/data/levels.json'),visuals=await read('docs/assets/data/visuals.json');
 const pages={
- 'character/professions.md':['专业技术／名匠爆伤／升级与制作','12/8核官方10172、10784、13019、19035、19036及2026玩家路线；第三方TMS284主流配方分级记录，技能完整互斥与部分现行配方仍缺实机'],
+ 'character/professions.md':['专业技术／名匠爆伤／升级与制作','12/8核官方10172、10784、13019、19035、19036及2026玩家路线；补56种物品图、四技能六导师及配方材料行内图；TMS284技能限制已读取，逐配对与部分现行配方仍缺实机'],
  'character/guild-castle.md':['公会城任务／研究／奖励','12/7核对当周结算与主卧能量矿石领奖，附官方位置图；33周／136周为规划，首次逐NPC及计时器尚缺实机'],
  'character/legion-artifact.md':['联盟神器点法与任务','12/7官方16项逐级能力、AP／水晶／周任务及职业点法；旧BOSS任务按V284剔除，续期现价和完整升级周期未认证'],
  'character/legion-champion.md':['联盟冠军／龙之岛／庇护','12/7核对V278第4格和每角100秒、V284冠军限时与第5格及官方满级庇护图；低档费用海外，战力产币、余额跨月和精确公式仍缺证据'],

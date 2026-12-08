@@ -12041,3 +12041,659 @@ TMS284第三方道具文字已核；不等于游戏内逐项实测。获取与�
 奖励数量来自官方9107的V275更新表；图片直接裁自2026-12 S4官方商店同名格，不推断奖励发放ID。 官方商店同名图标裁图，裁切范围23,413,58,450。
 
 [道具来源](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=9107) · [台服规则](https://maplestory-event.beanfun.com/eventad/eventad?eventadid=20382)
+
+### 永恒勇士头盔（120级）
+
+原文名称：永恆勇士頭盔。
+
+类别：专业技术相关物品。
+
+120级旧制作头盔的具体例子，可供比较装备制作升级配方；与250级永恒套装不同。
+
+需求：装备等级 120。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/1002776) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 盾牌耳环
+
+原文名称：盾牌耳環。
+
+类别：专业技术相关物品。
+
+120级盾牌耳环，饰品升级候选；材料、熟练与成功率按当前制作UI。
+
+需求：装备等级 120。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/1032031) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 永恒勇士靴（120级）
+
+原文名称：永恆勇士靴。
+
+类别：专业技术相关物品。
+
+120级旧制作靴子的具体例子，可供比较装备制作升级配方；与250级永恒套装不同。
+
+需求：装备等级 120。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/1072355) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 恶魔贤者盾
+
+原文名称：惡魔賢者盾。
+
+类别：专业技术相关物品。
+
+恶魔贤者盾；特定可带盾职业的制作副手，需核职业与穿戴条件。第三方TMS284装备制作Lv.10、每批1件。
+
+需求：装备等级 130。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/1092089) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 梅斯特戒指
+
+类别：专业技术相关物品。
+
+梅斯特戒指；第三方TMS284饰品制作Lv.12、疲劳100、每批1件，完整材料见专业技术页。不是所有职业当前毕业戒指。
+
+需求：装备等级 140。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/1113055) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 采药铲
+
+原文名称：鏟。
+
+类别：专业技术相关物品。
+
+采药工具；具体可用状态与取得方式按当前教学和商店确认。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/1502000) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 采矿十字镐
+
+原文名称：十字鎬。
+
+类别：专业技术相关物品。
+
+采矿工具；不是双手钝器分类的同名武器。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/1512000) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 魔力恢复药水7000
+
+原文名称：魔力恢復藥水 7000。
+
+类别：专业技术相关物品。
+
+魔力恢复药水7000；2026台服玩家仍采用的炼金升级路线成品，可继续加工对应药丸。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/2003029) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 魔力恢复药丸7000
+
+原文名称：魔力恢復藥丸 7000。
+
+类别：专业技术相关物品。
+
+魔力恢复药丸7000；由7000魔力药水继续加工的升级路线候选。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/2003039) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 青铜弓箭
+
+原文名称：青銅弓箭。
+
+类别：专业技术相关物品。
+
+青铜弓箭，发射体类别具体例子；升级时按可得熟练和原料价格选择。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/2060001) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 青铜弩箭
+
+原文名称：青銅弩箭。
+
+类别：专业技术相关物品。
+
+青铜弩箭，发射体类别具体例子；不代表所有箭矢的相同材料与熟练。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/2061001) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 无限的疲劳恢复剂（70）
+
+原文名称：無限的疲勞恢復劑。
+
+类别：专业技术相关物品。
+
+本ID旧台服说明为疲劳恢复70的消耗品；其他活动同名版本不一定相同。当前取得货架待核。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/2431940) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 恶魔贤者盾制作法
+
+原文名称：惡魔賢者盾製作法。
+
+类别：专业技术相关物品。
+
+恶魔贤者盾对应制作法；购买制作法不会直接得到盾牌。当前来源需按现行首领状态核对。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/2510262) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 魔力恢复药丸7000制作法
+
+原文名称：魔力恢復藥丸7000製作法。
+
+类别：专业技术相关物品。
+
+魔力恢复药丸7000对应制作法；今年社区表列炼金术配方商人，购买前确认技能等级与可用性。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/2512088) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 小屋咖啡厅美式咖啡
+
+原文名称：小屋咖啡廳美式咖啡。
+
+类别：专业技术相关物品。
+
+小屋咖啡厅美式咖啡；旧台服说明恢复采集／采矿疲劳5。不是瓶装咖啡2022110；当前取得与使用限制待核。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/2631776) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 专业技术卷轴
+
+原文名称：專業技術卷軸。
+
+类别：专业技术相关物品。
+
+专业技术卷轴；旧台服说明可让9级以下一项专门技术升1级，不能直接从10升匠人或名匠。当前来源待核。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/2636207) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 海豹皮革
+
+类别：专业技术相关物品。
+
+海豹皮革；部分历史120级配方使用，购买前核对当前配方。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4000155) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 幸运水晶
+
+原文名称：幸運水晶。
+
+类别：专业技术相关物品。
+
+幸运水晶；2026玩家饰品升级路线中120盾牌耳环的材料候选。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4005003) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 黑暗水晶
+
+类别：专业技术相关物品。
+
+黑暗水晶；与黑水晶4021008不同，采购按具体配方。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4005004) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 紫色魔法粉
+
+类别：专业技术相关物品。
+
+紫色魔法粉；2026官方改版指定替代部分高阶药水配方的黑色魔法粉。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4007005) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 黑色魔法粉
+
+类别：专业技术相关物品。
+
+黑色魔法粉；不能继续代替已在2026官方改用紫粉的指定药水材料。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4007007) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 银的母矿
+
+原文名称：銀的母礦。
+
+类别：专业技术相关物品。
+
+银的母矿；精炼银块的原料。母矿与成品分别比价。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4010004) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 银块
+
+原文名称：銀塊。
+
+类别：专业技术相关物品。
+
+银块；部分低级制作与发射体升级配方材料。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4011004) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 锂
+
+原文名称：鋰。
+
+类别：专业技术相关物品。
+
+锂；恶魔贤者盾第三方TMS284配方材料之一。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4011008) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 蛋白石母矿
+
+原文名称：蛋白石母礦。
+
+类别：专业技术相关物品。
+
+蛋白石母矿；精炼蛋白石的原料。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4020004) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 黑水晶母矿
+
+原文名称：黑水晶母礦。
+
+类别：专业技术相关物品。
+
+黑水晶母矿；不能当作已经精炼的黑水晶成品。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4020008) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 蛋白石
+
+类别：专业技术相关物品。
+
+蛋白石；部分低级制作升级配方材料。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021004) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 黑水晶
+
+类别：专业技术相关物品。
+
+黑水晶成品；部分旧120级制作升级配方材料。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021008) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 时间之石
+
+原文名称：時間之石。
+
+类别：专业技术相关物品。
+
+时间之石；与时间碎片4020009不同，不要按名称相近替代。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021010) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 下级物品结晶
+
+原文名称：下級物品結晶。
+
+类别：专业技术相关物品。
+
+下级物品结晶；装备分解／制作材料。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021013) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 中级物品结晶
+
+原文名称：中級物品結晶。
+
+类别：专业技术相关物品。
+
+中级物品结晶；装备分解／制作材料。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021014) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 高级物品结晶
+
+原文名称：高級物品結晶。
+
+类别：专业技术相关物品。
+
+高级物品结晶；装备分解／制作材料，与最高级不同。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021015) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 最高级物品结晶
+
+原文名称：最高級物品結晶。
+
+类别：专业技术相关物品。
+
+最高级物品结晶；砺石及多种制作配方材料。与魔力结晶4021032不同。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021016) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 炼金术师之石
+
+原文名称：煉金術師之石。
+
+类别：专业技术相关物品。
+
+炼金术师之石；旧台服说明为装备合成材料，提及梅斯特镇蒙斯。当前取得和合成限制按UI。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021017) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 贤者之石
+
+原文名称：賢者之石。
+
+类别：专业技术相关物品。
+
+贤者之石；秘药与饰品等制作材料。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021021) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 太初之精髓（精确ID图标）
+
+原文名称：太初之精髓。
+
+类别：专业技术相关物品。
+
+太初之精髓的精确同ID客户端图标；第三方TMS284梅斯特戒指配方列为材料之一。旧图像不认证当前采集掉率。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021022) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 扭曲的时间精髓
+
+原文名称：扭曲的時間精髓。
+
+类别：专业技术相关物品。
+
+扭曲的时间精髓；魔法砺石与梅斯特戒指等制作材料。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021031) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 魔力结晶
+
+原文名称：魔力結晶。
+
+类别：专业技术相关物品。
+
+魔力结晶；小型高浓缩经验秘药第三方TMS284配方每批使用1000个，与最高级物品结晶不同。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021032) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 上级咒文精随
+
+原文名称：上級咒文精隨。
+
+类别：专业技术相关物品。
+
+上级咒文精随；砺石与部分高阶制作材料。台服原名末字为“隨”。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021035) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 魔法砺石
+
+原文名称：魔法礪石。
+
+类别：专业技术相关物品。
+
+装备制作匠人／名匠的武器锻炼耗材；2026台服记录高级武器锻炼每次2个、40分钟爆伤+5%。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021044) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 魔力石（饰品强化）
+
+原文名称：魔力石。
+
+类别：专业技术相关物品。
+
+饰品强化技能耗材，与装备爆伤用魔法砺石不同；当前台服完整效果与互斥仍待核。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4021045) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 杜松的种子
+
+原文名称：杜松的種子。
+
+类别：专业技术相关物品。
+
+杜松的种子；可精炼对应种子精油，勿与杜松花混用。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4022019) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 杜松的花
+
+类别：专业技术相关物品。
+
+杜松的花；可精炼杜松花精油。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4022020) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 牛膝草的花
+
+类别：专业技术相关物品。
+
+牛膝草的花；可精炼牛膝草花精油。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4022021) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 杜松的种子精油
+
+原文名称：杜松的種子精油。
+
+类别：专业技术相关物品。
+
+杜松的种子精油；经验／财物秘药等配方材料，与花精油不同。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4023019) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 杜松花精油
+
+类别：专业技术相关物品。
+
+杜松花精油；英雄秘药及7000魔力药水升级路线使用，与种子精油不同。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4023020) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 牛膝草花精油
+
+类别：专业技术相关物品。
+
+牛膝草花精油；小型高浓缩经验秘药配方材料。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4023021) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 黄昏的精随
+
+原文名称：黃昏的精隨。
+
+类别：专业技术相关物品。
+
+黄昏的精随；部分专业制作材料。旧说明的野外来源已受后续改版影响。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4023023) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 鲜明黄昏的精华
+
+原文名称：鮮明黃昏的精華。
+
+类别：专业技术相关物品。
+
+鲜明黄昏的精华；小型高浓缩经验秘药等配方材料，现行精确采集率未核实。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4023024) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 中级研磨剂
+
+原文名称：中級研磨劑。
+
+类别：专业技术相关物品。
+
+中级研磨剂；恶魔贤者盾第三方TMS284配方材料之一。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4025001) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 超高级研磨剂
+
+原文名称：超高級研磨劑。
+
+类别：专业技术相关物品。
+
+超高级研磨剂；梅斯特戒指第三方TMS284配方材料之一。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4025003) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 最高级药水空瓶
+
+原文名称：最高級藥水空瓶。
+
+类别：专业技术相关物品。
+
+最高级药水空瓶；经验／财物／英雄秘药每批配方材料。
+
+图像与台服名称来自TWMS256同ID客户端；本文用途另按2026台服记录／第三方TMS284配方分别说明，不据旧图认证当前属性、来源或概率。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4025007) · [台服规则](https://wesperez.github.io/MS-Wiki/character/professions/)
+
+### 褪色银的母矿
+
+原文名称：褪色銀的母礦。。
+
+类别：专业技术教学材料。
+
+诺本采矿教学原料，后续精炼为褪色的银。
+
+图像与名称为旧台服同ID；Lv100教学任务另按TMS284导师条目核对，不据旧图证明当前任务按钮。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4010008)
+
+### 褪色的银
+
+原文名称：褪色的銀。
+
+类别：专业技术教学材料。
+
+诺本精炼教学成品，与正常银块不同。
+
+图像与名称为旧台服同ID；Lv100教学任务另按TMS284导师条目核对，不据旧图证明当前任务按钮。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4011009)
+
+### 鼠尾草
+
+类别：专业技术教学材料。
+
+斯塔切草药采集教学原料，后续精炼为鼠尾草精油。
+
+图像与名称为旧台服同ID；Lv100教学任务另按TMS284导师条目核对，不据旧图证明当前任务按钮。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4022022)
+
+### 鼠尾草精油
+
+类别：专业技术教学材料。
+
+斯塔切精油制作教学成品。
+
+图像与名称为旧台服同ID；Lv100教学任务另按TMS284导师条目核对，不据旧图证明当前任务按钮。
+
+[道具来源](https://maplestory.io/api/TWMS/256/item/4023022)

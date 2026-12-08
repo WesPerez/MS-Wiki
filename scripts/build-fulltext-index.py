@@ -126,7 +126,8 @@ def verify_detail_mirrors(site, docs):
     boss_path = site / "assets/data/bosses.json"
     if not item_path.exists() or not boss_path.exists():
         raise ValueError("Missing encyclopedia data for full-text coverage checks")
-    items = json.loads(item_path.read_text(encoding="utf-8"))["items"]
+    visuals = json.loads(item_path.read_text(encoding="utf-8"))
+    items = visuals["items"]
     item_docs = {d["title"]: d["text"] for d in docs if d["location"].startswith("combat/items/")}
     for name, record in items.items():
         text = item_docs.get(name, "")
@@ -137,6 +138,14 @@ def verify_detail_mirrors(site, docs):
         for value in filter(None, values):
             if clean(str(value)) not in clean(name + " " + text):
                 raise ValueError(f"Unindexed item detail: {name}: {value}")
+    profession_text = clean(" ".join(d["title"] + " " + d["text"] for d in docs if d["location"].startswith("character/professions/")))
+    for group in ("skills", "npcs"):
+        for name, record in visuals.get(group, {}).items():
+            values = [name, record.get("nativeName"), record.get("itemType"), record.get("description"), record.get("detailNote")]
+            values += record.get("restrictions", [])
+            for value in filter(None, values):
+                if clean(str(value)) not in profession_text:
+                    raise ValueError(f"Unindexed {group} detail: {name}: {value}")
     bosses = json.loads(boss_path.read_text(encoding="utf-8"))["rows"]
     boss_docs = {d["title"]: d["text"] for d in docs if d["location"].startswith("combat/bosses/")}
     for boss in bosses:
