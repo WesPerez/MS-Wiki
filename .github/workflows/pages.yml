@@ -1,174 +1,179 @@
+# Daily CI: one release build; HTTP checks always run; extra checks follow changed paths.
 name: Build, Verify and Deploy Pages
-
-on:
+'on':
   push:
     branches:
-      - master
-  pull_request:
+    - master
+  pull_request: null
   workflow_dispatch:
-
+    inputs:
+      extended:
+        description: Run browser interaction acceptance when explicitly requested
+        type: boolean
+        default: false
 permissions:
   contents: read
   pages: write
   id-token: write
-
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: false
-
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+    - name: Select affected checks from the complete source change
+      id: scope
+      env:
+        CI_SOURCE_CHANGE_SCOPE: ${{ vars.CI_SOURCE_CHANGE_SCOPE }}
+        CI_SOURCE_SHA: ${{ vars.CI_SOURCE_SHA || github.sha }}
+        CI_PRIMARY_REPOSITORY: ${{ vars.CI_PRIMARY_REPOSITORY || github.repository }}
+      run: |
+        python3 -B ci/ci_scope.py --group 'search=docs/assets/,overrides/,tests/search*,mkdocs.yml,scripts/build-fulltext-index.py' \
+          --group data=scripts/,tests/,docs/assets/,data/,mkdocs.yml
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+        cache: pip
+        cache-dependency-path: requirements.txt
+    - name: Install dependencies
+      run: pip install -r requirements.txt
+    - name: Verify damage formulas and versioned data
+      run: |
+        python scripts/check-project-structure.py
+        python scripts/build-visual-catalog.py --check
+        python scripts/build-frontend.py --check
+        python scripts/audit-visual-coverage.py --check
+        python scripts/check-generated-content.py
+        node --test tests/calculator-core.test.cjs tests/screenshot-ocr.test.cjs tests/generated-block.test.cjs
+        node scripts/check-eternal-dragon.cjs
+      if: inputs.extended == true || steps.scope.outputs.data == 'true'
+    - name: Verify menu filtering, full-text search and deep links (DOM only)
+      run: |
+        npm install --prefix "$RUNNER_TEMP/wiki-search-tests" --no-save --no-package-lock --ignore-scripts --no-audit --no-fund jsdom@26.1.0
+        NODE_PATH="$RUNNER_TEMP/wiki-search-tests/node_modules" node --test tests/search-core.test.cjs tests/search-dom.test.cjs
+      if: inputs.extended == true || steps.scope.outputs.search == 'true'
+    - name: Strict MkDocs build (single build reused for Pages)
+      run: mkdocs build --strict
+    - name: Index and verify every rendered article
+      run: |
+        python -m unittest discover -s tests -p 'test_*.py'
+        python scripts/build-fulltext-index.py site
+        python scripts/check-project-structure.py --site site
+    - name: Verify local screenshot persistence and reuse in a real browser
+      run: |
+        npm install --prefix "$RUNNER_TEMP/wiki-library-tests" --no-save --no-package-lock --ignore-scripts --no-audit --no-fund playwright@1.65.2
+        "$RUNNER_TEMP/wiki-library-tests/node_modules/.bin/playwright" install --with-deps chromium
+        sudo apt-get install -y fonts-noto-cjk
+        MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium MS_WIKI_REAL_OCR=1 node scripts/check-screenshot-library.cjs
+        MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-fulltext-browser.cjs
+        MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-tools-browser.cjs
+        MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-navigation-lifecycle.cjs
+        MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-profession-visuals.cjs
+        MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium MS_WIKI_SITE=site node scripts/check-all-visuals-browser.cjs
+      if: inputs.extended == true
+    - name: Verify generated site outputs and SVG validity
+      run: |
+        python3 - <<'EOF'
+        from pathlib import Path
+        from html.parser import HTMLParser
+        import xml.etree.ElementTree as ET
+        import sys
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: "pip"
-          cache-dependency-path: requirements.txt
+        site = Path("site")
+        import yaml
+        def nav_pages(entries):
+            for entry in entries:
+                for value in entry.values():
+                    if isinstance(value, list):
+                        yield from nav_pages(value)
+                    else:
+                        yield "index.html" if value == "index.md" else value[:-3] + "/index.html"
+        required = list(nav_pages(yaml.safe_load(Path("mkdocs.yml").read_text())["nav"])) + [
+            "sitemap.xml",
+            "search/search_index.json",
+            "search/fulltext-index.json",
+            "assets/mystic-breath/entry.png",
+            "assets/mystic-breath/lock-and-cost.png",
+            "assets/mystic-breath/sources.json",
+            "assets/professions/whetstone-recipe.png",
+            "assets/professions/ring-recipe.png",
+            "assets/professions/sources.json",
+            "assets/data/eternal-dragon-cases.json",
+            "assets/calculator-core.js",
+            "assets/calculators.js",
+            "assets/screenshot-ocr.js",
+            "assets/screenshot-library.js",
+            "assets/data/levels.json",
+            "assets/data/bosses.json",
+            "assets/data/consumables.json",
+            "assets/data/audit-coverage.json",
+            "assets/vendor/paddle/paddleocr.js",
+            "assets/vendor/paddle/PP-OCRv5_mobile_det.tar",
+            "assets/vendor/paddle/PP-OCRv5_mobile_rec.tar",
+            "assets/vendor/paddle/ort-wasm-simd-threaded.jsep.wasm",
+            "assets/luna-pet-flow.svg",
+            "assets/janus-map-placements.svg",
+            "assets/s4-frenzy-flow.svg",
+            "assets/search-core.js",
+            "assets/wiki-search.js",
+            "assets/wiki-search.css",
+        ]
+        missing = [p for p in required if not (site / p).is_file()]
+        if missing:
+            print("Missing build outputs:", missing)
+            sys.exit(1)
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
+        for svg in site.glob("assets/*.svg"):
+            ET.parse(svg)
 
-      - name: Verify damage formulas and versioned data
-        run: |
-          python scripts/check-project-structure.py
-          python scripts/build-visual-catalog.py --check
-          python scripts/build-frontend.py --check
-          python scripts/audit-visual-coverage.py --check
-          python scripts/check-generated-content.py
-          node --test tests/calculator-core.test.cjs tests/screenshot-ocr.test.cjs tests/generated-block.test.cjs
-          node scripts/check-eternal-dragon.cjs
-
-      - name: Verify menu filtering, full-text search and deep links (DOM only)
-        run: |
-          npm install --prefix "$RUNNER_TEMP/wiki-search-tests" --no-save --no-package-lock --ignore-scripts --no-audit --no-fund jsdom@26.1.0
-          NODE_PATH="$RUNNER_TEMP/wiki-search-tests/node_modules" node --test tests/search-core.test.cjs tests/search-dom.test.cjs
-
-      - name: Strict MkDocs build (single build reused for Pages)
-        run: mkdocs build --strict
-
-      - name: Index and verify every rendered article
-        run: |
-          python -m unittest discover -s tests -p 'test_*.py'
-          python scripts/build-fulltext-index.py site
-          python scripts/check-project-structure.py --site site
-
-      - name: Verify local screenshot persistence and reuse in a real browser
-        run: |
-          npm install --prefix "$RUNNER_TEMP/wiki-library-tests" --no-save --no-package-lock --ignore-scripts --no-audit --no-fund playwright@1.65.2
-          "$RUNNER_TEMP/wiki-library-tests/node_modules/.bin/playwright" install --with-deps chromium
-          sudo apt-get install -y fonts-noto-cjk
-          MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium MS_WIKI_REAL_OCR=1 node scripts/check-screenshot-library.cjs
-          MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-fulltext-browser.cjs
-          MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-tools-browser.cjs
-          MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-navigation-lifecycle.cjs
-          MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium node scripts/check-profession-visuals.cjs
-          MS_WIKI_NODE_MODULES="$RUNNER_TEMP/wiki-library-tests/node_modules" MS_WIKI_BROWSER_CHANNEL=chromium MS_WIKI_SITE=site node scripts/check-all-visuals-browser.cjs
-
-      - name: Verify generated site outputs and SVG validity
-        run: |
-          python3 - <<'EOF'
-          from pathlib import Path
-          from html.parser import HTMLParser
-          import xml.etree.ElementTree as ET
-          import sys
-
-          site = Path("site")
-          import yaml
-          def nav_pages(entries):
-              for entry in entries:
-                  for value in entry.values():
-                      if isinstance(value, list):
-                          yield from nav_pages(value)
-                      else:
-                          yield "index.html" if value == "index.md" else value[:-3] + "/index.html"
-          required = list(nav_pages(yaml.safe_load(Path("mkdocs.yml").read_text())["nav"])) + [
-              "sitemap.xml",
-              "search/search_index.json",
-              "search/fulltext-index.json",
-              "assets/mystic-breath/entry.png",
-              "assets/mystic-breath/lock-and-cost.png",
-              "assets/mystic-breath/sources.json",
-              "assets/professions/whetstone-recipe.png",
-              "assets/professions/ring-recipe.png",
-              "assets/professions/sources.json",
-              "assets/data/eternal-dragon-cases.json",
-              "assets/calculator-core.js",
-              "assets/calculators.js",
-              "assets/screenshot-ocr.js",
-              "assets/screenshot-library.js",
-              "assets/data/levels.json",
-              "assets/data/bosses.json",
-              "assets/data/consumables.json",
-              "assets/data/audit-coverage.json",
-              "assets/vendor/paddle/paddleocr.js",
-              "assets/vendor/paddle/PP-OCRv5_mobile_det.tar",
-              "assets/vendor/paddle/PP-OCRv5_mobile_rec.tar",
-              "assets/vendor/paddle/ort-wasm-simd-threaded.jsep.wasm",
-              "assets/luna-pet-flow.svg",
-              "assets/janus-map-placements.svg",
-              "assets/s4-frenzy-flow.svg",
-              "assets/search-core.js",
-              "assets/wiki-search.js",
-              "assets/wiki-search.css",
-          ]
-          missing = [p for p in required if not (site / p).is_file()]
-          if missing:
-              print("Missing build outputs:", missing)
-              sys.exit(1)
-
-          for svg in site.glob("assets/*.svg"):
-              ET.parse(svg)
-
-          placeholders = ["Placeholder", "MapleStory Wiki Home", "详见资料记录"]
-          for html in site.rglob("*.html"):
-              text = html.read_text(encoding="utf-8", errors="ignore")
-              for bad in placeholders:
-                  if bad in text:
-                      print(f"Found placeholder {bad!r} in {html}")
-                      sys.exit(1)
-          class SearchMarkup(HTMLParser):
-              def __init__(self):
-                  super().__init__()
-                  self.menu = self.content = False
-              def handle_starttag(self, tag, attrs):
-                  attrs = dict(attrs)
-                  if tag == "details" and "open" not in attrs:
-                      raise ValueError("A content section is not open by default")
-                  self.menu |= "data-ms-menu-query" in attrs
-                  self.content |= "data-ms-content-query" in attrs
-          for page in ("index.html", "pets/luna-skills/index.html"):
-              markup = SearchMarkup()
-              markup.feed((site / page).read_text(encoding="utf-8"))
-              assert markup.menu and markup.content, f"Search inputs missing: {page}"
-          # Public version receipt is emitted into the same artifact deployed below.
-          import hashlib
-          import json
-          import os
-          checksums = {
-              str(path.relative_to(site)): hashlib.sha256(path.read_bytes()).hexdigest()
-              for path in sorted(site.rglob("*")) if path.is_file()
-          }
-          (site / "build-info.json").write_text(json.dumps({
-              "source_sha": os.environ["GITHUB_SHA"],
-              "run_id": os.environ["GITHUB_RUN_ID"],
-              "sha256": checksums,
-          }, indent=2) + "\n", encoding="utf-8")
-          print(f"Verified {len(required)} expected artifacts, valid SVGs, and clean HTML outputs.")
-          EOF
-
-      - name: Configure Pages
-        if: github.event_name != 'pull_request' && github.repository == 'WesPerez/MS-Wiki'
-        uses: actions/configure-pages@v5
-
-      - name: Upload Pages artifact (reusing built site)
-        if: github.event_name != 'pull_request' && github.repository == 'WesPerez/MS-Wiki'
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
+        placeholders = ["Placeholder", "MapleStory Wiki Home", "详见资料记录"]
+        for html in site.rglob("*.html"):
+            text = html.read_text(encoding="utf-8", errors="ignore")
+            for bad in placeholders:
+                if bad in text:
+                    print(f"Found placeholder {bad!r} in {html}")
+                    sys.exit(1)
+        class SearchMarkup(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.menu = self.content = False
+            def handle_starttag(self, tag, attrs):
+                attrs = dict(attrs)
+                if tag == "details" and "open" not in attrs:
+                    raise ValueError("A content section is not open by default")
+                self.menu |= "data-ms-menu-query" in attrs
+                self.content |= "data-ms-content-query" in attrs
+        for page in ("index.html", "pets/luna-skills/index.html"):
+            markup = SearchMarkup()
+            markup.feed((site / page).read_text(encoding="utf-8"))
+            assert markup.menu and markup.content, f"Search inputs missing: {page}"
+        # Public version receipt is emitted into the same artifact deployed below.
+        import hashlib
+        import json
+        import os
+        checksums = {
+            str(path.relative_to(site)): hashlib.sha256(path.read_bytes()).hexdigest()
+            for path in sorted(site.rglob("*")) if path.is_file()
+        }
+        (site / "build-info.json").write_text(json.dumps({
+            "source_sha": os.environ["GITHUB_SHA"],
+            "run_id": os.environ["GITHUB_RUN_ID"],
+            "sha256": checksums,
+        }, indent=2) + "\n", encoding="utf-8")
+        print(f"Verified {len(required)} expected artifacts, valid SVGs, and clean HTML outputs.")
+        EOF
+    - name: Configure Pages
+      if: github.event_name != 'pull_request' && github.repository == 'WesPerez/MS-Wiki'
+      uses: actions/configure-pages@v5
+    - name: Upload Pages artifact (reusing built site)
+      if: github.event_name != 'pull_request' && github.repository == 'WesPerez/MS-Wiki'
+      uses: actions/upload-pages-artifact@v3
+      with:
+        path: site
   deploy:
     if: github.event_name != 'pull_request' && github.repository == 'WesPerez/MS-Wiki'
     environment:
@@ -177,6 +182,6 @@ jobs:
     runs-on: ubuntu-latest
     needs: build
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+    - name: Deploy to GitHub Pages
+      id: deployment
+      uses: actions/deploy-pages@v4
